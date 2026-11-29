@@ -27,10 +27,9 @@
       
       --accent: #0E7490;
       --accent-soft: #ECFEFF;
-      --accent-hover: #0891B2;
-      --accent-glow: rgba(14, 116, 144, 0.16);
+      --accent-hover: #0C647D;
 
-      /* OSPE Standard Color Palette */
+      /* Track Signature Colors */
       --clinic: #0891B2;
       --clinic-soft: #ECFEFF;
       --clinic-border: #A5F3FC;
@@ -46,13 +45,13 @@
       --sap-border: #FDE68A;
       --sap-pill: #B45309;
 
-      --all-track: #4F46E5;
-      --all-soft: #EEF2FF;
-      --all-border: #C7D2FE;
+      --all-track: #1C2320;
+      --all-soft: #EFECE4;
+      --all-border: #D0CCC2;
       
-      --smart: #2563EB;
-      --smart-soft: #EFF6FF;
-      --smart-border: #BFDBFE;
+      --smart: #0E7490;
+      --smart-soft: #ECFEFF;
+      --smart-border: #A5F3FC;
       
       --confident: #16A34A;
       --confident-soft: #DCFCE7;
@@ -66,13 +65,14 @@
       
       --sheet-scrim: rgba(20, 22, 20, 0.45);
       
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);
-      --shadow-md: 0 4px 16px rgba(0,0,0,0.07);
-      --shadow-lg: 0 20px 48px rgba(0,0,0,0.12);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.10);
       
-      --r-lg: 20px;
-      --r-md: 14px;
-      --r-sm: 10px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --r-lg: 16px;
+      --r-md: 12px;
+      --r-sm: 8px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -143,219 +143,204 @@
     }
     #authOverlay.hide { opacity: 0; pointer-events: none; }
     .auth-card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 24px;
-      box-shadow: var(--shadow-lg); width: 100%; max-width: 380px; padding: 30px 22px;
-      animation: popIn 0.3s cubic-bezier(0.2, 0.9, 0.3, 1);
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+      box-shadow: var(--shadow-lg); width: 100%; max-width: 380px; padding: 28px 24px;
+      animation: popIn 0.28s var(--ease);
     }
-    @keyframes popIn { from { transform: scale(0.95) translateY(8px); opacity: 0; } to { transform: scale(1) translateY(0); opacity: 1; } }
+    @keyframes popIn { from { transform: scale(0.97) translateY(8px); opacity: 0; } to { transform: scale(1) translateY(0); opacity: 1; } }
     
-    .auth-logo { text-align: center; margin-bottom: 22px; }
+    .auth-logo { text-align: center; margin-bottom: 20px; }
     .auth-logo-badge {
-      width: 52px; height: 52px; border-radius: 16px; background: var(--clinic-soft);
+      width: 48px; height: 48px; border-radius: 12px; background: var(--clinic-soft);
       color: var(--clinic); display: flex; align-items: center; justify-content: center;
-      font-size: 28px; margin: 0 auto 10px; border: 1px solid var(--clinic-border);
+      font-size: 24px; margin: 0 auto 12px; border: 1px solid var(--clinic-border);
     }
-    .auth-logo h1 { font-size: 20px; font-weight: 700; color: var(--ink); }
-    .auth-logo p { color: var(--ink-soft); font-size: 12.5px; margin-top: 2px; }
+    .auth-logo h1 { font-size: 20px; font-weight: 600; color: var(--ink); }
+    .auth-logo p { color: var(--ink-soft); font-size: 13px; margin-top: 4px; }
 
     .auth-tabs {
       display: flex; background: var(--bg); border: 1px solid var(--border);
-      border-radius: var(--r-md); padding: 4px; margin-bottom: 18px; gap: 4px;
+      border-radius: var(--r-md); padding: 4px; margin-bottom: 16px; gap: 4px;
     }
     .auth-tab {
       flex: 1; padding: 8px; border: none; border-radius: var(--r-sm);
-      font-family: inherit; font-size: 13px; font-weight: 600;
-      cursor: pointer; color: var(--ink-soft); background: transparent; transition: all 0.2s;
+      font-family: inherit; font-size: 13px; font-weight: 500;
+      cursor: pointer; color: var(--ink-soft); background: transparent;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), box-shadow 0.15s var(--ease);
     }
     .auth-tab.active {
-      background: var(--card); color: var(--clinic);
-      box-shadow: var(--shadow-sm); font-weight: 700;
+      background: var(--card); color: var(--ink);
+      box-shadow: var(--shadow-sm); font-weight: 600;
     }
     .auth-panel { display: none; } .auth-panel.active { display: block; }
     
     .form-group { margin-bottom: 12px; }
     .form-group label {
-      display: block; font-size: 11px; font-weight: 700; color: var(--ink-soft);
-      margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.5px;
+      display: block; font-size: 12px; font-weight: 500; color: var(--ink-soft);
+      margin-bottom: 4px;
     }
     .input-wrap { position: relative; }
     .form-input {
-      width: 100%; padding: 10px 13px;
+      width: 100%; padding: 10px 12px;
       border: 1px solid var(--border); border-radius: var(--r-sm);
       background: var(--card); font-family: inherit;
-      font-size: 13.5px; color: var(--ink); outline: none; transition: border-color 0.2s;
+      font-size: 13.5px; color: var(--ink); outline: none; transition: border-color 0.15s var(--ease);
     }
-    .form-input:focus { border-color: var(--clinic); box-shadow: 0 0 0 3px var(--clinic-soft); }
+    .form-input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(14, 116, 144, 0.12); }
     .form-input.has-icon { padding-right: 40px; }
     .input-icon {
-      position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+      position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
       color: var(--ink-faint); cursor: pointer; background: none; border: none;
       display: flex; align-items: center; padding: 4px;
     }
     .auth-error {
       background: var(--unsure-soft); border: 1px solid var(--unsure-border); border-radius: var(--r-sm);
-      color: var(--unsure); font-size: 12.5px; font-weight: 600; padding: 9px 12px; margin-bottom: 12px; display: none;
+      color: var(--unsure); font-size: 12.5px; font-weight: 500; padding: 8px 12px; margin-bottom: 12px; display: none;
     }
     .auth-error.show { display: block; }
     
     .submit-btn {
       width: 100%; padding: 12px; border: none; border-radius: var(--r-md);
-      background: var(--clinic); color: #fff; font-family: inherit;
-      font-size: 14.5px; font-weight: 700; cursor: pointer;
-      box-shadow: var(--shadow-sm); transition: all 0.15s;
+      background: var(--accent); color: #fff; font-family: inherit;
+      font-size: 14px; font-weight: 600; cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.15s var(--ease), transform 0.12s var(--ease), opacity 0.15s var(--ease);
       display: flex; align-items: center; justify-content: center; gap: 8px;
     }
-    .submit-btn:hover { background: #0E7490; }
-    .submit-btn:active { transform: scale(0.99); }
+    .submit-btn:hover { background: var(--accent-hover); }
+    .submit-btn:active { transform: scale(0.98); }
     .submit-btn:disabled { opacity: 0.5; cursor: default; }
 
     /* ══ TOPBAR ══ */
     .topbar {
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      padding: 10px 16px; background: var(--card);
+      padding: 12px 16px; background: var(--card);
       border-bottom: 1px solid var(--border); flex-shrink: 0;
     }
-    .topbar-left { display: flex; align-items: center; gap: 6px; }
-    .topbar-right { display: flex; align-items: center; gap: 5px; }
+    .topbar-left { display: flex; align-items: center; gap: 8px; }
+    .topbar-right { display: flex; align-items: center; gap: 6px; }
     
     .icon-btn {
-      width: 34px; height: 34px; border-radius: 9px;
+      width: 34px; height: 34px; border-radius: 8px;
       display: flex; align-items: center; justify-content: center;
       background: var(--bg); border: 1px solid var(--border);
-      color: var(--ink); cursor: pointer; font-family: inherit;
-      transition: all 0.15s cubic-bezier(0.2, 0.9, 0.3, 1); flex-shrink: 0;
+      color: var(--ink-soft); cursor: pointer; font-family: inherit;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease), transform 0.12s var(--ease); flex-shrink: 0;
     }
-    .icon-btn svg { stroke: var(--ink); flex-shrink: 0; }
-    .icon-btn:hover { background: var(--clinic-soft); border-color: var(--clinic); transform: translateY(-1px); }
-    .icon-btn:hover svg { stroke: var(--clinic); }
-    .icon-btn.active { background: var(--clinic); color: #fff; border-color: var(--clinic); }
+    .icon-btn svg { stroke: currentColor; flex-shrink: 0; }
+    .icon-btn:hover { background: var(--card); border-color: var(--border-dark); color: var(--ink); }
+    .icon-btn:active { transform: scale(0.97); }
+    .icon-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
     .icon-btn.active svg { stroke: #fff; }
     
     .back-home-btn {
-      display: inline-flex; align-items: center; gap: 5px;
-      padding: 6px 11px; background: var(--bg); border: 1px solid var(--border);
-      border-radius: 9px; color: var(--ink); font-family: inherit; font-size: 12.5px;
-      font-weight: 700; cursor: pointer; transition: all 0.15s;
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; background: var(--bg); border: 1px solid var(--border);
+      border-radius: 8px; color: var(--ink); font-family: inherit; font-size: 12.5px;
+      font-weight: 500; cursor: pointer;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease);
     }
-    .back-home-btn svg { stroke: var(--ink); }
-    .back-home-btn:hover { background: var(--clinic-soft); color: var(--clinic); border-color: var(--clinic); }
-    .back-home-btn:hover svg { stroke: var(--clinic); }
+    .back-home-btn svg { stroke: currentColor; }
+    .back-home-btn:hover { background: var(--card); border-color: var(--border-dark); }
 
     .topbar .titles { flex: 1; text-align: center; min-width: 0; padding: 0 4px; }
     .topbar .deck-name {
-      font-size: 14.5px; font-weight: 700; color: var(--ink);
+      font-size: 14.5px; font-weight: 600; color: var(--ink);
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
     .topbar .deck-sub {
-      font-size: 11px; color: var(--ink-faint); margin-top: 1px; font-weight: 500;
+      font-size: 11.5px; color: var(--ink-faint); margin-top: 2px; font-weight: 400;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
 
-    /* ══ OSPE THEMED TRACK SWITCHER TABS ══ */
+    /* ══ TRACK SWITCHER TABS ══ */
     .track-tabs-bar {
       display: grid; grid-template-columns: repeat(4, 1fr);
       background: var(--bg); border: 1px solid var(--border);
-      border-radius: 14px; padding: 4px; gap: 5px; margin-bottom: 16px;
+      border-radius: 12px; padding: 4px; gap: 4px; margin-bottom: 16px;
     }
     .track-tab-btn {
-      padding: 10px 6px; border: 1px solid transparent; border-radius: 10px;
+      padding: 8px 6px; border: 1px solid transparent; border-radius: 8px;
       background: transparent; color: var(--ink-soft); font-family: inherit;
-      font-size: 12.5px; font-weight: 700; cursor: pointer; transition: all 0.18s;
-      display: flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap;
+      font-size: 12.5px; font-weight: 500; cursor: pointer;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease), box-shadow 0.15s var(--ease);
+      display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap;
     }
-    
-    /* Clinic = Cyan Blue */
-    .track-tab-btn.clinic:hover { color: var(--clinic); background: var(--clinic-soft); }
-    .track-tab-btn.clinic.active {
-      background: var(--card); color: var(--clinic); border-color: var(--clinic-border);
-      box-shadow: 0 2px 8px rgba(8, 145, 178, 0.15);
+    .track-tab-btn:hover { color: var(--ink); background: rgba(28, 35, 32, 0.04); }
+    .track-tab-btn.active {
+      background: var(--card); color: var(--ink); border-color: var(--border);
+      box-shadow: var(--shadow-sm); font-weight: 600;
     }
-    
-    /* Product = Purple */
-    .track-tab-btn.product:hover { color: var(--product); background: var(--product-soft); }
-    .track-tab-btn.product.active {
-      background: var(--card); color: var(--product); border-color: var(--product-border);
-      box-shadow: 0 2px 8px rgba(124, 58, 237, 0.15);
-    }
-
-    /* SAP = Amber Gold */
-    .track-tab-btn.sap:hover { color: var(--sap); background: var(--sap-soft); }
-    .track-tab-btn.sap.active {
-      background: var(--card); color: var(--sap); border-color: var(--sap-border);
-      box-shadow: 0 2px 8px rgba(217, 119, 6, 0.15);
-    }
-
-    /* All = Indigo */
-    .track-tab-btn.all:hover { color: var(--all-track); background: var(--all-soft); }
-    .track-tab-btn.all.active {
-      background: var(--card); color: var(--all-track); border-color: var(--all-border);
-      box-shadow: 0 2px 8px rgba(79, 70, 229, 0.15);
-    }
+    .track-tab-btn.clinic.active { color: var(--clinic-pill); }
+    .track-tab-btn.product.active { color: var(--product-pill); }
+    .track-tab-btn.sap.active { color: var(--sap-pill); }
 
     /* ══ STUDY METHOD SWITCHER ══ */
     .study-mode-segmented {
       display: flex; background: var(--bg); border: 1px solid var(--border);
-      border-radius: 11px; padding: 3px; gap: 4px;
-      margin: 6px auto 6px; width: 100%; max-width: 680px; flex-shrink: 0;
+      border-radius: 10px; padding: 4px; gap: 4px;
+      margin: 4px auto 8px; width: 100%; max-width: 680px; flex-shrink: 0;
     }
     .sm-seg-btn {
-      flex: 1; padding: 6px 8px; border: none; border-radius: 8px;
+      flex: 1; padding: 6px 8px; border: 1px solid transparent; border-radius: 6px;
       background: transparent; color: var(--ink-soft); font-family: inherit;
-      font-size: 12.5px; font-weight: 600; cursor: pointer; transition: all 0.15s;
-      display: flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap;
+      font-size: 12.5px; font-weight: 500; cursor: pointer;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease);
+      display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap;
     }
     .sm-seg-btn.active {
-      background: var(--card); color: var(--clinic); font-weight: 700;
-      box-shadow: var(--shadow-sm); border: 0.5px solid var(--border);
+      background: var(--card); color: var(--ink); font-weight: 600;
+      box-shadow: var(--shadow-sm); border-color: var(--border);
     }
-    .sm-seg-btn.smart-mode.active { color: #2563EB; }
+    .sm-seg-btn.smart-mode.active { color: var(--accent); }
 
     /* ══ SUBTOPIC DROPDOWN ROW & EVALUATION BUTTON ══ */
     .subtopic-selector-row {
       display: flex; align-items: center; gap: 8px;
-      width: 100%; max-width: 680px; margin: 3px auto 6px; flex-shrink: 0;
+      width: 100%; max-width: 680px; margin: 4px auto 8px; flex-shrink: 0;
     }
     .subtopic-select-wrap {
       position: relative; flex: 1; min-width: 0;
     }
     .subtopic-select-wrap select.subtopic-dropdown {
-      width: 100%; padding: 7px 30px 7px 11px; border: 1px solid var(--border);
-      border-radius: 9px; background: var(--card);
-      font-family: inherit; font-size: 12.5px; font-weight: 700; color: var(--clinic);
+      width: 100%; padding: 8px 32px 8px 12px; border: 1px solid var(--border);
+      border-radius: 8px; background: var(--card);
+      font-family: inherit; font-size: 12.5px; font-weight: 600; color: var(--ink);
       cursor: pointer; appearance: none; -webkit-appearance: none; outline: none;
-      transition: border-color 0.15s; box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s var(--ease); box-shadow: var(--shadow-sm);
     }
-    .subtopic-select-wrap select.subtopic-dropdown:focus { border-color: var(--clinic); }
+    .subtopic-select-wrap select.subtopic-dropdown:focus { border-color: var(--accent); }
     .subtopic-select-wrap svg {
       position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
-      pointer-events: none; stroke: var(--clinic);
+      pointer-events: none; stroke: var(--ink-soft);
     }
     .btn-eval-subtopic {
-      display: inline-flex; align-items: center; gap: 5px;
-      padding: 6.5px 12px; border: 1px solid var(--border); border-radius: 9px;
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px;
       background: var(--card); color: var(--ink-soft); font-family: inherit;
-      font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap; flex-shrink: 0;
-      box-shadow: var(--shadow-sm); transition: all 0.15s ease;
+      font-size: 12px; font-weight: 500; cursor: pointer; white-space: nowrap; flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease);
     }
-    .btn-eval-subtopic svg { stroke: var(--sap); flex-shrink: 0; }
+    .btn-eval-subtopic svg { stroke: var(--ink-soft); flex-shrink: 0; }
     .btn-eval-subtopic:hover {
-      border-color: var(--clinic); color: var(--clinic); background: var(--clinic-soft);
+      border-color: var(--border-dark); color: var(--ink); background: var(--bg);
     }
-    .btn-eval-subtopic:hover svg { stroke: var(--clinic); }
-    .btn-eval-subtopic:active { transform: translateY(0); }
+    .btn-eval-subtopic:active { transform: scale(0.98); }
 
     .eyebrow-right {
       display: flex; align-items: center; gap: 8px; flex-shrink: 0;
     }
     .btn-report-card {
       display: inline-flex; align-items: center; gap: 4px;
-      padding: 3px 8px; border: 1px solid var(--border); border-radius: 6px;
+      padding: 4px 8px; border: 1px solid var(--border); border-radius: 6px;
       background: var(--card); color: var(--ink-faint); font-family: inherit;
-      font-size: 11px; font-weight: 600; cursor: pointer; transition: all 0.15s;
+      font-size: 11px; font-weight: 500; cursor: pointer;
+      transition: color 0.15s var(--ease), border-color 0.15s var(--ease), background-color 0.15s var(--ease);
     }
     .btn-report-card svg { stroke: currentColor; }
     .btn-report-card:hover {
-      color: #dc2626; border-color: #fca5a5; background: #fef2f2;
+      color: var(--unsure); border-color: var(--unsure-border); background: var(--unsure-soft);
     }
 
     /* Star Evaluation Modal Elements */
@@ -475,13 +460,14 @@
     .progress-fill {
       position: absolute; left: 0; top: 0; bottom: 0;
       width: 0%; background: var(--clinic); border-radius: 4px;
-      transition: width 0.35s cubic-bezier(0.2, 0.9, 0.3, 1);
+      transition: width 0.35s var(--ease);
     }
     .progress-fill.product-fill { background: var(--product); }
     .progress-fill.sap-fill { background: var(--sap); }
-    .progress-fill.smart-fill { background: #2563EB; }
+    .progress-fill.smart-fill { background: var(--accent); }
     .progress-count {
-      font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 700;
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600;
+      font-variant-numeric: tabular-nums;
       color: var(--ink-soft); white-space: nowrap;
     }
 
@@ -637,33 +623,38 @@
     .celebration-actions { display: flex; flex-direction: column; gap: 8px; max-width: 280px; margin: 0 auto; }
 
     .card-nav {
-      width: 100%; max-width: 680px; margin: 10px auto 4px;
+      width: 100%; max-width: 680px; margin: 12px auto 4px;
       display: flex; align-items: center; justify-content: space-between; flex-shrink: 0;
     }
     .nav-arrow {
-      width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--border);
+      width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border);
       background: var(--card); display: flex; align-items: center; justify-content: center;
-      color: var(--ink); cursor: pointer; box-shadow: var(--shadow-sm); transition: all 0.15s;
+      color: var(--ink); cursor: pointer; box-shadow: var(--shadow-sm);
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease), transform 0.12s var(--ease);
     }
-    .nav-arrow svg { stroke: var(--ink); }
-    .nav-arrow:hover:not(:disabled) { background: var(--clinic-soft); border-color: var(--clinic); transform: translateY(-1px); }
-    .nav-arrow:hover:not(:disabled) svg { stroke: var(--clinic); }
+    .nav-arrow svg { stroke: currentColor; }
+    .nav-arrow:hover:not(:disabled) { background: var(--bg); border-color: var(--border-dark); }
+    .nav-arrow:active:not(:disabled) { transform: scale(0.97); }
     .nav-arrow:disabled { opacity: 0.3; cursor: default; }
-    .card-index { font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; color: var(--ink-soft); font-weight: 600; }
+    .card-index { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink-soft); font-weight: 500; font-variant-numeric: tabular-nums; }
 
-    .actions { width: 100%; max-width: 680px; margin: 4px auto 8px; display: flex; gap: 10px; flex-shrink: 0; }
+    .actions { width: 100%; max-width: 680px; margin: 4px auto 8px; display: flex; gap: 8px; flex-shrink: 0; }
     .action-btn {
-      flex: 1; padding: 14px 0; border-radius: 14px; border: 1px solid transparent;
-      font-family: inherit; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center;
-      gap: 7px; cursor: pointer; transition: all 0.15s; box-shadow: var(--shadow-sm);
+      flex: 1; padding: 12px 0; border-radius: 12px; border: 1px solid transparent;
+      font-family: inherit; font-size: 14.5px; font-weight: 600; display: flex; align-items: center; justify-content: center;
+      gap: 8px; cursor: pointer;
+      transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease), transform 0.12s var(--ease);
+      box-shadow: var(--shadow-sm);
     }
     .action-btn.unsure { background: var(--unsure-soft); color: var(--unsure); border-color: var(--unsure-border); }
     .action-btn.unsure svg { stroke: var(--unsure); }
-    .action-btn.unsure:hover { background: var(--unsure-hover); transform: translateY(-1px); }
+    .action-btn.unsure:hover { background: var(--unsure-hover); }
+    .action-btn.unsure:active { transform: scale(0.98); }
     
     .action-btn.confident { background: var(--confident-soft); color: var(--confident); border-color: var(--confident-border); }
     .action-btn.confident svg { stroke: var(--confident); }
-    .action-btn.confident:hover { background: var(--confident-hover); transform: translateY(-1px); }
+    .action-btn.confident:hover { background: var(--confident-hover); }
+    .action-btn.confident:active { transform: scale(0.98); }
     .action-btn:disabled { opacity: 0.35; cursor: not-allowed; }
 
     .kbd-hints-bar {
@@ -793,96 +784,102 @@
       #lobbyView { padding: 14px 14px 20px; }
     }
 
-    .lobby-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+    .lobby-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 8px; }
     .lobby-logo { display: flex; align-items: center; gap: 8px; }
     .lobby-logo-icon {
-      width: 38px; height: 38px; border-radius: 11px; background: var(--clinic);
-      color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px;
+      width: 36px; height: 36px; border-radius: 8px; background: var(--accent);
+      color: #fff; display: flex; align-items: center; justify-content: center;
     }
-    .lobby-logo-text h1 { font-size: 16.5px; font-weight: 700; color: var(--ink); }
-    .lobby-logo-text p { font-size: 11.5px; color: var(--ink-faint); }
+    .lobby-logo-text h1 { font-size: 16px; font-weight: 600; color: var(--ink); line-height: 1.2; }
+    .lobby-logo-text p { font-size: 12px; color: var(--ink-faint); }
     .lobby-user-pill {
-      display: flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 600;
-      color: var(--ink-soft); background: var(--card); border: 1px solid var(--border); padding: 5px 10px; border-radius: 20px;
+      display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500;
+      color: var(--ink-soft); background: var(--card); border: 1px solid var(--border); padding: 6px 10px; border-radius: 8px;
     }
     .lobby-user-pill svg { stroke: var(--ink-soft); }
 
     .lobby-greeting {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 12px 16px; margin-bottom: 14px; box-shadow: var(--shadow-sm);
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px 16px; margin-bottom: 16px; box-shadow: var(--shadow-sm);
       display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
     }
-    .lobby-greeting h2 { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 2px; }
+    .lobby-greeting h2 { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
     .lobby-greeting p { font-size: 12.5px; color: var(--ink-soft); }
     .lobby-streak-badge {
-      display: inline-flex; align-items: center; gap: 5px;
-      background: var(--clinic-soft); border: 1px solid var(--clinic-border); color: var(--clinic-pill);
-      font-size: 12px; font-weight: 700; padding: 4px 11px; border-radius: 20px; white-space: nowrap;
+      font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums;
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--bg); border: 1px solid var(--border); color: var(--ink-soft);
+      font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px; white-space: nowrap;
     }
 
-    .lobby-section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
-    .lobby-section-head h3 { font-size: 12px; font-weight: 700; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.6px; }
+    .lobby-section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+    .lobby-section-head h3 { font-size: 13px; font-weight: 600; color: var(--ink-soft); }
 
-    .lobby-dropdown-wrap { position: relative; margin-bottom: 14px; }
+    .lobby-dropdown-wrap { position: relative; margin-bottom: 12px; }
     .lobby-dropdown {
-      width: 100%; padding: 11px 36px 11px 12px; border: 1px solid var(--border);
-      border-radius: var(--r-md); background: var(--card); font-family: inherit; font-size: 13px;
-      font-weight: 600; color: var(--ink); cursor: pointer; appearance: none; -webkit-appearance: none; outline: none;
+      width: 100%; padding: 10px 36px 10px 12px; border: 1px solid var(--border);
+      border-radius: 8px; background: var(--card); font-family: inherit; font-size: 13px;
+      font-weight: 500; color: var(--ink); cursor: pointer; appearance: none; -webkit-appearance: none; outline: none;
+      transition: border-color 0.15s var(--ease);
     }
-    .lobby-dropdown:focus { border-color: var(--clinic); }
+    .lobby-dropdown:focus { border-color: var(--accent); }
     .lobby-dropdown-wrap svg { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; stroke: var(--ink-faint); }
 
-    .deck-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; margin-bottom: 20px; }
+    .deck-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; margin-bottom: 24px; }
     @media (max-width: 640px) {
       .deck-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 8px; }
     }
 
     .deck-card {
-      background: var(--card); border: 1.5px solid var(--border); border-radius: 15px; padding: 14px 12px; cursor: pointer;
-      transition: all 0.15s cubic-bezier(0.2, 0.9, 0.3, 1); box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; cursor: pointer;
+      transition: border-color 0.15s var(--ease), background-color 0.15s var(--ease); box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
     }
-    .deck-card.clinic-card:hover { border-color: var(--clinic); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(8, 145, 178, 0.12); }
-    .deck-card.product-card:hover { border-color: var(--product); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(124, 58, 237, 0.12); }
-    .deck-card.sap-card:hover { border-color: var(--sap); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(217, 119, 6, 0.12); }
+    .deck-card.clinic-card:hover { border-color: var(--clinic); }
+    .deck-card.product-card:hover { border-color: var(--product); }
+    .deck-card.sap-card:hover { border-color: var(--sap); }
 
     .deck-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
-    .deck-emoji { width: 34px; height: 34px; border-radius: 10px; background: var(--bg); display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .deck-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .deck-dot.clinic { background: var(--clinic); }
+    .deck-dot.product { background: var(--product); }
+    .deck-dot.sap { background: var(--sap); }
     
     .deck-pct-badge {
-      font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 700;
-      color: var(--confident); background: var(--confident-soft); padding: 2px 7px; border-radius: 5px;
+      font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; font-size: 11.5px; font-weight: 500;
+      color: var(--confident);
     }
-    .deck-pct-badge.zero { color: var(--ink-faint); background: var(--bg); }
+    .deck-pct-badge.zero { color: var(--ink-faint); }
     
-    .deck-name { font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.35; margin-bottom: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .deck-count { font-size: 11.5px; color: var(--ink-soft); margin-top: auto; padding-top: 4px; font-weight: 500; }
-    .deck-bar { height: 4px; background: var(--bg); border-radius: 2px; overflow: hidden; margin-top: 6px; }
+    .deck-name { font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.35; margin-bottom: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .deck-count { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; font-size: 11.5px; color: var(--ink-faint); margin-top: auto; padding-top: 4px; font-weight: 400; }
+    .deck-bar { height: 4px; background: var(--bg); border-radius: 2px; overflow: hidden; margin-top: 8px; }
     .deck-bar-fill { height: 100%; border-radius: 2px; }
     .deck-bar-fill.clinic-fill { background: var(--clinic); }
     .deck-bar-fill.product-fill { background: var(--product); }
     .deck-bar-fill.sap-fill { background: var(--sap); }
 
-    .lobby-quick-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; margin-bottom: 18px; }
+    .lobby-quick-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(136px, 1fr)); gap: 8px; margin-bottom: 20px; }
     @media (max-width: 640px) {
       .lobby-quick-tools { grid-template-columns: 1fr 1fr; }
     }
 
     .lobby-tool-btn {
-      padding: 11px; border-radius: 12px; border: 1px solid var(--border);
-      background: var(--card); font-family: inherit; font-size: 13px; font-weight: 700;
-      color: var(--ink); display: flex; align-items: center; justify-content: center; gap: 6px;
-      cursor: pointer; transition: all 0.15s; box-shadow: var(--shadow-sm);
+      padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); font-family: inherit; font-size: 13px; font-weight: 500;
+      color: var(--ink); display: flex; align-items: center; justify-content: center; gap: 8px;
+      cursor: pointer; transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease), transform 0.12s var(--ease);
+      box-shadow: var(--shadow-sm);
     }
-    .lobby-tool-btn svg { stroke: var(--ink); }
-    .lobby-tool-btn:hover { border-color: var(--clinic); color: var(--clinic); transform: translateY(-1px); }
-    .lobby-tool-btn:hover svg { stroke: var(--clinic); }
-    .lobby-tool-btn.primary { background: #0891B2; color: #fff; border-color: #0891B2; }
+    .lobby-tool-btn svg { stroke: currentColor; }
+    .lobby-tool-btn:hover { border-color: var(--border-dark); background: var(--bg); }
+    .lobby-tool-btn:active { transform: scale(0.98); }
+    .lobby-tool-btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 600; }
     .lobby-tool-btn.primary svg { stroke: #fff; }
-    .lobby-tool-btn.primary:hover { background: #0E7490; }
+    .lobby-tool-btn.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
     
-    .lobby-tool-btn.smart-btn { background: #2563EB; color: #fff; border-color: #2563EB; }
+    .lobby-tool-btn.smart-btn { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 600; }
     .lobby-tool-btn.smart-btn svg { stroke: #fff; }
-    .lobby-tool-btn.smart-btn:hover { background: #1D4ED8; }
+    .lobby-tool-btn.smart-btn:hover { background: #2D3632; border-color: #2D3632; }
 
     #browseView { padding: 14px 16px 20px; flex: 1; overflow-y: auto; }
     .browse-search-bar { position: relative; margin-bottom: 10px; }
@@ -938,10 +935,10 @@
     .lightbox-img { max-width: 95vw; max-height: 85vh; border-radius: 12px; }
 
     .toast {
-      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(50px);
-      background: var(--ink); color: #fff; padding: 9px 18px; border-radius: 100px;
-      font-size: 12.5px; font-weight: 600; box-shadow: var(--shadow-md); opacity: 0;
-      transition: all 0.25s cubic-bezier(0.2, 0.9, 0.3, 1); z-index: 9999; pointer-events: none; white-space: nowrap;
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(48px);
+      background: var(--ink); color: #fff; padding: 8px 16px; border-radius: 8px;
+      font-size: 12.5px; font-weight: 500; box-shadow: var(--shadow-md); opacity: 0;
+      transition: transform 0.22s var(--ease), opacity 0.22s var(--ease); z-index: 9999; pointer-events: none; white-space: nowrap;
     }
     .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
@@ -1043,25 +1040,25 @@
     }
     .paper-input {
       width: 100%; padding: 8px 12px;
-      background: #f8fafc; border: 1.5px solid #cbd5e1;
-      border-radius: 9px; font-family: inherit; font-size: 13px;
-      color: #0f172a; outline: none; transition: all 0.15s ease;
+      background: #f8fafc; border: 1px solid #cbd5e1;
+      border-radius: 8px; font-family: inherit; font-size: 13px;
+      color: #0f172a; outline: none; transition: border-color 0.15s var(--ease), background-color 0.15s var(--ease);
       box-sizing: border-box;
     }
     .paper-input:focus {
-      background: #ffffff; border-color: #0284c7;
-      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+      background: #ffffff; border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(14, 116, 144, 0.12);
     }
     .paper-textarea {
       width: 100%; padding: 12px 14px;
-      background: #f8fafc; border: 1.5px solid #cbd5e1;
-      border-radius: 10px; font-family: inherit; font-size: 14px;
+      background: #f8fafc; border: 1px solid #cbd5e1;
+      border-radius: 8px; font-family: inherit; font-size: 14px;
       line-height: 1.65; color: #0f172a; outline: none;
-      transition: all 0.15s ease; resize: vertical; box-sizing: border-box;
+      transition: border-color 0.15s var(--ease), background-color 0.15s var(--ease); resize: vertical; box-sizing: border-box;
     }
     .paper-textarea:focus {
-      background: #ffffff; border-color: #0284c7;
-      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+      background: #ffffff; border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(14, 116, 144, 0.12);
     }
 
     .paper-tmpl-bar {
@@ -1143,27 +1140,28 @@
     }
     .paper-btn-cancel:hover { background: #f1f5f9; }
     .paper-btn-save {
-      padding: 9px 24px; border-radius: 10px; border: none;
-      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+      padding: 8px 20px; border-radius: 8px; border: none;
+      background: var(--accent);
       color: #ffffff; font-family: inherit; font-size: 13px;
-      font-weight: 700; cursor: pointer; display: inline-flex;
-      align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
-      transition: all 0.15s ease;
+      font-weight: 600; cursor: pointer; display: inline-flex;
+      align-items: center; gap: 8px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.12);
+      transition: background-color 0.15s var(--ease), transform 0.12s var(--ease);
     }
     .paper-btn-save:hover {
-      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.4); transform: translateY(-1px);
+      background: var(--accent-hover);
     }
+    .paper-btn-save:active { transform: scale(0.98); }
     .paper-btn-save:disabled {
       opacity: 0.6; cursor: not-allowed; transform: none;
     }
     .paper-btn-delete {
-      padding: 9px 18px; border-radius: 10px; border: 1.5px solid #fecaca;
+      padding: 8px 16px; border-radius: 8px; border: 1px solid #fecaca;
       background: #fef2f2; color: #dc2626; font-family: inherit;
-      font-size: 13px; font-weight: 700; cursor: pointer; display: inline-flex;
-      align-items: center; gap: 6px; transition: all 0.15s ease;
+      font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex;
+      align-items: center; gap: 6px; transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease);
     }
     .paper-btn-delete:hover {
-      background: #fee2e2; border-color: #ef4444; color: #b91c1c; transform: translateY(-1px);
+      background: #fee2e2; border-color: #ef4444; color: #b91c1c;
     }
     .lobby-tool-btn.create-card-btn {
       background: var(--confident);
@@ -1333,19 +1331,20 @@
 
     <div class="lobby-greeting">
       <div>
-        <h2>สวัสดี, <span id="lobbyGreetingName">-</span></h2>
-        <p id="lobbyGreetingTrackDesc">เภสัชกรรมคลินิก · 16 หมวด</p>
+        <h2 id="lobbyGreetingName" style="display:none;">-</h2>
+        <h2 id="lobbySectionDeckTitle">เภสัชกรรมคลินิก</h2>
+        <p id="lobbyGreetingTrackDesc">16 หมวดวิชาเตรียมสอบใบประกอบวิชาชีพ</p>
       </div>
-      <div class="lobby-streak-badge" id="lobbyStreakBadge">กำลังโหลด...</div>
+      <div class="lobby-streak-badge" id="lobbyStreakBadge">กำลังโหลด</div>
     </div>
 
     <div class="lobby-section-head">
-      <h3 id="lobbySectionDeckTitle">หมวดวิชา</h3>
+      <h3>เลือกหมวดวิชา</h3>
     </div>
 
     <div class="lobby-dropdown-wrap">
       <select class="lobby-dropdown" id="lobbyCatSelect" onchange="onLobbyCatSelectChange()">
-        <option value="">ค้นหาหรือเลือกหมวดวิชา...</option>
+        <option value="">เลือกหมวดวิชา</option>
       </select>
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
     </div>
@@ -1502,7 +1501,7 @@
             <!-- ── BACK FACE (Answer) ── -->
             <div class="card-face card-face-back">
               <div class="card-eyebrow" style="opacity:0.9;">
-                <span style="font-size:11px; font-weight:700; color:var(--confident); text-transform:uppercase; letter-spacing:0.5px;">เฉลย</span>
+                <span style="font-size:12px; font-weight:600; color:var(--confident);">เฉลย</span>
                 <div class="eyebrow-right">
                   <button class="btn-admin-edit-card" id="btnAdminEditCardBack" onclick="openCardPaperEditorForCurrent(event)" title="แก้ไขการ์ด (Admin)" style="display:none;">
                     <span>แก้ไข</span>
@@ -3390,17 +3389,17 @@ window.google.script.run = (function() {
     const titleEl = document.getElementById('lobbySectionDeckTitle');
 
     if (track === 'clinic') {
-      descEl.textContent = 'เภสัชกรรมคลินิก · 16 หมวด';
-      titleEl.textContent = 'หมวดวิชา';
+      titleEl.textContent = 'เภสัชกรรมคลินิก';
+      descEl.textContent = '16 หมวดโรค · Clinical Pharmacy (PLE-CC)';
     } else if (track === 'product') {
-      descEl.textContent = 'เภสัชอุตสาหกรรมและผลิตภัณฑ์ · 12 หมวด';
-      titleEl.textContent = 'หมวดวิชา';
+      titleEl.textContent = 'เภสัชอุตสาหกรรมและผลิตภัณฑ์';
+      descEl.textContent = '12 หมวดวิชา · Pharmaceutical Sciences';
     } else if (track === 'sap') {
-      descEl.textContent = 'เภสัชศาสตร์สังคมและบริหาร';
-      titleEl.textContent = 'หมวดวิชา';
+      titleEl.textContent = 'เภสัชศาสตร์สังคมและบริหาร';
+      descEl.textContent = 'กฎหมายและการบริหาร · SAP';
     } else {
-      descEl.textContent = 'รวมทุกหมวดวิชา';
-      titleEl.textContent = 'หมวดวิชาทั้งหมด';
+      titleEl.textContent = 'คลังข้อสอบทุกสายวิชา';
+      descEl.textContent = 'รวม Clinic, Product และ SAP';
     }
 
     buildLobby();
@@ -3437,7 +3436,7 @@ window.google.script.run = (function() {
       const d = new Date(p.timestamp), now = new Date();
       return d.getFullYear()===now.getFullYear() && d.getMonth()===now.getMonth() && d.getDate()===now.getDate();
     }).length;
-    document.getElementById('lobbyStreakBadge').textContent = todayTotal > 0 ? `วันนี้ ${todayTotal} ข้อ` : `เริ่มทบทวนวันนี้`;
+    document.getElementById('lobbyStreakBadge').textContent = todayTotal > 0 ? `วันนี้ ${todayTotal} ข้อ` : `เริ่มทบทวน`;
 
     // Show Create Card Button in Lobby for Admins Only
     const isAdmin = (typeof isUserAllowedAdmin === 'function') && currentUser && isUserAllowedAdmin(currentUser.username);
@@ -3445,12 +3444,11 @@ window.google.script.run = (function() {
     if (btnCreate) btnCreate.style.display = isAdmin ? 'inline-flex' : 'none';
 
     const sel = document.getElementById('lobbyCatSelect');
-    sel.innerHTML = '<option value="">ค้นหาหรือเลือกหมวดวิชา...</option>';
+    sel.innerHTML = '<option value="">เลือกหมวดวิชา</option>';
 
     let html = '';
     visCats.forEach((cat, idx) => {
       const norm = normalizeTrack(cat.track);
-      const em = getCategoryEmoji(cat.name, idx, cat.track);
       const shortName = cat.name.replace(/^Product\s*Group\s*\d+:?\s*/i, '').replace(/^\d+\.\s*/, '').split(/[:(（]/)[0].trim();
       sel.innerHTML += `<option value="${cat.name}">${shortName} (${cat.count})</option>`;
 
@@ -3463,7 +3461,7 @@ window.google.script.run = (function() {
       html += `
         <div class="deck-card ${cardClass}" onclick="enterStudyFromDeck('${cat.name.replace(/'/g,"\\'")}', 'standard', null, '${cat.track}')">
           <div class="deck-card-top">
-            <div class="deck-emoji">${em}</div>
+            <span class="deck-dot ${norm}"></span>
             <span class="deck-pct-badge ${pctBadgeClass}">${pct}%</span>
           </div>
           <div class="deck-name">${shortName}</div>
@@ -3628,7 +3626,7 @@ window.google.script.run = (function() {
     } else {
       applyFilter(currentFilter, true);
     }
-    showToast(`📂 เลือกหัวข้อ: ${currentSubTopic || 'ทุกหัวข้อย่อย'}`);
+    showToast(`หัวข้อ: ${currentSubTopic || 'ทุกหัวข้อย่อย'}`);
   }
 
   function selectCategory(catName, subTopic = null, track = null) {
@@ -3966,7 +3964,7 @@ window.google.script.run = (function() {
     isReviewFinished = false;
     currentIndex = 0;
     renderCard('prev');
-    showToast('🔄 เริ่มทบทวนใหม่อีกรอบ');
+    showToast('เริ่มทบทวนรอบใหม่');
   }
 
   function markCard(status) {
@@ -4012,7 +4010,7 @@ window.google.script.run = (function() {
       viewCards = smartQueue;
       currentIndex = 0;
       renderCard('next');
-      showToast('🔀 สลับลำดับ Flashcard แล้ว');
+      showToast('สลับลำดับการ์ดแล้ว');
     } else {
       for (let i = viewCards.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -4021,7 +4019,7 @@ window.google.script.run = (function() {
       currentIndex = 0;
       isReviewFinished = false;
       renderCard('next');
-      showToast('🔀 สลับข้อ Flashcard เรียบร้อย');
+      showToast('สลับลำดับการ์ดแล้ว');
     }
   }
 
@@ -4066,11 +4064,9 @@ window.google.script.run = (function() {
       categories = window.OFFLINE_CATEGORIES;
     }
 
-    catSel.innerHTML = '<option value="__all__">🗂 ทุกหมวดวิชา</option>';
+    catSel.innerHTML = '<option value="__all__">ทุกหมวดวิชา</option>';
     (categories || []).forEach(c => {
-      const norm = normalizeTrack(c.track);
-      const trackBadge = norm === 'product' ? '🧪' : norm === 'sap' ? '💼' : '🩺';
-      catSel.innerHTML += `<option value="${c.name}">${trackBadge} ${c.name} (${c.count} ข้อ)</option>`;
+      catSel.innerHTML += `<option value="${c.name}">${c.name} (${c.count} ข้อ)</option>`;
     });
 
     if (currentCategory && [...catSel.options].some(o => o.value === currentCategory)) {
@@ -4123,7 +4119,7 @@ window.google.script.run = (function() {
     const catVal = document.getElementById('browseCatSelect') ? document.getElementById('browseCatSelect').value : '__all__';
     const prevVal = targetSubtopic !== null ? targetSubtopic : subSel.value;
 
-    subSel.innerHTML = '<option value="__all__">📂 ทุกหัวข้อย่อย</option>';
+    subSel.innerHTML = '<option value="__all__">ทุกหัวข้อย่อย</option>';
 
     if (!browseCardsCache || !browseCardsCache.length) return;
 
@@ -4141,7 +4137,7 @@ window.google.script.run = (function() {
     if (validSubs.length > 0) {
       validSubs.sort((a, b) => a.localeCompare(b, 'th'));
       validSubs.forEach(s => {
-        subSel.innerHTML += `<option value="${s.replace(/"/g, '&quot;')}">• ${s} (${subMap[s]} ข้อ)</option>`;
+        subSel.innerHTML += `<option value="${s.replace(/"/g, '&quot;')}">${s} (${subMap[s]})</option>`;
       });
     }
 
@@ -4259,7 +4255,7 @@ window.google.script.run = (function() {
     const allA = document.querySelectorAll('.bt-a');
     const anyHidden = [...allA].some(a => !a.classList.contains('show'));
     allA.forEach(a => a.classList.toggle('show', anyHidden));
-    showToast(anyHidden ? '👁️ แสดงเฉลยทั้งหมด' : '🙈 ซ่อนเฉลยทั้งหมด');
+    showToast(anyHidden ? 'แสดงเฉลยทั้งหมด' : 'ซ่อนเฉลยทั้งหมด');
   }
 
   // ─── STRATIFIED FAIR RANDOM SAMPLER ───
@@ -4601,11 +4597,9 @@ window.google.script.run = (function() {
   // ─── EXPORT CSV ───
   function openExportModal() {
     const catSelect = document.getElementById('exportCatSelect');
-    catSelect.innerHTML = '<option value="__all__">🗂 ทุกหมวดวิชา</option>';
+    catSelect.innerHTML = '<option value="__all__">ทุกหมวดวิชา</option>';
     categories.forEach(c => {
-      const norm = normalizeTrack(c.track);
-      const trackBadge = norm === 'product' ? '🧪' : norm === 'sap' ? '💼' : '🩺';
-      catSelect.innerHTML += `<option value="${c.name}">${trackBadge} ${c.name} (${c.count} ข้อ)</option>`;
+      catSelect.innerHTML += `<option value="${c.name}">${c.name} (${c.count} ข้อ)</option>`;
     });
     catSelect.value = currentCategory || '__all__';
     onExportCatChange();
@@ -4616,7 +4610,7 @@ window.google.script.run = (function() {
   function onExportCatChange() {
     const catVal = document.getElementById('exportCatSelect').value;
     const subSel = document.getElementById('exportSubSelect');
-    subSel.innerHTML = '<option value="__all__">📂 ทุกหัวข้อย่อย</option>';
+    subSel.innerHTML = '<option value="__all__">ทุกหัวข้อย่อย</option>';
     if (catVal !== '__all__') {
       const cat = categories.find(c => c.name === catVal);
       if (cat && cat.subtopics) {
@@ -4657,7 +4651,7 @@ window.google.script.run = (function() {
     link.download = `Goodnotes_${catVal.replace(/[^\w\u0E00-\u0E7F]/g, '_')}_${sNo}-${eNo}.csv`;
     link.click();
     closeExportModal();
-    showToast(`📥 Export ${sliced.length} ข้อเรียบร้อย!`);
+    showToast(`ส่งออก ${sliced.length} ข้อแล้ว`);
   }
 
   // ─── INDEX PANEL (FIXED & FORMATTED) ───
@@ -4669,19 +4663,19 @@ window.google.script.run = (function() {
       
       const clinicCats = categories.filter(c => normalizeTrack(c.track) === 'clinic');
       if (clinicCats.length) {
-        html += '<div style="font-size:12.5px; font-weight:700; color:var(--clinic); background:var(--clinic-soft); padding:6px 10px; border-radius:8px; margin:8px 0 6px; border:1px solid var(--clinic-border);">🩺 CLINICAL PHARMACY (PLE-CC) — 16 กลุ่มโรค</div>';
+        html += '<div style="font-size:12.5px; font-weight:600; color:var(--clinic); background:var(--clinic-soft); padding:8px 12px; border-radius:8px; margin:8px 0; border:1px solid var(--clinic-border);">Clinical Pharmacy (PLE-CC) · 16 กลุ่มโรค</div>';
         clinicCats.forEach(cat => { html += renderIndexCatHtml(cat, 'clinic'); });
       }
 
       const prodCats = categories.filter(c => normalizeTrack(c.track) === 'product');
       if (prodCats.length) {
-        html += '<div style="font-size:12.5px; font-weight:700; color:var(--product); background:var(--product-soft); padding:6px 10px; border-radius:8px; margin:16px 0 6px; border:1px solid var(--product-border);">🧪 PHARMACEUTICAL SCIENCES & PRODUCT — 12 กลุ่มวิชา</div>';
+        html += '<div style="font-size:12.5px; font-weight:600; color:var(--product); background:var(--product-soft); padding:8px 12px; border-radius:8px; margin:16px 0 8px; border:1px solid var(--product-border);">Pharmaceutical Sciences & Product · 12 กลุ่มวิชา</div>';
         prodCats.forEach(cat => { html += renderIndexCatHtml(cat, 'product'); });
       }
 
       const sapCats = categories.filter(c => normalizeTrack(c.track) === 'sap');
       if (sapCats.length) {
-        html += '<div style="font-size:12.5px; font-weight:700; color:var(--sap); background:var(--sap-soft); padding:6px 10px; border-radius:8px; margin:16px 0 6px; border:1px solid var(--sap-border);">💼 SOCIAL & ADMINISTRATIVE PHARMACY (SAP)</div>';
+        html += '<div style="font-size:12.5px; font-weight:600; color:var(--sap); background:var(--sap-soft); padding:8px 12px; border-radius:8px; margin:16px 0 8px; border:1px solid var(--sap-border);">Social & Administrative Pharmacy (SAP)</div>';
         sapCats.forEach(cat => { html += renderIndexCatHtml(cat, 'sap'); });
       }
 
@@ -4694,12 +4688,11 @@ window.google.script.run = (function() {
 
   function renderIndexCatHtml(cat, trackType) {
     const badgeColor = trackType === 'product' ? 'var(--product)' : trackType === 'sap' ? 'var(--sap)' : 'var(--clinic)';
-    const em = getCategoryEmoji(cat.name, 0, cat.track);
     let out = `
-      <div style="padding:10px 0; border-bottom:1px solid var(--border);">
-        <div style="font-size:13.5px; font-weight:700; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between;" onclick="toggleIndexPanel(); enterStudyFromDeck('${cat.name.replace(/'/g,"\\'")}', 'standard', null, '${cat.track}')">
-          <span>${em} ${cat.name}</span>
-          <span style="font-size:12px; color:${badgeColor}; font-family:'IBM Plex Mono'; font-weight:700;">${cat.count} ข้อ</span>
+      <div style="padding:12px 0; border-bottom:1px solid var(--border);">
+        <div style="font-size:13.5px; font-weight:600; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between; align-items:center;" onclick="toggleIndexPanel(); enterStudyFromDeck('${cat.name.replace(/'/g,"\\'")}', 'standard', null, '${cat.track}')">
+          <span style="display:flex; align-items:center; gap:8px;"><span class="deck-dot ${trackType}"></span>${cat.name}</span>
+          <span style="font-size:12px; color:${badgeColor}; font-family:'IBM Plex Mono'; font-variant-numeric:tabular-nums; font-weight:500;">${cat.count} ข้อ</span>
         </div>`;
     // Only display subtopics if the category actually has questions (> 0) and subtopics are valid
     const cleanSubs = (cat.subtopics || []).filter(s => s && !s.includes('ไปยังชีทนี้') && !s.includes('HYPERLINK'));
@@ -5114,15 +5107,15 @@ window.google.script.run = (function() {
   function getStatusBadgeInfo(statusStr) {
     const s = String(statusStr || '').toLowerCase();
     if (s.indexOf('fixed') !== -1 || s.indexOf('แก้ไข') !== -1) {
-      return { css: 'badge-status-fixed', label: '🟢 Fixed (แก้ไขแล้ว)' };
+      return { css: 'badge-status-fixed', label: 'แก้ไขแล้ว' };
     }
     if (s.indexOf('progress') !== -1 || s.indexOf('กำลัง') !== -1) {
-      return { css: 'badge-status-progress', label: '🔵 In Progress (กำลังตรวจสอบ)' };
+      return { css: 'badge-status-progress', label: 'กำลังตรวจสอบ' };
     }
     if (s.indexOf('invalid') !== -1 || s.indexOf('เดิมถูกต้อง') !== -1) {
-      return { css: 'badge-status-invalid', label: '⚪ Invalid (เฉลยเดิมถูกต้อง)' };
+      return { css: 'badge-status-invalid', label: 'คงตามเฉลยเดิม' };
     }
-    return { css: 'badge-status-pending', label: '🟡 Pending (รอดำเนินการ)' };
+    return { css: 'badge-status-pending', label: 'รอดำเนินการ' };
   }
 
   async function loadReportHistory(forceRefresh) {
@@ -5202,9 +5195,8 @@ window.google.script.run = (function() {
     if (!cachedReportHistory || cachedReportHistory.length === 0) {
       listEl.innerHTML = `
         <div style="text-align:center; padding:36px 12px; color:var(--ink-soft);">
-          <div style="font-size:28px; margin-bottom:6px;">🎉</div>
-          <div style="font-weight:700; font-size:14px; color:var(--ink);">ยังไม่มีรายการแจ้งปัญหา</div>
-          <div style="font-size:12px; margin-top:4px;">หากพบข้อสงสัยหรือจุดผิด สามารถกดปุ่ม 🚩 แจ้งปัญหาในหน้าทำข้อสอบได้ทันทีครับ</div>
+          <div style="font-weight:600; font-size:14px; color:var(--ink);">ยังไม่มีรายการแจ้งปัญหา</div>
+          <div style="font-size:12px; margin-top:4px;">หากพบจุดผิด สามารถกดปุ่ม แจ้งแก้ไข ในหน้าทำข้อสอบได้</div>
         </div>
       `;
       return;
@@ -5231,8 +5223,7 @@ window.google.script.run = (function() {
     if (filtered.length === 0) {
       listEl.innerHTML = `
         <div style="text-align:center; padding:32px 12px; color:var(--ink-soft);">
-          <div style="font-size:24px; margin-bottom:6px;">🔍</div>
-          <div style="font-weight:600; font-size:13.5px;">ไม่พบรายการในสถานะนี้</div>
+          <div style="font-weight:500; font-size:13.5px;">ไม่พบรายการในสถานะนี้</div>
         </div>
       `;
       return;
@@ -5268,18 +5259,18 @@ window.google.script.run = (function() {
 
           <div class="report-item-body">
             <div style="margin-bottom:4px;">
-              <span style="font-size:11px; font-weight:700; color:#475569; background:#f1f5f9; padding:2px 7px; border-radius:4px; border:1px solid #e2e8f0;">
-                🏷️ ${escapeHtml(issueType)}
+              <span style="font-size:11px; font-weight:500; color:#475569; background:#f1f5f9; padding:2px 8px; border-radius:4px; border:1px solid #e2e8f0;">
+                ${escapeHtml(issueType)}
               </span>
             </div>
             <div class="report-item-detail">
-              <span style="font-weight:700;">💬 ความเห็นผู้แจ้ง:</span> ${escapeHtml(detail)}
+              <span style="font-weight:600;">รายละเอียด:</span> ${escapeHtml(detail)}
             </div>
           </div>
 
           <div class="report-item-footer">
-            <span>🕒 วันเวลาที่แจ้ง: ${escapeHtml(time)}</span>
-            ${item.track ? `<span style="text-transform:capitalize; font-weight:600;">Track: ${escapeHtml(item.track)}</span>` : ''}
+            <span>เวลาที่แจ้ง: ${escapeHtml(time)}</span>
+            ${item.track ? `<span style="font-weight:500;">Track: ${escapeHtml(item.track)}</span>` : ''}
           </div>
         </div>
       `;
