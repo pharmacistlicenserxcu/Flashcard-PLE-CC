@@ -1584,7 +1584,7 @@
 
       <div class="kbd-hints-bar">
         <span class="kbd-chip" id="swipeHintChip">ปัดซ้าย-ขวา เลื่อนข้อ</span>
-        <span class="kbd-chip"><kbd>Space</kbd> พลิก</span>
+        <span class="kbd-chip"><kbd>Space</kbd> / <kbd>Enter</kbd> พลิก</span>
         <span class="kbd-chip"><kbd>←</kbd> <kbd>→</kbd> เลื่อนข้อ</span>
         <span class="kbd-chip"><kbd>1</kbd> ไม่มั่นใจ</span>
         <span class="kbd-chip"><kbd>2</kbd> มั่นใจ</span>
@@ -1738,7 +1738,7 @@
         <h4>การควบคุมและคีย์ลัด</h4>
         <table class="kbd-table">
           <tr><td style="width:130px;">ปัดซ้าย / ปัดขวา</td><td>เลื่อนข้อ (โหมดปกติ) หรือ ประเมินไม่มั่นใจ/มั่นใจ (Smart Mode)</td></tr>
-          <tr><td><kbd>Spacebar</kbd></td><td>พลิกการ์ดดูเฉลย</td></tr>
+          <tr><td><kbd>Spacebar</kbd> / <kbd>Enter</kbd></td><td>พลิกการ์ดดูเฉลย</td></tr>
           <tr><td><kbd>→</kbd> / <kbd>←</kbd></td><td>ข้อถัดไป / ข้อก่อนหน้า</td></tr>
           <tr><td><kbd>1</kbd> หรือ <kbd>↓</kbd></td><td>ไม่มั่นใจ</td></tr>
           <tr><td><kbd>2</kbd> หรือ <kbd>↑</kbd></td><td>มั่นใจ</td></tr>
@@ -3044,13 +3044,14 @@ window.google.script.run = (function() {
     return c === t || c.includes(t) || t.includes(c);
   }
 
-  // ─── KEYBOARD NAVIGATION (SPACE, ARROWS, 1, 2) ───
+  // ─── KEYBOARD NAVIGATION (SPACE, ENTER, ARROWS, 1, 2) ───
   window.addEventListener('keydown', (e) => {
     const tag = (e.target.tagName || '').toLowerCase();
     if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    if (document.querySelector('.modal-overlay.show, .paper-modal-overlay.show, .lightbox-overlay.show')) return;
     if (currentAppMode !== 'study' || isReviewFinished) return;
 
-    if (e.code === 'Space' || e.key === ' ') {
+    if (e.code === 'Space' || e.key === ' ' || (e.key === 'Enter' && tag !== 'button' && tag !== 'a')) {
       e.preventDefault();
       flipCard();
     } else if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
