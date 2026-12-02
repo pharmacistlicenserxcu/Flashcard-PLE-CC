@@ -4098,6 +4098,7 @@ window.google.script.run = (function() {
       document.getElementById('aImgWrap').classList.remove('show');
       try { localStorage.removeItem(getSmartPosKey(currentCategory, currentSubTopic)); } catch (e) {}
       updateNav();
+      renderProgress();
       return;
     }
 
@@ -4129,6 +4130,7 @@ window.google.script.run = (function() {
       document.getElementById('qImgWrap').classList.remove('show');
       document.getElementById('aImgWrap').classList.remove('show');
       updateNav();
+      renderProgress();
       return;
     }
 
@@ -4139,6 +4141,7 @@ window.google.script.run = (function() {
       document.getElementById('qImgWrap').classList.remove('show');
       document.getElementById('aImgWrap').classList.remove('show');
       updateNav();
+      renderProgress();
       return;
     }
 
@@ -4183,6 +4186,7 @@ window.google.script.run = (function() {
 
     saveStudyPosition();
     updateNav();
+    renderProgress();
   }
 
   function updateNav() {
@@ -4216,18 +4220,26 @@ window.google.script.run = (function() {
   }
 
   function renderProgress() {
+    const fillEl = document.getElementById('progressFill');
+    const pctEl  = document.getElementById('progressPct');
     if (studyMethod === 'smart') {
       const total = smartInitialCount;
       const done  = smartMasteredCount;
       const pct   = total ? Math.round((done / total) * 100) : 0;
-      document.getElementById('progressFill').style.width = pct + '%';
-      document.getElementById('progressPct').textContent  = pct + '%';
+      if (fillEl) fillEl.style.width = pct + '%';
+      if (pctEl) {
+        pctEl.textContent = pct + '%';
+        pctEl.style.color = 'var(--confident)';
+      }
     } else {
-      const total   = viewCards.length || allCards.length;
-      const conf    = viewCards.filter(c => cardStatus(c) === 'มั่นใจ').length;
-      const pct     = total ? Math.round((conf / total) * 100) : 0;
-      document.getElementById('progressFill').style.width = pct + '%';
-      document.getElementById('progressPct').textContent  = pct + '%';
+      const total   = viewCards.length;
+      const current = isReviewFinished ? total : (total ? currentIndex + 1 : 0);
+      const pct     = total ? Math.round((current / total) * 100) : 0;
+      if (fillEl) fillEl.style.width = pct + '%';
+      if (pctEl) {
+        pctEl.textContent = pct + '%';
+        pctEl.style.color = 'var(--accent)';
+      }
     }
   }
 
