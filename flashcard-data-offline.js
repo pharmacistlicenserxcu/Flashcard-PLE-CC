@@ -287,6 +287,16 @@ window.OFFLINE_CATEGORIES = [
     "track": "Product",
     "count": 0,
     "subtopics": []
+  },
+  {
+    "name": "1.Law Ethics",
+    "track": "SAP",
+    "count": 100,
+    "subtopics": [
+      "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)"
+    ]
   }
 ];
 
@@ -14899,7 +14909,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -14923,7 +14933,7 @@ window.OFFLINE_CARDS = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -14947,7 +14957,7 @@ window.OFFLINE_CARDS = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง<br> ▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)",
-      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -14959,7 +14969,7 @@ window.OFFLINE_CARDS = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)<br> ▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15067,7 +15077,7 @@ window.OFFLINE_CARDS = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": " ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง<br> แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ",
-      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15091,7 +15101,7 @@ window.OFFLINE_CARDS = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "1. เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)<br> 2. นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก<br> 3. เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง",
-      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15139,7 +15149,7 @@ window.OFFLINE_CARDS = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15175,7 +15185,7 @@ window.OFFLINE_CARDS = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15211,7 +15221,7 @@ window.OFFLINE_CARDS = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15247,7 +15257,7 @@ window.OFFLINE_CARDS = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<br> ▶ TQD: เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state",
-      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15295,7 +15305,7 @@ window.OFFLINE_CARDS = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039; เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง",
-      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15775,7 +15785,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-Formoterol):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1-2: สูด Low-dose ICS-formoterol เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-formoterol เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium-dose ICS-formoterol เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-formoterol (MART) + Add-on LAMA / Biologics",
       "answerImage": "",
       "note": ""
@@ -15787,7 +15797,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1: สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 2: สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ<br> <br> ▶ ข้อกำหนดสำคัญ: ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม",
       "answerImage": "",
       "note": ""
@@ -16048,7 +16058,7 @@ window.OFFLINE_CARDS = {
       "id": "11. Pulmonary::43",
       "itemNo": "41",
       "group": "11. Pulmonary",
-      "subTopic": "11. Pulmonary",
+      "subTopic": "Pulmonary Drugs",
       "track": "Clinic",
       "question": "Controller Product",
       "questionImage": "",
@@ -16060,7 +16070,7 @@ window.OFFLINE_CARDS = {
       "id": "11. Pulmonary::44",
       "itemNo": "42",
       "group": "11. Pulmonary",
-      "subTopic": "11. Pulmonary",
+      "subTopic": "Pulmonary Drugs",
       "track": "Clinic",
       "question": "Reliever Product",
       "questionImage": "",
@@ -20409,7 +20419,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "(1) Redox titration (2) Titrant = ceric sulfate (Ce⁴⁺) (3) Analyte = Fe²⁺ จาก ferrous sulfate (4) Indicator = orthophenanthroline",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2561 ข้อ 5, ปี 2563 Day 1 ข้อ 36 และปี 2564 Day 3 ข้อ 91 ที่ให้ขั้นตอน assay แล้วถามให้จับชนิดการไตเตรต"
+      "note": "แนวเดียวกับปี 2561 ข้อ 5, ปี 2563 Day 1 ข้อ 36 และปี 2564 Day 3 ข้อ 91 ที่ให้ขั้นตอน assay แล้วถามให้จับชนิดการไตเตรต | อ่านขั้นตอน Titration"
     },
     {
       "id": "1. Titrations::29",
@@ -20421,7 +20431,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Fe²⁺ ถูก oxidized เป็น Fe³⁺ และเป็น reducing agent; Ce⁴⁺ ถูก reduced เป็น Ce³⁺ และเป็น oxidizing agent",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2566 Day 1 ข้อ 24 ซึ่งเดิมให้สมการ Cerium/Ferrous แล้วถามชนิด titration"
+      "note": "แนวเดียวกับปี 2566 Day 1 ข้อ 24 ซึ่งเดิมให้สมการ Cerium/Ferrous แล้วถามชนิด titration | Oxidation–Reduction"
     },
     {
       "id": "1. Titrations::30",
@@ -20433,7 +20443,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ปริมาตรแก้ blank = 17.86 − 0.12 = 17.74 mL; ปริมาณที่พบ = 17.74 × 27.80 = 493.17 mg; %assay = 493.17/500.0 × 100 = 98.63%",
       "answerImage": "",
-      "note": "ต่อยอดจาก monograph ferrous sulfate ที่ออกซ้ำหลายปี และรูปแบบคำนวณ %assay ที่พบในข้อสอบปี 2566 Day 1"
+      "note": "ต่อยอดจาก monograph ferrous sulfate ที่ออกซ้ำหลายปี และรูปแบบคำนวณ %assay ที่พบในข้อสอบปี 2566 Day 1 | Blank correction + %Assay"
     },
     {
       "id": "1. Titrations::31",
@@ -20445,7 +20455,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ปริมาตรแก้ blank = 19.25 mL; ปริมาณ FeSO₄ = 19.25 × 15.19 = 292.41 mg; %assay = 97.47%",
       "answerImage": "",
-      "note": "ใช้รูปแบบเดียวกับข้อสอบเก่าที่ให้ equivalence factor ในวิธี assay แล้วให้ผู้สอบคำนวณต่อ"
+      "note": "ใช้รูปแบบเดียวกับข้อสอบเก่าที่ให้ equivalence factor ในวิธี assay แล้วให้ผู้สอบคำนวณต่อ | Assay calculation"
     },
     {
       "id": "1. Titrations::32",
@@ -20457,7 +20467,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Equivalent weight = 278.01/1 = 278.01 g/eq; 1.00 mL ของ 0.1 N = 0.0001 eq; มวล = 278.01 × 0.0001 g = 0.027801 g = 27.80 mg",
       "answerImage": "",
-      "note": "รูปแบบคำนวณคล้ายข้อ 69 Nortriptyline ที่ให้ MW แล้วถาม mg ที่สมมูลกับ titrant 1 mL แต่เปลี่ยนมาใช้ระบบ redox"
+      "note": "รูปแบบคำนวณคล้ายข้อ 69 Nortriptyline ที่ให้ MW แล้วถาม mg ที่สมมูลกับ titrant 1 mL แต่เปลี่ยนมาใช้ระบบ redox | Equivalent factor"
     },
     {
       "id": "1. Titrations::33",
@@ -20469,7 +20479,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ปริมาตร Ce⁴⁺ ที่ใช้จะลดลง และ %assay จะต่ำกว่าความจริง เพราะ Fe²⁺ ที่ถูก oxidized ไปก่อนแล้วไม่เหลือให้ทำปฏิกิริยากับ titrant",
       "answerImage": "",
-      "note": "ต่อยอดจากวิธี ferrous sulfate ที่ข้อสอบเก่าให้ขั้นตอนเตรียมตัวอย่างละเอียด แต่เปลี่ยนมาถามผลของความผิดพลาดในขั้นตอน"
+      "note": "ต่อยอดจากวิธี ferrous sulfate ที่ข้อสอบเก่าให้ขั้นตอนเตรียมตัวอย่างละเอียด แต่เปลี่ยนมาถามผลของความผิดพลาดในขั้นตอน | Analytical error"
     },
     {
       "id": "1. Titrations::34",
@@ -20481,7 +20491,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "การต้มช่วยไล่ dissolved O₂ ซึ่งสามารถ oxidize Fe²⁺ เป็น Fe³⁺ ได้ เมื่อปล่อยให้เย็นแล้วนำมาใช้จะลดการ oxidize ก่อน titration; หากใช้น้ำที่มี O₂ มาก ผล assay มีแนวโน้มต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "วิธี ferrous sulfate เคยออกข้อสอบในปี 2561, 2563 และ 2564"
+      "note": "วิธี ferrous sulfate เคยออกข้อสอบในปี 2561, 2563 และ 2564 | Sample preparation"
     },
     {
       "id": "1. Titrations::35",
@@ -20493,7 +20503,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Fe²⁺ อาจถูกออกซิไดซ์ด้วยอากาศเป็น Fe³⁺ มากขึ้น ทำให้ใช้ ceric sulfate น้อยลงและคำนวณปริมาณ ferrous sulfate ต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "ต่อยอดจากคำว่า immediately titrate ที่อยู่ในข้อสอบเก่าหลายปี"
+      "note": "ต่อยอดจากคำว่า immediately titrate ที่อยู่ในข้อสอบเก่าหลายปี | Stability during titration"
     },
     {
       "id": "1. Titrations::36",
@@ -20505,7 +20515,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "สูงกว่าความจริง เพราะนำ titrant 0.20 mL ที่ถูกใช้โดย reagent/medium ไม่ใช่ analyte มารวมเป็นปริมาณของตัวอย่าง",
       "answerImage": "",
-      "note": "ข้อสอบเก่าหลายข้อใส่คำว่า perform a blank determination ไว้ใน procedure จึงเปลี่ยนเป็นถามผลเมื่อแก้ blank ผิด"
+      "note": "ข้อสอบเก่าหลายข้อใส่คำว่า perform a blank determination ไว้ใน procedure จึงเปลี่ยนเป็นถามผลเมื่อแก้ blank ผิด | Blank determination"
     },
     {
       "id": "1. Titrations::37",
@@ -20517,7 +20527,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ผิดที่ใช้บทบาทของ indicator มาตัดสินชนิด titration ปฏิกิริยาหลักในการหาปริมาณคือ electron transfer ระหว่าง Ce⁴⁺ และ Fe²⁺ จึงเป็น redox titration; orthophenanthroline ใช้ช่วยบอก endpoint",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2564 Day 1 ข้อ 11 ที่มี Complexation เป็นตัวเลือกหลอก"
+      "note": "แนวเดียวกับปี 2564 Day 1 ข้อ 11 ที่มี Complexation เป็นตัวเลือกหลอก | แยกชนิด Titration"
     },
     {
       "id": "1. Titrations::38",
@@ -20529,7 +20539,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "A = precipitation titration เพราะเกิดตะกอน AgCl โดยไม่มีการเปลี่ยน oxidation state; B = redox titration เพราะมีการเปลี่ยน oxidation stateและมี electron transfer",
       "answerImage": "",
-      "note": "ใช้สไตล์ข้อสอบปี 2566 Day 2 ข้อ 88 เรื่อง KCl/AgNO₃ เทียบกับปี 2566 Day 1 ข้อ 24 เรื่อง Cerium/Ferrous"
+      "note": "ใช้สไตล์ข้อสอบปี 2566 Day 2 ข้อ 88 เรื่อง KCl/AgNO₃ เทียบกับปี 2566 Day 1 ข้อ 24 เรื่อง Cerium/Ferrous | Redox vs Precipitation"
     },
     {
       "id": "1. Titrations::39",
@@ -20541,7 +20551,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Fe²⁺ เป็น reducing agent เพราะถูก oxidized เป็น Fe³⁺; Cr₂O₇²⁻ เป็น oxidizing agent เพราะ Cr(VI) ถูก reduced เป็น Cr³⁺",
       "answerImage": "",
-      "note": "โจทย์เสริมในหัวข้อ redox โดยใช้รูปแบบเดียวกับปี 2566 Day 1 ข้อ 24 ที่ให้สมการแล้วให้วิเคราะห์ปฏิกิริยา"
+      "note": "โจทย์เสริมในหัวข้อ redox โดยใช้รูปแบบเดียวกับปี 2566 Day 1 ข้อ 24 ที่ให้สมการแล้วให้วิเคราะห์ปฏิกิริยา | วิเคราะห์สมการ Redox"
     },
     {
       "id": "1. Titrations::40",
@@ -20553,7 +20563,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O",
       "answerImage": "",
-      "note": "โจทย์เสริมระดับข้อสอบสภา ใช้แนวให้สมการแล้ววิเคราะห์เหมือนข้อ Cerium/Ferrous ปี 2566"
+      "note": "โจทย์เสริมระดับข้อสอบสภา ใช้แนวให้สมการแล้ววิเคราะห์เหมือนข้อ Cerium/Ferrous ปี 2566 | Balancing redox equation"
     },
     {
       "id": "1. Titrations::41",
@@ -20565,7 +20575,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "KMnO₄ = 0.0200 × 0.01200 = 0.000240 mol = 0.240 mmol; Fe²⁺ = 5 × 0.240 = 1.200 mmol; มวล Fe = 1.200 × 55.845 = 67.01 mg",
       "answerImage": "",
-      "note": "ใช้รูปแบบคำนวณจากข้อมูลปฏิกิริยาแบบเดียวกับข้อสอบเก่าที่ให้ตัวเลขแล้วถามหาปริมาณสาร"
+      "note": "ใช้รูปแบบคำนวณจากข้อมูลปฏิกิริยาแบบเดียวกับข้อสอบเก่าที่ให้ตัวเลขแล้วถามหาปริมาณสาร | Stoichiometric calculation"
     },
     {
       "id": "1. Titrations::42",
@@ -20577,7 +20587,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "KMnO₄ เป็น self-indicator เพราะมีสีม่วงเข้ม เมื่อ Fe²⁺ ถูกใช้หมด KMnO₄ ส่วนเกินเล็กน้อยทำให้เกิดสีชมพูอ่อนที่คงอยู่เป็น endpoint",
       "answerImage": "",
-      "note": "โจทย์เสริมพื้นฐานที่ควรรู้ แต่เรียบเรียงให้เป็นการตีความขั้นตอนเหมือนข้อสอบเก่า"
+      "note": "โจทย์เสริมพื้นฐานที่ควรรู้ แต่เรียบเรียงให้เป็นการตีความขั้นตอนเหมือนข้อสอบเก่า | Redox indicator"
     },
     {
       "id": "1. Titrations::43",
@@ -20589,7 +20599,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "stoichiometry ของปฏิกิริยาเปลี่ยนและอาจเกิดตะกอน MnO₂ ทำให้ endpoint และปริมาณ titrant ที่คำนวณจากสมการในกรดคลาดเคลื่อน จึงให้ผล assay ไม่น่าเชื่อถือ",
       "answerImage": "",
-      "note": "ปรับจากสไตล์ข้อสอบที่ชอบถามว่าทำไมต้องใช้ reagent/condition ตาม procedure"
+      "note": "ปรับจากสไตล์ข้อสอบที่ชอบถามว่าทำไมต้องใช้ reagent/condition ตาม procedure | Reaction condition"
     },
     {
       "id": "1. Titrations::44",
@@ -20601,7 +20611,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "X = iodimetry; Y = iodometry",
       "answerImage": "",
-      "note": "โจทย์เสริม redox โดยยึดรูปแบบข้อสอบเก่าที่ให้ขั้นตอนแล้วถามชื่อวิธีวิเคราะห์"
+      "note": "โจทย์เสริม redox โดยยึดรูปแบบข้อสอบเก่าที่ให้ขั้นตอนแล้วถามชื่อวิธีวิเคราะห์ | Iodimetry vs Iodometry"
     },
     {
       "id": "1. Titrations::45",
@@ -20613,7 +20623,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ถ้าเติม starch เมื่อ iodine มีความเข้มข้นสูง จะเกิด iodine–starch complex ที่เสถียรมากและปลดปล่อย iodine ช้า ทำให้ endpoint คลาดเคลื่อนได้ จึงเติมใกล้ endpoint เพื่อให้สังเกตการหายของสีน้ำเงินได้ชัด",
       "answerImage": "",
-      "note": "เรียบเรียงตามสไตล์ข้อสอบที่ถามหน้าที่และจังหวะการใช้ indicator มากกว่าถามนิยามตรงๆ"
+      "note": "เรียบเรียงตามสไตล์ข้อสอบที่ถามหน้าที่และจังหวะการใช้ indicator มากกว่าถามนิยามตรงๆ | Iodometric endpoint"
     },
     {
       "id": "1. Titrations::46",
@@ -20625,7 +20635,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Na₂S₂O₃ = 0.1000 × 0.02500 = 2.500 mmol; จากอัตราส่วน 2:1 จึงมี I₂ = 1.250 mmol",
       "answerImage": "",
-      "note": "ใช้แนวคำนวณจาก stoichiometry และ titrant volume แบบเดียวกับข้อสอบ calculation ในไฟล์"
+      "note": "ใช้แนวคำนวณจาก stoichiometry และ titrant volume แบบเดียวกับข้อสอบ calculation ในไฟล์ | Iodometry calculation"
     },
     {
       "id": "1. Titrations::47",
@@ -20637,7 +20647,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Na₂S₂O₃ = 2.000 mmol → I₂ = 1.000 mmol → A = 1.000 mmol; มวล A = 1.000 × 160 = 160 mg",
       "answerImage": "",
-      "note": "ประยุกต์สไตล์ indirect/back calculation ที่พบในข้อสอบ Aspirin แต่เปลี่ยนเป็นระบบ iodometry"
+      "note": "ประยุกต์สไตล์ indirect/back calculation ที่พบในข้อสอบ Aspirin แต่เปลี่ยนเป็นระบบ iodometry | Indirect redox calculation"
     },
     {
       "id": "1. Titrations::48",
@@ -20649,7 +20659,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Ce⁴⁺ ถูก reduced และ Fe²⁺ ถูก oxidized; E°cell = 1.61 − 0.77 = +0.84 V จึงเกิดปฏิกิริยา Ce⁴⁺ + Fe²⁺ → Ce³⁺ + Fe³⁺ ได้เองภายใต้สภาวะมาตรฐาน",
       "answerImage": "",
-      "note": "ต่อยอดจากคู่ Cerium/Ferrous ที่ออกจริงหลายปี ให้ยากขึ้นด้วยการใช้ค่า reduction potential"
+      "note": "ต่อยอดจากคู่ Cerium/Ferrous ที่ออกจริงหลายปี ให้ยากขึ้นด้วยการใช้ค่า reduction potential | Redox potential"
     },
     {
       "id": "1. Titrations::49",
@@ -20661,7 +20671,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ไม่เหมาะในทิศทางนั้น เพราะ E°cell ติดลบแสดงว่าปฏิกิริยาไม่เกิดได้เองอย่างเพียงพอในทิศทางที่ต้องการ จึงไม่เหมาะสำหรับ direct titration ที่ต้องอาศัยปฏิกิริยาที่เกิดได้รวดเร็วและสมบูรณ์",
       "answerImage": "",
-      "note": "ยกระดับจากข้อสอบที่ถามเพียงชนิดปฏิกิริยา ให้พิจารณาความเหมาะสมของคู่ redox"
+      "note": "ยกระดับจากข้อสอบที่ถามเพียงชนิดปฏิกิริยา ให้พิจารณาความเหมาะสมของคู่ redox | เลือก Redox titrant"
     },
     {
       "id": "1. Titrations::50",
@@ -20673,7 +20683,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Equivalent weight = 158.04/5 = 31.608 g/eq; Normality = M × n-factor = 0.0200 × 5 = 0.100 N",
       "answerImage": "",
-      "note": "ใช้รูปแบบเดียวกับข้อ Nortriptyline ที่ให้ MW และความเข้มข้นของ titrant แล้วถามค่าที่สมมูลกัน"
+      "note": "ใช้รูปแบบเดียวกับข้อ Nortriptyline ที่ให้ MW และความเข้มข้นของ titrant แล้วถามค่าที่สมมูลกัน | Normality & n-factor"
     },
     {
       "id": "1. Titrations::51",
@@ -20685,7 +20695,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "(1) mol = 0.200 × 0.2500 = 0.0500 mol; มวล = 0.0500 × 278.01 = 13.90 g (2) aliquot 25.00 mL มี Fe²⁺ = 0.00500 mol = 0.00500 eq; V Ce⁴⁺ = eq/N = 0.00500/0.100 = 0.0500 L = 50.00 mL",
       "answerImage": "",
-      "note": "รวมรูปแบบปี 2563 Day 2 ข้อ 53 ที่ถามเตรียม FeSO₄ กับแนว ferrous/ceric titration ที่ออกซ้ำหลายปี"
+      "note": "รวมรูปแบบปี 2563 Day 2 ข้อ 53 ที่ถามเตรียม FeSO₄ กับแนว ferrous/ceric titration ที่ออกซ้ำหลายปี | Solution preparation + titration"
     },
     {
       "id": "1. Titrations::52",
@@ -20697,7 +20707,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "equivalents = N×V(L) = 0.100 × 0.01860 = 0.001860 eq; ถ้า n-factor = 2, mol = 0.001860/2 = 0.000930 mol = 0.930 mmol",
       "answerImage": "",
-      "note": "ใช้แนว calculation สั้นแต่ต้องเลือกใช้ equivalent ก่อนเหมือนโจทย์คำนวณในข้อสอบเก่า"
+      "note": "ใช้แนว calculation สั้นแต่ต้องเลือกใช้ equivalent ก่อนเหมือนโจทย์คำนวณในข้อสอบเก่า | Equivalent calculation"
     },
     {
       "id": "1. Titrations::53",
@@ -20709,7 +20719,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ข้อ (2) ผิด: Fe²⁺ ถูก oxidized เป็น Fe³⁺ ไม่ใช่ reduced",
       "answerImage": "",
-      "note": "ใช้สไตล์ “ข้อใดผิด” ที่พบในข้อสอบหลายปี แต่เปลี่ยนเป็น active recall ให้ระบุและแก้ข้อความเอง"
+      "note": "ใช้สไตล์ “ข้อใดผิด” ที่พบในข้อสอบหลายปี แต่เปลี่ยนเป็น active recall ให้ระบุและแก้ข้อความเอง | ตรวจข้อความผิด"
     },
     {
       "id": "1. Titrations::54",
@@ -20721,7 +20731,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "Procedure B เป็น redox titration เพราะมีการเปลี่ยน oxidation state Fe²⁺ → Fe³⁺ และเกิด electron transfer; Procedure A เป็น precipitation titration เพราะหลักคือการเกิด AgCl↓",
       "answerImage": "",
-      "note": "เลียนแบบแนวข้อสอบที่ให้ procedure ยาวแล้วให้เลือกชนิดการวิเคราะห์ โดยตัดคำใบ้จากชื่อวิธีออก"
+      "note": "เลียนแบบแนวข้อสอบที่ให้ procedure ยาวแล้วให้เลือกชนิดการวิเคราะห์ โดยตัดคำใบ้จากชื่อวิธีออก | จำแนกจากหลักการ"
     },
     {
       "id": "1. Titrations::55",
@@ -20733,7 +20743,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "ผลจะต่ำกว่าความจริง เพราะใช้ factor ของ anhydrous salt; ค่าที่ได้จะประมาณ 15.19/27.80 × 100 = 54.64% ของค่าที่ควรได้",
       "answerImage": "",
-      "note": "ดึงจุดที่ monograph เก่าให้ equivalence factor สองรูปของ ferrous sulfate มาออกเป็นโจทย์หลอกเรื่อง hydrate/anhydrous"
+      "note": "ดึงจุดที่ monograph เก่าให้ equivalence factor สองรูปของ ferrous sulfate มาออกเป็นโจทย์หลอกเรื่อง hydrate/anhydrous | เลือก Equivalence factor"
     },
     {
       "id": "1. Titrations::56",
@@ -20745,7 +20755,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "มวลที่ต้องพบ = 500.0×0.985 = 492.5 mg; corrected volume = 492.5/27.80 = 17.716 mL; sample reading = 17.716 + 0.10 = 17.816 mL ≈ 17.82 mL",
       "answerImage": "",
-      "note": "กลับทิศจากโจทย์ %assay ปกติให้หาปริมาตร titrant เพื่อเพิ่มระดับความยาก แต่ยังใช้ข้อมูลแบบเดียวกับข้อสอบเก่า"
+      "note": "กลับทิศจากโจทย์ %assay ปกติให้หาปริมาตร titrant เพื่อเพิ่มระดับความยาก แต่ยังใช้ข้อมูลแบบเดียวกับข้อสอบเก่า | Reverse assay calculation"
     },
     {
       "id": "1. Titrations::57",
@@ -20757,7 +20767,7 @@ window.OFFLINE_CARDS = {
       "questionImage": "",
       "answer": "dissolved O₂ และการสัมผัสอากาศระหว่างรอสามารถ oxidize Fe²⁺ เป็น Fe³⁺ ก่อน titration ทำให้ Fe²⁺ ที่เหลือให้ Ce⁴⁺ ไตเตรตน้อยลง ปริมาตร ceric sulfate จึงลดลงและคำนวณ assay ต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "รวมรายละเอียด freshly boiled and cooled water กับ immediately titrate ที่อยู่ในโจทย์ ferrous sulfate เก่าหลายปี แล้วเปลี่ยนเป็นสถานการณ์แก้ปัญหา"
+      "note": "รวมรายละเอียด freshly boiled and cooled water กับ immediately titrate ที่อยู่ในโจทย์ ferrous sulfate เก่าหลายปี แล้วเปลี่ยนเป็นสถานการณ์แก้ปัญหา | วิเคราะห์สาเหตุผล assay ผิดปกติ"
     },
     {
       "id": "1. Titrations::58",
@@ -21586,7 +21596,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
+      "questionImage": "",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -21598,7 +21608,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
+      "questionImage": "",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -21610,7 +21620,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
+      "questionImage": "",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -21622,7 +21632,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
+      "questionImage": "",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -21634,7 +21644,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
+      "questionImage": "",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -21646,7 +21656,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
+      "questionImage": "",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -21658,7 +21668,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
+      "questionImage": "",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -21670,7 +21680,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
+      "questionImage": "",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -21876,7 +21886,7 @@ window.OFFLINE_CARDS = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "",
-      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -24300,7 +24310,7 @@ window.OFFLINE_CARDS = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -24593,7 +24603,1209 @@ window.OFFLINE_CARDS = {
     }
   ],
   "11. Herbal Products": [],
-  "12. Food Products & QA": []
+  "12. Food Products & QA": [],
+  "1.Law Ethics": [
+    {
+      "id": "1.Law Ethics::3",
+      "itemNo": "1",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การจำแนกประเภทของยาแผนปัจจุบันตาม พ.ร.บ. ยา พ.ศ. 2510 แบ่งออกเป็นกี่กลุ่มหลัก?",
+      "questionImage": "",
+      "answer": "แบ่งเป็น 4 กลุ่มหลัก: ยาสามัญประจำบ้าน, ยาบรรจุเสร็จที่ไม่ใช่ยาอันตราย/ควบคุมพิเศษ<br> ยาอันตราย และยาควบคุมพิเศษ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::4",
+      "itemNo": "2",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาสามัญประจำบ้านแผนปัจจุบันมีเกณฑ์การอนุญาตขายและการโฆษณาอย่างไร?",
+      "questionImage": "",
+      "answer": "ขายได้ทั่วไปโดยไม่ต้องมีใบอนุญาตขายยา และโฆษณาต่อประชาชนทั่วไปได้<br> โดยข้อความโฆษณาต้องได้รับอนุญาตจาก อย. ก่อน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::5",
+      "itemNo": "3",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาอันตราย (Dangerous Drugs) มีข้อกำหนดทางกฎหมายในการขายในร้านยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องขายในร้านยา ข.ย.1 และต้องส่งมอบโดยเภสัชกรผู้มีหน้าที่ปฏิบัติการเท่านั้น<br> ไม่ต้องใช้ใบสั่งแพทย์ แต่ห้ามโฆษณาต่อประชาชนทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::6",
+      "itemNo": "4",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาควบคุมพิเศษ (Specially Controlled Drugs) มีข้อกำหนดในการจ่ายยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีใบสั่งยาจากแพทย์ ทันตแพทย์ หรือสัตวแพทย์ชั้นหนึ่งเท่านั้นจึงจะจ่ายได้<br> และต้องจัดทำบัญชีการรับ-จ่ายยา (แบบ ข.ย.11) เสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::7",
+      "itemNo": "5",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อความบังคับและลักษณะของฉลากสำหรับ &#039;ยาอันตราย&#039; ตามกฎหมายกำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาอันตราย&#039; อยู่ในกรอบสี่เหลี่ยม ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> แสดงไว้บนฉลากอย่างชัดเจนและอ่านได้ง่าย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::8",
+      "itemNo": "6",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ลักษณะของฉลากสำหรับ &#039;ยาควบคุมพิเศษ&#039; ตามกฎหมายมีข้อกำหนดอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาควบคุมพิเศษ&#039; อยู่ในกรอบสี่เหลี่ยม ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> แสดงไว้บนภาชนะบรรจุและกล่องยาอย่างชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::9",
+      "itemNo": "7",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาใช้ภายนอกและยาใช้เฉพาะที่ต้องแสดงข้อความบนฉลากอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาใช้ภายนอก&#039; หรือ &#039;ยาใช้เฉพาะที่&#039; ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> เพื่อเตือนผู้ป่วยไม่ให้นำไปรับประทาน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::10",
+      "itemNo": "8",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาปลอม (Fake Drugs) ตาม พ.ร.บ. ยา มีนิยามหลักอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่ทำเทียมทั้งหมดหรือบางส่วน ยาที่แสดงชื่อสารสำคัญไม่ตรงกับความจริง<br> หรือมีปริมาณสารสำคัญขาดหรือเกินจากเกณฑ์ที่ขึ้นทะเบียนไว้เกิน 20%",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::11",
+      "itemNo": "9",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาผิดมาตรฐาน (Substandard Drugs) แตกต่างจากยาปลอมอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มีปริมาณสารสำคัญขาดหรือเกินจากเกณฑ์มาตรฐานที่ขึ้นทะเบียนไว้ แต่ไม่เกิน 20%<br> หรือยาที่มีความบริสุทธิ์และคุณสมบัติทางเคมีกายภาพผิดไปจากเกณฑ์มาตรฐานตำรับยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::12",
+      "itemNo": "10",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาเสื่อมคุณภาพ (Deteriorated Drugs) ตามกฎหมายหมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่สิ้นอายุตามวันหมดอายุที่แสดงไว้ในฉลาก หรือยาที่แปรสภาพจนสี กลิ่น รสเปลี่ยนไป<br> หรือยาที่มีสารสำคัญสลายตัวจนเข้าข่ายเป็นยาผิดมาตรฐาน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::13",
+      "itemNo": "11",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "กฎหมายห้ามโฆษณายาว่าสามารถบำบัด บรรเทา หรือรักษาโรคใดแก่ประชาชนทั่วไป?",
+      "questionImage": "",
+      "answer": "ห้ามอวดอ้างรักษาโรคต้องห้ามตามกฎหมาย เช่น โรคมะเร็ง, เบาหวาน, อัมพาต<br> โรคเรื้อน, วัณโรค, กามโรค, โรคจิต และโรคทางสมอง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::14",
+      "itemNo": "12",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การจัดรายการแถมยา แจกรางวัล หรือเสี่ยงโชคเพื่อการส่งเสริมการขายยาทำได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามทำโดยเด็ดขาด กฎหมายห้ามการแจกแถมยา ให้รางวัล หรือเสี่ยงโชคเพื่อขายยา<br> เนื่องจากขัดต่อจรรยาบรรณและกระตุ้นการบริโภคยาเกินความจำเป็น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::15",
+      "itemNo": "13",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ใบอนุญาตสถานที่ขายยาแผนปัจจุบันแบ่งเป็น ข.ย.1, ข.ย.2 และ ข.ย.3 อย่างไร?",
+      "questionImage": "",
+      "answer": "ข.ย.1: ร้านขายยาแผนปัจจุบัน (มีเภสัชกรประจำตลอดเวลาทำการ ขายได้ทุกประเภท)<br> ข.ย.2: ขายได้เฉพาะยาบรรจุเสร็จที่ไม่ใช่ยาอันตราย/ควบคุมพิเศษ, ข.ย.3: ร้านขายยาแผนโบราณ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::16",
+      "itemNo": "14",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ลักษณะป้ายร้านขายยาแผนปัจจุบัน (ข.ย.1) ตามกฎหมายกำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "แผ่นป้ายสี่เหลี่ยมผืนผ้า พื้นสีขาว ตัวอักษรสีน้ำเงิน เขียนว่า &#039;สถานที่ขายยาแผนปัจจุบัน&#039;<br> ติดตั้งไว้หน้าบริเวณร้านในตำแหน่งที่เห็นได้ชัดเจนจากภายนอก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::17",
+      "itemNo": "15",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ป้ายของผู้มีหน้าที่ปฏิบัติการ (ป้ายเภสัชกร) ในร้านยาต้องมีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "แผ่นป้ายพื้นสีเขียว ตัวอักษรสีขาว ระบุชื่อ-นามสกุล เลขที่ใบประกอบวิชาชีพ รูปถ่าย<br> และเวลาปฏิบัติการของเภสัชกร ติดไว้ในบริเวณที่ปฏิบัติการขายยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::18",
+      "itemNo": "16",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยา Sildenafil (Viagra) จัดเป็นประเภทยาใดตาม พ.ร.บ. ยา และจ่ายในร้านยาได้อย่างไร?",
+      "questionImage": "",
+      "answer": "จัดเป็น &#039;ยาควบคุมพิเศษ&#039; ห้ามขายแบบ OTC เด็ดขาด<br> ต้องมีใบสั่งยาจากแพทย์เท่านั้น และร้านยาต้องทำบัญชี ข.ย.11 บันทึกการจ่ายยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::19",
+      "itemNo": "17",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยา Misoprostol ชนิดเม็ดรับประทานมีสถานะทางกฎหมายอย่างไรในร้านขายยาทั่วไป?",
+      "questionImage": "",
+      "answer": "จัดเป็นยาควบคุมพิเศษที่ไม่อนุญาตให้มีจำหน่ายในร้านขายยาแผนปัจจุบัน (ข.ย.1)<br> อนุญาตให้ใช้เฉพาะในสถานพยาบาลหรือโรงพยาบาลที่มีเตียงรับผู้ป่วยค้างคืนเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::20",
+      "itemNo": "18",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "บัญชีการขายยาอันตรายเฉพาะกลุ่ม (ข.ย.9) ต้องบันทึกรายการยาใดบ้าง?",
+      "questionImage": "",
+      "answer": "ยาที่มีความเสี่ยงนำไปใช้ในทางที่ผิด เช่น Tramadol, ยาน้ำเชื่อมแก้แพ้ลดน้ำมูก<br> ต้องบันทึกชื่อ-นามสกุล และเลขบัตรประชาชน 13 หลักของผู้ซื้อทุกครั้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::21",
+      "itemNo": "19",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาที่ระบุบนฉลากว่า &#039;ยาตัวอย่าง&#039; (Drug Sample) สามารถนำมาขายในร้านยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามนำมาขายโดยเด็ดขาด กฎหมายห้ามขายยาตัวอย่างที่ผลิตขึ้นเพื่อให้แพทย์หรือเภสัชกรทดลองใช้<br> ถือเป็นความผิดตาม พ.ร.บ. ยา มีโทษทั้งจำคุกและปรับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::22",
+      "itemNo": "20",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การเก็บยายาหมดอายุไว้รวมกับยาที่วางขายในร้านขายยามีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดฐานมียาเสื่อมคุณภาพไว้เพื่อขาย<br> หากมียาหมดอายุรอส่งคืน ต้องแยกเก็บในพื้นที่กักกัน (Quarantine Area) และติดป้ายชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::23",
+      "itemNo": "21",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "เภสัชกรในร้านขายยา ข.ย.1 สามารถปรุงยา (Compounding) ขายได้ในกรณีใด?",
+      "questionImage": "",
+      "answer": "ปรุงได้เฉพาะกรณีที่มีใบสั่งยาของแพทย์สำหรับผู้ป่วยเฉพาะรายเท่านั้น<br> หรือเป็นการปรุงยาตามตำรับยาที่รัฐมนตรีประกาศกำหนด ห้ามปรุงยาเก็บสำรองไว้ขายล่วงหน้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::24",
+      "itemNo": "22",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ผู้รับอนุญาตเปิดร้านขายยา ข.ย.1 ที่ขายยาอันตรายในเวลาที่ไม่มีเภสัชกรปฏิบัติการมีโทษอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดตาม พ.ร.บ. ยา มีโทษปรับตั้งแต่ 1,000 ถึง 5,000 บาท<br> และเภสัชกรผู้มีหน้าที่ปฏิบัติการอาจถูกลงโทษพักใช้ใบอนุญาตประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::25",
+      "itemNo": "23",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาแผนโบราณ (Traditional Medicine) ตาม พ.ร.บ. ยา มีนิยามอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มุ่งหมายสำหรับใช้ในการประกอบโรคศิลปะแผนโบราณ หรือการบำบัดรักษาโรคตามตำรายาแผนโบราณ<br> ที่รัฐมนตรีประกาศกำหนด หรือยาที่ขึ้นทะเบียนเป็นยาแผนโบราณไว้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::26",
+      "itemNo": "24",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การขายนอกสถานที่ขายยาที่ได้รับอนุญาต (เช่น ขายยาผ่านช่องทางออนไลน์) ทำได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามขายยาแผนปัจจุบันนอกสถานที่ที่ได้รับอนุญาต (ห้ามขายยาอันตราย/ควบคุมพิเศษทางออนไลน์)<br> ยกเว้นยาสามัญประจำบ้านที่สามารถจำหน่ายได้ทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::27",
+      "itemNo": "25",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "สรุป 3 กฎเหล็กของเภสัชกรชุมชนในการปฏิบัติตาม พ.ร.บ. ยา พ.ศ. 2510?",
+      "questionImage": "",
+      "answer": "1. จ่ายยาอันตรายด้วยตนเองและให้คำปรึกษาทุกครั้ง<br> 2. จ่ายยาควบคุมพิเศษเฉพาะเมื่อมีใบสั่งแพทย์พร้อมทำบัญชี ข.ย.11<br> 3. ปฏิบัติตามเวลาเปิดทำการตามที่ระบุในป้ายอย่างเคร่งครัด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::28",
+      "itemNo": "26",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษตามประมวลกฎหมายยาเสพติด พ.ศ. 2564 แบ่งออกเป็นกี่ประเภท?",
+      "questionImage": "",
+      "answer": "แบ่งออกเป็น 5 ประเภท ตามระดับความร้ายแรงและประโยชน์ทางการแพทย์<br> ประเภท 1 ร้ายแรงไม่มีประโยชน์ จนถึงประเภท 5 ยาเสพติดอื่นๆ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::29",
+      "itemNo": "27",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 1 มีลักษณะสำคัญอย่างไร และมีตัวอย่างยาใดบ้าง?",
+      "questionImage": "",
+      "answer": "เป็นยาเสพติดชนิดร้ายแรง ไม่มีประโยชน์ทางการแพทย์เลย<br> ตัวอย่างเช่น เฮโรอีน (Heroin), เมทแอมเฟตามีน (ยาไอซ์), แอมเฟตามีน (ยาบ้า), MDMA (ยาอี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::30",
+      "itemNo": "28",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 2 มีลักษณะอย่างไร และจัดหามาใช้ได้อย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นยาเสพติดที่มีประโยชน์ทางการแพทย์ แต่มีฤทธิ์เสพติดสูง เช่น มอร์ฟีน, โคเดอีน, เฟนทานิล<br> ต้องสั่งซื้อผ่านกองควบคุมวัตถุเสพติด อย. เท่านั้น ห้ามมีจำหน่ายในร้านขายยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::31",
+      "itemNo": "29",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 3 หมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นตำรับยาที่มียาเสพติดประเภท 2 ผสมอยู่ตามเกณฑ์ที่กฎหมายกำหนด<br> เช่น ยาน้ำแก้ไอน้ำดำ (Brown Mixture ผสมฝิ่นยา Tincture Camphorata)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::32",
+      "itemNo": "30",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 4 หมายถึงสารกลุ่มใดและมีตัวอย่างใด?",
+      "questionImage": "",
+      "answer": "สารเคมีที่ใช้ในการผลิตยาเสพติดให้โทษประเภท 1 หรือประเภท 2 (สารตั้งต้นและเคมีภัณฑ์)<br> ตัวอย่างเช่น Acetic Anhydride หรือ Acetyl Chloride",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::33",
+      "itemNo": "31",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "สารสกัดจากพืชกัญชาหรือกัญชงที่มีสาร THC เท่าใดจึงจัดเป็นยาเสพติดให้โทษประเภท 5?",
+      "questionImage": "",
+      "answer": "สารสกัดที่มีปริมาณสารเตตราไฮโดรแคนนาบินอล (THC) เกินร้อยละ 0.2 โดยน้ำหนัก<br> (หากไม่เกิน 0.2% และได้รับอนุญาต จะไม่จัดเป็นยาเสพติดให้โทษ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::34",
+      "itemNo": "32",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ต่อจิตและประสาทแบ่งออกเป็นกี่ประเภทตามกฎหมาย?",
+      "questionImage": "",
+      "answer": "แบ่งออกเป็น 4 ประเภท ตามระดับความเสี่ยงในการนำไปใช้ในทางที่ผิด<br> ประเภท 1 ไม่มีประโยชน์ทางการแพทย์ จนถึงประเภท 4 มีความเสี่ยงต่ำกว่า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::35",
+      "itemNo": "33",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ประเภท 1 มีลักษณะอย่างไร และมียาตัวอย่างใดบ้าง?",
+      "questionImage": "",
+      "answer": "มีความเสี่ยงนำไปใช้ในทางที่ผิดสูงมาก และไม่มีประโยชน์ทางการแพทย์ที่ยอมรับ<br> ตัวอย่างเช่น สาร GHB (ยาเสียสาว), LSD, Mescaline, Psilocin",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::36",
+      "itemNo": "34",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ประเภท 2 มีตัวอย่างยาใดบ้าง และมีจำหน่ายในร้านขายยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "เช่น Methylphenidate, Ketamine, Midazolam, Zolpidem, Pseudoephedrine เดี่ยว, Phentermine<br> มีจำหน่ายเฉพาะในสถานพยาบาล ห้ามมีจำหน่ายในร้านขายยาทั่วไปเด็ดขาด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::37",
+      "itemNo": "35",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยากลุ่ม Benzodiazepines (เช่น Diazepam, Alprazolam) จัดเป็นวัตถุออกฤทธิ์ประเภทใด?",
+      "questionImage": "",
+      "answer": "จัดเป็นวัตถุออกฤทธิ์ต่อจิตและประสาท ประเภท 4<br> อนุญาตให้ใช้เฉพาะในโรงพยาบาลและคลินิกที่มีใบอนุญาต ห้ามขายในร้านยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::38",
+      "itemNo": "36",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "เกณฑ์อายุขั้นต่ำของผู้ซื้อยา Tramadol ในร้านขายยาแผนปัจจุบัน (ข.ย.1) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "ห้ามจ่ายยาให้แก่ผู้ที่มีอายุต่ำกว่า 17 ปีบริบูรณ์ ทุกกรณี (เว้นแต่มีใบสั่งแพทย์)<br> เพื่อป้องกันกลุ่มวัยรุ่นนำยาไปใช้ในทางที่ผิดเพื่อมึนเมา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::39",
+      "itemNo": "37",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ปริมาณการจ่ายยา Tramadol สูงสุดต่อคนต่อครั้งในร้านขายยาจำกัดไว้ไม่เกินเท่าใด?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 20 เม็ด หรือ 20 แคปซูล ต่อคน ต่อครั้ง<br> และต้องส่งมอบยาโดยเภสัชกรผู้มีหน้าที่ปฏิบัติการเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::40",
+      "itemNo": "38",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การจัดทำบัญชีการจ่ายยา Tramadol ในร้านยาต้องบันทึกข้อมูลใดของผู้ซื้อบ้าง?",
+      "questionImage": "",
+      "answer": "ต้องบันทึกชื่อ-นามสกุล, เลขประจำตัวประชาชน 13 หลัก และจำนวนที่จ่ายในแบบบัญชี ข.ย.9<br> และต้องส่งรายงานสรุปยอดการจ่ายยาต่อ อย. หรือ สสจ. ตามกำหนดเวลา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::41",
+      "itemNo": "39",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาแก้ไอ Dextromethorphan ชนิดเม็ดเดี่ยวมีข้อจำกัดในการจำหน่ายในร้านยาอย่างไร?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 3 แผง (ไม่เกิน 30 เม็ด) หรือยาน้ำไม่เกิน 3 ขวดต่อคนต่อครั้ง<br> และต้องจัดทำบัญชีการจ่ายยาเพื่อป้องกันการนำไปใช้เสพติด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::42",
+      "itemNo": "40",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาน้ำเชื่อมแก้แพ้แก้หวัด (เช่น CPM, Diphenhydramine) มีข้อจำกัดการจ่ายอย่างไร?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 3 ขวดต่อคนต่อครั้ง<br> และห้ามจำหน่ายพ่วงร่วมกับยา Tramadol หรือยาแก้ไอเด็ดขาด (ป้องกันสูตรสี่คูณร้อย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::43",
+      "itemNo": "41",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาแก้คัดจมูก Pseudoephedrine ชนิดสารเดี่ยวมีสถานะทางกฎหมายอย่างไรในปัจจุบัน?",
+      "questionImage": "",
+      "answer": "จัดเป็นวัตถุออกฤทธิ์ต่อจิตและประสาทประเภท 2<br> มีจำหน่ายเฉพาะในโรงพยาบาลเท่านั้น ห้ามมีไว้ในครอบครองหรือจำหน่ายในร้านยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::44",
+      "itemNo": "42",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การเก็บรักษายาเสพติดให้โทษประเภท 2 (เช่น มอร์ฟีน) ในสถานพยาบาลต้องเก็บอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องเก็บรักษาไว้ใน ตู้โลหะที่มีกุญแจมั่นคงแข็งแรง (ตู้เซฟ) ปิดล็อคตลอดเวลา<br> แยกต่างหากจากยาอื่น และมีผู้รับผิดชอบถือกุญแจเฉพาะบุคคล",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::45",
+      "itemNo": "43",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ใบสั่งยาเสพติดให้โทษประเภท 2 สามารถสั่งจ่ายยาให้ผู้ป่วยได้ครั้งละไม่เกินกี่วัน?",
+      "questionImage": "",
+      "answer": "แพทย์สามารถสั่งจ่ายยาให้ผู้ป่วยได้ ครั้งละไม่เกิน 30 วัน<br> และต้องใช้ใบสั่งยาเฉพาะตามแบบที่ อย. กำหนดเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::46",
+      "itemNo": "44",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "เอกสารหลักฐาน บัญชีรับ-จ่าย และใบสั่งยาเสพติดและวัตถุออกฤทธิ์ต้องเก็บรักษาไว้นานเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องเก็บรักษาไว้อย่างปลอดภัยเป็นเวลา ไม่น้อยกว่า 5 ปี<br> นับแต่วันที่ได้ลงรายการครั้งสุดท้าย เพื่อพร้อมให้พนักงานเจ้าหน้าที่ตรวจสอบ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::47",
+      "itemNo": "45",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษหรือวัตถุออกฤทธิ์ที่หมดอายุหรือเสื่อมสภาพ สามารถทิ้งทำลายเองได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามทิ้งทำลายเองโดยเด็ดขาด<br> ต้องทำเรื่องขออนุมัติทำลายต่อ อย. หรือ สสจ. และต้องมีเจ้าหน้าที่มาร่วมเป็นพยานในการทำลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::48",
+      "itemNo": "46",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "พ.ร.บ. พืชกระท่อม พ.ศ. 2565 มีข้อห้ามจำหน่ายใบกระท่อมแก่บุคคลกลุ่มใด?",
+      "questionImage": "",
+      "answer": "ห้ามจำหน่ายแก่บุคคลที่มีอายุต่ำกว่า 18 ปีบริบูรณ์ สตรีมีครรภ์ และสตรีให้นมบุตร<br> และห้ามขายในสถานศึกษา หอพัก สวนสาธารณะ และห้ามขายผ่านตู้จำหน่ายอัตโนมัติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::49",
+      "itemNo": "47",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การนำน้ำต้มใบกระท่อมไปผสมสารใดที่ถือเป็นความผิดทางอาญาตามกฎหมาย?",
+      "questionImage": "",
+      "answer": "ห้ามผสมยาเสพติด วัตถุออกฤทธิ์ ยาอันตราย (เช่น โคเดอีน ทรามาดอล ยาแก้ไอ ยาแก้แพ้)<br> หรือสารเคมีอันตรายลงในน้ำกระท่อมเพื่อการเสพ มีโทษจำคุกและปรับอย่างหนัก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::50",
+      "itemNo": "48",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาน้ำแก้ไอผสมโคเดอีนจัดเป็นยาเสพติดให้โทษประเภทใด และจำหน่ายในร้านยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "จัดเป็นยาเสพติดให้โทษประเภท 3<br> จำหน่ายได้เฉพาะในสถานพยาบาลหรือโรงพยาบาลเท่านั้น ไม่อนุญาตให้จำหน่ายในร้านขายยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::51",
+      "itemNo": "49",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "หากยาเสพติดให้โทษหรือวัตถุออกฤทธิ์สูญหายหรือถูกขโมย ต้องดำเนินการอย่างไรทันที?",
+      "questionImage": "",
+      "answer": "ต้องแจ้งความต่อเจ้าหน้าที่ตำรวจท้องที่ทันที<br> และทำหนังสือรายงานต่อสำนักงานคณะกรรมการอาหารและยา (อย.) ภายในเวลาที่กฎหมายกำหนด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::52",
+      "itemNo": "50",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "สรุปรายการยาเสพติดและวัตถุออกฤทธิ์ที่ &#039;ห้ามมีในร้านขายยาทั่วไป&#039; เด็ดขาด?",
+      "questionImage": "",
+      "answer": "ห้ามมียาเสพติดประเภท 2 (Morphine, Fentanyl, Pethidine)<br> และห้ามมีวัตถุออกฤทธิ์ประเภท 2 และ 4 (Pseudoephedrine, Zolpidem, Diazepam, Alprazolam)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::53",
+      "itemNo": "51",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานวิธีปฏิบัติทางเภสัชกรรมชุมชน (Good Pharmacy Practice: GPP) มีวัตถุประสงค์หลักเพื่ออะไร?",
+      "questionImage": "",
+      "answer": "เพื่อยกระดับมาตรฐานร้านขายยาให้มีคุณภาพ ความปลอดภัย และคุ้มครองผู้บริโภค<br> ครอบคลุมตั้งแต่สถานที่ อุปกรณ์ บุคลากร การจัดการยา และการบริการทางเภสัชกรรม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::54",
+      "itemNo": "52",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐาน GPP สำหรับร้านขายยาแผนปัจจุบันแบ่งออกเป็น 5 หมวดหลักอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. สถานที่และอุปกรณ์, 2. บุคลากรผู้ปฏิบัติงาน, 3. การควบคุมคุณภาพยา<br> 4. การบริการทางเภสัชกรรม และ 5. การปฏิบัติตามกฎหมายและความปลอดภัย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::55",
+      "itemNo": "53",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "พื้นที่สำหรับให้คำปรึกษาและส่งมอบยาในร้านขายยาตามเกณฑ์ GPP ต้องมีขนาดไม่น้อยกว่าเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องมีพื้นที่ติดต่อกัน ไม่น้อยกว่า 8 ตารางเมตร<br> มีแสงสว่างเพียงพอ อากาศถ่ายเทสะดวก และมีพื้นที่ให้คำปรึกษาเป็นสัดส่วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::56",
+      "itemNo": "54",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานอุณหภูมิห้องและตู้เย็นสำหรับเก็บรักษายาตามเกณฑ์ GPP กำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "อุณหภูมิห้อง: ต้องควบคุม ไม่เกิน 30 องศาเซลเซียส ตลอดเวลา<br> ตู้เย็นเก็บยา: ต้องควบคุมอุณหภูมิให้อยู่ในช่วง 2 ถึง 8 องศาเซลเซียส และมีเทอร์โมมิเตอร์ตรวจสอบ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::57",
+      "itemNo": "55",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อกำหนดเรื่องถาดนับเม็ดยาสำหรับยากลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> ตามเกณฑ์ GPP มีระเบียบอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องแยกถาดนับเม็ดยาและช้อนนับยาสำหรับยากลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> ไว้ต่างหากโดยเฉพาะ<br> และมีป้ายระบุชัดเจน เพื่อป้องกันการปนเปื้อนข้าม (Cross-contamination) สู่ผู้ที่แพ้ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::58",
+      "itemNo": "56",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การแต่งกายของเภสัชกรผู้มีหน้าที่ปฏิบัติการในร้านยาตามเกณฑ์ GPP มีข้อกำหนดอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องสวมเสื้อกาวน์สีขาว มีตราสัญลักษณ์สภาเภสัชกรรมที่กระเป๋าเสื้อ<br> และติดป้ายชื่อ-นามสกุล เลขที่ใบประกอบวิชาชีพ พร้อมระบุคำว่า &#039;เภสัชกร&#039; อย่างชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::59",
+      "itemNo": "57",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลักการจัดเก็บและจ่ายยาตามระบบ FIFO และ FEFO มีความแตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "FIFO (First-In, First-Out): จ่ายยาที่รับเข้ามาก่อนออกไปก่อน<br> FEFO (First-Expired, First-Out): จ่ายยาที่ &#039;วันหมดอายุใกล้ที่สุด&#039; ออกไปก่อนเสมอ (เป็นหลักสากล)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::60",
+      "itemNo": "58",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาที่หมดอายุ ชำรุด หรือรอส่งคืนในร้านยา ต้องจัดเก็บอย่างไรตามเกณฑ์ GPP?",
+      "questionImage": "",
+      "answer": "ต้องแยกเก็บในพื้นที่กักกัน (Quarantine Area) ที่แยกต่างหากจากยาขายอย่างชัดเจน<br> และติดป้ายเตือนว่า &#039;ยาหมดอายุ&#039; หรือ &#039;ยาชำรุด ห้ามจำหน่าย&#039; เพื่อป้องกันการหยิบผิด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::61",
+      "itemNo": "59",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อความบังคับขั้นต่ำที่ต้องระบุบนซองยาหรือฉลากยาที่ส่งมอบให้ผู้ป่วยมีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "ชื่อ-ที่อยู่ร้านยา, วันที่จ่ายยา, ชื่อผู้ป่วย, ชื่อยา (การค้า/สามัญ), ขนาดยา วิธีใช้<br> คำเตือนหรือข้อควรระวังสำคัญ และวันหมดอายุของยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::62",
+      "itemNo": "60",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลัก 5 R&#039;s ในการตรวจสอบความถูกต้องก่อนการส่งมอบยาให้ผู้ป่วยประกอบด้วยอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ถูกคน (Right Patient), 2. ถูกยา (Right Drug), 3. ถูกขนาด (Right Dose)<br> 4. ถูกวิธี (Right Route) และ 5. ถูกเวลา (Right Time)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::63",
+      "itemNo": "61",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หากพบผู้ป่วยเกิดอาการไม่พึงประสงค์จากการใช้ยาที่ร้ายแรงในร้านยา ต้องดำเนินการอย่างไร?",
+      "questionImage": "",
+      "answer": "บันทึกข้อมูลและส่งรายงานการเกิดอาการไม่พึงประสงค์ (ADR Yellow Card)<br> ไปยังศูนย์เฝ้าระวังความปลอดภัยด้านผลิตภัณฑ์สุขภาพ สำนักงานคณะกรรมการอาหารและยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::64",
+      "itemNo": "62",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐาน PIC/S GMP ในการผลิตยาหมายถึงอะไรและมีเป้าหมายเพื่อสิ่งใด?",
+      "questionImage": "",
+      "answer": "มาตรฐานการผลิตยาที่ดีระดับสากล (Pharmaceutical Inspection Co-operation Scheme)<br> มุ่งเน้นการควบคุมคุณภาพการผลิตในทุกขั้นตอน เพื่อให้ได้ยาที่มีคุณภาพ ปลอดภัย และสม่ำเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::65",
+      "itemNo": "63",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "โรงงานผลิตยาป้องกันการปนเปื้อนข้าม (Cross-Contamination) ระหว่างผลิตภัณฑ์อย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้ระบบปรับอากาศแยกส่วน (HVAC System) ที่ควบคุมแรงดันอากาศ (Differential Pressure)<br> และแยกโรงงานผลิตเฉพาะสำหรับยาปฏิชีวนะกลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> และยาเคมีบำบัด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::66",
+      "itemNo": "64",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "Quality Assurance (QA) แตกต่างจาก Quality Control (QC) ในโรงงานยาอย่างไร?",
+      "questionImage": "",
+      "answer": "QA เป็นการประกันคุณภาพเชิงกระบวนการ (Process-oriented) มุ่งป้องกันไม่ให้เกิดความผิดพลาด<br> QC เป็นการควบคุมคุณภาพเชิงตรวจสอบผลิตภัณฑ์ (Product-oriented) โดยการสุ่มตรวจวิเคราะห์ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::67",
+      "itemNo": "65",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การตรวจรับรองกระบวนการผลิต (Process Validation) ในโรงงานยามีความหมายอย่างไร?",
+      "questionImage": "",
+      "answer": "การเก็บรวบรวมหลักฐานทางเอกสารที่พิสูจน์ได้ว่า กระบวนการผลิตนั้นมีความสม่ำเสมอ<br> และสามารถผลิตยาที่มีคุณภาพตรงตามข้อกำหนดได้อย่างต่อเนื่องทุกรุ่นการผลิต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::68",
+      "itemNo": "66",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "บันทึกการผลิตยาแต่ละรุ่น (Batch Manufacturing Record: BMR) มีความสำคัญอย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นเอกสารบันทึกประวัติการผลิตจริงของยารุ่นนั้นๆ ตั้งแต่การชั่งสาร การผสม จนถึงบรรจุ<br> เพื่อให้สามารถตรวจสอบย้อนกลับ (Traceability) ได้อย่างสมบูรณ์หากพบปัญหาในภายหลัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::69",
+      "itemNo": "67",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานวิธีปฏิบัติที่ดีในการกระจายยา (Good Distribution Practice: GDP) เน้นเรื่องใด?",
+      "questionImage": "",
+      "answer": "เน้นการรักษาคุณภาพและความปลอดภัยของยาตลอดห่วงโซ่การขนส่ง (Supply Chain)<br> รวมถึงการป้องกันยาปลอมปน และการบันทึกติดตามอุณหภูมิระหว่างการขนส่ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::70",
+      "itemNo": "68",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การขนส่งยากลุ่ม Cold Chain (เช่น วัคซีน อินซูลิน) มีข้อกำหนดในการขนส่งอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องขนส่งในภาชนะควบคุมอุณหภูมิ 2 ถึง 8 องศาเซลเซียสที่มีการตรวจสอบความถูกต้องแล้ว<br> และต้องมีเครื่องบันทึกอุณหภูมิต่อเนื่อง (Temperature Data Logger) ไปกับกล่องบรรจุยาเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::71",
+      "itemNo": "69",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลักการจัดเก็บยาในคลังยาตามมาตรฐาน GSP มีข้อกำหนดเรื่องพาเลทวางยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องวางกล่องยาบนพาเลท (Pallet) ยกสูงจากพื้นอย่างน้อย 10-15 เซนติเมตร<br> และวางห่างจากผนัง เพื่อป้องกันความชื้นและฝุ่นละออง และอำนวยความสะดวกในการทำความสะอาด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::72",
+      "itemNo": "70",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยากลุ่มเสี่ยงสูง (High Alert Medications: HAM) หมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มีความเสี่ยงสูงมากที่จะเกิดอันตรายร้ายแรงหรือเสียชีวิตต่อผู้ป่วยหากเกิดความคลาดเคลื่อน<br> เช่น Insulin, Heparin, IV Potassium เข้มข้น, ยาเคมีบำบัด ต้องมีระบบตรวจซ้ำซ้อน (Double Check)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::73",
+      "itemNo": "71",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "แนวทางการป้องกันความคลาดเคลื่อนทางยาจากยาชื่อพ้องมองคล้าย (LASA) คืออะไร?",
+      "questionImage": "",
+      "answer": "ใช้ตัวอักษรพิมพ์ใหญ่เน้นความต่าง (Tall-Man Lettering เช่น predniSONE vs prednisoLONE)<br> แยกตำแหน่งการจัดเก็บให้อยู่ห่างกัน และติดป้ายเตือนระวังชัดเจนบนชั้นวางยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::74",
+      "itemNo": "72",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ความคลาดเคลื่อนทางยา (Medication Error) แบ่งตามขั้นตอนการใช้ยาอย่างไร?",
+      "questionImage": "",
+      "answer": "แบ่งเป็น: ความคลาดเคลื่อนจากการสั่งยา (Prescribing), การคัดลอกคำสั่งยา (Transcribing)<br> การจัดและจ่ายยา (Dispensing) และการบริหารยาให้ผู้ป่วย (Administration)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::75",
+      "itemNo": "73",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "เหตุการณ์เกือบพลาด (Near Miss) ในการจ่ายยาหมายถึงอะไรและมีประโยชน์อย่างไร?",
+      "questionImage": "",
+      "answer": "ความคลาดเคลื่อนที่เกิดขึ้นแต่ได้รับการตรวจพบและแก้ไขได้ก่อนที่จะไปถึงตัวผู้ป่วย<br> เป็นข้อมูลสำคัญในการนำมาวิเคราะห์และปรับปรุงระบบเพื่อป้องกันข้อผิดพลาดในอนาคต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::76",
+      "itemNo": "74",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การประเมินการใช้ยา (Drug Use Evaluation: DUE) มีวัตถุประสงค์เพื่ออะไร?",
+      "questionImage": "",
+      "answer": "การทบทวนการใช้ยาอย่างเป็นระบบตามเกณฑ์มาตรฐาน เพื่อส่งเสริมการใช้ยาอย่างสมเหตุผล<br> ปลอดภัย มีประสิทธิผล และคุ้มค่าทางเศรษฐศาสตร์ โดยเฉพาะยากลุ่มที่มีราคาแพงหรือเสี่ยงสูง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::77",
+      "itemNo": "75",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "สรุประบบคุณภาพยา 3 มาตรฐานหลักที่เชื่อมโยงจากโรงงานสู่ตัวผู้ป่วย?",
+      "questionImage": "",
+      "answer": "PIC/S GMP (การผลิตยาในโรงงาน) -&gt; GDP/GSP (การขนส่งและจัดเก็บในคลัง)<br> และ GPP (วิธีปฏิบัติที่ดีในร้านขายยาเพื่อส่งมอบยาที่มีคุณภาพแก่ผู้ป่วย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::78",
+      "itemNo": "76",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "วิชาชีพเภสัชกรรมตาม พ.ร.บ. วิชาชีพเภสัชกรรม พ.ศ. 2537 มีขอบเขตวิชาชีพครอบคลุมเรื่องใดบ้าง?",
+      "questionImage": "",
+      "answer": "การผลิต การผสม การปรุง การควบคุมคุณภาพ การจ่ายยา การส่งมอบยา<br> และการบริบาลทางเภสัชกรรม รวมถึงการคุ้มครองความปลอดภัยด้านยาแก่ผู้บริโภค",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::79",
+      "itemNo": "77",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สภาเภสัชกรรมมีบทบาทหน้าที่หลักตามกฎหมายเพื่อประโยชน์ของประชาชนอย่างไร?",
+      "questionImage": "",
+      "answer": "ควบคุมการประกอบวิชาชีพเภสัชกรรมให้อยู่ในมาตรฐาน จรรยาบรรณ และกฎหมาย<br> ออกใบอนุญาต พักใช้ หรือเพิกถอนใบประกอบวิชาชีพ และส่งเสริมการศึกษาต่อเนื่อง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::80",
+      "itemNo": "78",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "โทษทางจรรยาบรรณแห่งวิชาชีพเภสัชกรรมตามกฎหมายมี 5 ระดับ มีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ยกข้อกล่าวหา, 2. ว่ากล่าวตักเตือน, 3. ภาคทัณฑ์<br> 4. พักใช้ใบอนุญาต (ไม่เกิน 2 ปี) และ 5. เพิกถอนใบอนุญาตประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::81",
+      "itemNo": "79",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเภสัชกรที่ถูกสั่งพักใช้ใบอนุญาตยังคงปฏิบัติการจ่ายยาต่อไป จะมีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดทางอาญาฐานประกอบวิชาชีพเภสัชกรรมโดยไม่มีใบอนุญาต<br> มีโทษจำคุกไม่เกิน 3 ปี หรือปรับไม่เกิน 30,000 บาท หรือทั้งจำทั้งปรับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::82",
+      "itemNo": "80",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีใดที่สภาเภสัชกรรมสามารถมีมติสั่ง &#039;เพิกถอนใบอนุญาตประกอบวิชาชีพ&#039; ได้?",
+      "questionImage": "",
+      "answer": "ถูกศาลพิพากษาถึงที่สุดให้จำคุกในคดีเกี่ยวกับยาเสพติด คดีอาญาที่เสื่อมเสียเกียรติศักดิ์<br> หรือกระทำผิดจรรยาบรรณอย่างร้ายแรงจนก่อให้เกิดอันตรายถึงชีวิตแก่ประชาชน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::83",
+      "itemNo": "81",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หัวใจสำคัญอันดับแรกของจรรยาบรรณแห่งวิชาชีพเภสัชกรรมคืออะไร?",
+      "questionImage": "",
+      "answer": "ต้องถือเอาประโยชน์ สุขภาพ และความปลอดภัยของผู้ป่วยเป็นสำคัญสูงสุด<br> ไม่แสวงหาผลประโยชน์ทางการค้าจนละเลยความปลอดภัยของผู้ป่วย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::84",
+      "itemNo": "82",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรักษาความลับของผู้ป่วย (Patient Confidentiality) ทางเภสัชกรรมมีข้อยกเว้นเปิดเผยได้เมื่อใด?",
+      "questionImage": "",
+      "answer": "เปิดเผยได้เมื่อได้รับความยินยอมจากผู้ป่วย หรือปฏิบัติตามคำสั่งศาลตามกฎหมาย<br> หรือกรณีที่มีความจำเป็นเพื่อประโยชน์ด้านการควบคุมโรคติดต่ออันตรายต่อสาธารณะ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::85",
+      "itemNo": "83",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การส่งมอบใบประกอบวิชาชีพให้ผู้อื่นเปิดร้านยาโดยตนเองไม่ได้ไปปฏิบัติการจริง (แขวนป้าย) มีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "ผิดจรรยาบรรณวิชาชีพอย่างร้ายแรง มีโทษพักใช้ใบอนุญาตประกอบวิชาชีพ (6 เดือนถึง 2 ปี)<br> และอาจถูกเพิกถอนใบอนุญาต รวมถึงมีความผิดทางอาญาตาม พ.ร.บ. ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::86",
+      "itemNo": "84",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เภสัชกรสามารถโฆษณาตนเองหรือบริการทางวิชาชีพในลักษณะใดที่ถือว่าผิดจรรยาบรรณ?",
+      "questionImage": "",
+      "answer": "การโฆษณาโอ้อวดสรรพคุณ ความสามารถ หรือยกตนข่มผู้ประกอบวิชาชีพอื่น<br> การใช้คำว่าดีที่สุด เก่งที่สุด หรือการโฆษณาลดแลกแจกแถมยาเพื่อผลประโยชน์ทางการค้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::87",
+      "itemNo": "85",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรับผลประโยชน์หรือค่านายหน้า (Kickbacks) จากบริษัทยามีข้อห้ามทางจรรยาบรรณอย่างไร?",
+      "questionImage": "",
+      "answer": "ห้ามรับสินจ้าง ผลประโยชน์ หรือสิ่งตอบแทนใดๆ ที่มีผลต่อการเลือกใช้ยาแก่ผู้ป่วย<br> เภสัชกรต้องตัดสินใจเลือกยาตามหลักฐานทางวิชาการและประโยชน์ของผู้ป่วยอย่างเป็นกลาง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::88",
+      "itemNo": "86",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "ข้อกำหนดการศึกษาต่อเนื่องทางเภสัชศาสตร์ (CPE) ของสภาเภสัชกรรมมีเกณฑ์หน่วยกิตอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องเก็บหน่วยกิตการศึกษาต่อเนื่อง ไม่น้อยกว่า 100 หน่วยกิต ในรอบระยะเวลา 5 ปี<br> (โดยต้องเก็บอย่างน้อย 10 หน่วยกิตต่อปี) เพื่อรักษาสถานะผู้ประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::89",
+      "itemNo": "87",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เมื่อใดที่เภสัชกรชุมชนมีหน้าที่ต้องส่งต่อผู้ป่วยไปยังแพทย์หรือโรงพยาบาลทันที?",
+      "questionImage": "",
+      "answer": "เมื่อผู้ป่วยมีอาการเตือนอันตราย (Red Flags) หรือมีอาการรุนแรงเกินขอบเขตที่ร้านยาดูแลได้<br> หรือสงสัยโรคติดเชื้อรุนแรง กล้ามเนื้อหัวใจขาดเลือด หรือภาวะฉุกเฉินทางสมอง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::90",
+      "itemNo": "88",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีพบผู้ป่วยตกอยู่ในภาวะฉุกเฉินวิกฤติต่อหน้า เภสัชกรมีหน้าที่ทางจรรยาบรรณอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องให้การปฐมพยาบาลหรือช่วยเหลือตามความรู้ความสามารถของตนทันทีตามหลักมนุษยธรรม<br> และประสานงานระบบการแพทย์ฉุกเฉิน (1669) เพื่อส่งต่ออย่างรวดเร็วที่สุด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::91",
+      "itemNo": "89",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีใดที่เภสัชกรมีสิทธิและหน้าที่ในการปฏิเสธการจ่ายยาตามใบสั่งแพทย์?",
+      "questionImage": "",
+      "answer": "เมื่อตรวจสอบพบขนาดยาผิดพลาดอย่างรุนแรง เกิดอันตรกิริยาระหว่างยาที่คุกคามชีวิต<br> ผู้ป่วยมีประวัติแพ้ยาตัวนั้นรุนแรง หรือสงสัยว่ามีการปลอมแปลงใบสั่งยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::92",
+      "itemNo": "90",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เภสัชกรสามารถเปลี่ยนยาเป็นยาชื่อสามัญ (Generic Substitution) ในร้านยาได้ในกรณีใด?",
+      "questionImage": "",
+      "answer": "เปลี่ยนได้เมื่อเป็นยาชีวสมมูล (Bioequivalent) และแจ้งให้ผู้ป่วยทราบและยินยอม<br> เว้นแต่แพทย์ผู้สั่งยาจะระบุชัดเจนในใบสั่งยาว่า &#039;ห้ามเปลี่ยนยา&#039; (Do Not Substitute)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::93",
+      "itemNo": "91",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สิทธิผู้ป่วยเรื่อง Informed Consent ในการรับบริการทางเภสัชกรรมครอบคลุมอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "สิทธิในการรับทราบชื่อยา ข้อบ่งใช้ ประโยชน์ ผลข้างเคียงสำคัญ และความเสี่ยง<br> รวมถึงทางเลือกอื่น และมีสิทธิปฏิเสธการรักษาหลังจากได้รับข้อมูลครบถ้วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::94",
+      "itemNo": "92",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเกิดความผิดพลาดในการจ่ายยาผิดแก่ผู้ป่วย เภสัชกรควรมีแนวทางปฏิบัติอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องติดต่อผู้ป่วยทันทีเพื่อระงับการใช้ยา ให้คำแนะนำแก้ไข และส่งรักษาหากมีอันตราย<br> บันทึกรายงานความผิดพลาดอย่างซื่อสัตย์เพื่อนำไปปรับปรุงระบบป้องกันข้อผิดพลาดซ้ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::95",
+      "itemNo": "93",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หลักจริยธรรมการวิจัยในมนุษย์ตามรายงานเบลมองต์ (Belmont Report) มี 3 ข้อหลักอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. การเคารพในบุคคล (Respect for Persons/Autonomy) ได้รับความยินยอมโดยสมัครใจ<br> 2. การให้ประโยชน์และไม่ก่ออันตราย (Beneficence) และ 3. ความยุติธรรม (Justice)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::96",
+      "itemNo": "94",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กลุ่มประชากรเปราะบาง (Vulnerable Populations) ในการวิจัยทางคลินิกมีกลุ่มใดบ้าง?",
+      "questionImage": "",
+      "answer": "เด็ก ผู้ป่วยวิกฤต สตรีมีครรภ์ ผู้ต้องขัง ผู้มีความบกพร่องทางสติปัญญา หรือผู้ใต้บังคับบัญชา<br> ต้องมีมาตรการคุ้มครองพิเศษและได้รับความยินยอมจากผู้แทนโดยชอบธรรม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::97",
+      "itemNo": "95",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "ปฏิญญาเฮลซิงกิ (Declaration of Helsinki) มีความสำคัญอย่างไรต่อการวิจัยยา?",
+      "questionImage": "",
+      "answer": "เป็นหลักจริยธรรมสากลของแพทยสมาคมโลกที่กำหนดว่า &#039;ประโยชน์และสวัสดิภาพของผู้เข้าร่วมวิจัย&#039;<br> ต้องมีความสำคัญเหนือกว่าผลประโยชน์ทางวิทยาศาสตร์และสังคมเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::98",
+      "itemNo": "96",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "พ.ร.บ. คุ้มครองผู้บริโภค พ.ศ. 2522 ให้ความคุ้มครองสิทธิขั้นพื้นฐานของผู้บริโภคอย่างไร?",
+      "questionImage": "",
+      "answer": "สิทธิที่จะได้รับข้อมูลข่าวสารที่ถูกต้องเพียงพอ, สิทธิในความปลอดภัยจากการใช้สินค้า<br> สิทธิที่จะได้รับการชดเชยเยียวยาความเสียหาย และสิทธิที่จะได้รับความเป็นธรรมในสัญญา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::99",
+      "itemNo": "97",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "พ.ร.บ. ความรับผิดต่อความเสียหายที่เกิดขึ้นจากสินค้าที่ไม่ปลอดภัย พ.ศ. 2551 มีหลักการอย่างไร?",
+      "questionImage": "",
+      "answer": "กำหนดหลักความรับผิดโดยเคร่งครัด (Strict Liability) แก่ผู้ผลิตและผู้นำเข้ายา<br> ผู้เสียหายไม่ต้องพิสูจน์ความจงใจหรือประมาทเลินเล่อ เพียงพิสูจน์ว่าเกิดความเสียหายจากยานั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::100",
+      "itemNo": "98",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเภสัชกรพบเห็นการกระทำผิดกฎหมายร้ายแรงหรือยาปลอมในหน่วยงาน มีหน้าที่อย่างไร?",
+      "questionImage": "",
+      "answer": "มีหน้าที่แจ้งข้อมูลต่อสภาเภสัชกรรมหรือ อย. เพื่อคุ้มครองความปลอดภัยของสาธารณะ<br> โดยมีกฎหมายคุ้มครองพยานและผู้แจ้งเบาะแสจากการถูกกลั่นแกล้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::101",
+      "itemNo": "99",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรักษาขอบเขตความสัมพันธ์ระหว่างเภสัชกรกับผู้ป่วย (Professional Boundaries) คืออะไร?",
+      "questionImage": "",
+      "answer": "การรักษาระยะห่างที่เหมาะสม ไม่แสวงหาประโยชน์ส่วนตัว ทางเพศ หรือทางการเงินจากผู้ป่วย<br> และให้คำปรึกษาด้วยความเมตตา เคารพศักดิ์ศรี และเท่าเทียมกันทุกคน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::102",
+      "itemNo": "100",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สรุปคำปฏิญาณตนของเภสัชกรในการประกอบวิชาชีพเพื่อสังคม?",
+      "questionImage": "",
+      "answer": "จะใช้ความรู้ความสามารถเพื่อประโยชน์และความปลอดภัยด้านสุขภาพของเพื่อนมนุษย์<br> ด้วยความซื่อสัตย์สุจริต มีคุณธรรม และรักษาเกียรติแห่งวิชาชีพเภสัชกรรมตลอดไป",
+      "answerImage": "",
+      "note": ""
+    }
+  ]
 };
 
 window.OFFLINE_ALL_CARDS_BY_TRACK = {
@@ -39187,7 +40399,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39211,7 +40423,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39235,7 +40447,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง<br> ▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)",
-      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39247,7 +40459,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)<br> ▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39355,7 +40567,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": " ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง<br> แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ",
-      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39379,7 +40591,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "1. เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)<br> 2. นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก<br> 3. เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง",
-      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39427,7 +40639,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39463,7 +40675,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39499,7 +40711,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39535,7 +40747,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<br> ▶ TQD: เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state",
-      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -39583,7 +40795,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039; เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง",
-      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -40061,7 +41273,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-Formoterol):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1-2: สูด Low-dose ICS-formoterol เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-formoterol เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium-dose ICS-formoterol เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-formoterol (MART) + Add-on LAMA / Biologics",
       "answerImage": "",
       "note": ""
@@ -40073,7 +41285,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1: สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 2: สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ<br> <br> ▶ ข้อกำหนดสำคัญ: ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม",
       "answerImage": "",
       "note": ""
@@ -40334,7 +41546,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "id": "11. Pulmonary::43",
       "itemNo": "41",
       "group": "11. Pulmonary",
-      "subTopic": "11. Pulmonary",
+      "subTopic": "Pulmonary Drugs",
       "track": "Clinic",
       "question": "Controller Product",
       "questionImage": "",
@@ -40346,7 +41558,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "id": "11. Pulmonary::44",
       "itemNo": "42",
       "group": "11. Pulmonary",
-      "subTopic": "11. Pulmonary",
+      "subTopic": "Pulmonary Drugs",
       "track": "Clinic",
       "question": "Reliever Product",
       "questionImage": "",
@@ -44686,7 +45898,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "(1) Redox titration (2) Titrant = ceric sulfate (Ce⁴⁺) (3) Analyte = Fe²⁺ จาก ferrous sulfate (4) Indicator = orthophenanthroline",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2561 ข้อ 5, ปี 2563 Day 1 ข้อ 36 และปี 2564 Day 3 ข้อ 91 ที่ให้ขั้นตอน assay แล้วถามให้จับชนิดการไตเตรต"
+      "note": "แนวเดียวกับปี 2561 ข้อ 5, ปี 2563 Day 1 ข้อ 36 และปี 2564 Day 3 ข้อ 91 ที่ให้ขั้นตอน assay แล้วถามให้จับชนิดการไตเตรต | อ่านขั้นตอน Titration"
     },
     {
       "id": "1. Titrations::29",
@@ -44698,7 +45910,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Fe²⁺ ถูก oxidized เป็น Fe³⁺ และเป็น reducing agent; Ce⁴⁺ ถูก reduced เป็น Ce³⁺ และเป็น oxidizing agent",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2566 Day 1 ข้อ 24 ซึ่งเดิมให้สมการ Cerium/Ferrous แล้วถามชนิด titration"
+      "note": "แนวเดียวกับปี 2566 Day 1 ข้อ 24 ซึ่งเดิมให้สมการ Cerium/Ferrous แล้วถามชนิด titration | Oxidation–Reduction"
     },
     {
       "id": "1. Titrations::30",
@@ -44710,7 +45922,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ปริมาตรแก้ blank = 17.86 − 0.12 = 17.74 mL; ปริมาณที่พบ = 17.74 × 27.80 = 493.17 mg; %assay = 493.17/500.0 × 100 = 98.63%",
       "answerImage": "",
-      "note": "ต่อยอดจาก monograph ferrous sulfate ที่ออกซ้ำหลายปี และรูปแบบคำนวณ %assay ที่พบในข้อสอบปี 2566 Day 1"
+      "note": "ต่อยอดจาก monograph ferrous sulfate ที่ออกซ้ำหลายปี และรูปแบบคำนวณ %assay ที่พบในข้อสอบปี 2566 Day 1 | Blank correction + %Assay"
     },
     {
       "id": "1. Titrations::31",
@@ -44722,7 +45934,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ปริมาตรแก้ blank = 19.25 mL; ปริมาณ FeSO₄ = 19.25 × 15.19 = 292.41 mg; %assay = 97.47%",
       "answerImage": "",
-      "note": "ใช้รูปแบบเดียวกับข้อสอบเก่าที่ให้ equivalence factor ในวิธี assay แล้วให้ผู้สอบคำนวณต่อ"
+      "note": "ใช้รูปแบบเดียวกับข้อสอบเก่าที่ให้ equivalence factor ในวิธี assay แล้วให้ผู้สอบคำนวณต่อ | Assay calculation"
     },
     {
       "id": "1. Titrations::32",
@@ -44734,7 +45946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Equivalent weight = 278.01/1 = 278.01 g/eq; 1.00 mL ของ 0.1 N = 0.0001 eq; มวล = 278.01 × 0.0001 g = 0.027801 g = 27.80 mg",
       "answerImage": "",
-      "note": "รูปแบบคำนวณคล้ายข้อ 69 Nortriptyline ที่ให้ MW แล้วถาม mg ที่สมมูลกับ titrant 1 mL แต่เปลี่ยนมาใช้ระบบ redox"
+      "note": "รูปแบบคำนวณคล้ายข้อ 69 Nortriptyline ที่ให้ MW แล้วถาม mg ที่สมมูลกับ titrant 1 mL แต่เปลี่ยนมาใช้ระบบ redox | Equivalent factor"
     },
     {
       "id": "1. Titrations::33",
@@ -44746,7 +45958,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ปริมาตร Ce⁴⁺ ที่ใช้จะลดลง และ %assay จะต่ำกว่าความจริง เพราะ Fe²⁺ ที่ถูก oxidized ไปก่อนแล้วไม่เหลือให้ทำปฏิกิริยากับ titrant",
       "answerImage": "",
-      "note": "ต่อยอดจากวิธี ferrous sulfate ที่ข้อสอบเก่าให้ขั้นตอนเตรียมตัวอย่างละเอียด แต่เปลี่ยนมาถามผลของความผิดพลาดในขั้นตอน"
+      "note": "ต่อยอดจากวิธี ferrous sulfate ที่ข้อสอบเก่าให้ขั้นตอนเตรียมตัวอย่างละเอียด แต่เปลี่ยนมาถามผลของความผิดพลาดในขั้นตอน | Analytical error"
     },
     {
       "id": "1. Titrations::34",
@@ -44758,7 +45970,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "การต้มช่วยไล่ dissolved O₂ ซึ่งสามารถ oxidize Fe²⁺ เป็น Fe³⁺ ได้ เมื่อปล่อยให้เย็นแล้วนำมาใช้จะลดการ oxidize ก่อน titration; หากใช้น้ำที่มี O₂ มาก ผล assay มีแนวโน้มต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "วิธี ferrous sulfate เคยออกข้อสอบในปี 2561, 2563 และ 2564"
+      "note": "วิธี ferrous sulfate เคยออกข้อสอบในปี 2561, 2563 และ 2564 | Sample preparation"
     },
     {
       "id": "1. Titrations::35",
@@ -44770,7 +45982,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Fe²⁺ อาจถูกออกซิไดซ์ด้วยอากาศเป็น Fe³⁺ มากขึ้น ทำให้ใช้ ceric sulfate น้อยลงและคำนวณปริมาณ ferrous sulfate ต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "ต่อยอดจากคำว่า immediately titrate ที่อยู่ในข้อสอบเก่าหลายปี"
+      "note": "ต่อยอดจากคำว่า immediately titrate ที่อยู่ในข้อสอบเก่าหลายปี | Stability during titration"
     },
     {
       "id": "1. Titrations::36",
@@ -44782,7 +45994,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "สูงกว่าความจริง เพราะนำ titrant 0.20 mL ที่ถูกใช้โดย reagent/medium ไม่ใช่ analyte มารวมเป็นปริมาณของตัวอย่าง",
       "answerImage": "",
-      "note": "ข้อสอบเก่าหลายข้อใส่คำว่า perform a blank determination ไว้ใน procedure จึงเปลี่ยนเป็นถามผลเมื่อแก้ blank ผิด"
+      "note": "ข้อสอบเก่าหลายข้อใส่คำว่า perform a blank determination ไว้ใน procedure จึงเปลี่ยนเป็นถามผลเมื่อแก้ blank ผิด | Blank determination"
     },
     {
       "id": "1. Titrations::37",
@@ -44794,7 +46006,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ผิดที่ใช้บทบาทของ indicator มาตัดสินชนิด titration ปฏิกิริยาหลักในการหาปริมาณคือ electron transfer ระหว่าง Ce⁴⁺ และ Fe²⁺ จึงเป็น redox titration; orthophenanthroline ใช้ช่วยบอก endpoint",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2564 Day 1 ข้อ 11 ที่มี Complexation เป็นตัวเลือกหลอก"
+      "note": "แนวเดียวกับปี 2564 Day 1 ข้อ 11 ที่มี Complexation เป็นตัวเลือกหลอก | แยกชนิด Titration"
     },
     {
       "id": "1. Titrations::38",
@@ -44806,7 +46018,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "A = precipitation titration เพราะเกิดตะกอน AgCl โดยไม่มีการเปลี่ยน oxidation state; B = redox titration เพราะมีการเปลี่ยน oxidation stateและมี electron transfer",
       "answerImage": "",
-      "note": "ใช้สไตล์ข้อสอบปี 2566 Day 2 ข้อ 88 เรื่อง KCl/AgNO₃ เทียบกับปี 2566 Day 1 ข้อ 24 เรื่อง Cerium/Ferrous"
+      "note": "ใช้สไตล์ข้อสอบปี 2566 Day 2 ข้อ 88 เรื่อง KCl/AgNO₃ เทียบกับปี 2566 Day 1 ข้อ 24 เรื่อง Cerium/Ferrous | Redox vs Precipitation"
     },
     {
       "id": "1. Titrations::39",
@@ -44818,7 +46030,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Fe²⁺ เป็น reducing agent เพราะถูก oxidized เป็น Fe³⁺; Cr₂O₇²⁻ เป็น oxidizing agent เพราะ Cr(VI) ถูก reduced เป็น Cr³⁺",
       "answerImage": "",
-      "note": "โจทย์เสริมในหัวข้อ redox โดยใช้รูปแบบเดียวกับปี 2566 Day 1 ข้อ 24 ที่ให้สมการแล้วให้วิเคราะห์ปฏิกิริยา"
+      "note": "โจทย์เสริมในหัวข้อ redox โดยใช้รูปแบบเดียวกับปี 2566 Day 1 ข้อ 24 ที่ให้สมการแล้วให้วิเคราะห์ปฏิกิริยา | วิเคราะห์สมการ Redox"
     },
     {
       "id": "1. Titrations::40",
@@ -44830,7 +46042,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O",
       "answerImage": "",
-      "note": "โจทย์เสริมระดับข้อสอบสภา ใช้แนวให้สมการแล้ววิเคราะห์เหมือนข้อ Cerium/Ferrous ปี 2566"
+      "note": "โจทย์เสริมระดับข้อสอบสภา ใช้แนวให้สมการแล้ววิเคราะห์เหมือนข้อ Cerium/Ferrous ปี 2566 | Balancing redox equation"
     },
     {
       "id": "1. Titrations::41",
@@ -44842,7 +46054,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "KMnO₄ = 0.0200 × 0.01200 = 0.000240 mol = 0.240 mmol; Fe²⁺ = 5 × 0.240 = 1.200 mmol; มวล Fe = 1.200 × 55.845 = 67.01 mg",
       "answerImage": "",
-      "note": "ใช้รูปแบบคำนวณจากข้อมูลปฏิกิริยาแบบเดียวกับข้อสอบเก่าที่ให้ตัวเลขแล้วถามหาปริมาณสาร"
+      "note": "ใช้รูปแบบคำนวณจากข้อมูลปฏิกิริยาแบบเดียวกับข้อสอบเก่าที่ให้ตัวเลขแล้วถามหาปริมาณสาร | Stoichiometric calculation"
     },
     {
       "id": "1. Titrations::42",
@@ -44854,7 +46066,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "KMnO₄ เป็น self-indicator เพราะมีสีม่วงเข้ม เมื่อ Fe²⁺ ถูกใช้หมด KMnO₄ ส่วนเกินเล็กน้อยทำให้เกิดสีชมพูอ่อนที่คงอยู่เป็น endpoint",
       "answerImage": "",
-      "note": "โจทย์เสริมพื้นฐานที่ควรรู้ แต่เรียบเรียงให้เป็นการตีความขั้นตอนเหมือนข้อสอบเก่า"
+      "note": "โจทย์เสริมพื้นฐานที่ควรรู้ แต่เรียบเรียงให้เป็นการตีความขั้นตอนเหมือนข้อสอบเก่า | Redox indicator"
     },
     {
       "id": "1. Titrations::43",
@@ -44866,7 +46078,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "stoichiometry ของปฏิกิริยาเปลี่ยนและอาจเกิดตะกอน MnO₂ ทำให้ endpoint และปริมาณ titrant ที่คำนวณจากสมการในกรดคลาดเคลื่อน จึงให้ผล assay ไม่น่าเชื่อถือ",
       "answerImage": "",
-      "note": "ปรับจากสไตล์ข้อสอบที่ชอบถามว่าทำไมต้องใช้ reagent/condition ตาม procedure"
+      "note": "ปรับจากสไตล์ข้อสอบที่ชอบถามว่าทำไมต้องใช้ reagent/condition ตาม procedure | Reaction condition"
     },
     {
       "id": "1. Titrations::44",
@@ -44878,7 +46090,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "X = iodimetry; Y = iodometry",
       "answerImage": "",
-      "note": "โจทย์เสริม redox โดยยึดรูปแบบข้อสอบเก่าที่ให้ขั้นตอนแล้วถามชื่อวิธีวิเคราะห์"
+      "note": "โจทย์เสริม redox โดยยึดรูปแบบข้อสอบเก่าที่ให้ขั้นตอนแล้วถามชื่อวิธีวิเคราะห์ | Iodimetry vs Iodometry"
     },
     {
       "id": "1. Titrations::45",
@@ -44890,7 +46102,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ถ้าเติม starch เมื่อ iodine มีความเข้มข้นสูง จะเกิด iodine–starch complex ที่เสถียรมากและปลดปล่อย iodine ช้า ทำให้ endpoint คลาดเคลื่อนได้ จึงเติมใกล้ endpoint เพื่อให้สังเกตการหายของสีน้ำเงินได้ชัด",
       "answerImage": "",
-      "note": "เรียบเรียงตามสไตล์ข้อสอบที่ถามหน้าที่และจังหวะการใช้ indicator มากกว่าถามนิยามตรงๆ"
+      "note": "เรียบเรียงตามสไตล์ข้อสอบที่ถามหน้าที่และจังหวะการใช้ indicator มากกว่าถามนิยามตรงๆ | Iodometric endpoint"
     },
     {
       "id": "1. Titrations::46",
@@ -44902,7 +46114,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Na₂S₂O₃ = 0.1000 × 0.02500 = 2.500 mmol; จากอัตราส่วน 2:1 จึงมี I₂ = 1.250 mmol",
       "answerImage": "",
-      "note": "ใช้แนวคำนวณจาก stoichiometry และ titrant volume แบบเดียวกับข้อสอบ calculation ในไฟล์"
+      "note": "ใช้แนวคำนวณจาก stoichiometry และ titrant volume แบบเดียวกับข้อสอบ calculation ในไฟล์ | Iodometry calculation"
     },
     {
       "id": "1. Titrations::47",
@@ -44914,7 +46126,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Na₂S₂O₃ = 2.000 mmol → I₂ = 1.000 mmol → A = 1.000 mmol; มวล A = 1.000 × 160 = 160 mg",
       "answerImage": "",
-      "note": "ประยุกต์สไตล์ indirect/back calculation ที่พบในข้อสอบ Aspirin แต่เปลี่ยนเป็นระบบ iodometry"
+      "note": "ประยุกต์สไตล์ indirect/back calculation ที่พบในข้อสอบ Aspirin แต่เปลี่ยนเป็นระบบ iodometry | Indirect redox calculation"
     },
     {
       "id": "1. Titrations::48",
@@ -44926,7 +46138,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Ce⁴⁺ ถูก reduced และ Fe²⁺ ถูก oxidized; E°cell = 1.61 − 0.77 = +0.84 V จึงเกิดปฏิกิริยา Ce⁴⁺ + Fe²⁺ → Ce³⁺ + Fe³⁺ ได้เองภายใต้สภาวะมาตรฐาน",
       "answerImage": "",
-      "note": "ต่อยอดจากคู่ Cerium/Ferrous ที่ออกจริงหลายปี ให้ยากขึ้นด้วยการใช้ค่า reduction potential"
+      "note": "ต่อยอดจากคู่ Cerium/Ferrous ที่ออกจริงหลายปี ให้ยากขึ้นด้วยการใช้ค่า reduction potential | Redox potential"
     },
     {
       "id": "1. Titrations::49",
@@ -44938,7 +46150,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ไม่เหมาะในทิศทางนั้น เพราะ E°cell ติดลบแสดงว่าปฏิกิริยาไม่เกิดได้เองอย่างเพียงพอในทิศทางที่ต้องการ จึงไม่เหมาะสำหรับ direct titration ที่ต้องอาศัยปฏิกิริยาที่เกิดได้รวดเร็วและสมบูรณ์",
       "answerImage": "",
-      "note": "ยกระดับจากข้อสอบที่ถามเพียงชนิดปฏิกิริยา ให้พิจารณาความเหมาะสมของคู่ redox"
+      "note": "ยกระดับจากข้อสอบที่ถามเพียงชนิดปฏิกิริยา ให้พิจารณาความเหมาะสมของคู่ redox | เลือก Redox titrant"
     },
     {
       "id": "1. Titrations::50",
@@ -44950,7 +46162,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Equivalent weight = 158.04/5 = 31.608 g/eq; Normality = M × n-factor = 0.0200 × 5 = 0.100 N",
       "answerImage": "",
-      "note": "ใช้รูปแบบเดียวกับข้อ Nortriptyline ที่ให้ MW และความเข้มข้นของ titrant แล้วถามค่าที่สมมูลกัน"
+      "note": "ใช้รูปแบบเดียวกับข้อ Nortriptyline ที่ให้ MW และความเข้มข้นของ titrant แล้วถามค่าที่สมมูลกัน | Normality & n-factor"
     },
     {
       "id": "1. Titrations::51",
@@ -44962,7 +46174,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "(1) mol = 0.200 × 0.2500 = 0.0500 mol; มวล = 0.0500 × 278.01 = 13.90 g (2) aliquot 25.00 mL มี Fe²⁺ = 0.00500 mol = 0.00500 eq; V Ce⁴⁺ = eq/N = 0.00500/0.100 = 0.0500 L = 50.00 mL",
       "answerImage": "",
-      "note": "รวมรูปแบบปี 2563 Day 2 ข้อ 53 ที่ถามเตรียม FeSO₄ กับแนว ferrous/ceric titration ที่ออกซ้ำหลายปี"
+      "note": "รวมรูปแบบปี 2563 Day 2 ข้อ 53 ที่ถามเตรียม FeSO₄ กับแนว ferrous/ceric titration ที่ออกซ้ำหลายปี | Solution preparation + titration"
     },
     {
       "id": "1. Titrations::52",
@@ -44974,7 +46186,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "equivalents = N×V(L) = 0.100 × 0.01860 = 0.001860 eq; ถ้า n-factor = 2, mol = 0.001860/2 = 0.000930 mol = 0.930 mmol",
       "answerImage": "",
-      "note": "ใช้แนว calculation สั้นแต่ต้องเลือกใช้ equivalent ก่อนเหมือนโจทย์คำนวณในข้อสอบเก่า"
+      "note": "ใช้แนว calculation สั้นแต่ต้องเลือกใช้ equivalent ก่อนเหมือนโจทย์คำนวณในข้อสอบเก่า | Equivalent calculation"
     },
     {
       "id": "1. Titrations::53",
@@ -44986,7 +46198,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ข้อ (2) ผิด: Fe²⁺ ถูก oxidized เป็น Fe³⁺ ไม่ใช่ reduced",
       "answerImage": "",
-      "note": "ใช้สไตล์ “ข้อใดผิด” ที่พบในข้อสอบหลายปี แต่เปลี่ยนเป็น active recall ให้ระบุและแก้ข้อความเอง"
+      "note": "ใช้สไตล์ “ข้อใดผิด” ที่พบในข้อสอบหลายปี แต่เปลี่ยนเป็น active recall ให้ระบุและแก้ข้อความเอง | ตรวจข้อความผิด"
     },
     {
       "id": "1. Titrations::54",
@@ -44998,7 +46210,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Procedure B เป็น redox titration เพราะมีการเปลี่ยน oxidation state Fe²⁺ → Fe³⁺ และเกิด electron transfer; Procedure A เป็น precipitation titration เพราะหลักคือการเกิด AgCl↓",
       "answerImage": "",
-      "note": "เลียนแบบแนวข้อสอบที่ให้ procedure ยาวแล้วให้เลือกชนิดการวิเคราะห์ โดยตัดคำใบ้จากชื่อวิธีออก"
+      "note": "เลียนแบบแนวข้อสอบที่ให้ procedure ยาวแล้วให้เลือกชนิดการวิเคราะห์ โดยตัดคำใบ้จากชื่อวิธีออก | จำแนกจากหลักการ"
     },
     {
       "id": "1. Titrations::55",
@@ -45010,7 +46222,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ผลจะต่ำกว่าความจริง เพราะใช้ factor ของ anhydrous salt; ค่าที่ได้จะประมาณ 15.19/27.80 × 100 = 54.64% ของค่าที่ควรได้",
       "answerImage": "",
-      "note": "ดึงจุดที่ monograph เก่าให้ equivalence factor สองรูปของ ferrous sulfate มาออกเป็นโจทย์หลอกเรื่อง hydrate/anhydrous"
+      "note": "ดึงจุดที่ monograph เก่าให้ equivalence factor สองรูปของ ferrous sulfate มาออกเป็นโจทย์หลอกเรื่อง hydrate/anhydrous | เลือก Equivalence factor"
     },
     {
       "id": "1. Titrations::56",
@@ -45022,7 +46234,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "มวลที่ต้องพบ = 500.0×0.985 = 492.5 mg; corrected volume = 492.5/27.80 = 17.716 mL; sample reading = 17.716 + 0.10 = 17.816 mL ≈ 17.82 mL",
       "answerImage": "",
-      "note": "กลับทิศจากโจทย์ %assay ปกติให้หาปริมาตร titrant เพื่อเพิ่มระดับความยาก แต่ยังใช้ข้อมูลแบบเดียวกับข้อสอบเก่า"
+      "note": "กลับทิศจากโจทย์ %assay ปกติให้หาปริมาตร titrant เพื่อเพิ่มระดับความยาก แต่ยังใช้ข้อมูลแบบเดียวกับข้อสอบเก่า | Reverse assay calculation"
     },
     {
       "id": "1. Titrations::57",
@@ -45034,7 +46246,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "dissolved O₂ และการสัมผัสอากาศระหว่างรอสามารถ oxidize Fe²⁺ เป็น Fe³⁺ ก่อน titration ทำให้ Fe²⁺ ที่เหลือให้ Ce⁴⁺ ไตเตรตน้อยลง ปริมาตร ceric sulfate จึงลดลงและคำนวณ assay ต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "รวมรายละเอียด freshly boiled and cooled water กับ immediately titrate ที่อยู่ในโจทย์ ferrous sulfate เก่าหลายปี แล้วเปลี่ยนเป็นสถานการณ์แก้ปัญหา"
+      "note": "รวมรายละเอียด freshly boiled and cooled water กับ immediately titrate ที่อยู่ในโจทย์ ferrous sulfate เก่าหลายปี แล้วเปลี่ยนเป็นสถานการณ์แก้ปัญหา | วิเคราะห์สาเหตุผล assay ผิดปกติ"
     },
     {
       "id": "1. Titrations::58",
@@ -45859,7 +47071,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
+      "questionImage": "",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -45871,7 +47083,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
+      "questionImage": "",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -45883,7 +47095,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
+      "questionImage": "",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -45895,7 +47107,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
+      "questionImage": "",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -45907,7 +47119,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
+      "questionImage": "",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -45919,7 +47131,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
+      "questionImage": "",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -45931,7 +47143,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
+      "questionImage": "",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -45943,7 +47155,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
+      "questionImage": "",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -46149,7 +47361,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "",
-      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -48561,7 +49773,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -48853,7 +50065,1208 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     }
   ],
-  "sap": [],
+  "sap": [
+    {
+      "id": "1.Law Ethics::3",
+      "itemNo": "1",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การจำแนกประเภทของยาแผนปัจจุบันตาม พ.ร.บ. ยา พ.ศ. 2510 แบ่งออกเป็นกี่กลุ่มหลัก?",
+      "questionImage": "",
+      "answer": "แบ่งเป็น 4 กลุ่มหลัก: ยาสามัญประจำบ้าน, ยาบรรจุเสร็จที่ไม่ใช่ยาอันตราย/ควบคุมพิเศษ<br> ยาอันตราย และยาควบคุมพิเศษ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::4",
+      "itemNo": "2",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาสามัญประจำบ้านแผนปัจจุบันมีเกณฑ์การอนุญาตขายและการโฆษณาอย่างไร?",
+      "questionImage": "",
+      "answer": "ขายได้ทั่วไปโดยไม่ต้องมีใบอนุญาตขายยา และโฆษณาต่อประชาชนทั่วไปได้<br> โดยข้อความโฆษณาต้องได้รับอนุญาตจาก อย. ก่อน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::5",
+      "itemNo": "3",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาอันตราย (Dangerous Drugs) มีข้อกำหนดทางกฎหมายในการขายในร้านยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องขายในร้านยา ข.ย.1 และต้องส่งมอบโดยเภสัชกรผู้มีหน้าที่ปฏิบัติการเท่านั้น<br> ไม่ต้องใช้ใบสั่งแพทย์ แต่ห้ามโฆษณาต่อประชาชนทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::6",
+      "itemNo": "4",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาควบคุมพิเศษ (Specially Controlled Drugs) มีข้อกำหนดในการจ่ายยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีใบสั่งยาจากแพทย์ ทันตแพทย์ หรือสัตวแพทย์ชั้นหนึ่งเท่านั้นจึงจะจ่ายได้<br> และต้องจัดทำบัญชีการรับ-จ่ายยา (แบบ ข.ย.11) เสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::7",
+      "itemNo": "5",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อความบังคับและลักษณะของฉลากสำหรับ &#039;ยาอันตราย&#039; ตามกฎหมายกำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาอันตราย&#039; อยู่ในกรอบสี่เหลี่ยม ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> แสดงไว้บนฉลากอย่างชัดเจนและอ่านได้ง่าย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::8",
+      "itemNo": "6",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ลักษณะของฉลากสำหรับ &#039;ยาควบคุมพิเศษ&#039; ตามกฎหมายมีข้อกำหนดอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาควบคุมพิเศษ&#039; อยู่ในกรอบสี่เหลี่ยม ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> แสดงไว้บนภาชนะบรรจุและกล่องยาอย่างชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::9",
+      "itemNo": "7",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาใช้ภายนอกและยาใช้เฉพาะที่ต้องแสดงข้อความบนฉลากอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาใช้ภายนอก&#039; หรือ &#039;ยาใช้เฉพาะที่&#039; ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> เพื่อเตือนผู้ป่วยไม่ให้นำไปรับประทาน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::10",
+      "itemNo": "8",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาปลอม (Fake Drugs) ตาม พ.ร.บ. ยา มีนิยามหลักอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่ทำเทียมทั้งหมดหรือบางส่วน ยาที่แสดงชื่อสารสำคัญไม่ตรงกับความจริง<br> หรือมีปริมาณสารสำคัญขาดหรือเกินจากเกณฑ์ที่ขึ้นทะเบียนไว้เกิน 20%",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::11",
+      "itemNo": "9",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาผิดมาตรฐาน (Substandard Drugs) แตกต่างจากยาปลอมอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มีปริมาณสารสำคัญขาดหรือเกินจากเกณฑ์มาตรฐานที่ขึ้นทะเบียนไว้ แต่ไม่เกิน 20%<br> หรือยาที่มีความบริสุทธิ์และคุณสมบัติทางเคมีกายภาพผิดไปจากเกณฑ์มาตรฐานตำรับยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::12",
+      "itemNo": "10",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาเสื่อมคุณภาพ (Deteriorated Drugs) ตามกฎหมายหมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่สิ้นอายุตามวันหมดอายุที่แสดงไว้ในฉลาก หรือยาที่แปรสภาพจนสี กลิ่น รสเปลี่ยนไป<br> หรือยาที่มีสารสำคัญสลายตัวจนเข้าข่ายเป็นยาผิดมาตรฐาน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::13",
+      "itemNo": "11",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "กฎหมายห้ามโฆษณายาว่าสามารถบำบัด บรรเทา หรือรักษาโรคใดแก่ประชาชนทั่วไป?",
+      "questionImage": "",
+      "answer": "ห้ามอวดอ้างรักษาโรคต้องห้ามตามกฎหมาย เช่น โรคมะเร็ง, เบาหวาน, อัมพาต<br> โรคเรื้อน, วัณโรค, กามโรค, โรคจิต และโรคทางสมอง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::14",
+      "itemNo": "12",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การจัดรายการแถมยา แจกรางวัล หรือเสี่ยงโชคเพื่อการส่งเสริมการขายยาทำได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามทำโดยเด็ดขาด กฎหมายห้ามการแจกแถมยา ให้รางวัล หรือเสี่ยงโชคเพื่อขายยา<br> เนื่องจากขัดต่อจรรยาบรรณและกระตุ้นการบริโภคยาเกินความจำเป็น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::15",
+      "itemNo": "13",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ใบอนุญาตสถานที่ขายยาแผนปัจจุบันแบ่งเป็น ข.ย.1, ข.ย.2 และ ข.ย.3 อย่างไร?",
+      "questionImage": "",
+      "answer": "ข.ย.1: ร้านขายยาแผนปัจจุบัน (มีเภสัชกรประจำตลอดเวลาทำการ ขายได้ทุกประเภท)<br> ข.ย.2: ขายได้เฉพาะยาบรรจุเสร็จที่ไม่ใช่ยาอันตราย/ควบคุมพิเศษ, ข.ย.3: ร้านขายยาแผนโบราณ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::16",
+      "itemNo": "14",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ลักษณะป้ายร้านขายยาแผนปัจจุบัน (ข.ย.1) ตามกฎหมายกำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "แผ่นป้ายสี่เหลี่ยมผืนผ้า พื้นสีขาว ตัวอักษรสีน้ำเงิน เขียนว่า &#039;สถานที่ขายยาแผนปัจจุบัน&#039;<br> ติดตั้งไว้หน้าบริเวณร้านในตำแหน่งที่เห็นได้ชัดเจนจากภายนอก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::17",
+      "itemNo": "15",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ป้ายของผู้มีหน้าที่ปฏิบัติการ (ป้ายเภสัชกร) ในร้านยาต้องมีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "แผ่นป้ายพื้นสีเขียว ตัวอักษรสีขาว ระบุชื่อ-นามสกุล เลขที่ใบประกอบวิชาชีพ รูปถ่าย<br> และเวลาปฏิบัติการของเภสัชกร ติดไว้ในบริเวณที่ปฏิบัติการขายยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::18",
+      "itemNo": "16",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยา Sildenafil (Viagra) จัดเป็นประเภทยาใดตาม พ.ร.บ. ยา และจ่ายในร้านยาได้อย่างไร?",
+      "questionImage": "",
+      "answer": "จัดเป็น &#039;ยาควบคุมพิเศษ&#039; ห้ามขายแบบ OTC เด็ดขาด<br> ต้องมีใบสั่งยาจากแพทย์เท่านั้น และร้านยาต้องทำบัญชี ข.ย.11 บันทึกการจ่ายยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::19",
+      "itemNo": "17",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยา Misoprostol ชนิดเม็ดรับประทานมีสถานะทางกฎหมายอย่างไรในร้านขายยาทั่วไป?",
+      "questionImage": "",
+      "answer": "จัดเป็นยาควบคุมพิเศษที่ไม่อนุญาตให้มีจำหน่ายในร้านขายยาแผนปัจจุบัน (ข.ย.1)<br> อนุญาตให้ใช้เฉพาะในสถานพยาบาลหรือโรงพยาบาลที่มีเตียงรับผู้ป่วยค้างคืนเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::20",
+      "itemNo": "18",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "บัญชีการขายยาอันตรายเฉพาะกลุ่ม (ข.ย.9) ต้องบันทึกรายการยาใดบ้าง?",
+      "questionImage": "",
+      "answer": "ยาที่มีความเสี่ยงนำไปใช้ในทางที่ผิด เช่น Tramadol, ยาน้ำเชื่อมแก้แพ้ลดน้ำมูก<br> ต้องบันทึกชื่อ-นามสกุล และเลขบัตรประชาชน 13 หลักของผู้ซื้อทุกครั้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::21",
+      "itemNo": "19",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาที่ระบุบนฉลากว่า &#039;ยาตัวอย่าง&#039; (Drug Sample) สามารถนำมาขายในร้านยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามนำมาขายโดยเด็ดขาด กฎหมายห้ามขายยาตัวอย่างที่ผลิตขึ้นเพื่อให้แพทย์หรือเภสัชกรทดลองใช้<br> ถือเป็นความผิดตาม พ.ร.บ. ยา มีโทษทั้งจำคุกและปรับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::22",
+      "itemNo": "20",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การเก็บยายาหมดอายุไว้รวมกับยาที่วางขายในร้านขายยามีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดฐานมียาเสื่อมคุณภาพไว้เพื่อขาย<br> หากมียาหมดอายุรอส่งคืน ต้องแยกเก็บในพื้นที่กักกัน (Quarantine Area) และติดป้ายชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::23",
+      "itemNo": "21",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "เภสัชกรในร้านขายยา ข.ย.1 สามารถปรุงยา (Compounding) ขายได้ในกรณีใด?",
+      "questionImage": "",
+      "answer": "ปรุงได้เฉพาะกรณีที่มีใบสั่งยาของแพทย์สำหรับผู้ป่วยเฉพาะรายเท่านั้น<br> หรือเป็นการปรุงยาตามตำรับยาที่รัฐมนตรีประกาศกำหนด ห้ามปรุงยาเก็บสำรองไว้ขายล่วงหน้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::24",
+      "itemNo": "22",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ผู้รับอนุญาตเปิดร้านขายยา ข.ย.1 ที่ขายยาอันตรายในเวลาที่ไม่มีเภสัชกรปฏิบัติการมีโทษอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดตาม พ.ร.บ. ยา มีโทษปรับตั้งแต่ 1,000 ถึง 5,000 บาท<br> และเภสัชกรผู้มีหน้าที่ปฏิบัติการอาจถูกลงโทษพักใช้ใบอนุญาตประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::25",
+      "itemNo": "23",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาแผนโบราณ (Traditional Medicine) ตาม พ.ร.บ. ยา มีนิยามอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มุ่งหมายสำหรับใช้ในการประกอบโรคศิลปะแผนโบราณ หรือการบำบัดรักษาโรคตามตำรายาแผนโบราณ<br> ที่รัฐมนตรีประกาศกำหนด หรือยาที่ขึ้นทะเบียนเป็นยาแผนโบราณไว้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::26",
+      "itemNo": "24",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การขายนอกสถานที่ขายยาที่ได้รับอนุญาต (เช่น ขายยาผ่านช่องทางออนไลน์) ทำได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามขายยาแผนปัจจุบันนอกสถานที่ที่ได้รับอนุญาต (ห้ามขายยาอันตราย/ควบคุมพิเศษทางออนไลน์)<br> ยกเว้นยาสามัญประจำบ้านที่สามารถจำหน่ายได้ทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::27",
+      "itemNo": "25",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "สรุป 3 กฎเหล็กของเภสัชกรชุมชนในการปฏิบัติตาม พ.ร.บ. ยา พ.ศ. 2510?",
+      "questionImage": "",
+      "answer": "1. จ่ายยาอันตรายด้วยตนเองและให้คำปรึกษาทุกครั้ง<br> 2. จ่ายยาควบคุมพิเศษเฉพาะเมื่อมีใบสั่งแพทย์พร้อมทำบัญชี ข.ย.11<br> 3. ปฏิบัติตามเวลาเปิดทำการตามที่ระบุในป้ายอย่างเคร่งครัด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::28",
+      "itemNo": "26",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษตามประมวลกฎหมายยาเสพติด พ.ศ. 2564 แบ่งออกเป็นกี่ประเภท?",
+      "questionImage": "",
+      "answer": "แบ่งออกเป็น 5 ประเภท ตามระดับความร้ายแรงและประโยชน์ทางการแพทย์<br> ประเภท 1 ร้ายแรงไม่มีประโยชน์ จนถึงประเภท 5 ยาเสพติดอื่นๆ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::29",
+      "itemNo": "27",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 1 มีลักษณะสำคัญอย่างไร และมีตัวอย่างยาใดบ้าง?",
+      "questionImage": "",
+      "answer": "เป็นยาเสพติดชนิดร้ายแรง ไม่มีประโยชน์ทางการแพทย์เลย<br> ตัวอย่างเช่น เฮโรอีน (Heroin), เมทแอมเฟตามีน (ยาไอซ์), แอมเฟตามีน (ยาบ้า), MDMA (ยาอี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::30",
+      "itemNo": "28",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 2 มีลักษณะอย่างไร และจัดหามาใช้ได้อย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นยาเสพติดที่มีประโยชน์ทางการแพทย์ แต่มีฤทธิ์เสพติดสูง เช่น มอร์ฟีน, โคเดอีน, เฟนทานิล<br> ต้องสั่งซื้อผ่านกองควบคุมวัตถุเสพติด อย. เท่านั้น ห้ามมีจำหน่ายในร้านขายยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::31",
+      "itemNo": "29",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 3 หมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นตำรับยาที่มียาเสพติดประเภท 2 ผสมอยู่ตามเกณฑ์ที่กฎหมายกำหนด<br> เช่น ยาน้ำแก้ไอน้ำดำ (Brown Mixture ผสมฝิ่นยา Tincture Camphorata)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::32",
+      "itemNo": "30",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 4 หมายถึงสารกลุ่มใดและมีตัวอย่างใด?",
+      "questionImage": "",
+      "answer": "สารเคมีที่ใช้ในการผลิตยาเสพติดให้โทษประเภท 1 หรือประเภท 2 (สารตั้งต้นและเคมีภัณฑ์)<br> ตัวอย่างเช่น Acetic Anhydride หรือ Acetyl Chloride",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::33",
+      "itemNo": "31",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "สารสกัดจากพืชกัญชาหรือกัญชงที่มีสาร THC เท่าใดจึงจัดเป็นยาเสพติดให้โทษประเภท 5?",
+      "questionImage": "",
+      "answer": "สารสกัดที่มีปริมาณสารเตตราไฮโดรแคนนาบินอล (THC) เกินร้อยละ 0.2 โดยน้ำหนัก<br> (หากไม่เกิน 0.2% และได้รับอนุญาต จะไม่จัดเป็นยาเสพติดให้โทษ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::34",
+      "itemNo": "32",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ต่อจิตและประสาทแบ่งออกเป็นกี่ประเภทตามกฎหมาย?",
+      "questionImage": "",
+      "answer": "แบ่งออกเป็น 4 ประเภท ตามระดับความเสี่ยงในการนำไปใช้ในทางที่ผิด<br> ประเภท 1 ไม่มีประโยชน์ทางการแพทย์ จนถึงประเภท 4 มีความเสี่ยงต่ำกว่า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::35",
+      "itemNo": "33",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ประเภท 1 มีลักษณะอย่างไร และมียาตัวอย่างใดบ้าง?",
+      "questionImage": "",
+      "answer": "มีความเสี่ยงนำไปใช้ในทางที่ผิดสูงมาก และไม่มีประโยชน์ทางการแพทย์ที่ยอมรับ<br> ตัวอย่างเช่น สาร GHB (ยาเสียสาว), LSD, Mescaline, Psilocin",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::36",
+      "itemNo": "34",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ประเภท 2 มีตัวอย่างยาใดบ้าง และมีจำหน่ายในร้านขายยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "เช่น Methylphenidate, Ketamine, Midazolam, Zolpidem, Pseudoephedrine เดี่ยว, Phentermine<br> มีจำหน่ายเฉพาะในสถานพยาบาล ห้ามมีจำหน่ายในร้านขายยาทั่วไปเด็ดขาด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::37",
+      "itemNo": "35",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยากลุ่ม Benzodiazepines (เช่น Diazepam, Alprazolam) จัดเป็นวัตถุออกฤทธิ์ประเภทใด?",
+      "questionImage": "",
+      "answer": "จัดเป็นวัตถุออกฤทธิ์ต่อจิตและประสาท ประเภท 4<br> อนุญาตให้ใช้เฉพาะในโรงพยาบาลและคลินิกที่มีใบอนุญาต ห้ามขายในร้านยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::38",
+      "itemNo": "36",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "เกณฑ์อายุขั้นต่ำของผู้ซื้อยา Tramadol ในร้านขายยาแผนปัจจุบัน (ข.ย.1) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "ห้ามจ่ายยาให้แก่ผู้ที่มีอายุต่ำกว่า 17 ปีบริบูรณ์ ทุกกรณี (เว้นแต่มีใบสั่งแพทย์)<br> เพื่อป้องกันกลุ่มวัยรุ่นนำยาไปใช้ในทางที่ผิดเพื่อมึนเมา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::39",
+      "itemNo": "37",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ปริมาณการจ่ายยา Tramadol สูงสุดต่อคนต่อครั้งในร้านขายยาจำกัดไว้ไม่เกินเท่าใด?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 20 เม็ด หรือ 20 แคปซูล ต่อคน ต่อครั้ง<br> และต้องส่งมอบยาโดยเภสัชกรผู้มีหน้าที่ปฏิบัติการเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::40",
+      "itemNo": "38",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การจัดทำบัญชีการจ่ายยา Tramadol ในร้านยาต้องบันทึกข้อมูลใดของผู้ซื้อบ้าง?",
+      "questionImage": "",
+      "answer": "ต้องบันทึกชื่อ-นามสกุล, เลขประจำตัวประชาชน 13 หลัก และจำนวนที่จ่ายในแบบบัญชี ข.ย.9<br> และต้องส่งรายงานสรุปยอดการจ่ายยาต่อ อย. หรือ สสจ. ตามกำหนดเวลา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::41",
+      "itemNo": "39",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาแก้ไอ Dextromethorphan ชนิดเม็ดเดี่ยวมีข้อจำกัดในการจำหน่ายในร้านยาอย่างไร?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 3 แผง (ไม่เกิน 30 เม็ด) หรือยาน้ำไม่เกิน 3 ขวดต่อคนต่อครั้ง<br> และต้องจัดทำบัญชีการจ่ายยาเพื่อป้องกันการนำไปใช้เสพติด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::42",
+      "itemNo": "40",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาน้ำเชื่อมแก้แพ้แก้หวัด (เช่น CPM, Diphenhydramine) มีข้อจำกัดการจ่ายอย่างไร?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 3 ขวดต่อคนต่อครั้ง<br> และห้ามจำหน่ายพ่วงร่วมกับยา Tramadol หรือยาแก้ไอเด็ดขาด (ป้องกันสูตรสี่คูณร้อย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::43",
+      "itemNo": "41",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาแก้คัดจมูก Pseudoephedrine ชนิดสารเดี่ยวมีสถานะทางกฎหมายอย่างไรในปัจจุบัน?",
+      "questionImage": "",
+      "answer": "จัดเป็นวัตถุออกฤทธิ์ต่อจิตและประสาทประเภท 2<br> มีจำหน่ายเฉพาะในโรงพยาบาลเท่านั้น ห้ามมีไว้ในครอบครองหรือจำหน่ายในร้านยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::44",
+      "itemNo": "42",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การเก็บรักษายาเสพติดให้โทษประเภท 2 (เช่น มอร์ฟีน) ในสถานพยาบาลต้องเก็บอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องเก็บรักษาไว้ใน ตู้โลหะที่มีกุญแจมั่นคงแข็งแรง (ตู้เซฟ) ปิดล็อคตลอดเวลา<br> แยกต่างหากจากยาอื่น และมีผู้รับผิดชอบถือกุญแจเฉพาะบุคคล",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::45",
+      "itemNo": "43",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ใบสั่งยาเสพติดให้โทษประเภท 2 สามารถสั่งจ่ายยาให้ผู้ป่วยได้ครั้งละไม่เกินกี่วัน?",
+      "questionImage": "",
+      "answer": "แพทย์สามารถสั่งจ่ายยาให้ผู้ป่วยได้ ครั้งละไม่เกิน 30 วัน<br> และต้องใช้ใบสั่งยาเฉพาะตามแบบที่ อย. กำหนดเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::46",
+      "itemNo": "44",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "เอกสารหลักฐาน บัญชีรับ-จ่าย และใบสั่งยาเสพติดและวัตถุออกฤทธิ์ต้องเก็บรักษาไว้นานเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องเก็บรักษาไว้อย่างปลอดภัยเป็นเวลา ไม่น้อยกว่า 5 ปี<br> นับแต่วันที่ได้ลงรายการครั้งสุดท้าย เพื่อพร้อมให้พนักงานเจ้าหน้าที่ตรวจสอบ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::47",
+      "itemNo": "45",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษหรือวัตถุออกฤทธิ์ที่หมดอายุหรือเสื่อมสภาพ สามารถทิ้งทำลายเองได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามทิ้งทำลายเองโดยเด็ดขาด<br> ต้องทำเรื่องขออนุมัติทำลายต่อ อย. หรือ สสจ. และต้องมีเจ้าหน้าที่มาร่วมเป็นพยานในการทำลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::48",
+      "itemNo": "46",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "พ.ร.บ. พืชกระท่อม พ.ศ. 2565 มีข้อห้ามจำหน่ายใบกระท่อมแก่บุคคลกลุ่มใด?",
+      "questionImage": "",
+      "answer": "ห้ามจำหน่ายแก่บุคคลที่มีอายุต่ำกว่า 18 ปีบริบูรณ์ สตรีมีครรภ์ และสตรีให้นมบุตร<br> และห้ามขายในสถานศึกษา หอพัก สวนสาธารณะ และห้ามขายผ่านตู้จำหน่ายอัตโนมัติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::49",
+      "itemNo": "47",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การนำน้ำต้มใบกระท่อมไปผสมสารใดที่ถือเป็นความผิดทางอาญาตามกฎหมาย?",
+      "questionImage": "",
+      "answer": "ห้ามผสมยาเสพติด วัตถุออกฤทธิ์ ยาอันตราย (เช่น โคเดอีน ทรามาดอล ยาแก้ไอ ยาแก้แพ้)<br> หรือสารเคมีอันตรายลงในน้ำกระท่อมเพื่อการเสพ มีโทษจำคุกและปรับอย่างหนัก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::50",
+      "itemNo": "48",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาน้ำแก้ไอผสมโคเดอีนจัดเป็นยาเสพติดให้โทษประเภทใด และจำหน่ายในร้านยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "จัดเป็นยาเสพติดให้โทษประเภท 3<br> จำหน่ายได้เฉพาะในสถานพยาบาลหรือโรงพยาบาลเท่านั้น ไม่อนุญาตให้จำหน่ายในร้านขายยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::51",
+      "itemNo": "49",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "หากยาเสพติดให้โทษหรือวัตถุออกฤทธิ์สูญหายหรือถูกขโมย ต้องดำเนินการอย่างไรทันที?",
+      "questionImage": "",
+      "answer": "ต้องแจ้งความต่อเจ้าหน้าที่ตำรวจท้องที่ทันที<br> และทำหนังสือรายงานต่อสำนักงานคณะกรรมการอาหารและยา (อย.) ภายในเวลาที่กฎหมายกำหนด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::52",
+      "itemNo": "50",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "สรุปรายการยาเสพติดและวัตถุออกฤทธิ์ที่ &#039;ห้ามมีในร้านขายยาทั่วไป&#039; เด็ดขาด?",
+      "questionImage": "",
+      "answer": "ห้ามมียาเสพติดประเภท 2 (Morphine, Fentanyl, Pethidine)<br> และห้ามมีวัตถุออกฤทธิ์ประเภท 2 และ 4 (Pseudoephedrine, Zolpidem, Diazepam, Alprazolam)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::53",
+      "itemNo": "51",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานวิธีปฏิบัติทางเภสัชกรรมชุมชน (Good Pharmacy Practice: GPP) มีวัตถุประสงค์หลักเพื่ออะไร?",
+      "questionImage": "",
+      "answer": "เพื่อยกระดับมาตรฐานร้านขายยาให้มีคุณภาพ ความปลอดภัย และคุ้มครองผู้บริโภค<br> ครอบคลุมตั้งแต่สถานที่ อุปกรณ์ บุคลากร การจัดการยา และการบริการทางเภสัชกรรม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::54",
+      "itemNo": "52",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐาน GPP สำหรับร้านขายยาแผนปัจจุบันแบ่งออกเป็น 5 หมวดหลักอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. สถานที่และอุปกรณ์, 2. บุคลากรผู้ปฏิบัติงาน, 3. การควบคุมคุณภาพยา<br> 4. การบริการทางเภสัชกรรม และ 5. การปฏิบัติตามกฎหมายและความปลอดภัย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::55",
+      "itemNo": "53",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "พื้นที่สำหรับให้คำปรึกษาและส่งมอบยาในร้านขายยาตามเกณฑ์ GPP ต้องมีขนาดไม่น้อยกว่าเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องมีพื้นที่ติดต่อกัน ไม่น้อยกว่า 8 ตารางเมตร<br> มีแสงสว่างเพียงพอ อากาศถ่ายเทสะดวก และมีพื้นที่ให้คำปรึกษาเป็นสัดส่วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::56",
+      "itemNo": "54",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานอุณหภูมิห้องและตู้เย็นสำหรับเก็บรักษายาตามเกณฑ์ GPP กำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "อุณหภูมิห้อง: ต้องควบคุม ไม่เกิน 30 องศาเซลเซียส ตลอดเวลา<br> ตู้เย็นเก็บยา: ต้องควบคุมอุณหภูมิให้อยู่ในช่วง 2 ถึง 8 องศาเซลเซียส และมีเทอร์โมมิเตอร์ตรวจสอบ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::57",
+      "itemNo": "55",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อกำหนดเรื่องถาดนับเม็ดยาสำหรับยากลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> ตามเกณฑ์ GPP มีระเบียบอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องแยกถาดนับเม็ดยาและช้อนนับยาสำหรับยากลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> ไว้ต่างหากโดยเฉพาะ<br> และมีป้ายระบุชัดเจน เพื่อป้องกันการปนเปื้อนข้าม (Cross-contamination) สู่ผู้ที่แพ้ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::58",
+      "itemNo": "56",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การแต่งกายของเภสัชกรผู้มีหน้าที่ปฏิบัติการในร้านยาตามเกณฑ์ GPP มีข้อกำหนดอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องสวมเสื้อกาวน์สีขาว มีตราสัญลักษณ์สภาเภสัชกรรมที่กระเป๋าเสื้อ<br> และติดป้ายชื่อ-นามสกุล เลขที่ใบประกอบวิชาชีพ พร้อมระบุคำว่า &#039;เภสัชกร&#039; อย่างชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::59",
+      "itemNo": "57",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลักการจัดเก็บและจ่ายยาตามระบบ FIFO และ FEFO มีความแตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "FIFO (First-In, First-Out): จ่ายยาที่รับเข้ามาก่อนออกไปก่อน<br> FEFO (First-Expired, First-Out): จ่ายยาที่ &#039;วันหมดอายุใกล้ที่สุด&#039; ออกไปก่อนเสมอ (เป็นหลักสากล)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::60",
+      "itemNo": "58",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาที่หมดอายุ ชำรุด หรือรอส่งคืนในร้านยา ต้องจัดเก็บอย่างไรตามเกณฑ์ GPP?",
+      "questionImage": "",
+      "answer": "ต้องแยกเก็บในพื้นที่กักกัน (Quarantine Area) ที่แยกต่างหากจากยาขายอย่างชัดเจน<br> และติดป้ายเตือนว่า &#039;ยาหมดอายุ&#039; หรือ &#039;ยาชำรุด ห้ามจำหน่าย&#039; เพื่อป้องกันการหยิบผิด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::61",
+      "itemNo": "59",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อความบังคับขั้นต่ำที่ต้องระบุบนซองยาหรือฉลากยาที่ส่งมอบให้ผู้ป่วยมีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "ชื่อ-ที่อยู่ร้านยา, วันที่จ่ายยา, ชื่อผู้ป่วย, ชื่อยา (การค้า/สามัญ), ขนาดยา วิธีใช้<br> คำเตือนหรือข้อควรระวังสำคัญ และวันหมดอายุของยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::62",
+      "itemNo": "60",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลัก 5 R&#039;s ในการตรวจสอบความถูกต้องก่อนการส่งมอบยาให้ผู้ป่วยประกอบด้วยอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ถูกคน (Right Patient), 2. ถูกยา (Right Drug), 3. ถูกขนาด (Right Dose)<br> 4. ถูกวิธี (Right Route) และ 5. ถูกเวลา (Right Time)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::63",
+      "itemNo": "61",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หากพบผู้ป่วยเกิดอาการไม่พึงประสงค์จากการใช้ยาที่ร้ายแรงในร้านยา ต้องดำเนินการอย่างไร?",
+      "questionImage": "",
+      "answer": "บันทึกข้อมูลและส่งรายงานการเกิดอาการไม่พึงประสงค์ (ADR Yellow Card)<br> ไปยังศูนย์เฝ้าระวังความปลอดภัยด้านผลิตภัณฑ์สุขภาพ สำนักงานคณะกรรมการอาหารและยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::64",
+      "itemNo": "62",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐาน PIC/S GMP ในการผลิตยาหมายถึงอะไรและมีเป้าหมายเพื่อสิ่งใด?",
+      "questionImage": "",
+      "answer": "มาตรฐานการผลิตยาที่ดีระดับสากล (Pharmaceutical Inspection Co-operation Scheme)<br> มุ่งเน้นการควบคุมคุณภาพการผลิตในทุกขั้นตอน เพื่อให้ได้ยาที่มีคุณภาพ ปลอดภัย และสม่ำเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::65",
+      "itemNo": "63",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "โรงงานผลิตยาป้องกันการปนเปื้อนข้าม (Cross-Contamination) ระหว่างผลิตภัณฑ์อย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้ระบบปรับอากาศแยกส่วน (HVAC System) ที่ควบคุมแรงดันอากาศ (Differential Pressure)<br> และแยกโรงงานผลิตเฉพาะสำหรับยาปฏิชีวนะกลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> และยาเคมีบำบัด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::66",
+      "itemNo": "64",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "Quality Assurance (QA) แตกต่างจาก Quality Control (QC) ในโรงงานยาอย่างไร?",
+      "questionImage": "",
+      "answer": "QA เป็นการประกันคุณภาพเชิงกระบวนการ (Process-oriented) มุ่งป้องกันไม่ให้เกิดความผิดพลาด<br> QC เป็นการควบคุมคุณภาพเชิงตรวจสอบผลิตภัณฑ์ (Product-oriented) โดยการสุ่มตรวจวิเคราะห์ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::67",
+      "itemNo": "65",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การตรวจรับรองกระบวนการผลิต (Process Validation) ในโรงงานยามีความหมายอย่างไร?",
+      "questionImage": "",
+      "answer": "การเก็บรวบรวมหลักฐานทางเอกสารที่พิสูจน์ได้ว่า กระบวนการผลิตนั้นมีความสม่ำเสมอ<br> และสามารถผลิตยาที่มีคุณภาพตรงตามข้อกำหนดได้อย่างต่อเนื่องทุกรุ่นการผลิต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::68",
+      "itemNo": "66",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "บันทึกการผลิตยาแต่ละรุ่น (Batch Manufacturing Record: BMR) มีความสำคัญอย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นเอกสารบันทึกประวัติการผลิตจริงของยารุ่นนั้นๆ ตั้งแต่การชั่งสาร การผสม จนถึงบรรจุ<br> เพื่อให้สามารถตรวจสอบย้อนกลับ (Traceability) ได้อย่างสมบูรณ์หากพบปัญหาในภายหลัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::69",
+      "itemNo": "67",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานวิธีปฏิบัติที่ดีในการกระจายยา (Good Distribution Practice: GDP) เน้นเรื่องใด?",
+      "questionImage": "",
+      "answer": "เน้นการรักษาคุณภาพและความปลอดภัยของยาตลอดห่วงโซ่การขนส่ง (Supply Chain)<br> รวมถึงการป้องกันยาปลอมปน และการบันทึกติดตามอุณหภูมิระหว่างการขนส่ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::70",
+      "itemNo": "68",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การขนส่งยากลุ่ม Cold Chain (เช่น วัคซีน อินซูลิน) มีข้อกำหนดในการขนส่งอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องขนส่งในภาชนะควบคุมอุณหภูมิ 2 ถึง 8 องศาเซลเซียสที่มีการตรวจสอบความถูกต้องแล้ว<br> และต้องมีเครื่องบันทึกอุณหภูมิต่อเนื่อง (Temperature Data Logger) ไปกับกล่องบรรจุยาเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::71",
+      "itemNo": "69",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลักการจัดเก็บยาในคลังยาตามมาตรฐาน GSP มีข้อกำหนดเรื่องพาเลทวางยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องวางกล่องยาบนพาเลท (Pallet) ยกสูงจากพื้นอย่างน้อย 10-15 เซนติเมตร<br> และวางห่างจากผนัง เพื่อป้องกันความชื้นและฝุ่นละออง และอำนวยความสะดวกในการทำความสะอาด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::72",
+      "itemNo": "70",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยากลุ่มเสี่ยงสูง (High Alert Medications: HAM) หมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มีความเสี่ยงสูงมากที่จะเกิดอันตรายร้ายแรงหรือเสียชีวิตต่อผู้ป่วยหากเกิดความคลาดเคลื่อน<br> เช่น Insulin, Heparin, IV Potassium เข้มข้น, ยาเคมีบำบัด ต้องมีระบบตรวจซ้ำซ้อน (Double Check)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::73",
+      "itemNo": "71",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "แนวทางการป้องกันความคลาดเคลื่อนทางยาจากยาชื่อพ้องมองคล้าย (LASA) คืออะไร?",
+      "questionImage": "",
+      "answer": "ใช้ตัวอักษรพิมพ์ใหญ่เน้นความต่าง (Tall-Man Lettering เช่น predniSONE vs prednisoLONE)<br> แยกตำแหน่งการจัดเก็บให้อยู่ห่างกัน และติดป้ายเตือนระวังชัดเจนบนชั้นวางยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::74",
+      "itemNo": "72",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ความคลาดเคลื่อนทางยา (Medication Error) แบ่งตามขั้นตอนการใช้ยาอย่างไร?",
+      "questionImage": "",
+      "answer": "แบ่งเป็น: ความคลาดเคลื่อนจากการสั่งยา (Prescribing), การคัดลอกคำสั่งยา (Transcribing)<br> การจัดและจ่ายยา (Dispensing) และการบริหารยาให้ผู้ป่วย (Administration)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::75",
+      "itemNo": "73",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "เหตุการณ์เกือบพลาด (Near Miss) ในการจ่ายยาหมายถึงอะไรและมีประโยชน์อย่างไร?",
+      "questionImage": "",
+      "answer": "ความคลาดเคลื่อนที่เกิดขึ้นแต่ได้รับการตรวจพบและแก้ไขได้ก่อนที่จะไปถึงตัวผู้ป่วย<br> เป็นข้อมูลสำคัญในการนำมาวิเคราะห์และปรับปรุงระบบเพื่อป้องกันข้อผิดพลาดในอนาคต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::76",
+      "itemNo": "74",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การประเมินการใช้ยา (Drug Use Evaluation: DUE) มีวัตถุประสงค์เพื่ออะไร?",
+      "questionImage": "",
+      "answer": "การทบทวนการใช้ยาอย่างเป็นระบบตามเกณฑ์มาตรฐาน เพื่อส่งเสริมการใช้ยาอย่างสมเหตุผล<br> ปลอดภัย มีประสิทธิผล และคุ้มค่าทางเศรษฐศาสตร์ โดยเฉพาะยากลุ่มที่มีราคาแพงหรือเสี่ยงสูง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::77",
+      "itemNo": "75",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "สรุประบบคุณภาพยา 3 มาตรฐานหลักที่เชื่อมโยงจากโรงงานสู่ตัวผู้ป่วย?",
+      "questionImage": "",
+      "answer": "PIC/S GMP (การผลิตยาในโรงงาน) -&gt; GDP/GSP (การขนส่งและจัดเก็บในคลัง)<br> และ GPP (วิธีปฏิบัติที่ดีในร้านขายยาเพื่อส่งมอบยาที่มีคุณภาพแก่ผู้ป่วย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::78",
+      "itemNo": "76",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "วิชาชีพเภสัชกรรมตาม พ.ร.บ. วิชาชีพเภสัชกรรม พ.ศ. 2537 มีขอบเขตวิชาชีพครอบคลุมเรื่องใดบ้าง?",
+      "questionImage": "",
+      "answer": "การผลิต การผสม การปรุง การควบคุมคุณภาพ การจ่ายยา การส่งมอบยา<br> และการบริบาลทางเภสัชกรรม รวมถึงการคุ้มครองความปลอดภัยด้านยาแก่ผู้บริโภค",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::79",
+      "itemNo": "77",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สภาเภสัชกรรมมีบทบาทหน้าที่หลักตามกฎหมายเพื่อประโยชน์ของประชาชนอย่างไร?",
+      "questionImage": "",
+      "answer": "ควบคุมการประกอบวิชาชีพเภสัชกรรมให้อยู่ในมาตรฐาน จรรยาบรรณ และกฎหมาย<br> ออกใบอนุญาต พักใช้ หรือเพิกถอนใบประกอบวิชาชีพ และส่งเสริมการศึกษาต่อเนื่อง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::80",
+      "itemNo": "78",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "โทษทางจรรยาบรรณแห่งวิชาชีพเภสัชกรรมตามกฎหมายมี 5 ระดับ มีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ยกข้อกล่าวหา, 2. ว่ากล่าวตักเตือน, 3. ภาคทัณฑ์<br> 4. พักใช้ใบอนุญาต (ไม่เกิน 2 ปี) และ 5. เพิกถอนใบอนุญาตประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::81",
+      "itemNo": "79",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเภสัชกรที่ถูกสั่งพักใช้ใบอนุญาตยังคงปฏิบัติการจ่ายยาต่อไป จะมีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดทางอาญาฐานประกอบวิชาชีพเภสัชกรรมโดยไม่มีใบอนุญาต<br> มีโทษจำคุกไม่เกิน 3 ปี หรือปรับไม่เกิน 30,000 บาท หรือทั้งจำทั้งปรับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::82",
+      "itemNo": "80",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีใดที่สภาเภสัชกรรมสามารถมีมติสั่ง &#039;เพิกถอนใบอนุญาตประกอบวิชาชีพ&#039; ได้?",
+      "questionImage": "",
+      "answer": "ถูกศาลพิพากษาถึงที่สุดให้จำคุกในคดีเกี่ยวกับยาเสพติด คดีอาญาที่เสื่อมเสียเกียรติศักดิ์<br> หรือกระทำผิดจรรยาบรรณอย่างร้ายแรงจนก่อให้เกิดอันตรายถึงชีวิตแก่ประชาชน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::83",
+      "itemNo": "81",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หัวใจสำคัญอันดับแรกของจรรยาบรรณแห่งวิชาชีพเภสัชกรรมคืออะไร?",
+      "questionImage": "",
+      "answer": "ต้องถือเอาประโยชน์ สุขภาพ และความปลอดภัยของผู้ป่วยเป็นสำคัญสูงสุด<br> ไม่แสวงหาผลประโยชน์ทางการค้าจนละเลยความปลอดภัยของผู้ป่วย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::84",
+      "itemNo": "82",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรักษาความลับของผู้ป่วย (Patient Confidentiality) ทางเภสัชกรรมมีข้อยกเว้นเปิดเผยได้เมื่อใด?",
+      "questionImage": "",
+      "answer": "เปิดเผยได้เมื่อได้รับความยินยอมจากผู้ป่วย หรือปฏิบัติตามคำสั่งศาลตามกฎหมาย<br> หรือกรณีที่มีความจำเป็นเพื่อประโยชน์ด้านการควบคุมโรคติดต่ออันตรายต่อสาธารณะ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::85",
+      "itemNo": "83",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การส่งมอบใบประกอบวิชาชีพให้ผู้อื่นเปิดร้านยาโดยตนเองไม่ได้ไปปฏิบัติการจริง (แขวนป้าย) มีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "ผิดจรรยาบรรณวิชาชีพอย่างร้ายแรง มีโทษพักใช้ใบอนุญาตประกอบวิชาชีพ (6 เดือนถึง 2 ปี)<br> และอาจถูกเพิกถอนใบอนุญาต รวมถึงมีความผิดทางอาญาตาม พ.ร.บ. ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::86",
+      "itemNo": "84",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เภสัชกรสามารถโฆษณาตนเองหรือบริการทางวิชาชีพในลักษณะใดที่ถือว่าผิดจรรยาบรรณ?",
+      "questionImage": "",
+      "answer": "การโฆษณาโอ้อวดสรรพคุณ ความสามารถ หรือยกตนข่มผู้ประกอบวิชาชีพอื่น<br> การใช้คำว่าดีที่สุด เก่งที่สุด หรือการโฆษณาลดแลกแจกแถมยาเพื่อผลประโยชน์ทางการค้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::87",
+      "itemNo": "85",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรับผลประโยชน์หรือค่านายหน้า (Kickbacks) จากบริษัทยามีข้อห้ามทางจรรยาบรรณอย่างไร?",
+      "questionImage": "",
+      "answer": "ห้ามรับสินจ้าง ผลประโยชน์ หรือสิ่งตอบแทนใดๆ ที่มีผลต่อการเลือกใช้ยาแก่ผู้ป่วย<br> เภสัชกรต้องตัดสินใจเลือกยาตามหลักฐานทางวิชาการและประโยชน์ของผู้ป่วยอย่างเป็นกลาง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::88",
+      "itemNo": "86",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "ข้อกำหนดการศึกษาต่อเนื่องทางเภสัชศาสตร์ (CPE) ของสภาเภสัชกรรมมีเกณฑ์หน่วยกิตอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องเก็บหน่วยกิตการศึกษาต่อเนื่อง ไม่น้อยกว่า 100 หน่วยกิต ในรอบระยะเวลา 5 ปี<br> (โดยต้องเก็บอย่างน้อย 10 หน่วยกิตต่อปี) เพื่อรักษาสถานะผู้ประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::89",
+      "itemNo": "87",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เมื่อใดที่เภสัชกรชุมชนมีหน้าที่ต้องส่งต่อผู้ป่วยไปยังแพทย์หรือโรงพยาบาลทันที?",
+      "questionImage": "",
+      "answer": "เมื่อผู้ป่วยมีอาการเตือนอันตราย (Red Flags) หรือมีอาการรุนแรงเกินขอบเขตที่ร้านยาดูแลได้<br> หรือสงสัยโรคติดเชื้อรุนแรง กล้ามเนื้อหัวใจขาดเลือด หรือภาวะฉุกเฉินทางสมอง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::90",
+      "itemNo": "88",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีพบผู้ป่วยตกอยู่ในภาวะฉุกเฉินวิกฤติต่อหน้า เภสัชกรมีหน้าที่ทางจรรยาบรรณอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องให้การปฐมพยาบาลหรือช่วยเหลือตามความรู้ความสามารถของตนทันทีตามหลักมนุษยธรรม<br> และประสานงานระบบการแพทย์ฉุกเฉิน (1669) เพื่อส่งต่ออย่างรวดเร็วที่สุด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::91",
+      "itemNo": "89",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีใดที่เภสัชกรมีสิทธิและหน้าที่ในการปฏิเสธการจ่ายยาตามใบสั่งแพทย์?",
+      "questionImage": "",
+      "answer": "เมื่อตรวจสอบพบขนาดยาผิดพลาดอย่างรุนแรง เกิดอันตรกิริยาระหว่างยาที่คุกคามชีวิต<br> ผู้ป่วยมีประวัติแพ้ยาตัวนั้นรุนแรง หรือสงสัยว่ามีการปลอมแปลงใบสั่งยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::92",
+      "itemNo": "90",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เภสัชกรสามารถเปลี่ยนยาเป็นยาชื่อสามัญ (Generic Substitution) ในร้านยาได้ในกรณีใด?",
+      "questionImage": "",
+      "answer": "เปลี่ยนได้เมื่อเป็นยาชีวสมมูล (Bioequivalent) และแจ้งให้ผู้ป่วยทราบและยินยอม<br> เว้นแต่แพทย์ผู้สั่งยาจะระบุชัดเจนในใบสั่งยาว่า &#039;ห้ามเปลี่ยนยา&#039; (Do Not Substitute)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::93",
+      "itemNo": "91",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สิทธิผู้ป่วยเรื่อง Informed Consent ในการรับบริการทางเภสัชกรรมครอบคลุมอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "สิทธิในการรับทราบชื่อยา ข้อบ่งใช้ ประโยชน์ ผลข้างเคียงสำคัญ และความเสี่ยง<br> รวมถึงทางเลือกอื่น และมีสิทธิปฏิเสธการรักษาหลังจากได้รับข้อมูลครบถ้วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::94",
+      "itemNo": "92",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเกิดความผิดพลาดในการจ่ายยาผิดแก่ผู้ป่วย เภสัชกรควรมีแนวทางปฏิบัติอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องติดต่อผู้ป่วยทันทีเพื่อระงับการใช้ยา ให้คำแนะนำแก้ไข และส่งรักษาหากมีอันตราย<br> บันทึกรายงานความผิดพลาดอย่างซื่อสัตย์เพื่อนำไปปรับปรุงระบบป้องกันข้อผิดพลาดซ้ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::95",
+      "itemNo": "93",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หลักจริยธรรมการวิจัยในมนุษย์ตามรายงานเบลมองต์ (Belmont Report) มี 3 ข้อหลักอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. การเคารพในบุคคล (Respect for Persons/Autonomy) ได้รับความยินยอมโดยสมัครใจ<br> 2. การให้ประโยชน์และไม่ก่ออันตราย (Beneficence) และ 3. ความยุติธรรม (Justice)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::96",
+      "itemNo": "94",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กลุ่มประชากรเปราะบาง (Vulnerable Populations) ในการวิจัยทางคลินิกมีกลุ่มใดบ้าง?",
+      "questionImage": "",
+      "answer": "เด็ก ผู้ป่วยวิกฤต สตรีมีครรภ์ ผู้ต้องขัง ผู้มีความบกพร่องทางสติปัญญา หรือผู้ใต้บังคับบัญชา<br> ต้องมีมาตรการคุ้มครองพิเศษและได้รับความยินยอมจากผู้แทนโดยชอบธรรม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::97",
+      "itemNo": "95",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "ปฏิญญาเฮลซิงกิ (Declaration of Helsinki) มีความสำคัญอย่างไรต่อการวิจัยยา?",
+      "questionImage": "",
+      "answer": "เป็นหลักจริยธรรมสากลของแพทยสมาคมโลกที่กำหนดว่า &#039;ประโยชน์และสวัสดิภาพของผู้เข้าร่วมวิจัย&#039;<br> ต้องมีความสำคัญเหนือกว่าผลประโยชน์ทางวิทยาศาสตร์และสังคมเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::98",
+      "itemNo": "96",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "พ.ร.บ. คุ้มครองผู้บริโภค พ.ศ. 2522 ให้ความคุ้มครองสิทธิขั้นพื้นฐานของผู้บริโภคอย่างไร?",
+      "questionImage": "",
+      "answer": "สิทธิที่จะได้รับข้อมูลข่าวสารที่ถูกต้องเพียงพอ, สิทธิในความปลอดภัยจากการใช้สินค้า<br> สิทธิที่จะได้รับการชดเชยเยียวยาความเสียหาย และสิทธิที่จะได้รับความเป็นธรรมในสัญญา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::99",
+      "itemNo": "97",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "พ.ร.บ. ความรับผิดต่อความเสียหายที่เกิดขึ้นจากสินค้าที่ไม่ปลอดภัย พ.ศ. 2551 มีหลักการอย่างไร?",
+      "questionImage": "",
+      "answer": "กำหนดหลักความรับผิดโดยเคร่งครัด (Strict Liability) แก่ผู้ผลิตและผู้นำเข้ายา<br> ผู้เสียหายไม่ต้องพิสูจน์ความจงใจหรือประมาทเลินเล่อ เพียงพิสูจน์ว่าเกิดความเสียหายจากยานั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::100",
+      "itemNo": "98",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเภสัชกรพบเห็นการกระทำผิดกฎหมายร้ายแรงหรือยาปลอมในหน่วยงาน มีหน้าที่อย่างไร?",
+      "questionImage": "",
+      "answer": "มีหน้าที่แจ้งข้อมูลต่อสภาเภสัชกรรมหรือ อย. เพื่อคุ้มครองความปลอดภัยของสาธารณะ<br> โดยมีกฎหมายคุ้มครองพยานและผู้แจ้งเบาะแสจากการถูกกลั่นแกล้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::101",
+      "itemNo": "99",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรักษาขอบเขตความสัมพันธ์ระหว่างเภสัชกรกับผู้ป่วย (Professional Boundaries) คืออะไร?",
+      "questionImage": "",
+      "answer": "การรักษาระยะห่างที่เหมาะสม ไม่แสวงหาประโยชน์ส่วนตัว ทางเพศ หรือทางการเงินจากผู้ป่วย<br> และให้คำปรึกษาด้วยความเมตตา เคารพศักดิ์ศรี และเท่าเทียมกันทุกคน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::102",
+      "itemNo": "100",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สรุปคำปฏิญาณตนของเภสัชกรในการประกอบวิชาชีพเพื่อสังคม?",
+      "questionImage": "",
+      "answer": "จะใช้ความรู้ความสามารถเพื่อประโยชน์และความปลอดภัยด้านสุขภาพของเพื่อนมนุษย์<br> ด้วยความซื่อสัตย์สุจริต มีคุณธรรม และรักษาเกียรติแห่งวิชาชีพเภสัชกรรมตลอดไป",
+      "answerImage": "",
+      "note": ""
+    }
+  ],
   "all": [
     {
       "id": "1. Musculoskeleton::3",
@@ -63444,7 +65857,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63468,7 +65881,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63492,7 +65905,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง<br> ▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)",
-      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63504,7 +65917,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)<br> ▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63612,7 +66025,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": " ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง<br> แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ",
-      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63636,7 +66049,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "1. เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)<br> 2. นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก<br> 3. เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง",
-      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63684,7 +66097,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63720,7 +66133,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63756,7 +66169,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63792,7 +66205,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<br> ▶ TQD: เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state",
-      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -63840,7 +66253,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039; เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง",
-      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -64318,7 +66731,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-Formoterol):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1-2: สูด Low-dose ICS-formoterol เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-formoterol เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium-dose ICS-formoterol เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-formoterol (MART) + Add-on LAMA / Biologics",
       "answerImage": "",
       "note": ""
@@ -64330,7 +66743,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1: สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 2: สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ<br> <br> ▶ ข้อกำหนดสำคัญ: ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม",
       "answerImage": "",
       "note": ""
@@ -64591,7 +67004,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "id": "11. Pulmonary::43",
       "itemNo": "41",
       "group": "11. Pulmonary",
-      "subTopic": "11. Pulmonary",
+      "subTopic": "Pulmonary Drugs",
       "track": "Clinic",
       "question": "Controller Product",
       "questionImage": "",
@@ -64603,7 +67016,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "id": "11. Pulmonary::44",
       "itemNo": "42",
       "group": "11. Pulmonary",
-      "subTopic": "11. Pulmonary",
+      "subTopic": "Pulmonary Drugs",
       "track": "Clinic",
       "question": "Reliever Product",
       "questionImage": "",
@@ -68941,7 +71354,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "(1) Redox titration (2) Titrant = ceric sulfate (Ce⁴⁺) (3) Analyte = Fe²⁺ จาก ferrous sulfate (4) Indicator = orthophenanthroline",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2561 ข้อ 5, ปี 2563 Day 1 ข้อ 36 และปี 2564 Day 3 ข้อ 91 ที่ให้ขั้นตอน assay แล้วถามให้จับชนิดการไตเตรต"
+      "note": "แนวเดียวกับปี 2561 ข้อ 5, ปี 2563 Day 1 ข้อ 36 และปี 2564 Day 3 ข้อ 91 ที่ให้ขั้นตอน assay แล้วถามให้จับชนิดการไตเตรต | อ่านขั้นตอน Titration"
     },
     {
       "id": "1. Titrations::29",
@@ -68953,7 +71366,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Fe²⁺ ถูก oxidized เป็น Fe³⁺ และเป็น reducing agent; Ce⁴⁺ ถูก reduced เป็น Ce³⁺ และเป็น oxidizing agent",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2566 Day 1 ข้อ 24 ซึ่งเดิมให้สมการ Cerium/Ferrous แล้วถามชนิด titration"
+      "note": "แนวเดียวกับปี 2566 Day 1 ข้อ 24 ซึ่งเดิมให้สมการ Cerium/Ferrous แล้วถามชนิด titration | Oxidation–Reduction"
     },
     {
       "id": "1. Titrations::30",
@@ -68965,7 +71378,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ปริมาตรแก้ blank = 17.86 − 0.12 = 17.74 mL; ปริมาณที่พบ = 17.74 × 27.80 = 493.17 mg; %assay = 493.17/500.0 × 100 = 98.63%",
       "answerImage": "",
-      "note": "ต่อยอดจาก monograph ferrous sulfate ที่ออกซ้ำหลายปี และรูปแบบคำนวณ %assay ที่พบในข้อสอบปี 2566 Day 1"
+      "note": "ต่อยอดจาก monograph ferrous sulfate ที่ออกซ้ำหลายปี และรูปแบบคำนวณ %assay ที่พบในข้อสอบปี 2566 Day 1 | Blank correction + %Assay"
     },
     {
       "id": "1. Titrations::31",
@@ -68977,7 +71390,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ปริมาตรแก้ blank = 19.25 mL; ปริมาณ FeSO₄ = 19.25 × 15.19 = 292.41 mg; %assay = 97.47%",
       "answerImage": "",
-      "note": "ใช้รูปแบบเดียวกับข้อสอบเก่าที่ให้ equivalence factor ในวิธี assay แล้วให้ผู้สอบคำนวณต่อ"
+      "note": "ใช้รูปแบบเดียวกับข้อสอบเก่าที่ให้ equivalence factor ในวิธี assay แล้วให้ผู้สอบคำนวณต่อ | Assay calculation"
     },
     {
       "id": "1. Titrations::32",
@@ -68989,7 +71402,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Equivalent weight = 278.01/1 = 278.01 g/eq; 1.00 mL ของ 0.1 N = 0.0001 eq; มวล = 278.01 × 0.0001 g = 0.027801 g = 27.80 mg",
       "answerImage": "",
-      "note": "รูปแบบคำนวณคล้ายข้อ 69 Nortriptyline ที่ให้ MW แล้วถาม mg ที่สมมูลกับ titrant 1 mL แต่เปลี่ยนมาใช้ระบบ redox"
+      "note": "รูปแบบคำนวณคล้ายข้อ 69 Nortriptyline ที่ให้ MW แล้วถาม mg ที่สมมูลกับ titrant 1 mL แต่เปลี่ยนมาใช้ระบบ redox | Equivalent factor"
     },
     {
       "id": "1. Titrations::33",
@@ -69001,7 +71414,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ปริมาตร Ce⁴⁺ ที่ใช้จะลดลง และ %assay จะต่ำกว่าความจริง เพราะ Fe²⁺ ที่ถูก oxidized ไปก่อนแล้วไม่เหลือให้ทำปฏิกิริยากับ titrant",
       "answerImage": "",
-      "note": "ต่อยอดจากวิธี ferrous sulfate ที่ข้อสอบเก่าให้ขั้นตอนเตรียมตัวอย่างละเอียด แต่เปลี่ยนมาถามผลของความผิดพลาดในขั้นตอน"
+      "note": "ต่อยอดจากวิธี ferrous sulfate ที่ข้อสอบเก่าให้ขั้นตอนเตรียมตัวอย่างละเอียด แต่เปลี่ยนมาถามผลของความผิดพลาดในขั้นตอน | Analytical error"
     },
     {
       "id": "1. Titrations::34",
@@ -69013,7 +71426,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "การต้มช่วยไล่ dissolved O₂ ซึ่งสามารถ oxidize Fe²⁺ เป็น Fe³⁺ ได้ เมื่อปล่อยให้เย็นแล้วนำมาใช้จะลดการ oxidize ก่อน titration; หากใช้น้ำที่มี O₂ มาก ผล assay มีแนวโน้มต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "วิธี ferrous sulfate เคยออกข้อสอบในปี 2561, 2563 และ 2564"
+      "note": "วิธี ferrous sulfate เคยออกข้อสอบในปี 2561, 2563 และ 2564 | Sample preparation"
     },
     {
       "id": "1. Titrations::35",
@@ -69025,7 +71438,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Fe²⁺ อาจถูกออกซิไดซ์ด้วยอากาศเป็น Fe³⁺ มากขึ้น ทำให้ใช้ ceric sulfate น้อยลงและคำนวณปริมาณ ferrous sulfate ต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "ต่อยอดจากคำว่า immediately titrate ที่อยู่ในข้อสอบเก่าหลายปี"
+      "note": "ต่อยอดจากคำว่า immediately titrate ที่อยู่ในข้อสอบเก่าหลายปี | Stability during titration"
     },
     {
       "id": "1. Titrations::36",
@@ -69037,7 +71450,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "สูงกว่าความจริง เพราะนำ titrant 0.20 mL ที่ถูกใช้โดย reagent/medium ไม่ใช่ analyte มารวมเป็นปริมาณของตัวอย่าง",
       "answerImage": "",
-      "note": "ข้อสอบเก่าหลายข้อใส่คำว่า perform a blank determination ไว้ใน procedure จึงเปลี่ยนเป็นถามผลเมื่อแก้ blank ผิด"
+      "note": "ข้อสอบเก่าหลายข้อใส่คำว่า perform a blank determination ไว้ใน procedure จึงเปลี่ยนเป็นถามผลเมื่อแก้ blank ผิด | Blank determination"
     },
     {
       "id": "1. Titrations::37",
@@ -69049,7 +71462,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ผิดที่ใช้บทบาทของ indicator มาตัดสินชนิด titration ปฏิกิริยาหลักในการหาปริมาณคือ electron transfer ระหว่าง Ce⁴⁺ และ Fe²⁺ จึงเป็น redox titration; orthophenanthroline ใช้ช่วยบอก endpoint",
       "answerImage": "",
-      "note": "แนวเดียวกับปี 2564 Day 1 ข้อ 11 ที่มี Complexation เป็นตัวเลือกหลอก"
+      "note": "แนวเดียวกับปี 2564 Day 1 ข้อ 11 ที่มี Complexation เป็นตัวเลือกหลอก | แยกชนิด Titration"
     },
     {
       "id": "1. Titrations::38",
@@ -69061,7 +71474,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "A = precipitation titration เพราะเกิดตะกอน AgCl โดยไม่มีการเปลี่ยน oxidation state; B = redox titration เพราะมีการเปลี่ยน oxidation stateและมี electron transfer",
       "answerImage": "",
-      "note": "ใช้สไตล์ข้อสอบปี 2566 Day 2 ข้อ 88 เรื่อง KCl/AgNO₃ เทียบกับปี 2566 Day 1 ข้อ 24 เรื่อง Cerium/Ferrous"
+      "note": "ใช้สไตล์ข้อสอบปี 2566 Day 2 ข้อ 88 เรื่อง KCl/AgNO₃ เทียบกับปี 2566 Day 1 ข้อ 24 เรื่อง Cerium/Ferrous | Redox vs Precipitation"
     },
     {
       "id": "1. Titrations::39",
@@ -69073,7 +71486,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Fe²⁺ เป็น reducing agent เพราะถูก oxidized เป็น Fe³⁺; Cr₂O₇²⁻ เป็น oxidizing agent เพราะ Cr(VI) ถูก reduced เป็น Cr³⁺",
       "answerImage": "",
-      "note": "โจทย์เสริมในหัวข้อ redox โดยใช้รูปแบบเดียวกับปี 2566 Day 1 ข้อ 24 ที่ให้สมการแล้วให้วิเคราะห์ปฏิกิริยา"
+      "note": "โจทย์เสริมในหัวข้อ redox โดยใช้รูปแบบเดียวกับปี 2566 Day 1 ข้อ 24 ที่ให้สมการแล้วให้วิเคราะห์ปฏิกิริยา | วิเคราะห์สมการ Redox"
     },
     {
       "id": "1. Titrations::40",
@@ -69085,7 +71498,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O",
       "answerImage": "",
-      "note": "โจทย์เสริมระดับข้อสอบสภา ใช้แนวให้สมการแล้ววิเคราะห์เหมือนข้อ Cerium/Ferrous ปี 2566"
+      "note": "โจทย์เสริมระดับข้อสอบสภา ใช้แนวให้สมการแล้ววิเคราะห์เหมือนข้อ Cerium/Ferrous ปี 2566 | Balancing redox equation"
     },
     {
       "id": "1. Titrations::41",
@@ -69097,7 +71510,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "KMnO₄ = 0.0200 × 0.01200 = 0.000240 mol = 0.240 mmol; Fe²⁺ = 5 × 0.240 = 1.200 mmol; มวล Fe = 1.200 × 55.845 = 67.01 mg",
       "answerImage": "",
-      "note": "ใช้รูปแบบคำนวณจากข้อมูลปฏิกิริยาแบบเดียวกับข้อสอบเก่าที่ให้ตัวเลขแล้วถามหาปริมาณสาร"
+      "note": "ใช้รูปแบบคำนวณจากข้อมูลปฏิกิริยาแบบเดียวกับข้อสอบเก่าที่ให้ตัวเลขแล้วถามหาปริมาณสาร | Stoichiometric calculation"
     },
     {
       "id": "1. Titrations::42",
@@ -69109,7 +71522,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "KMnO₄ เป็น self-indicator เพราะมีสีม่วงเข้ม เมื่อ Fe²⁺ ถูกใช้หมด KMnO₄ ส่วนเกินเล็กน้อยทำให้เกิดสีชมพูอ่อนที่คงอยู่เป็น endpoint",
       "answerImage": "",
-      "note": "โจทย์เสริมพื้นฐานที่ควรรู้ แต่เรียบเรียงให้เป็นการตีความขั้นตอนเหมือนข้อสอบเก่า"
+      "note": "โจทย์เสริมพื้นฐานที่ควรรู้ แต่เรียบเรียงให้เป็นการตีความขั้นตอนเหมือนข้อสอบเก่า | Redox indicator"
     },
     {
       "id": "1. Titrations::43",
@@ -69121,7 +71534,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "stoichiometry ของปฏิกิริยาเปลี่ยนและอาจเกิดตะกอน MnO₂ ทำให้ endpoint และปริมาณ titrant ที่คำนวณจากสมการในกรดคลาดเคลื่อน จึงให้ผล assay ไม่น่าเชื่อถือ",
       "answerImage": "",
-      "note": "ปรับจากสไตล์ข้อสอบที่ชอบถามว่าทำไมต้องใช้ reagent/condition ตาม procedure"
+      "note": "ปรับจากสไตล์ข้อสอบที่ชอบถามว่าทำไมต้องใช้ reagent/condition ตาม procedure | Reaction condition"
     },
     {
       "id": "1. Titrations::44",
@@ -69133,7 +71546,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "X = iodimetry; Y = iodometry",
       "answerImage": "",
-      "note": "โจทย์เสริม redox โดยยึดรูปแบบข้อสอบเก่าที่ให้ขั้นตอนแล้วถามชื่อวิธีวิเคราะห์"
+      "note": "โจทย์เสริม redox โดยยึดรูปแบบข้อสอบเก่าที่ให้ขั้นตอนแล้วถามชื่อวิธีวิเคราะห์ | Iodimetry vs Iodometry"
     },
     {
       "id": "1. Titrations::45",
@@ -69145,7 +71558,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ถ้าเติม starch เมื่อ iodine มีความเข้มข้นสูง จะเกิด iodine–starch complex ที่เสถียรมากและปลดปล่อย iodine ช้า ทำให้ endpoint คลาดเคลื่อนได้ จึงเติมใกล้ endpoint เพื่อให้สังเกตการหายของสีน้ำเงินได้ชัด",
       "answerImage": "",
-      "note": "เรียบเรียงตามสไตล์ข้อสอบที่ถามหน้าที่และจังหวะการใช้ indicator มากกว่าถามนิยามตรงๆ"
+      "note": "เรียบเรียงตามสไตล์ข้อสอบที่ถามหน้าที่และจังหวะการใช้ indicator มากกว่าถามนิยามตรงๆ | Iodometric endpoint"
     },
     {
       "id": "1. Titrations::46",
@@ -69157,7 +71570,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Na₂S₂O₃ = 0.1000 × 0.02500 = 2.500 mmol; จากอัตราส่วน 2:1 จึงมี I₂ = 1.250 mmol",
       "answerImage": "",
-      "note": "ใช้แนวคำนวณจาก stoichiometry และ titrant volume แบบเดียวกับข้อสอบ calculation ในไฟล์"
+      "note": "ใช้แนวคำนวณจาก stoichiometry และ titrant volume แบบเดียวกับข้อสอบ calculation ในไฟล์ | Iodometry calculation"
     },
     {
       "id": "1. Titrations::47",
@@ -69169,7 +71582,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Na₂S₂O₃ = 2.000 mmol → I₂ = 1.000 mmol → A = 1.000 mmol; มวล A = 1.000 × 160 = 160 mg",
       "answerImage": "",
-      "note": "ประยุกต์สไตล์ indirect/back calculation ที่พบในข้อสอบ Aspirin แต่เปลี่ยนเป็นระบบ iodometry"
+      "note": "ประยุกต์สไตล์ indirect/back calculation ที่พบในข้อสอบ Aspirin แต่เปลี่ยนเป็นระบบ iodometry | Indirect redox calculation"
     },
     {
       "id": "1. Titrations::48",
@@ -69181,7 +71594,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Ce⁴⁺ ถูก reduced และ Fe²⁺ ถูก oxidized; E°cell = 1.61 − 0.77 = +0.84 V จึงเกิดปฏิกิริยา Ce⁴⁺ + Fe²⁺ → Ce³⁺ + Fe³⁺ ได้เองภายใต้สภาวะมาตรฐาน",
       "answerImage": "",
-      "note": "ต่อยอดจากคู่ Cerium/Ferrous ที่ออกจริงหลายปี ให้ยากขึ้นด้วยการใช้ค่า reduction potential"
+      "note": "ต่อยอดจากคู่ Cerium/Ferrous ที่ออกจริงหลายปี ให้ยากขึ้นด้วยการใช้ค่า reduction potential | Redox potential"
     },
     {
       "id": "1. Titrations::49",
@@ -69193,7 +71606,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ไม่เหมาะในทิศทางนั้น เพราะ E°cell ติดลบแสดงว่าปฏิกิริยาไม่เกิดได้เองอย่างเพียงพอในทิศทางที่ต้องการ จึงไม่เหมาะสำหรับ direct titration ที่ต้องอาศัยปฏิกิริยาที่เกิดได้รวดเร็วและสมบูรณ์",
       "answerImage": "",
-      "note": "ยกระดับจากข้อสอบที่ถามเพียงชนิดปฏิกิริยา ให้พิจารณาความเหมาะสมของคู่ redox"
+      "note": "ยกระดับจากข้อสอบที่ถามเพียงชนิดปฏิกิริยา ให้พิจารณาความเหมาะสมของคู่ redox | เลือก Redox titrant"
     },
     {
       "id": "1. Titrations::50",
@@ -69205,7 +71618,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Equivalent weight = 158.04/5 = 31.608 g/eq; Normality = M × n-factor = 0.0200 × 5 = 0.100 N",
       "answerImage": "",
-      "note": "ใช้รูปแบบเดียวกับข้อ Nortriptyline ที่ให้ MW และความเข้มข้นของ titrant แล้วถามค่าที่สมมูลกัน"
+      "note": "ใช้รูปแบบเดียวกับข้อ Nortriptyline ที่ให้ MW และความเข้มข้นของ titrant แล้วถามค่าที่สมมูลกัน | Normality & n-factor"
     },
     {
       "id": "1. Titrations::51",
@@ -69217,7 +71630,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "(1) mol = 0.200 × 0.2500 = 0.0500 mol; มวล = 0.0500 × 278.01 = 13.90 g (2) aliquot 25.00 mL มี Fe²⁺ = 0.00500 mol = 0.00500 eq; V Ce⁴⁺ = eq/N = 0.00500/0.100 = 0.0500 L = 50.00 mL",
       "answerImage": "",
-      "note": "รวมรูปแบบปี 2563 Day 2 ข้อ 53 ที่ถามเตรียม FeSO₄ กับแนว ferrous/ceric titration ที่ออกซ้ำหลายปี"
+      "note": "รวมรูปแบบปี 2563 Day 2 ข้อ 53 ที่ถามเตรียม FeSO₄ กับแนว ferrous/ceric titration ที่ออกซ้ำหลายปี | Solution preparation + titration"
     },
     {
       "id": "1. Titrations::52",
@@ -69229,7 +71642,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "equivalents = N×V(L) = 0.100 × 0.01860 = 0.001860 eq; ถ้า n-factor = 2, mol = 0.001860/2 = 0.000930 mol = 0.930 mmol",
       "answerImage": "",
-      "note": "ใช้แนว calculation สั้นแต่ต้องเลือกใช้ equivalent ก่อนเหมือนโจทย์คำนวณในข้อสอบเก่า"
+      "note": "ใช้แนว calculation สั้นแต่ต้องเลือกใช้ equivalent ก่อนเหมือนโจทย์คำนวณในข้อสอบเก่า | Equivalent calculation"
     },
     {
       "id": "1. Titrations::53",
@@ -69241,7 +71654,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ข้อ (2) ผิด: Fe²⁺ ถูก oxidized เป็น Fe³⁺ ไม่ใช่ reduced",
       "answerImage": "",
-      "note": "ใช้สไตล์ “ข้อใดผิด” ที่พบในข้อสอบหลายปี แต่เปลี่ยนเป็น active recall ให้ระบุและแก้ข้อความเอง"
+      "note": "ใช้สไตล์ “ข้อใดผิด” ที่พบในข้อสอบหลายปี แต่เปลี่ยนเป็น active recall ให้ระบุและแก้ข้อความเอง | ตรวจข้อความผิด"
     },
     {
       "id": "1. Titrations::54",
@@ -69253,7 +71666,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "Procedure B เป็น redox titration เพราะมีการเปลี่ยน oxidation state Fe²⁺ → Fe³⁺ และเกิด electron transfer; Procedure A เป็น precipitation titration เพราะหลักคือการเกิด AgCl↓",
       "answerImage": "",
-      "note": "เลียนแบบแนวข้อสอบที่ให้ procedure ยาวแล้วให้เลือกชนิดการวิเคราะห์ โดยตัดคำใบ้จากชื่อวิธีออก"
+      "note": "เลียนแบบแนวข้อสอบที่ให้ procedure ยาวแล้วให้เลือกชนิดการวิเคราะห์ โดยตัดคำใบ้จากชื่อวิธีออก | จำแนกจากหลักการ"
     },
     {
       "id": "1. Titrations::55",
@@ -69265,7 +71678,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "ผลจะต่ำกว่าความจริง เพราะใช้ factor ของ anhydrous salt; ค่าที่ได้จะประมาณ 15.19/27.80 × 100 = 54.64% ของค่าที่ควรได้",
       "answerImage": "",
-      "note": "ดึงจุดที่ monograph เก่าให้ equivalence factor สองรูปของ ferrous sulfate มาออกเป็นโจทย์หลอกเรื่อง hydrate/anhydrous"
+      "note": "ดึงจุดที่ monograph เก่าให้ equivalence factor สองรูปของ ferrous sulfate มาออกเป็นโจทย์หลอกเรื่อง hydrate/anhydrous | เลือก Equivalence factor"
     },
     {
       "id": "1. Titrations::56",
@@ -69277,7 +71690,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "มวลที่ต้องพบ = 500.0×0.985 = 492.5 mg; corrected volume = 492.5/27.80 = 17.716 mL; sample reading = 17.716 + 0.10 = 17.816 mL ≈ 17.82 mL",
       "answerImage": "",
-      "note": "กลับทิศจากโจทย์ %assay ปกติให้หาปริมาตร titrant เพื่อเพิ่มระดับความยาก แต่ยังใช้ข้อมูลแบบเดียวกับข้อสอบเก่า"
+      "note": "กลับทิศจากโจทย์ %assay ปกติให้หาปริมาตร titrant เพื่อเพิ่มระดับความยาก แต่ยังใช้ข้อมูลแบบเดียวกับข้อสอบเก่า | Reverse assay calculation"
     },
     {
       "id": "1. Titrations::57",
@@ -69289,7 +71702,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "questionImage": "",
       "answer": "dissolved O₂ และการสัมผัสอากาศระหว่างรอสามารถ oxidize Fe²⁺ เป็น Fe³⁺ ก่อน titration ทำให้ Fe²⁺ ที่เหลือให้ Ce⁴⁺ ไตเตรตน้อยลง ปริมาตร ceric sulfate จึงลดลงและคำนวณ assay ต่ำกว่าความจริง",
       "answerImage": "",
-      "note": "รวมรายละเอียด freshly boiled and cooled water กับ immediately titrate ที่อยู่ในโจทย์ ferrous sulfate เก่าหลายปี แล้วเปลี่ยนเป็นสถานการณ์แก้ปัญหา"
+      "note": "รวมรายละเอียด freshly boiled and cooled water กับ immediately titrate ที่อยู่ในโจทย์ ferrous sulfate เก่าหลายปี แล้วเปลี่ยนเป็นสถานการณ์แก้ปัญหา | วิเคราะห์สาเหตุผล assay ผิดปกติ"
     },
     {
       "id": "1. Titrations::58",
@@ -70114,7 +72527,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
+      "questionImage": "",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -70126,7 +72539,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
+      "questionImage": "",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -70138,7 +72551,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
+      "questionImage": "",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -70150,7 +72563,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
+      "questionImage": "",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -70162,7 +72575,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
+      "questionImage": "",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -70174,7 +72587,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
+      "questionImage": "",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -70186,7 +72599,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
+      "questionImage": "",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -70198,7 +72611,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
+      "questionImage": "",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -70404,7 +72817,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "",
-      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -72816,7 +75229,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -73104,6 +75517,1206 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จัดประเภท ATMP ของแต่ละผลิตภัณฑ์ Zolgensma, CAR-T, TIL (Amtagvi), MACI",
       "questionImage": "",
       "answer": "- Zolgensma (ยีนใน AAV) = gene therapy<br> - CAR-T = gene therapy (ถึงจะเป็นเซลล์ แต่มีการตัดต่อยีน จึงนับเป็น gene therapy)<br> - TIL = cell therapy (ไม่ได้ตัดต่อยีน)<br> - MACI (เซลล์กระดูกอ่อนบนแผ่น collagen) = combined ATMP<br> วัคซีน mRNA ป้องกันโรคติดเชื้อไม่นับเป็น gene therapy",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::3",
+      "itemNo": "1",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การจำแนกประเภทของยาแผนปัจจุบันตาม พ.ร.บ. ยา พ.ศ. 2510 แบ่งออกเป็นกี่กลุ่มหลัก?",
+      "questionImage": "",
+      "answer": "แบ่งเป็น 4 กลุ่มหลัก: ยาสามัญประจำบ้าน, ยาบรรจุเสร็จที่ไม่ใช่ยาอันตราย/ควบคุมพิเศษ<br> ยาอันตราย และยาควบคุมพิเศษ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::4",
+      "itemNo": "2",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาสามัญประจำบ้านแผนปัจจุบันมีเกณฑ์การอนุญาตขายและการโฆษณาอย่างไร?",
+      "questionImage": "",
+      "answer": "ขายได้ทั่วไปโดยไม่ต้องมีใบอนุญาตขายยา และโฆษณาต่อประชาชนทั่วไปได้<br> โดยข้อความโฆษณาต้องได้รับอนุญาตจาก อย. ก่อน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::5",
+      "itemNo": "3",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาอันตราย (Dangerous Drugs) มีข้อกำหนดทางกฎหมายในการขายในร้านยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องขายในร้านยา ข.ย.1 และต้องส่งมอบโดยเภสัชกรผู้มีหน้าที่ปฏิบัติการเท่านั้น<br> ไม่ต้องใช้ใบสั่งแพทย์ แต่ห้ามโฆษณาต่อประชาชนทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::6",
+      "itemNo": "4",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาควบคุมพิเศษ (Specially Controlled Drugs) มีข้อกำหนดในการจ่ายยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีใบสั่งยาจากแพทย์ ทันตแพทย์ หรือสัตวแพทย์ชั้นหนึ่งเท่านั้นจึงจะจ่ายได้<br> และต้องจัดทำบัญชีการรับ-จ่ายยา (แบบ ข.ย.11) เสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::7",
+      "itemNo": "5",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อความบังคับและลักษณะของฉลากสำหรับ &#039;ยาอันตราย&#039; ตามกฎหมายกำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาอันตราย&#039; อยู่ในกรอบสี่เหลี่ยม ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> แสดงไว้บนฉลากอย่างชัดเจนและอ่านได้ง่าย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::8",
+      "itemNo": "6",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ลักษณะของฉลากสำหรับ &#039;ยาควบคุมพิเศษ&#039; ตามกฎหมายมีข้อกำหนดอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาควบคุมพิเศษ&#039; อยู่ในกรอบสี่เหลี่ยม ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> แสดงไว้บนภาชนะบรรจุและกล่องยาอย่างชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::9",
+      "itemNo": "7",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาใช้ภายนอกและยาใช้เฉพาะที่ต้องแสดงข้อความบนฉลากอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องมีข้อความว่า &#039;ยาใช้ภายนอก&#039; หรือ &#039;ยาใช้เฉพาะที่&#039; ด้วยตัวอักษรสีแดงบนพื้นสีขาว<br> เพื่อเตือนผู้ป่วยไม่ให้นำไปรับประทาน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::10",
+      "itemNo": "8",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาปลอม (Fake Drugs) ตาม พ.ร.บ. ยา มีนิยามหลักอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่ทำเทียมทั้งหมดหรือบางส่วน ยาที่แสดงชื่อสารสำคัญไม่ตรงกับความจริง<br> หรือมีปริมาณสารสำคัญขาดหรือเกินจากเกณฑ์ที่ขึ้นทะเบียนไว้เกิน 20%",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::11",
+      "itemNo": "9",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาผิดมาตรฐาน (Substandard Drugs) แตกต่างจากยาปลอมอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มีปริมาณสารสำคัญขาดหรือเกินจากเกณฑ์มาตรฐานที่ขึ้นทะเบียนไว้ แต่ไม่เกิน 20%<br> หรือยาที่มีความบริสุทธิ์และคุณสมบัติทางเคมีกายภาพผิดไปจากเกณฑ์มาตรฐานตำรับยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::12",
+      "itemNo": "10",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาเสื่อมคุณภาพ (Deteriorated Drugs) ตามกฎหมายหมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่สิ้นอายุตามวันหมดอายุที่แสดงไว้ในฉลาก หรือยาที่แปรสภาพจนสี กลิ่น รสเปลี่ยนไป<br> หรือยาที่มีสารสำคัญสลายตัวจนเข้าข่ายเป็นยาผิดมาตรฐาน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::13",
+      "itemNo": "11",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "กฎหมายห้ามโฆษณายาว่าสามารถบำบัด บรรเทา หรือรักษาโรคใดแก่ประชาชนทั่วไป?",
+      "questionImage": "",
+      "answer": "ห้ามอวดอ้างรักษาโรคต้องห้ามตามกฎหมาย เช่น โรคมะเร็ง, เบาหวาน, อัมพาต<br> โรคเรื้อน, วัณโรค, กามโรค, โรคจิต และโรคทางสมอง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::14",
+      "itemNo": "12",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การจัดรายการแถมยา แจกรางวัล หรือเสี่ยงโชคเพื่อการส่งเสริมการขายยาทำได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามทำโดยเด็ดขาด กฎหมายห้ามการแจกแถมยา ให้รางวัล หรือเสี่ยงโชคเพื่อขายยา<br> เนื่องจากขัดต่อจรรยาบรรณและกระตุ้นการบริโภคยาเกินความจำเป็น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::15",
+      "itemNo": "13",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ใบอนุญาตสถานที่ขายยาแผนปัจจุบันแบ่งเป็น ข.ย.1, ข.ย.2 และ ข.ย.3 อย่างไร?",
+      "questionImage": "",
+      "answer": "ข.ย.1: ร้านขายยาแผนปัจจุบัน (มีเภสัชกรประจำตลอดเวลาทำการ ขายได้ทุกประเภท)<br> ข.ย.2: ขายได้เฉพาะยาบรรจุเสร็จที่ไม่ใช่ยาอันตราย/ควบคุมพิเศษ, ข.ย.3: ร้านขายยาแผนโบราณ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::16",
+      "itemNo": "14",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ลักษณะป้ายร้านขายยาแผนปัจจุบัน (ข.ย.1) ตามกฎหมายกำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "แผ่นป้ายสี่เหลี่ยมผืนผ้า พื้นสีขาว ตัวอักษรสีน้ำเงิน เขียนว่า &#039;สถานที่ขายยาแผนปัจจุบัน&#039;<br> ติดตั้งไว้หน้าบริเวณร้านในตำแหน่งที่เห็นได้ชัดเจนจากภายนอก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::17",
+      "itemNo": "15",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ป้ายของผู้มีหน้าที่ปฏิบัติการ (ป้ายเภสัชกร) ในร้านยาต้องมีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "แผ่นป้ายพื้นสีเขียว ตัวอักษรสีขาว ระบุชื่อ-นามสกุล เลขที่ใบประกอบวิชาชีพ รูปถ่าย<br> และเวลาปฏิบัติการของเภสัชกร ติดไว้ในบริเวณที่ปฏิบัติการขายยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::18",
+      "itemNo": "16",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยา Sildenafil (Viagra) จัดเป็นประเภทยาใดตาม พ.ร.บ. ยา และจ่ายในร้านยาได้อย่างไร?",
+      "questionImage": "",
+      "answer": "จัดเป็น &#039;ยาควบคุมพิเศษ&#039; ห้ามขายแบบ OTC เด็ดขาด<br> ต้องมีใบสั่งยาจากแพทย์เท่านั้น และร้านยาต้องทำบัญชี ข.ย.11 บันทึกการจ่ายยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::19",
+      "itemNo": "17",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยา Misoprostol ชนิดเม็ดรับประทานมีสถานะทางกฎหมายอย่างไรในร้านขายยาทั่วไป?",
+      "questionImage": "",
+      "answer": "จัดเป็นยาควบคุมพิเศษที่ไม่อนุญาตให้มีจำหน่ายในร้านขายยาแผนปัจจุบัน (ข.ย.1)<br> อนุญาตให้ใช้เฉพาะในสถานพยาบาลหรือโรงพยาบาลที่มีเตียงรับผู้ป่วยค้างคืนเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::20",
+      "itemNo": "18",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "บัญชีการขายยาอันตรายเฉพาะกลุ่ม (ข.ย.9) ต้องบันทึกรายการยาใดบ้าง?",
+      "questionImage": "",
+      "answer": "ยาที่มีความเสี่ยงนำไปใช้ในทางที่ผิด เช่น Tramadol, ยาน้ำเชื่อมแก้แพ้ลดน้ำมูก<br> ต้องบันทึกชื่อ-นามสกุล และเลขบัตรประชาชน 13 หลักของผู้ซื้อทุกครั้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::21",
+      "itemNo": "19",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาที่ระบุบนฉลากว่า &#039;ยาตัวอย่าง&#039; (Drug Sample) สามารถนำมาขายในร้านยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามนำมาขายโดยเด็ดขาด กฎหมายห้ามขายยาตัวอย่างที่ผลิตขึ้นเพื่อให้แพทย์หรือเภสัชกรทดลองใช้<br> ถือเป็นความผิดตาม พ.ร.บ. ยา มีโทษทั้งจำคุกและปรับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::22",
+      "itemNo": "20",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การเก็บยายาหมดอายุไว้รวมกับยาที่วางขายในร้านขายยามีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดฐานมียาเสื่อมคุณภาพไว้เพื่อขาย<br> หากมียาหมดอายุรอส่งคืน ต้องแยกเก็บในพื้นที่กักกัน (Quarantine Area) และติดป้ายชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::23",
+      "itemNo": "21",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "เภสัชกรในร้านขายยา ข.ย.1 สามารถปรุงยา (Compounding) ขายได้ในกรณีใด?",
+      "questionImage": "",
+      "answer": "ปรุงได้เฉพาะกรณีที่มีใบสั่งยาของแพทย์สำหรับผู้ป่วยเฉพาะรายเท่านั้น<br> หรือเป็นการปรุงยาตามตำรับยาที่รัฐมนตรีประกาศกำหนด ห้ามปรุงยาเก็บสำรองไว้ขายล่วงหน้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::24",
+      "itemNo": "22",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ผู้รับอนุญาตเปิดร้านขายยา ข.ย.1 ที่ขายยาอันตรายในเวลาที่ไม่มีเภสัชกรปฏิบัติการมีโทษอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดตาม พ.ร.บ. ยา มีโทษปรับตั้งแต่ 1,000 ถึง 5,000 บาท<br> และเภสัชกรผู้มีหน้าที่ปฏิบัติการอาจถูกลงโทษพักใช้ใบอนุญาตประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::25",
+      "itemNo": "23",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาแผนโบราณ (Traditional Medicine) ตาม พ.ร.บ. ยา มีนิยามอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มุ่งหมายสำหรับใช้ในการประกอบโรคศิลปะแผนโบราณ หรือการบำบัดรักษาโรคตามตำรายาแผนโบราณ<br> ที่รัฐมนตรีประกาศกำหนด หรือยาที่ขึ้นทะเบียนเป็นยาแผนโบราณไว้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::26",
+      "itemNo": "24",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การขายนอกสถานที่ขายยาที่ได้รับอนุญาต (เช่น ขายยาผ่านช่องทางออนไลน์) ทำได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามขายยาแผนปัจจุบันนอกสถานที่ที่ได้รับอนุญาต (ห้ามขายยาอันตราย/ควบคุมพิเศษทางออนไลน์)<br> ยกเว้นยาสามัญประจำบ้านที่สามารถจำหน่ายได้ทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::27",
+      "itemNo": "25",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "สรุป 3 กฎเหล็กของเภสัชกรชุมชนในการปฏิบัติตาม พ.ร.บ. ยา พ.ศ. 2510?",
+      "questionImage": "",
+      "answer": "1. จ่ายยาอันตรายด้วยตนเองและให้คำปรึกษาทุกครั้ง<br> 2. จ่ายยาควบคุมพิเศษเฉพาะเมื่อมีใบสั่งแพทย์พร้อมทำบัญชี ข.ย.11<br> 3. ปฏิบัติตามเวลาเปิดทำการตามที่ระบุในป้ายอย่างเคร่งครัด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::28",
+      "itemNo": "26",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษตามประมวลกฎหมายยาเสพติด พ.ศ. 2564 แบ่งออกเป็นกี่ประเภท?",
+      "questionImage": "",
+      "answer": "แบ่งออกเป็น 5 ประเภท ตามระดับความร้ายแรงและประโยชน์ทางการแพทย์<br> ประเภท 1 ร้ายแรงไม่มีประโยชน์ จนถึงประเภท 5 ยาเสพติดอื่นๆ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::29",
+      "itemNo": "27",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 1 มีลักษณะสำคัญอย่างไร และมีตัวอย่างยาใดบ้าง?",
+      "questionImage": "",
+      "answer": "เป็นยาเสพติดชนิดร้ายแรง ไม่มีประโยชน์ทางการแพทย์เลย<br> ตัวอย่างเช่น เฮโรอีน (Heroin), เมทแอมเฟตามีน (ยาไอซ์), แอมเฟตามีน (ยาบ้า), MDMA (ยาอี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::30",
+      "itemNo": "28",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 2 มีลักษณะอย่างไร และจัดหามาใช้ได้อย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นยาเสพติดที่มีประโยชน์ทางการแพทย์ แต่มีฤทธิ์เสพติดสูง เช่น มอร์ฟีน, โคเดอีน, เฟนทานิล<br> ต้องสั่งซื้อผ่านกองควบคุมวัตถุเสพติด อย. เท่านั้น ห้ามมีจำหน่ายในร้านขายยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::31",
+      "itemNo": "29",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 3 หมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นตำรับยาที่มียาเสพติดประเภท 2 ผสมอยู่ตามเกณฑ์ที่กฎหมายกำหนด<br> เช่น ยาน้ำแก้ไอน้ำดำ (Brown Mixture ผสมฝิ่นยา Tincture Camphorata)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::32",
+      "itemNo": "30",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษประเภท 4 หมายถึงสารกลุ่มใดและมีตัวอย่างใด?",
+      "questionImage": "",
+      "answer": "สารเคมีที่ใช้ในการผลิตยาเสพติดให้โทษประเภท 1 หรือประเภท 2 (สารตั้งต้นและเคมีภัณฑ์)<br> ตัวอย่างเช่น Acetic Anhydride หรือ Acetyl Chloride",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::33",
+      "itemNo": "31",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "สารสกัดจากพืชกัญชาหรือกัญชงที่มีสาร THC เท่าใดจึงจัดเป็นยาเสพติดให้โทษประเภท 5?",
+      "questionImage": "",
+      "answer": "สารสกัดที่มีปริมาณสารเตตราไฮโดรแคนนาบินอล (THC) เกินร้อยละ 0.2 โดยน้ำหนัก<br> (หากไม่เกิน 0.2% และได้รับอนุญาต จะไม่จัดเป็นยาเสพติดให้โทษ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::34",
+      "itemNo": "32",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ต่อจิตและประสาทแบ่งออกเป็นกี่ประเภทตามกฎหมาย?",
+      "questionImage": "",
+      "answer": "แบ่งออกเป็น 4 ประเภท ตามระดับความเสี่ยงในการนำไปใช้ในทางที่ผิด<br> ประเภท 1 ไม่มีประโยชน์ทางการแพทย์ จนถึงประเภท 4 มีความเสี่ยงต่ำกว่า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::35",
+      "itemNo": "33",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ประเภท 1 มีลักษณะอย่างไร และมียาตัวอย่างใดบ้าง?",
+      "questionImage": "",
+      "answer": "มีความเสี่ยงนำไปใช้ในทางที่ผิดสูงมาก และไม่มีประโยชน์ทางการแพทย์ที่ยอมรับ<br> ตัวอย่างเช่น สาร GHB (ยาเสียสาว), LSD, Mescaline, Psilocin",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::36",
+      "itemNo": "34",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "วัตถุออกฤทธิ์ประเภท 2 มีตัวอย่างยาใดบ้าง และมีจำหน่ายในร้านขายยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "เช่น Methylphenidate, Ketamine, Midazolam, Zolpidem, Pseudoephedrine เดี่ยว, Phentermine<br> มีจำหน่ายเฉพาะในสถานพยาบาล ห้ามมีจำหน่ายในร้านขายยาทั่วไปเด็ดขาด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::37",
+      "itemNo": "35",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยากลุ่ม Benzodiazepines (เช่น Diazepam, Alprazolam) จัดเป็นวัตถุออกฤทธิ์ประเภทใด?",
+      "questionImage": "",
+      "answer": "จัดเป็นวัตถุออกฤทธิ์ต่อจิตและประสาท ประเภท 4<br> อนุญาตให้ใช้เฉพาะในโรงพยาบาลและคลินิกที่มีใบอนุญาต ห้ามขายในร้านยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::38",
+      "itemNo": "36",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "เกณฑ์อายุขั้นต่ำของผู้ซื้อยา Tramadol ในร้านขายยาแผนปัจจุบัน (ข.ย.1) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "ห้ามจ่ายยาให้แก่ผู้ที่มีอายุต่ำกว่า 17 ปีบริบูรณ์ ทุกกรณี (เว้นแต่มีใบสั่งแพทย์)<br> เพื่อป้องกันกลุ่มวัยรุ่นนำยาไปใช้ในทางที่ผิดเพื่อมึนเมา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::39",
+      "itemNo": "37",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ปริมาณการจ่ายยา Tramadol สูงสุดต่อคนต่อครั้งในร้านขายยาจำกัดไว้ไม่เกินเท่าใด?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 20 เม็ด หรือ 20 แคปซูล ต่อคน ต่อครั้ง<br> และต้องส่งมอบยาโดยเภสัชกรผู้มีหน้าที่ปฏิบัติการเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::40",
+      "itemNo": "38",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การจัดทำบัญชีการจ่ายยา Tramadol ในร้านยาต้องบันทึกข้อมูลใดของผู้ซื้อบ้าง?",
+      "questionImage": "",
+      "answer": "ต้องบันทึกชื่อ-นามสกุล, เลขประจำตัวประชาชน 13 หลัก และจำนวนที่จ่ายในแบบบัญชี ข.ย.9<br> และต้องส่งรายงานสรุปยอดการจ่ายยาต่อ อย. หรือ สสจ. ตามกำหนดเวลา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::41",
+      "itemNo": "39",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาแก้ไอ Dextromethorphan ชนิดเม็ดเดี่ยวมีข้อจำกัดในการจำหน่ายในร้านยาอย่างไร?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 3 แผง (ไม่เกิน 30 เม็ด) หรือยาน้ำไม่เกิน 3 ขวดต่อคนต่อครั้ง<br> และต้องจัดทำบัญชีการจ่ายยาเพื่อป้องกันการนำไปใช้เสพติด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::42",
+      "itemNo": "40",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาน้ำเชื่อมแก้แพ้แก้หวัด (เช่น CPM, Diphenhydramine) มีข้อจำกัดการจ่ายอย่างไร?",
+      "questionImage": "",
+      "answer": "จำกัดการจ่ายไม่เกิน 3 ขวดต่อคนต่อครั้ง<br> และห้ามจำหน่ายพ่วงร่วมกับยา Tramadol หรือยาแก้ไอเด็ดขาด (ป้องกันสูตรสี่คูณร้อย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::43",
+      "itemNo": "41",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาแก้คัดจมูก Pseudoephedrine ชนิดสารเดี่ยวมีสถานะทางกฎหมายอย่างไรในปัจจุบัน?",
+      "questionImage": "",
+      "answer": "จัดเป็นวัตถุออกฤทธิ์ต่อจิตและประสาทประเภท 2<br> มีจำหน่ายเฉพาะในโรงพยาบาลเท่านั้น ห้ามมีไว้ในครอบครองหรือจำหน่ายในร้านยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::44",
+      "itemNo": "42",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การเก็บรักษายาเสพติดให้โทษประเภท 2 (เช่น มอร์ฟีน) ในสถานพยาบาลต้องเก็บอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องเก็บรักษาไว้ใน ตู้โลหะที่มีกุญแจมั่นคงแข็งแรง (ตู้เซฟ) ปิดล็อคตลอดเวลา<br> แยกต่างหากจากยาอื่น และมีผู้รับผิดชอบถือกุญแจเฉพาะบุคคล",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::45",
+      "itemNo": "43",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ใบสั่งยาเสพติดให้โทษประเภท 2 สามารถสั่งจ่ายยาให้ผู้ป่วยได้ครั้งละไม่เกินกี่วัน?",
+      "questionImage": "",
+      "answer": "แพทย์สามารถสั่งจ่ายยาให้ผู้ป่วยได้ ครั้งละไม่เกิน 30 วัน<br> และต้องใช้ใบสั่งยาเฉพาะตามแบบที่ อย. กำหนดเท่านั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::46",
+      "itemNo": "44",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "เอกสารหลักฐาน บัญชีรับ-จ่าย และใบสั่งยาเสพติดและวัตถุออกฤทธิ์ต้องเก็บรักษาไว้นานเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องเก็บรักษาไว้อย่างปลอดภัยเป็นเวลา ไม่น้อยกว่า 5 ปี<br> นับแต่วันที่ได้ลงรายการครั้งสุดท้าย เพื่อพร้อมให้พนักงานเจ้าหน้าที่ตรวจสอบ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::47",
+      "itemNo": "45",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาเสพติดให้โทษหรือวัตถุออกฤทธิ์ที่หมดอายุหรือเสื่อมสภาพ สามารถทิ้งทำลายเองได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ห้ามทิ้งทำลายเองโดยเด็ดขาด<br> ต้องทำเรื่องขออนุมัติทำลายต่อ อย. หรือ สสจ. และต้องมีเจ้าหน้าที่มาร่วมเป็นพยานในการทำลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::48",
+      "itemNo": "46",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "พ.ร.บ. พืชกระท่อม พ.ศ. 2565 มีข้อห้ามจำหน่ายใบกระท่อมแก่บุคคลกลุ่มใด?",
+      "questionImage": "",
+      "answer": "ห้ามจำหน่ายแก่บุคคลที่มีอายุต่ำกว่า 18 ปีบริบูรณ์ สตรีมีครรภ์ และสตรีให้นมบุตร<br> และห้ามขายในสถานศึกษา หอพัก สวนสาธารณะ และห้ามขายผ่านตู้จำหน่ายอัตโนมัติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::49",
+      "itemNo": "47",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "การนำน้ำต้มใบกระท่อมไปผสมสารใดที่ถือเป็นความผิดทางอาญาตามกฎหมาย?",
+      "questionImage": "",
+      "answer": "ห้ามผสมยาเสพติด วัตถุออกฤทธิ์ ยาอันตราย (เช่น โคเดอีน ทรามาดอล ยาแก้ไอ ยาแก้แพ้)<br> หรือสารเคมีอันตรายลงในน้ำกระท่อมเพื่อการเสพ มีโทษจำคุกและปรับอย่างหนัก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::50",
+      "itemNo": "48",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "ยาน้ำแก้ไอผสมโคเดอีนจัดเป็นยาเสพติดให้โทษประเภทใด และจำหน่ายในร้านยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "จัดเป็นยาเสพติดให้โทษประเภท 3<br> จำหน่ายได้เฉพาะในสถานพยาบาลหรือโรงพยาบาลเท่านั้น ไม่อนุญาตให้จำหน่ายในร้านขายยาทั่วไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::51",
+      "itemNo": "49",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "หากยาเสพติดให้โทษหรือวัตถุออกฤทธิ์สูญหายหรือถูกขโมย ต้องดำเนินการอย่างไรทันที?",
+      "questionImage": "",
+      "answer": "ต้องแจ้งความต่อเจ้าหน้าที่ตำรวจท้องที่ทันที<br> และทำหนังสือรายงานต่อสำนักงานคณะกรรมการอาหารและยา (อย.) ภายในเวลาที่กฎหมายกำหนด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::52",
+      "itemNo": "50",
+      "group": "1.Law Ethics",
+      "subTopic": "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
+      "track": "SAP",
+      "question": "สรุปรายการยาเสพติดและวัตถุออกฤทธิ์ที่ &#039;ห้ามมีในร้านขายยาทั่วไป&#039; เด็ดขาด?",
+      "questionImage": "",
+      "answer": "ห้ามมียาเสพติดประเภท 2 (Morphine, Fentanyl, Pethidine)<br> และห้ามมีวัตถุออกฤทธิ์ประเภท 2 และ 4 (Pseudoephedrine, Zolpidem, Diazepam, Alprazolam)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::53",
+      "itemNo": "51",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานวิธีปฏิบัติทางเภสัชกรรมชุมชน (Good Pharmacy Practice: GPP) มีวัตถุประสงค์หลักเพื่ออะไร?",
+      "questionImage": "",
+      "answer": "เพื่อยกระดับมาตรฐานร้านขายยาให้มีคุณภาพ ความปลอดภัย และคุ้มครองผู้บริโภค<br> ครอบคลุมตั้งแต่สถานที่ อุปกรณ์ บุคลากร การจัดการยา และการบริการทางเภสัชกรรม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::54",
+      "itemNo": "52",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐาน GPP สำหรับร้านขายยาแผนปัจจุบันแบ่งออกเป็น 5 หมวดหลักอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. สถานที่และอุปกรณ์, 2. บุคลากรผู้ปฏิบัติงาน, 3. การควบคุมคุณภาพยา<br> 4. การบริการทางเภสัชกรรม และ 5. การปฏิบัติตามกฎหมายและความปลอดภัย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::55",
+      "itemNo": "53",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "พื้นที่สำหรับให้คำปรึกษาและส่งมอบยาในร้านขายยาตามเกณฑ์ GPP ต้องมีขนาดไม่น้อยกว่าเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องมีพื้นที่ติดต่อกัน ไม่น้อยกว่า 8 ตารางเมตร<br> มีแสงสว่างเพียงพอ อากาศถ่ายเทสะดวก และมีพื้นที่ให้คำปรึกษาเป็นสัดส่วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::56",
+      "itemNo": "54",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานอุณหภูมิห้องและตู้เย็นสำหรับเก็บรักษายาตามเกณฑ์ GPP กำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "อุณหภูมิห้อง: ต้องควบคุม ไม่เกิน 30 องศาเซลเซียส ตลอดเวลา<br> ตู้เย็นเก็บยา: ต้องควบคุมอุณหภูมิให้อยู่ในช่วง 2 ถึง 8 องศาเซลเซียส และมีเทอร์โมมิเตอร์ตรวจสอบ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::57",
+      "itemNo": "55",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อกำหนดเรื่องถาดนับเม็ดยาสำหรับยากลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> ตามเกณฑ์ GPP มีระเบียบอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องแยกถาดนับเม็ดยาและช้อนนับยาสำหรับยากลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> ไว้ต่างหากโดยเฉพาะ<br> และมีป้ายระบุชัดเจน เพื่อป้องกันการปนเปื้อนข้าม (Cross-contamination) สู่ผู้ที่แพ้ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::58",
+      "itemNo": "56",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การแต่งกายของเภสัชกรผู้มีหน้าที่ปฏิบัติการในร้านยาตามเกณฑ์ GPP มีข้อกำหนดอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องสวมเสื้อกาวน์สีขาว มีตราสัญลักษณ์สภาเภสัชกรรมที่กระเป๋าเสื้อ<br> และติดป้ายชื่อ-นามสกุล เลขที่ใบประกอบวิชาชีพ พร้อมระบุคำว่า &#039;เภสัชกร&#039; อย่างชัดเจน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::59",
+      "itemNo": "57",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลักการจัดเก็บและจ่ายยาตามระบบ FIFO และ FEFO มีความแตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "FIFO (First-In, First-Out): จ่ายยาที่รับเข้ามาก่อนออกไปก่อน<br> FEFO (First-Expired, First-Out): จ่ายยาที่ &#039;วันหมดอายุใกล้ที่สุด&#039; ออกไปก่อนเสมอ (เป็นหลักสากล)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::60",
+      "itemNo": "58",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยาที่หมดอายุ ชำรุด หรือรอส่งคืนในร้านยา ต้องจัดเก็บอย่างไรตามเกณฑ์ GPP?",
+      "questionImage": "",
+      "answer": "ต้องแยกเก็บในพื้นที่กักกัน (Quarantine Area) ที่แยกต่างหากจากยาขายอย่างชัดเจน<br> และติดป้ายเตือนว่า &#039;ยาหมดอายุ&#039; หรือ &#039;ยาชำรุด ห้ามจำหน่าย&#039; เพื่อป้องกันการหยิบผิด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::61",
+      "itemNo": "59",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ข้อความบังคับขั้นต่ำที่ต้องระบุบนซองยาหรือฉลากยาที่ส่งมอบให้ผู้ป่วยมีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "ชื่อ-ที่อยู่ร้านยา, วันที่จ่ายยา, ชื่อผู้ป่วย, ชื่อยา (การค้า/สามัญ), ขนาดยา วิธีใช้<br> คำเตือนหรือข้อควรระวังสำคัญ และวันหมดอายุของยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::62",
+      "itemNo": "60",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลัก 5 R&#039;s ในการตรวจสอบความถูกต้องก่อนการส่งมอบยาให้ผู้ป่วยประกอบด้วยอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ถูกคน (Right Patient), 2. ถูกยา (Right Drug), 3. ถูกขนาด (Right Dose)<br> 4. ถูกวิธี (Right Route) และ 5. ถูกเวลา (Right Time)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::63",
+      "itemNo": "61",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หากพบผู้ป่วยเกิดอาการไม่พึงประสงค์จากการใช้ยาที่ร้ายแรงในร้านยา ต้องดำเนินการอย่างไร?",
+      "questionImage": "",
+      "answer": "บันทึกข้อมูลและส่งรายงานการเกิดอาการไม่พึงประสงค์ (ADR Yellow Card)<br> ไปยังศูนย์เฝ้าระวังความปลอดภัยด้านผลิตภัณฑ์สุขภาพ สำนักงานคณะกรรมการอาหารและยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::64",
+      "itemNo": "62",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐาน PIC/S GMP ในการผลิตยาหมายถึงอะไรและมีเป้าหมายเพื่อสิ่งใด?",
+      "questionImage": "",
+      "answer": "มาตรฐานการผลิตยาที่ดีระดับสากล (Pharmaceutical Inspection Co-operation Scheme)<br> มุ่งเน้นการควบคุมคุณภาพการผลิตในทุกขั้นตอน เพื่อให้ได้ยาที่มีคุณภาพ ปลอดภัย และสม่ำเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::65",
+      "itemNo": "63",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "โรงงานผลิตยาป้องกันการปนเปื้อนข้าม (Cross-Contamination) ระหว่างผลิตภัณฑ์อย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้ระบบปรับอากาศแยกส่วน (HVAC System) ที่ควบคุมแรงดันอากาศ (Differential Pressure)<br> และแยกโรงงานผลิตเฉพาะสำหรับยาปฏิชีวนะกลุ่ม <b style=\"color:#0284c7;\">Penicillin</b> และยาเคมีบำบัด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::66",
+      "itemNo": "64",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "Quality Assurance (QA) แตกต่างจาก Quality Control (QC) ในโรงงานยาอย่างไร?",
+      "questionImage": "",
+      "answer": "QA เป็นการประกันคุณภาพเชิงกระบวนการ (Process-oriented) มุ่งป้องกันไม่ให้เกิดความผิดพลาด<br> QC เป็นการควบคุมคุณภาพเชิงตรวจสอบผลิตภัณฑ์ (Product-oriented) โดยการสุ่มตรวจวิเคราะห์ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::67",
+      "itemNo": "65",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การตรวจรับรองกระบวนการผลิต (Process Validation) ในโรงงานยามีความหมายอย่างไร?",
+      "questionImage": "",
+      "answer": "การเก็บรวบรวมหลักฐานทางเอกสารที่พิสูจน์ได้ว่า กระบวนการผลิตนั้นมีความสม่ำเสมอ<br> และสามารถผลิตยาที่มีคุณภาพตรงตามข้อกำหนดได้อย่างต่อเนื่องทุกรุ่นการผลิต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::68",
+      "itemNo": "66",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "บันทึกการผลิตยาแต่ละรุ่น (Batch Manufacturing Record: BMR) มีความสำคัญอย่างไร?",
+      "questionImage": "",
+      "answer": "เป็นเอกสารบันทึกประวัติการผลิตจริงของยารุ่นนั้นๆ ตั้งแต่การชั่งสาร การผสม จนถึงบรรจุ<br> เพื่อให้สามารถตรวจสอบย้อนกลับ (Traceability) ได้อย่างสมบูรณ์หากพบปัญหาในภายหลัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::69",
+      "itemNo": "67",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "มาตรฐานวิธีปฏิบัติที่ดีในการกระจายยา (Good Distribution Practice: GDP) เน้นเรื่องใด?",
+      "questionImage": "",
+      "answer": "เน้นการรักษาคุณภาพและความปลอดภัยของยาตลอดห่วงโซ่การขนส่ง (Supply Chain)<br> รวมถึงการป้องกันยาปลอมปน และการบันทึกติดตามอุณหภูมิระหว่างการขนส่ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::70",
+      "itemNo": "68",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การขนส่งยากลุ่ม Cold Chain (เช่น วัคซีน อินซูลิน) มีข้อกำหนดในการขนส่งอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องขนส่งในภาชนะควบคุมอุณหภูมิ 2 ถึง 8 องศาเซลเซียสที่มีการตรวจสอบความถูกต้องแล้ว<br> และต้องมีเครื่องบันทึกอุณหภูมิต่อเนื่อง (Temperature Data Logger) ไปกับกล่องบรรจุยาเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::71",
+      "itemNo": "69",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "หลักการจัดเก็บยาในคลังยาตามมาตรฐาน GSP มีข้อกำหนดเรื่องพาเลทวางยาอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องวางกล่องยาบนพาเลท (Pallet) ยกสูงจากพื้นอย่างน้อย 10-15 เซนติเมตร<br> และวางห่างจากผนัง เพื่อป้องกันความชื้นและฝุ่นละออง และอำนวยความสะดวกในการทำความสะอาด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::72",
+      "itemNo": "70",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ยากลุ่มเสี่ยงสูง (High Alert Medications: HAM) หมายถึงยาที่มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "ยาที่มีความเสี่ยงสูงมากที่จะเกิดอันตรายร้ายแรงหรือเสียชีวิตต่อผู้ป่วยหากเกิดความคลาดเคลื่อน<br> เช่น Insulin, Heparin, IV Potassium เข้มข้น, ยาเคมีบำบัด ต้องมีระบบตรวจซ้ำซ้อน (Double Check)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::73",
+      "itemNo": "71",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "แนวทางการป้องกันความคลาดเคลื่อนทางยาจากยาชื่อพ้องมองคล้าย (LASA) คืออะไร?",
+      "questionImage": "",
+      "answer": "ใช้ตัวอักษรพิมพ์ใหญ่เน้นความต่าง (Tall-Man Lettering เช่น predniSONE vs prednisoLONE)<br> แยกตำแหน่งการจัดเก็บให้อยู่ห่างกัน และติดป้ายเตือนระวังชัดเจนบนชั้นวางยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::74",
+      "itemNo": "72",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "ความคลาดเคลื่อนทางยา (Medication Error) แบ่งตามขั้นตอนการใช้ยาอย่างไร?",
+      "questionImage": "",
+      "answer": "แบ่งเป็น: ความคลาดเคลื่อนจากการสั่งยา (Prescribing), การคัดลอกคำสั่งยา (Transcribing)<br> การจัดและจ่ายยา (Dispensing) และการบริหารยาให้ผู้ป่วย (Administration)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::75",
+      "itemNo": "73",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "เหตุการณ์เกือบพลาด (Near Miss) ในการจ่ายยาหมายถึงอะไรและมีประโยชน์อย่างไร?",
+      "questionImage": "",
+      "answer": "ความคลาดเคลื่อนที่เกิดขึ้นแต่ได้รับการตรวจพบและแก้ไขได้ก่อนที่จะไปถึงตัวผู้ป่วย<br> เป็นข้อมูลสำคัญในการนำมาวิเคราะห์และปรับปรุงระบบเพื่อป้องกันข้อผิดพลาดในอนาคต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::76",
+      "itemNo": "74",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "การประเมินการใช้ยา (Drug Use Evaluation: DUE) มีวัตถุประสงค์เพื่ออะไร?",
+      "questionImage": "",
+      "answer": "การทบทวนการใช้ยาอย่างเป็นระบบตามเกณฑ์มาตรฐาน เพื่อส่งเสริมการใช้ยาอย่างสมเหตุผล<br> ปลอดภัย มีประสิทธิผล และคุ้มค่าทางเศรษฐศาสตร์ โดยเฉพาะยากลุ่มที่มีราคาแพงหรือเสี่ยงสูง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::77",
+      "itemNo": "75",
+      "group": "1.Law Ethics",
+      "subTopic": "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
+      "track": "SAP",
+      "question": "สรุประบบคุณภาพยา 3 มาตรฐานหลักที่เชื่อมโยงจากโรงงานสู่ตัวผู้ป่วย?",
+      "questionImage": "",
+      "answer": "PIC/S GMP (การผลิตยาในโรงงาน) -&gt; GDP/GSP (การขนส่งและจัดเก็บในคลัง)<br> และ GPP (วิธีปฏิบัติที่ดีในร้านขายยาเพื่อส่งมอบยาที่มีคุณภาพแก่ผู้ป่วย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::78",
+      "itemNo": "76",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "วิชาชีพเภสัชกรรมตาม พ.ร.บ. วิชาชีพเภสัชกรรม พ.ศ. 2537 มีขอบเขตวิชาชีพครอบคลุมเรื่องใดบ้าง?",
+      "questionImage": "",
+      "answer": "การผลิต การผสม การปรุง การควบคุมคุณภาพ การจ่ายยา การส่งมอบยา<br> และการบริบาลทางเภสัชกรรม รวมถึงการคุ้มครองความปลอดภัยด้านยาแก่ผู้บริโภค",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::79",
+      "itemNo": "77",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สภาเภสัชกรรมมีบทบาทหน้าที่หลักตามกฎหมายเพื่อประโยชน์ของประชาชนอย่างไร?",
+      "questionImage": "",
+      "answer": "ควบคุมการประกอบวิชาชีพเภสัชกรรมให้อยู่ในมาตรฐาน จรรยาบรรณ และกฎหมาย<br> ออกใบอนุญาต พักใช้ หรือเพิกถอนใบประกอบวิชาชีพ และส่งเสริมการศึกษาต่อเนื่อง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::80",
+      "itemNo": "78",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "โทษทางจรรยาบรรณแห่งวิชาชีพเภสัชกรรมตามกฎหมายมี 5 ระดับ มีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ยกข้อกล่าวหา, 2. ว่ากล่าวตักเตือน, 3. ภาคทัณฑ์<br> 4. พักใช้ใบอนุญาต (ไม่เกิน 2 ปี) และ 5. เพิกถอนใบอนุญาตประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::81",
+      "itemNo": "79",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเภสัชกรที่ถูกสั่งพักใช้ใบอนุญาตยังคงปฏิบัติการจ่ายยาต่อไป จะมีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "มีความผิดทางอาญาฐานประกอบวิชาชีพเภสัชกรรมโดยไม่มีใบอนุญาต<br> มีโทษจำคุกไม่เกิน 3 ปี หรือปรับไม่เกิน 30,000 บาท หรือทั้งจำทั้งปรับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::82",
+      "itemNo": "80",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีใดที่สภาเภสัชกรรมสามารถมีมติสั่ง &#039;เพิกถอนใบอนุญาตประกอบวิชาชีพ&#039; ได้?",
+      "questionImage": "",
+      "answer": "ถูกศาลพิพากษาถึงที่สุดให้จำคุกในคดีเกี่ยวกับยาเสพติด คดีอาญาที่เสื่อมเสียเกียรติศักดิ์<br> หรือกระทำผิดจรรยาบรรณอย่างร้ายแรงจนก่อให้เกิดอันตรายถึงชีวิตแก่ประชาชน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::83",
+      "itemNo": "81",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หัวใจสำคัญอันดับแรกของจรรยาบรรณแห่งวิชาชีพเภสัชกรรมคืออะไร?",
+      "questionImage": "",
+      "answer": "ต้องถือเอาประโยชน์ สุขภาพ และความปลอดภัยของผู้ป่วยเป็นสำคัญสูงสุด<br> ไม่แสวงหาผลประโยชน์ทางการค้าจนละเลยความปลอดภัยของผู้ป่วย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::84",
+      "itemNo": "82",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรักษาความลับของผู้ป่วย (Patient Confidentiality) ทางเภสัชกรรมมีข้อยกเว้นเปิดเผยได้เมื่อใด?",
+      "questionImage": "",
+      "answer": "เปิดเผยได้เมื่อได้รับความยินยอมจากผู้ป่วย หรือปฏิบัติตามคำสั่งศาลตามกฎหมาย<br> หรือกรณีที่มีความจำเป็นเพื่อประโยชน์ด้านการควบคุมโรคติดต่ออันตรายต่อสาธารณะ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::85",
+      "itemNo": "83",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การส่งมอบใบประกอบวิชาชีพให้ผู้อื่นเปิดร้านยาโดยตนเองไม่ได้ไปปฏิบัติการจริง (แขวนป้าย) มีความผิดอย่างไร?",
+      "questionImage": "",
+      "answer": "ผิดจรรยาบรรณวิชาชีพอย่างร้ายแรง มีโทษพักใช้ใบอนุญาตประกอบวิชาชีพ (6 เดือนถึง 2 ปี)<br> และอาจถูกเพิกถอนใบอนุญาต รวมถึงมีความผิดทางอาญาตาม พ.ร.บ. ยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::86",
+      "itemNo": "84",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เภสัชกรสามารถโฆษณาตนเองหรือบริการทางวิชาชีพในลักษณะใดที่ถือว่าผิดจรรยาบรรณ?",
+      "questionImage": "",
+      "answer": "การโฆษณาโอ้อวดสรรพคุณ ความสามารถ หรือยกตนข่มผู้ประกอบวิชาชีพอื่น<br> การใช้คำว่าดีที่สุด เก่งที่สุด หรือการโฆษณาลดแลกแจกแถมยาเพื่อผลประโยชน์ทางการค้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::87",
+      "itemNo": "85",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรับผลประโยชน์หรือค่านายหน้า (Kickbacks) จากบริษัทยามีข้อห้ามทางจรรยาบรรณอย่างไร?",
+      "questionImage": "",
+      "answer": "ห้ามรับสินจ้าง ผลประโยชน์ หรือสิ่งตอบแทนใดๆ ที่มีผลต่อการเลือกใช้ยาแก่ผู้ป่วย<br> เภสัชกรต้องตัดสินใจเลือกยาตามหลักฐานทางวิชาการและประโยชน์ของผู้ป่วยอย่างเป็นกลาง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::88",
+      "itemNo": "86",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "ข้อกำหนดการศึกษาต่อเนื่องทางเภสัชศาสตร์ (CPE) ของสภาเภสัชกรรมมีเกณฑ์หน่วยกิตอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องเก็บหน่วยกิตการศึกษาต่อเนื่อง ไม่น้อยกว่า 100 หน่วยกิต ในรอบระยะเวลา 5 ปี<br> (โดยต้องเก็บอย่างน้อย 10 หน่วยกิตต่อปี) เพื่อรักษาสถานะผู้ประกอบวิชาชีพ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::89",
+      "itemNo": "87",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เมื่อใดที่เภสัชกรชุมชนมีหน้าที่ต้องส่งต่อผู้ป่วยไปยังแพทย์หรือโรงพยาบาลทันที?",
+      "questionImage": "",
+      "answer": "เมื่อผู้ป่วยมีอาการเตือนอันตราย (Red Flags) หรือมีอาการรุนแรงเกินขอบเขตที่ร้านยาดูแลได้<br> หรือสงสัยโรคติดเชื้อรุนแรง กล้ามเนื้อหัวใจขาดเลือด หรือภาวะฉุกเฉินทางสมอง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::90",
+      "itemNo": "88",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีพบผู้ป่วยตกอยู่ในภาวะฉุกเฉินวิกฤติต่อหน้า เภสัชกรมีหน้าที่ทางจรรยาบรรณอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องให้การปฐมพยาบาลหรือช่วยเหลือตามความรู้ความสามารถของตนทันทีตามหลักมนุษยธรรม<br> และประสานงานระบบการแพทย์ฉุกเฉิน (1669) เพื่อส่งต่ออย่างรวดเร็วที่สุด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::91",
+      "itemNo": "89",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กรณีใดที่เภสัชกรมีสิทธิและหน้าที่ในการปฏิเสธการจ่ายยาตามใบสั่งแพทย์?",
+      "questionImage": "",
+      "answer": "เมื่อตรวจสอบพบขนาดยาผิดพลาดอย่างรุนแรง เกิดอันตรกิริยาระหว่างยาที่คุกคามชีวิต<br> ผู้ป่วยมีประวัติแพ้ยาตัวนั้นรุนแรง หรือสงสัยว่ามีการปลอมแปลงใบสั่งยา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::92",
+      "itemNo": "90",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "เภสัชกรสามารถเปลี่ยนยาเป็นยาชื่อสามัญ (Generic Substitution) ในร้านยาได้ในกรณีใด?",
+      "questionImage": "",
+      "answer": "เปลี่ยนได้เมื่อเป็นยาชีวสมมูล (Bioequivalent) และแจ้งให้ผู้ป่วยทราบและยินยอม<br> เว้นแต่แพทย์ผู้สั่งยาจะระบุชัดเจนในใบสั่งยาว่า &#039;ห้ามเปลี่ยนยา&#039; (Do Not Substitute)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::93",
+      "itemNo": "91",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สิทธิผู้ป่วยเรื่อง Informed Consent ในการรับบริการทางเภสัชกรรมครอบคลุมอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "สิทธิในการรับทราบชื่อยา ข้อบ่งใช้ ประโยชน์ ผลข้างเคียงสำคัญ และความเสี่ยง<br> รวมถึงทางเลือกอื่น และมีสิทธิปฏิเสธการรักษาหลังจากได้รับข้อมูลครบถ้วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::94",
+      "itemNo": "92",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเกิดความผิดพลาดในการจ่ายยาผิดแก่ผู้ป่วย เภสัชกรควรมีแนวทางปฏิบัติอย่างไร?",
+      "questionImage": "",
+      "answer": "ต้องติดต่อผู้ป่วยทันทีเพื่อระงับการใช้ยา ให้คำแนะนำแก้ไข และส่งรักษาหากมีอันตราย<br> บันทึกรายงานความผิดพลาดอย่างซื่อสัตย์เพื่อนำไปปรับปรุงระบบป้องกันข้อผิดพลาดซ้ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::95",
+      "itemNo": "93",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หลักจริยธรรมการวิจัยในมนุษย์ตามรายงานเบลมองต์ (Belmont Report) มี 3 ข้อหลักอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. การเคารพในบุคคล (Respect for Persons/Autonomy) ได้รับความยินยอมโดยสมัครใจ<br> 2. การให้ประโยชน์และไม่ก่ออันตราย (Beneficence) และ 3. ความยุติธรรม (Justice)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::96",
+      "itemNo": "94",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "กลุ่มประชากรเปราะบาง (Vulnerable Populations) ในการวิจัยทางคลินิกมีกลุ่มใดบ้าง?",
+      "questionImage": "",
+      "answer": "เด็ก ผู้ป่วยวิกฤต สตรีมีครรภ์ ผู้ต้องขัง ผู้มีความบกพร่องทางสติปัญญา หรือผู้ใต้บังคับบัญชา<br> ต้องมีมาตรการคุ้มครองพิเศษและได้รับความยินยอมจากผู้แทนโดยชอบธรรม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::97",
+      "itemNo": "95",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "ปฏิญญาเฮลซิงกิ (Declaration of Helsinki) มีความสำคัญอย่างไรต่อการวิจัยยา?",
+      "questionImage": "",
+      "answer": "เป็นหลักจริยธรรมสากลของแพทยสมาคมโลกที่กำหนดว่า &#039;ประโยชน์และสวัสดิภาพของผู้เข้าร่วมวิจัย&#039;<br> ต้องมีความสำคัญเหนือกว่าผลประโยชน์ทางวิทยาศาสตร์และสังคมเสมอ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::98",
+      "itemNo": "96",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "พ.ร.บ. คุ้มครองผู้บริโภค พ.ศ. 2522 ให้ความคุ้มครองสิทธิขั้นพื้นฐานของผู้บริโภคอย่างไร?",
+      "questionImage": "",
+      "answer": "สิทธิที่จะได้รับข้อมูลข่าวสารที่ถูกต้องเพียงพอ, สิทธิในความปลอดภัยจากการใช้สินค้า<br> สิทธิที่จะได้รับการชดเชยเยียวยาความเสียหาย และสิทธิที่จะได้รับความเป็นธรรมในสัญญา",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::99",
+      "itemNo": "97",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "พ.ร.บ. ความรับผิดต่อความเสียหายที่เกิดขึ้นจากสินค้าที่ไม่ปลอดภัย พ.ศ. 2551 มีหลักการอย่างไร?",
+      "questionImage": "",
+      "answer": "กำหนดหลักความรับผิดโดยเคร่งครัด (Strict Liability) แก่ผู้ผลิตและผู้นำเข้ายา<br> ผู้เสียหายไม่ต้องพิสูจน์ความจงใจหรือประมาทเลินเล่อ เพียงพิสูจน์ว่าเกิดความเสียหายจากยานั้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::100",
+      "itemNo": "98",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "หากเภสัชกรพบเห็นการกระทำผิดกฎหมายร้ายแรงหรือยาปลอมในหน่วยงาน มีหน้าที่อย่างไร?",
+      "questionImage": "",
+      "answer": "มีหน้าที่แจ้งข้อมูลต่อสภาเภสัชกรรมหรือ อย. เพื่อคุ้มครองความปลอดภัยของสาธารณะ<br> โดยมีกฎหมายคุ้มครองพยานและผู้แจ้งเบาะแสจากการถูกกลั่นแกล้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::101",
+      "itemNo": "99",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "การรักษาขอบเขตความสัมพันธ์ระหว่างเภสัชกรกับผู้ป่วย (Professional Boundaries) คืออะไร?",
+      "questionImage": "",
+      "answer": "การรักษาระยะห่างที่เหมาะสม ไม่แสวงหาประโยชน์ส่วนตัว ทางเพศ หรือทางการเงินจากผู้ป่วย<br> และให้คำปรึกษาด้วยความเมตตา เคารพศักดิ์ศรี และเท่าเทียมกันทุกคน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::102",
+      "itemNo": "100",
+      "group": "1.Law Ethics",
+      "subTopic": "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)",
+      "track": "SAP",
+      "question": "สรุปคำปฏิญาณตนของเภสัชกรในการประกอบวิชาชีพเพื่อสังคม?",
+      "questionImage": "",
+      "answer": "จะใช้ความรู้ความสามารถเพื่อประโยชน์และความปลอดภัยด้านสุขภาพของเพื่อนมนุษย์<br> ด้วยความซื่อสัตย์สุจริต มีคุณธรรม และรักษาเกียรติแห่งวิชาชีพเภสัชกรรมตลอดไป",
       "answerImage": "",
       "note": ""
     }

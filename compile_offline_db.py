@@ -182,17 +182,30 @@ PRODUCT_TAB_NAMES = [
 meta_resp = service.spreadsheets().get(spreadsheetId=PRIVATE_SID).execute()
 existing_titles = [s['properties']['title'] for s in meta_resp.get('sheets', [])]
 
+SYSTEM_SKIP_PREFIXES = ('log_', 'report_', 'eval_', 'evaluation_', 'users', 'progress', 'config', 'สารบัญ', 'index', 'template', 'sessions', 'history')
+
 SAP_TAB_NAMES = [
     t for t in existing_titles
-    if (t.startswith('SAP') or 'Social' in t or 'Admin' in t or 'Laws' in t)
+    if (t.startswith('SAP') or 'Social' in t or 'Admin' in t or 'Law' in t)
     and t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES
+]
+
+OTHER_DATA_TABS = [
+    t for t in existing_titles
+    if t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES and t not in SAP_TAB_NAMES
+    and not any(t.lower().startswith(p) for p in SYSTEM_SKIP_PREFIXES)
 ]
 
 valid_clinic = [t for t in CLINIC_TAB_NAMES if t in existing_titles]
 valid_product = [t for t in PRODUCT_TAB_NAMES if t in existing_titles]
 valid_sap = [t for t in SAP_TAB_NAMES if t in existing_titles]
 
-all_ordered_tabs = [(t, 'Clinic') for t in valid_clinic] + [(t, 'Product') for t in valid_product] + [(t, 'SAP') for t in valid_sap]
+all_ordered_tabs = (
+    [(t, 'Clinic') for t in valid_clinic]
+    + [(t, 'Product') for t in valid_product]
+    + [(t, 'SAP') for t in valid_sap]
+    + [(t, 'Clinic') for t in OTHER_DATA_TABS]
+)
 
 # ── Filter Targets based on Mode & Query ──
 mode = args.mode.lower()
@@ -227,7 +240,7 @@ if not target_tabs:
 print(f"🎯 Target sheets to compile ({len(target_tabs)} total): {[t for t, _ in target_tabs]}")
 
 # ── Fetch Data Only for Target Tabs ──
-ranges_to_fetch = [f"{t}!A1:H500" for t, _ in target_tabs]
+ranges_to_fetch = [f"{t}!A1:I1000" for t, _ in target_tabs]
 sheet_meta = service.spreadsheets().get(
     spreadsheetId=PRIVATE_SID,
     ranges=ranges_to_fetch,
@@ -502,139 +515,199 @@ else:
     categories_list = []
     offline_cards_map = {}
 
+def infer_track_for_group(group_name, fallback_track):
+    if group_name in CLINIC_TAB_NAMES:
+        return 'Clinic'
+    if group_name in PRODUCT_TAB_NAMES:
+        return 'Product'
+    if group_name in SAP_TAB_NAMES or 'law' in group_name.lower() or 'sap' in group_name.lower():
+        return 'SAP'
+    return fallback_track
+
+grouped_cards_buffer = {}
+grouped_subtopics_buffer = {}
+grouped_track_buffer = {}
+
+# Pre-seed known empty category tabs so 0-card categories remain visible
+for title, track in target_tabs:
+    if title in CLINIC_TAB_NAMES or title in PRODUCT_TAB_NAMES or title in SAP_TAB_NAMES:
+        grouped_cards_buffer.setdefault(title, [])
+        grouped_subtopics_buffer.setdefault(title, set())
+        grouped_track_buffer.setdefault(title, track)
+
 # Process each target tab
 for title, track in target_tabs:
     sheet = sheets_dict.get(title)
-    cards_in_tab = []
-    subtopics_set = set()
-    
-    if sheet:
-        data = sheet.get('data', [])
-        rows = []
-        for grid in data:
-            rows.extend(grid.get('rowData', []))
-        for r_idx in range(2, len(rows)):
-            row = rows[r_idx]
-            cells = row.get('values', [])
-            if not cells:
-                continue
-                
-            def get_val(idx):
-                if idx < len(cells):
-                    c = cells[idx]
-                    formula = c.get('userEnteredValue', {}).get('formulaValue', '')
-                    if formula and 'IMAGE' in formula.upper():
-                        m = re.search(r'["\']([^"\']+)["\']', formula)
-                        if m:
-                            return m.group(1)
-                    return c.get('formattedValue') or c.get('userEnteredValue', {}).get('stringValue') or str(c.get('userEnteredValue', {}).get('numberValue', ''))
+    if not sheet:
+        continue
+
+    data = sheet.get('data', [])
+    rows = []
+    for grid in data:
+        rows.extend(grid.get('rowData', []))
+
+    if len(rows) < 2:
+        continue
+
+    # Check if this tab is a valid Flashcard sheet (Row 2 Col B has 'คำถาม' or 'Question', or known tab)
+    hdr_cells = rows[1].get('values', [])
+    hdr_b = (hdr_cells[1].get('formattedValue') or hdr_cells[1].get('userEnteredValue', {}).get('stringValue', '')) if len(hdr_cells) > 1 else ''
+    is_known_tab = (title in CLINIC_TAB_NAMES or title in PRODUCT_TAB_NAMES or title in SAP_TAB_NAMES)
+    if not is_known_tab and ('คำถาม' not in hdr_b and 'Question' not in hdr_b):
+        continue
+
+    tab_card_count = 0
+    for r_idx in range(2, len(rows)):
+        row = rows[r_idx]
+        cells = row.get('values', [])
+        if not cells:
+            continue
+
+        def get_val(idx):
+            if idx < len(cells):
+                c = cells[idx]
+                formula = c.get('userEnteredValue', {}).get('formulaValue', '')
+                if formula and 'IMAGE' in formula.upper():
+                    m = re.search(r'["\']([^"\']+)["\']', formula)
+                    if m:
+                        return m.group(1)
+                return c.get('formattedValue') or c.get('userEnteredValue', {}).get('stringValue') or str(c.get('userEnteredValue', {}).get('numberValue', ''))
+            return ""
+
+        colA = get_val(0).strip()
+        colB = get_val(1).strip()
+
+        if 'กลับหน้าสารบัญ' in colA or colA == 'ข้อที่' or colB in ['Question', 'คำถาม', 'Question / คำถาม', 'คำถาม / Question']:
+            continue
+        if not colA and not colB:
+            continue
+
+        q_cell = cells[1] if len(cells) > 1 else {}
+        q_url = get_val(2).strip()
+        a_cell = cells[3] if len(cells) > 3 else {}
+        a_url = get_val(4).strip()
+        subtopic = get_val(5).strip()
+        note = get_val(6).strip()
+
+        q_html = rich_text_to_html(q_cell) or colB
+        a_html = rich_text_to_html(a_cell) or get_val(3).strip()
+
+        def to_direct_image_url(u):
+            if not u: return ""
+            u = u.strip()
+            if u.startswith('images/') or u.startswith('./images/'): return u
+            if not (u.startswith('http://') or u.startswith('https://')):
+                if u.endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif')):
+                    return f"images/{u}"
                 return ""
+            m = re.search(r'/file/d/([a-zA-Z0-9_-]+)', u)
+            if not m:
+                m = re.search(r'[?&]id=([a-zA-Z0-9_-]+)', u)
+            if m:
+                return f"https://lh3.googleusercontent.com/d/{m.group(1)}"
+            return u
 
-            colA = get_val(0).strip()
-            colB = get_val(1).strip()
-            
-            if 'กลับหน้าสารบัญ' in colA or colA == 'ข้อที่' or colB in ['Question', 'คำถาม', 'Question / คำถาม', 'คำถาม / Question']:
-                continue
-            if not colA and not colB:
-                continue
-                
-            q_cell = cells[1] if len(cells) > 1 else {}
-            q_url = get_val(2).strip()
-            a_cell = cells[3] if len(cells) > 3 else {}
-            a_url = get_val(4).strip()
-            subtopic = get_val(5).strip()
-            note = get_val(6).strip()
-            
-            q_html = rich_text_to_html(q_cell) or colB
-            a_html = rich_text_to_html(a_cell) or get_val(3).strip()
-            
-            if subtopic:
-                subtopics_set.add(subtopic)
+        q_img_final = to_direct_image_url(q_url)
+        if not q_img_final:
+            q_img_final = in_cell_images_map.get((title, r_idx + 1, 2), "")
 
-            def to_direct_image_url(u):
-                if not u: return ""
-                u = u.strip()
-                if u.startswith('images/') or u.startswith('./images/'): return u
-                if not (u.startswith('http://') or u.startswith('https://')):
-                    if u.endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif')):
-                        return f"images/{u}"
-                    return ""
-                m = re.search(r'/file/d/([a-zA-Z0-9_-]+)', u)
-                if not m:
-                    m = re.search(r'[?&]id=([a-zA-Z0-9_-]+)', u)
-                if m:
-                    return f"https://lh3.googleusercontent.com/d/{m.group(1)}"
-                return u
+        a_img_final = to_direct_image_url(a_url)
+        if not a_img_final:
+            a_img_final = in_cell_images_map.get((title, r_idx + 1, 4), "")
 
-            q_img_final = to_direct_image_url(q_url)
-            if not q_img_final:
-                q_img_final = in_cell_images_map.get((title, r_idx + 1, 2), "")
+        track_col = get_val(7).strip()
+        actual_track = track
+        if track_col:
+            for valid_t in ['Clinic', 'Product', 'SAP']:
+                if track_col.lower() == valid_t.lower():
+                    actual_track = valid_t
+                    break
 
-            a_img_final = to_direct_image_url(a_url)
-            if not a_img_final:
-                a_img_final = in_cell_images_map.get((title, r_idx + 1, 4), "")
+        # Column I (index 8): Main Category / Multi-Category (comma/semicolon/pipe separated)
+        colI = get_val(8).strip()
+        if colI:
+            target_groups = [g.strip() for g in re.split(r'[,;|]', colI) if g.strip()]
+            if not target_groups:
+                target_groups = [title]
+        else:
+            target_groups = [title]
 
-            track_col = get_val(7).strip()
-            actual_track = track
-            if track_col:
-                for valid_t in ['Clinic', 'Product', 'SAP']:
-                    if track_col.lower() == valid_t.lower():
-                        actual_track = valid_t
-                        break
+        tab_card_count += 1
+        item_no_val = colA if colA else str(tab_card_count)
 
+        for grp in target_groups:
+            grp_track = infer_track_for_group(grp, actual_track)
             card_obj = {
                 "id": f"{title}::{r_idx + 1}",
-                "itemNo": colA if colA else str(len(cards_in_tab) + 1),
-                "group": title,
-                "subTopic": subtopic if subtopic else title,
-                "track": actual_track,
+                "itemNo": item_no_val,
+                "group": grp,
+                "subTopic": subtopic if subtopic else grp,
+                "track": grp_track,
                 "question": q_html,
                 "questionImage": q_img_final,
                 "answer": a_html,
                 "answerImage": a_img_final,
                 "note": note
             }
-            cards_in_tab.append(card_obj)
+            grouped_cards_buffer.setdefault(grp, []).append(card_obj)
+            if subtopic:
+                grouped_subtopics_buffer.setdefault(grp, set()).add(subtopic)
+            else:
+                grouped_subtopics_buffer.setdefault(grp, set())
+            grouped_track_buffer.setdefault(grp, grp_track)
 
-    # Upsert cards into map
-    offline_cards_map[title] = cards_in_tab
+    print(f"  📄 Tab [{title}]: parsed {tab_card_count} rows")
 
-    # Upsert into categories_list
-    cat_entry = next((c for c in categories_list if c.get('name') == title), None)
+# Upsert grouped categories into offline_cards_map and categories_list
+for grp_name, cards_list in grouped_cards_buffer.items():
+    subtopics_set = grouped_subtopics_buffer.get(grp_name, set())
+    grp_track = grouped_track_buffer.get(grp_name, 'Clinic')
+
+    offline_cards_map[grp_name] = cards_list
+
+    cat_entry = next((c for c in categories_list if c.get('name') == grp_name), None)
     if cat_entry:
-        cat_entry['count'] = len(cards_in_tab)
+        cat_entry['count'] = len(cards_list)
         cat_entry['subtopics'] = sorted(list(subtopics_set))
-        cat_entry['track'] = track
+        cat_entry['track'] = grp_track
     else:
         categories_list.append({
-            "name": title,
-            "track": track,
-            "count": len(cards_in_tab),
+            "name": grp_name,
+            "track": grp_track,
+            "count": len(cards_list),
             "subtopics": sorted(list(subtopics_set))
         })
 
-    status_icon = "✅" if cards_in_tab else "⚪"
-    print(f"  {status_icon} [{track:7}] {title:30}: {len(cards_in_tab):3} cards, {len(subtopics_set):2} subtopics")
+    status_icon = "✅" if cards_list else "⚪"
+    print(f"  {status_icon} [{grp_track:7}] {grp_name:30}: {len(cards_list):3} cards, {len(subtopics_set):2} subtopics")
 
-# ── Reorder categories_list according to all_ordered_tabs ──
-tab_order = {t: idx for idx, (t, _) in enumerate(all_ordered_tabs)}
-categories_list.sort(key=lambda c: tab_order.get(c.get('name', ''), 999))
+# ── Reorder categories_list according to canonical order ──
+canonical_order = CLINIC_TAB_NAMES + PRODUCT_TAB_NAMES + SAP_TAB_NAMES
+tab_order = {t: idx for idx, t in enumerate(canonical_order)}
+categories_list.sort(key=lambda c: (tab_order.get(c.get('name', ''), 999), c.get('name', '')))
 
-# ── Rebuild Aggregations for OFFLINE_ALL_CARDS_BY_TRACK ──
+# ── Rebuild Aggregations for OFFLINE_ALL_CARDS_BY_TRACK (deduplicated by card.id) ──
 offline_all_cards = {
     'clinic': [],
     'product': [],
     'sap': [],
     'all': []
 }
+seen_by_track = {'clinic': set(), 'product': set(), 'sap': set(), 'all': set()}
 
-for t, default_track in all_ordered_tabs:
-    cards = offline_cards_map.get(t, [])
+for cat in categories_list:
+    grp_name = cat['name']
+    default_track = cat.get('track', 'Clinic')
+    cards = offline_cards_map.get(grp_name, [])
     for card in cards:
+        cid = card.get('id')
         act_trk = card.get('track', default_track).lower()
-        if act_trk in offline_all_cards:
+        if act_trk in offline_all_cards and cid not in seen_by_track[act_trk]:
             offline_all_cards[act_trk].append(card)
-        offline_all_cards['all'].append(card)
+            seen_by_track[act_trk].add(cid)
+        if cid not in seen_by_track['all']:
+            offline_all_cards['all'].append(card)
+            seen_by_track['all'].add(cid)
 
 total_cards = len(offline_all_cards['all'])
 

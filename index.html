@@ -3607,7 +3607,10 @@ window.google.script.run = (function() {
       const shortName = cat.name.replace(/^Product\s*Group\s*\d+:?\s*/i, '').replace(/^\d+\.\s*/, '').split(/[:(（]/)[0].trim();
       sel.innerHTML += `<option value="${cat.name}">${shortName} (${cat.count})</option>`;
 
-      const confCat = Object.values(userProgress).filter(p => p.category === cat.name && p.status === 'มั่นใจ').length;
+      const deckCards = (window.OFFLINE_CARDS && window.OFFLINE_CARDS[cat.name]) || null;
+      const confCat = deckCards
+        ? deckCards.filter(c => c && userProgress[c.id] && userProgress[c.id].status === 'มั่นใจ').length
+        : Object.values(userProgress).filter(p => p.category === cat.name && p.status === 'มั่นใจ').length;
       const pct     = cat.count ? Math.round((confCat / cat.count) * 100) : 0;
       const pctBadgeClass = pct > 0 ? '' : 'zero';
       const cardClass = norm === 'product' ? 'product-card' : norm === 'sap' ? 'sap-card' : 'clinic-card';
