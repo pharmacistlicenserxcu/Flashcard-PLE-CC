@@ -1196,6 +1196,74 @@
       }
     }
 
+    /* ══ QUICK SEARCH & CARD NAVIGATOR MODAL ══ */
+    .cnav-status-strip {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
+      padding: 8px 12px; margin-bottom: 12px; font-size: 12px; color: var(--ink-soft);
+      font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums;
+    }
+    .cnav-search-bar {
+      display: flex; gap: 8px; margin-bottom: 12px;
+    }
+    .cnav-search-input {
+      flex: 1; min-width: 0; padding: 8px 12px;
+      border: 1px solid var(--border); border-radius: 8px; background: var(--card);
+      font-family: inherit; font-size: 13px; color: var(--ink); outline: none;
+      transition: border-color 0.15s var(--ease);
+    }
+    .cnav-search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(14, 116, 144, 0.12); }
+    .cnav-filter-row {
+      display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 8px;
+    }
+    .cnav-filter-pill {
+      padding: 4px 12px; border-radius: 16px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--ink-soft); font-family: inherit;
+      font-size: 12px; font-weight: 500; cursor: pointer; white-space: nowrap;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease);
+    }
+    .cnav-filter-pill.active {
+      background: var(--accent); border-color: var(--accent); color: #ffffff; font-weight: 600;
+    }
+    .cnav-body-scroll { max-height: 50vh; overflow-y: auto; padding: 4px 2px; }
+    .cnav-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 6px; }
+    .cnav-num-btn {
+      height: 36px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--ink); font-size: 12px; font-weight: 600;
+      font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: border-color 0.12s var(--ease), background-color 0.12s var(--ease), transform 0.1s var(--ease);
+    }
+    .cnav-num-btn:hover { border-color: var(--accent); }
+    .cnav-num-btn:active { transform: scale(0.96); }
+    .cnav-num-btn.is-confident { background: var(--confident-soft); border-color: var(--confident-border); color: var(--confident); }
+    .cnav-num-btn.is-unsure { background: var(--unsure-soft); border-color: var(--unsure-border); color: var(--unsure); }
+    .cnav-num-btn.is-current { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .cnav-search-list { display: flex; flex-direction: column; gap: 6px; }
+    .cnav-search-item {
+      text-align: left; padding: 10px 12px; border: 1px solid var(--border);
+      border-radius: 8px; background: var(--card); cursor: pointer;
+      display: flex; align-items: flex-start; gap: 10px; font-family: inherit;
+      transition: border-color 0.12s var(--ease), background-color 0.12s var(--ease);
+    }
+    .cnav-search-item:hover { border-color: var(--accent); background: var(--bg); }
+    .cnav-search-num {
+      flex-shrink: 0; min-width: 48px; text-align: center; padding: 2px 6px; border-radius: 6px;
+      font-size: 11px; font-weight: 600; font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums;
+      background: var(--bg); color: var(--ink); border: 1px solid var(--border);
+    }
+    .cnav-search-num.is-confident { background: var(--confident-soft); border-color: var(--confident-border); color: var(--confident); }
+    .cnav-search-num.is-unsure { background: var(--unsure-soft); border-color: var(--unsure-border); color: var(--unsure); }
+    .cnav-search-num.is-current { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .cnav-search-text {
+      flex: 1; font-size: 12.5px; color: var(--ink); line-height: 1.45;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .cnav-footer {
+      margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    }
+
     .btn-admin-edit-card {
       background: #fef3c7; border: 1px solid #fde68a; color: #92400e;
       border-radius: var(--r-sm); padding: 3px 8px; font-size: 11px;
@@ -1436,6 +1504,9 @@
       </div>
       
       <div class="topbar-right">
+        <button class="icon-btn" id="btnOpenCardNav" onclick="openCardNavigatorModal()" title="ค้นหาและเลือกข้อ">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
         <button class="icon-btn" onclick="openReportHistoryModal()" title="สถานะแจ้งแก้ไข">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
         </button>
@@ -1486,7 +1557,7 @@
       </div>
 
       <div class="progress-row">
-        <span class="progress-count" id="progressCount">0/0</span>
+        <span class="progress-count" id="progressCount" onclick="openCardNavigatorModal()" title="คลิกเพื่อเลือกข้อ" style="cursor:pointer;">0/0</span>
         <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
         <span class="progress-count" id="progressPct" style="color:var(--confident)">0%</span>
       </div>
@@ -1564,7 +1635,7 @@
           <button class="nav-arrow" id="prevBtn" onclick="goPrev()" aria-label="ข้อก่อนหน้า" title="ข้อก่อนหน้า">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
           </button>
-          <span class="card-index" id="cardIndexText">0 / 0</span>
+          <span class="card-index" id="cardIndexText" onclick="openCardNavigatorModal()" title="คลิกเพื่อเลือกข้อ" style="cursor:pointer;">0 / 0</span>
           <button class="nav-arrow" id="nextBtn" onclick="goNext()" aria-label="ข้อถัดไป" title="ข้อถัดไป">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
           </button>
@@ -2201,6 +2272,43 @@
 
   <div class="lightbox-overlay" id="imgLightboxModal" onclick="closeImgLightbox()">
     <img class="lightbox-img" id="lightboxImg" src="" alt="ขยายรูปภาพ" onclick="event.stopPropagation()">
+  </div>
+
+  <!-- Quick Search & Card Navigator Modal -->
+  <div class="modal-overlay" id="cardNavigatorModal" onclick="if(event.target===this) closeCardNavigatorModal()">
+    <div class="modal-box" style="max-width: 560px;">
+      <div class="modal-head">
+        <h3>ค้นหาและเลือกข้อ Flashcard</h3>
+        <button class="modal-close" onclick="closeCardNavigatorModal()">✕</button>
+      </div>
+
+      <div class="cnav-status-strip">
+        <span id="cnavModeBadge">ทบทวนตามลำดับ</span>
+        <span id="cnavProgressSummary">0 / 0</span>
+      </div>
+
+      <div class="cnav-search-bar">
+        <input type="text" id="cnavSearchInput" class="cnav-search-input"
+               placeholder="พิมพ์เลขข้อ (เช่น 25) หรือคำค้นในโจทย์ / เฉลย..."
+               oninput="renderCardNavigatorContent()"
+               onkeydown="handleCardNavSearchKeyDown(event)">
+        <button class="icon-btn" onclick="clearCardNavSearch()" title="ล้างคำค้น" style="width:auto; padding:0 12px; font-size:12px;">ล้าง</button>
+      </div>
+
+      <div class="cnav-filter-row" id="cnavFilterRow">
+        <button class="cnav-filter-pill active" data-filter="all" onclick="setCardNavFilter('all')">ทั้งหมด</button>
+        <button class="cnav-filter-pill" data-filter="new" onclick="setCardNavFilter('new')">ยังไม่ทำ</button>
+        <button class="cnav-filter-pill" data-filter="unsure" onclick="setCardNavFilter('unsure')">ไม่มั่นใจ</button>
+        <button class="cnav-filter-pill" data-filter="confident" onclick="setCardNavFilter('confident')">มั่นใจ</button>
+      </div>
+
+      <div class="cnav-body-scroll" id="cnavBodyContainer"></div>
+
+      <div class="cnav-footer">
+        <button class="lobby-tool-btn" onclick="restartFromCardNavigator()" style="padding:6px 12px; font-size:12px;">เริ่มข้อ 1 ใหม่</button>
+        <button class="lobby-tool-btn" onclick="closeCardNavigatorModal()" style="padding:6px 14px; font-size:12px;">ปิด</button>
+      </div>
+    </div>
   </div>
 
   <div class="toast" id="toast"></div>
@@ -4186,6 +4294,148 @@ window.google.script.run = (function() {
     clearSavedStudyPosition(currentCategory, currentSubTopic);
     renderCard('prev');
     showToast('เริ่มทบทวนรอบใหม่');
+  }
+
+  // ─── QUICK SEARCH & CARD NAVIGATOR ───
+  let cardNavCurrentFilter = 'all';
+
+  function openCardNavigatorModal() {
+    if (!viewCards || viewCards.length === 0) {
+      showToast('ยังไม่มีการ์ดในชุดนี้');
+      return;
+    }
+    cardNavCurrentFilter = 'all';
+    document.querySelectorAll('#cnavFilterRow .cnav-filter-pill').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.filter === 'all');
+    });
+    const inp = document.getElementById('cnavSearchInput');
+    if (inp) inp.value = '';
+
+    const modeBadge = document.getElementById('cnavModeBadge');
+    if (modeBadge) {
+      modeBadge.textContent = studyMethod === 'smart' ? 'Smart Mode' : (isRandomMode ? 'โหมดสุ่มโจทย์' : 'ทบทวนตามลำดับ');
+    }
+
+    const confCount = viewCards.filter(c => cardStatus(c) === 'มั่นใจ').length;
+    const unsureCount = viewCards.filter(c => cardStatus(c) === 'ไม่มั่นใจ').length;
+    const progEl = document.getElementById('cnavProgressSummary');
+    if (progEl) {
+      progEl.textContent = `ข้อ ${currentIndex + 1}/${viewCards.length} · มั่นใจ ${confCount} · ไม่มั่นใจ ${unsureCount}`;
+    }
+
+    renderCardNavigatorContent();
+    const modal = document.getElementById('cardNavigatorModal');
+    if (modal) modal.classList.add('show');
+    if (inp) setTimeout(() => inp.focus(), 80);
+  }
+
+  function closeCardNavigatorModal() {
+    const modal = document.getElementById('cardNavigatorModal');
+    if (modal) modal.classList.remove('show');
+  }
+
+  function clearCardNavSearch() {
+    const inp = document.getElementById('cnavSearchInput');
+    if (inp) { inp.value = ''; inp.focus(); }
+    renderCardNavigatorContent();
+  }
+
+  function setCardNavFilter(filterKey) {
+    cardNavCurrentFilter = filterKey;
+    document.querySelectorAll('#cnavFilterRow .cnav-filter-pill').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.filter === filterKey);
+    });
+    renderCardNavigatorContent();
+  }
+
+  function handleCardNavSearchKeyDown(e) {
+    if (e.key === 'Enter') {
+      const val = (document.getElementById('cnavSearchInput')?.value || '').trim();
+      if (/^\d+$/.test(val)) {
+        const targetNum = parseInt(val, 10);
+        if (targetNum >= 1 && targetNum <= viewCards.length) {
+          e.preventDefault();
+          jumpToFlashcard(targetNum - 1);
+        }
+      }
+    } else if (e.key === 'Escape') {
+      closeCardNavigatorModal();
+    }
+  }
+
+  function renderCardNavigatorContent() {
+    const container = document.getElementById('cnavBodyContainer');
+    if (!container || !viewCards) return;
+
+    const query = (document.getElementById('cnavSearchInput')?.value || '').trim().toLowerCase();
+    const isPureNumber = /^\d+$/.test(query);
+
+    const matched = [];
+    for (let i = 0; i < viewCards.length; i++) {
+      const c = viewCards[i];
+      if (!c) continue;
+      const st = cardStatus(c);
+      const statusKey = st === 'มั่นใจ' ? 'confident' : (st === 'ไม่มั่นใจ' ? 'unsure' : 'new');
+
+      if (cardNavCurrentFilter !== 'all' && statusKey !== cardNavCurrentFilter) continue;
+
+      if (query) {
+        const numStr = String(i + 1);
+        if (isPureNumber) {
+          if (!numStr.includes(query)) continue;
+        } else {
+          const cleanQ = (c.question || '').replace(/<[^>]*>/g, '');
+          const cleanA = (c.answer || '').replace(/<[^>]*>/g, '');
+          const hay = `${numStr} ${cleanQ} ${cleanA} ${c.subTopic || ''} ${c.group || ''}`.toLowerCase();
+          if (!hay.includes(query)) continue;
+        }
+      }
+      matched.push({ idx: i, card: c, statusKey });
+    }
+
+    if (matched.length === 0) {
+      container.innerHTML = '<div style="text-align:center; padding:24px; color:var(--ink-faint); font-size:13px;">ไม่พบการ์ดที่ตรงกับเงื่อนไข</div>';
+      return;
+    }
+
+    if (query && !isPureNumber) {
+      container.innerHTML = '<div class="cnav-search-list">' + matched.slice(0, 80).map(item => {
+        const cls = item.idx === currentIndex ? 'is-current' : (item.statusKey === 'confident' ? 'is-confident' : (item.statusKey === 'unsure' ? 'is-unsure' : ''));
+        const rawText = (item.card.question || '').replace(/<[^>]*>/g, '').trim();
+        const safeText = escapeHtml(rawText || '-');
+        const subMeta = item.card.subTopic ? `<div style="font-size:11px; color:var(--ink-faint); margin-bottom:2px;">${escapeHtml(item.card.subTopic)}</div>` : '';
+        return `
+          <button class="cnav-search-item" onclick="jumpToFlashcard(${item.idx})">
+            <span class="cnav-search-num ${cls}">ข้อ ${item.idx + 1}</span>
+            <span class="cnav-search-text">${subMeta}${safeText}</span>
+          </button>`;
+      }).join('') + (matched.length > 80 ? `<div style="text-align:center; font-size:11.5px; color:var(--ink-faint); padding:6px;">แสดง 80 จาก ${matched.length} ข้อที่ตรงกัน</div>` : '') + '</div>';
+    } else {
+      container.innerHTML = '<div class="cnav-grid">' + matched.map(item => {
+        const cls = item.idx === currentIndex ? 'is-current' : (item.statusKey === 'confident' ? 'is-confident' : (item.statusKey === 'unsure' ? 'is-unsure' : ''));
+        return `<button class="cnav-num-btn ${cls}" onclick="jumpToFlashcard(${item.idx})" title="ไปที่ข้อ ${item.idx + 1}">${item.idx + 1}</button>`;
+      }).join('') + '</div>';
+    }
+  }
+
+  function jumpToFlashcard(targetIdx) {
+    if (!viewCards || targetIdx < 0 || targetIdx >= viewCards.length) return;
+    isReviewFinished = false;
+    currentIndex = targetIdx;
+    closeCardNavigatorModal();
+    renderCard();
+    renderProgress();
+    showToast(`ไปที่ข้อ ${targetIdx + 1}/${viewCards.length}`);
+  }
+
+  function restartFromCardNavigator() {
+    closeCardNavigatorModal();
+    if (studyMethod === 'smart') {
+      initSmartLearningQueue(true);
+      showToast('เริ่ม Smart Mode รอบใหม่');
+    } else {
+      restartReview();
+    }
   }
 
   function markCard(status) {
