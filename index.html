@@ -812,6 +812,24 @@
       font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px; white-space: nowrap;
     }
 
+    .lobby-resume-bar {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px 16px; margin-bottom: 16px; box-shadow: var(--shadow-sm);
+      display: none; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .lobby-resume-bar.show { display: flex; }
+    .lobby-resume-info { display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1; }
+    .lobby-resume-meta { min-width: 0; }
+    .lobby-resume-title { font-size: 13.5px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .lobby-resume-sub { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; font-size: 12px; color: var(--ink-soft); margin-top: 2px; }
+    .lobby-resume-btn {
+      padding: 8px 14px; border-radius: 8px; border: none; background: var(--accent); color: #fff;
+      font-family: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; white-space: nowrap;
+      transition: background-color 0.15s var(--ease), transform 0.12s var(--ease);
+    }
+    .lobby-resume-btn:hover { background: var(--accent-hover); }
+    .lobby-resume-btn:active { transform: scale(0.98); }
+
     .lobby-section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
     .lobby-section-head h3 { font-size: 13px; font-weight: 600; color: var(--ink-soft); }
 
@@ -1336,6 +1354,17 @@
         <p id="lobbyGreetingTrackDesc">16 หมวดวิชาเตรียมสอบใบประกอบวิชาชีพ</p>
       </div>
       <div class="lobby-streak-badge" id="lobbyStreakBadge">กำลังโหลด</div>
+    </div>
+
+    <div class="lobby-resume-bar" id="lobbyResumeBar">
+      <div class="lobby-resume-info">
+        <span class="deck-dot clinic" id="lobbyResumeDot"></span>
+        <div class="lobby-resume-meta">
+          <div class="lobby-resume-title" id="lobbyResumeTitle">-</div>
+          <div class="lobby-resume-sub" id="lobbyResumeSub">-</div>
+        </div>
+      </div>
+      <button class="lobby-resume-btn" onclick="resumeLastStudySession()">อ่านต่อ</button>
     </div>
 
     <div class="lobby-section-head">
@@ -2644,7 +2673,7 @@ window.google.script.run = (function() {
       saveProgress: function(cardId, group, question, status, token, track) {
         try {
           var p = JSON.parse(localStorage.getItem('flashcard_progress_offline') || '{}');
-          p[cardId] = { status: status, timestamp: new Date().toISOString() };
+          p[cardId] = { category: group, question: question, status: status, timestamp: new Date().toISOString(), track: track };
           localStorage.setItem('flashcard_progress_offline', JSON.stringify(p));
           if (successFn) setTimeout(function() { successFn({ success: true }); }, 5);
         } catch(e) {}
@@ -3438,6 +3467,23 @@ window.google.script.run = (function() {
     }).length;
     document.getElementById('lobbyStreakBadge').textContent = todayTotal > 0 ? `วันนี้ ${todayTotal} ข้อ` : `เริ่มทบทวน`;
 
+    // Show "Continue where you left off" banner if last session exists
+    const resumeBar = document.getElementById('lobbyResumeBar');
+    if (resumeBar) {
+      const lastSess = getLastStudySession();
+      if (lastSess && lastSess.category) {
+        const shortCat = lastSess.category.replace(/^Product\s*Group\s*\d+:?\s*/i, '').replace(/^\d+\.\s*/, '').split(/[:(（]/)[0].trim();
+        const subText = lastSess.subTopic ? ` · ${lastSess.subTopic}` : '';
+        const modeText = lastSess.studyMethod === 'smart' ? 'Smart Mode' : `ข้อ ${lastSess.index + 1}/${lastSess.total || '?'}`;
+        document.getElementById('lobbyResumeDot').className = `deck-dot ${normalizeTrack(lastSess.track)}`;
+        document.getElementById('lobbyResumeTitle').textContent = `${shortCat}${subText}`;
+        document.getElementById('lobbyResumeSub').textContent = `อ่านค้างไว้ · ${modeText}`;
+        resumeBar.classList.add('show');
+      } else {
+        resumeBar.classList.remove('show');
+      }
+    }
+
     // Show Create Card Button in Lobby for Admins Only
     const isAdmin = (typeof isUserAllowedAdmin === 'function') && currentUser && isUserAllowedAdmin(currentUser.username);
     const btnCreate = document.getElementById('btnLobbyCreateCard');
@@ -3457,6 +3503,10 @@ window.google.script.run = (function() {
       const pctBadgeClass = pct > 0 ? '' : 'zero';
       const cardClass = norm === 'product' ? 'product-card' : norm === 'sap' ? 'sap-card' : 'clinic-card';
       const fillClass = norm === 'product' ? 'product-fill' : norm === 'sap' ? 'sap-fill' : 'clinic-fill';
+      const savedPos = getSavedStudyPosition(cat.name, null);
+      const countText = (savedPos && savedPos.index > 0 && cat.count > 0)
+        ? `ถึงข้อ ${Math.min(savedPos.index + 1, cat.count)}/${cat.count}`
+        : `${cat.count} ข้อ`;
 
       html += `
         <div class="deck-card ${cardClass}" onclick="enterStudyFromDeck('${cat.name.replace(/'/g,"\\'")}', 'standard', null, '${cat.track}')">
@@ -3465,7 +3515,7 @@ window.google.script.run = (function() {
             <span class="deck-pct-badge ${pctBadgeClass}">${pct}%</span>
           </div>
           <div class="deck-name">${shortName}</div>
-          <div class="deck-count">${cat.count} ข้อ</div>
+          <div class="deck-count">${countText}</div>
           <div class="deck-bar"><div class="deck-bar-fill ${fillClass}" style="width:${pct}%"></div></div>
         </div>`;
     });
@@ -3546,19 +3596,163 @@ window.google.script.run = (function() {
     }
   }
 
-  function initSmartLearningQueue() {
+  // ─── STUDY POSITION & RESUME PERSISTENCE ───
+  const LS_STUDY_POS_PREFIX = 'ple_study_pos_v1';
+  const LS_SMART_POS_PREFIX = 'ple_smart_pos_v1';
+  const LS_LAST_SESSION_PREFIX = 'ple_last_session_v1';
+
+  function getStudyUserKey() {
+    return (currentUser && currentUser.username) ? String(currentUser.username).trim().toLowerCase() : 'anonymous';
+  }
+
+  function getStudyPosKey(catName, subTopic) {
+    const u = getStudyUserKey();
+    const cat = catName || '__all__';
+    const sub = subTopic || '__all__';
+    return `${LS_STUDY_POS_PREFIX}::${u}::${cat}::${sub}`;
+  }
+
+  function getSmartPosKey(catName, subTopic) {
+    const u = getStudyUserKey();
+    const cat = catName || '__all__';
+    const sub = subTopic || '__all__';
+    return `${LS_SMART_POS_PREFIX}::${u}::${cat}::${sub}`;
+  }
+
+  function saveStudyPosition() {
+    if (isRandomMode || currentAppMode !== 'study') return;
+    const u = getStudyUserKey();
+    const catObj = categories.find(c => c.name === currentCategory);
+    const trackVal = (catObj ? catObj.track : currentTrack) || 'clinic';
+
+    try {
+      if (studyMethod === 'smart') {
+        if (smartQueue.length > 0) {
+          localStorage.setItem(getSmartPosKey(currentCategory, currentSubTopic), JSON.stringify({
+            queueIds: smartQueue.map(c => c.id),
+            initialCount: smartInitialCount,
+            masteredCount: smartMasteredCount,
+            timestamp: Date.now()
+          }));
+        } else {
+          localStorage.removeItem(getSmartPosKey(currentCategory, currentSubTopic));
+        }
+        localStorage.setItem(`${LS_LAST_SESSION_PREFIX}::${u}`, JSON.stringify({
+          category: currentCategory,
+          subTopic: currentSubTopic,
+          track: trackVal,
+          studyMethod: 'smart',
+          index: smartMasteredCount,
+          total: smartInitialCount,
+          timestamp: Date.now()
+        }));
+        return;
+      }
+
+      if (!viewCards.length || isReviewFinished) return;
+      const card = viewCards[currentIndex];
+      if (!card) return;
+
+      const posData = {
+        cardId: card.id,
+        index: currentIndex,
+        total: viewCards.length,
+        timestamp: Date.now()
+      };
+      localStorage.setItem(getStudyPosKey(currentCategory, currentSubTopic), JSON.stringify(posData));
+
+      // Also update overall deck position when studying a subtopic or all
+      if (!currentSubTopic) {
+        localStorage.setItem(getStudyPosKey(currentCategory, null), JSON.stringify(posData));
+      }
+
+      localStorage.setItem(`${LS_LAST_SESSION_PREFIX}::${u}`, JSON.stringify({
+        category: currentCategory,
+        subTopic: currentSubTopic,
+        track: trackVal,
+        studyMethod: 'standard',
+        cardId: card.id,
+        index: currentIndex,
+        total: viewCards.length,
+        timestamp: Date.now()
+      }));
+    } catch (e) {}
+  }
+
+  function getSavedStudyPosition(catName, subTopic) {
+    try {
+      const raw = localStorage.getItem(getStudyPosKey(catName, subTopic));
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function clearSavedStudyPosition(catName, subTopic) {
+    try {
+      localStorage.removeItem(getStudyPosKey(catName, subTopic));
+    } catch (e) {}
+  }
+
+  function getLastStudySession() {
+    try {
+      const raw = localStorage.getItem(`${LS_LAST_SESSION_PREFIX}::${getStudyUserKey()}`);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function resumeLastStudySession() {
+    const sess = getLastStudySession();
+    if (!sess || !sess.category) return;
+    enterStudyFromDeck(sess.category, sess.studyMethod || 'standard', sess.subTopic || null, sess.track || 'clinic');
+  }
+
+  function initSmartLearningQueue(forceReset = false) {
     isReviewFinished = false;
     let pool = allCards;
     if (currentSubTopic) {
       pool = pool.filter(c => matchSubTopic(c.subTopic, currentSubTopic));
     }
-    smartQueue = [...pool];
-    smartInitialCount = smartQueue.length;
-    smartMasteredCount = 0;
+
+    if (forceReset) {
+      try { localStorage.removeItem(getSmartPosKey(currentCategory, currentSubTopic)); } catch (e) {}
+    }
+
+    let restored = false;
+    if (!forceReset && !isRandomMode && pool.length > 0) {
+      try {
+        const raw = localStorage.getItem(getSmartPosKey(currentCategory, currentSubTopic));
+        if (raw) {
+          const saved = JSON.parse(raw);
+          if (saved && Array.isArray(saved.queueIds) && saved.queueIds.length > 0) {
+            const poolMap = new Map(pool.map(c => [c.id, c]));
+            const restoredQueue = saved.queueIds.map(id => poolMap.get(id)).filter(Boolean);
+            if (restoredQueue.length > 0) {
+              smartQueue = restoredQueue;
+              smartInitialCount = saved.initialCount || pool.length;
+              smartMasteredCount = Math.max(0, smartInitialCount - smartQueue.length);
+              restored = true;
+            }
+          }
+        }
+      } catch (e) {}
+    }
+
+    if (!restored) {
+      smartQueue = [...pool];
+      smartInitialCount = smartQueue.length;
+      smartMasteredCount = 0;
+    }
+
     currentIndex = 0;
     viewCards = smartQueue;
     renderCard();
     renderProgress();
+    if (restored && smartMasteredCount > 0) {
+      showToast(`ทำต่อ Smart Mode (${smartMasteredCount}/${smartInitialCount})`);
+    }
   }
 
   function populateSubtopicsDropdown(catName) {
@@ -3622,9 +3816,9 @@ window.google.script.run = (function() {
     isReviewFinished = false;
 
     if (studyMethod === 'smart') {
-      initSmartLearningQueue();
+      initSmartLearningQueue(false);
     } else {
-      applyFilter(currentFilter, true);
+      applyFilter(currentFilter, true, true);
     }
     showToast(`หัวข้อ: ${currentSubTopic || 'ทุกหัวข้อย่อย'}`);
   }
@@ -3695,9 +3889,9 @@ window.google.script.run = (function() {
     populateSubtopicsDropdown(currentCategory);
 
     if (studyMethod === 'smart') {
-      initSmartLearningQueue();
+      initSmartLearningQueue(false);
     } else {
-      applyFilter(currentFilter, true);
+      applyFilter(currentFilter, true, true);
     }
   }
 
@@ -3707,7 +3901,7 @@ window.google.script.run = (function() {
 
   function cardStatus(card) { return (userProgress[card.id] || {}).status || null; }
 
-  function applyFilter(filter, resetIndex) {
+  function applyFilter(filter, resetIndex, restoreSaved = false) {
     currentFilter = filter;
     isReviewFinished = false;
     viewCards = allCards.filter(c => {
@@ -3720,9 +3914,31 @@ window.google.script.run = (function() {
       return true;
     });
 
-    if (resetIndex) currentIndex = 0;
+    let restoredPos = false;
+    if (resetIndex) {
+      currentIndex = 0;
+      if (restoreSaved && !isRandomMode && viewCards.length > 0 && filter === 'all') {
+        const saved = getSavedStudyPosition(currentCategory, currentSubTopic);
+        if (saved) {
+          let targetIdx = -1;
+          if (saved.cardId) {
+            targetIdx = viewCards.findIndex(c => c && c.id === saved.cardId);
+          }
+          if (targetIdx === -1 && typeof saved.index === 'number') {
+            targetIdx = Math.max(0, Math.min(saved.index, viewCards.length - 1));
+          }
+          if (targetIdx > 0) {
+            currentIndex = targetIdx;
+            restoredPos = true;
+          }
+        }
+      }
+    }
     if (currentIndex >= viewCards.length) currentIndex = Math.max(0, viewCards.length - 1);
     renderCard(); renderProgress();
+    if (restoredPos) {
+      showToast(`ทำต่อจากข้อ ${currentIndex + 1}/${viewCards.length}`);
+    }
   }
 
   function renderCard(direction) {
@@ -3763,7 +3979,7 @@ window.google.script.run = (function() {
           <div class="celebration-title">ทบทวนครบทุกข้อแล้ว</div>
           <div class="celebration-sub">ประเมิน "มั่นใจ" ครบทั้งชุดเรียบร้อย</div>
           <div class="celebration-actions">
-            <button class="submit-btn" onclick="initSmartLearningQueue()" style="font-size:13px; padding:10px;">เริ่มรอบใหม่</button>
+            <button class="submit-btn" onclick="initSmartLearningQueue(true)" style="font-size:13px; padding:10px;">เริ่มรอบใหม่</button>
             ${isRandomMode ? `<button class="lobby-tool-btn" onclick="rerollRandomStudy()" style="font-size:13px; padding:10px;">สุ่มชุดใหม่</button>` : ''}
             <button class="lobby-tool-btn" onclick="showLobby()" style="font-size:13px; padding:10px;">กลับหน้าหลัก</button>
           </div>
@@ -3771,6 +3987,7 @@ window.google.script.run = (function() {
       document.getElementById('answerText').innerHTML = '';
       document.getElementById('qImgWrap').classList.remove('show');
       document.getElementById('aImgWrap').classList.remove('show');
+      try { localStorage.removeItem(getSmartPosKey(currentCategory, currentSubTopic)); } catch (e) {}
       updateNav();
       return;
     }
@@ -3779,6 +3996,7 @@ window.google.script.run = (function() {
       const totalInReview = viewCards.length;
       const confCount = viewCards.filter(c => cardStatus(c) === 'มั่นใจ').length;
       const unsureCount = totalInReview - confCount;
+      clearSavedStudyPosition(currentCategory, currentSubTopic);
 
       document.getElementById('cardTag').textContent = 'สรุปผลการทบทวน';
       document.getElementById('cardTag').className = 'tag';
@@ -3854,6 +4072,7 @@ window.google.script.run = (function() {
     if (btnEditF) btnEditF.style.display = isAdmin ? 'inline-flex' : 'none';
     if (btnEditB) btnEditB.style.display = isAdmin ? 'inline-flex' : 'none';
 
+    saveStudyPosition();
     updateNav();
   }
 
@@ -3963,6 +4182,7 @@ window.google.script.run = (function() {
   function restartReview() {
     isReviewFinished = false;
     currentIndex = 0;
+    clearSavedStudyPosition(currentCategory, currentSubTopic);
     renderCard('prev');
     showToast('เริ่มทบทวนรอบใหม่');
   }
