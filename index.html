@@ -13,6 +13,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- KaTeX Math Equation Engine (Local Offline PWA) -->
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/katex/auto-render.min.js"></script>
   <style>
     :root {
       --bg: #F6F5F1;
@@ -3048,6 +3052,54 @@ window.google.script.run = (function() {
   let isTreeExpanded  = false;
 
   // ─── UTILITY STRING SANITIZERS ───
+  // ─── KATEX MATH EQUATION ENGINE ───
+  function normalizeMathAndEntities(htmlText) {
+    if (!htmlText) return '';
+    let s = String(htmlText);
+    // Repair common OCR/entity slips outside HTML tags
+    s = s.replace(/\$it;/gi, '<').replace(/\$lt;/gi, '<').replace(/\$gt;/gi, '>');
+    s = s.replace(/\/sqrt(?=[(\[{a-zA-Z0-9\s])/g, '\\sqrt');
+    // Auto-convert sqrt((...) / denom) into KaTeX \sqrt{\frac{...}{...}}
+    s = s.replace(/sqrt\s*\(\s*([^/]+?)\s*\/\s*(\d+)\s*\)/gi, function(match, inner, denom) {
+      let cleanInner = inner.trim();
+      if ((cleanInner.startsWith('(') && cleanInner.endsWith(')')) || (cleanInner.startsWith('[') && cleanInner.endsWith(']'))) {
+        cleanInner = cleanInner.substring(1, cleanInner.length - 1).trim();
+      }
+      cleanInner = cleanInner.replace(/\[/g, '(').replace(/\]/g, ')').replace(/[•*x]/g, ' \\times ').replace(/\s+/g, ' ').trim();
+      return '$\\sqrt{\\frac{' + cleanInner + '}{' + denom + '}}$';
+    });
+    // Wrap naked \sqrt{...} or \frac{...}{...} not already inside $...$
+    const parts = s.split('$');
+    for (let i = 0; i < parts.length; i += 2) {
+      parts[i] = parts[i].replace(/(\\sqrt\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}|\\frac\{[^{}]+\}\{[^{}]+\})/g, '$$$$1$$');
+    }
+    return parts.join('$').replace(/\${3,}/g, '$$');
+  }
+
+  function renderMathInContainer(element) {
+    if (!element) return;
+    if (typeof renderMathInElement !== 'function') {
+      if (window.katex) setTimeout(() => renderMathInContainer(element), 80);
+      return;
+    }
+    try {
+      renderMathInElement(element, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '$', right: '$', display: false },
+          { left: '\\(', right: '\\)', display: false },
+          { left: '\\[', right: '\\]', display: true }
+        ],
+        ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+        throwOnError: false,
+        errorColor: '#dc2626',
+        strict: false
+      });
+    } catch (err) {
+      console.warn('[KaTeX auto-render]:', err);
+    }
+  }
+
   function escapeHtml(str) {
     if (!str) return '';
     return String(str)
@@ -4165,8 +4217,10 @@ window.google.script.run = (function() {
 
     const qTextEl = document.getElementById('questionText');
     const aTextEl = document.getElementById('answerText');
-    qTextEl.innerHTML = card.question || '-';
-    aTextEl.innerHTML = card.answer || '-';
+    qTextEl.innerHTML = normalizeMathAndEntities(card.question) || '-';
+    aTextEl.innerHTML = normalizeMathAndEntities(card.answer) || '-';
+    renderMathInContainer(qTextEl);
+    renderMathInContainer(aTextEl);
 
     const qWrap = document.getElementById('qImgWrap');
     const qImg  = document.getElementById('qImg');
@@ -4425,6 +4479,7 @@ window.google.script.run = (function() {
             <span class="cnav-search-text">${subMeta}${safeText}</span>
           </button>`;
       }).join('') + (matched.length > 80 ? `<div style="text-align:center; font-size:11.5px; color:var(--ink-faint); padding:6px;">แสดง 80 จาก ${matched.length} ข้อที่ตรงกัน</div>` : '') + '</div>';
+      renderMathInContainer(container);
     } else {
       container.innerHTML = '<div class="cnav-grid">' + matched.map(item => {
         const cls = item.idx === currentIndex ? 'is-current' : (item.statusKey === 'confident' ? 'is-confident' : (item.statusKey === 'unsure' ? 'is-unsure' : ''));
@@ -4723,6 +4778,7 @@ window.google.script.run = (function() {
           </div>`;
       });
       container.innerHTML = html;
+      renderMathInContainer(container);
     } catch (err) {
       console.error('Error in onBrowseFilterChange:', err);
       const container = document.getElementById('browseTableContainer');
