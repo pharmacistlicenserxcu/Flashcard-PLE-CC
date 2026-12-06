@@ -1,0 +1,1 @@
+{"id":"marksman","fw":97,"fh":68,"frameCount":7,"anchorX":57,"anchorY":66,"anims":{"idle":[[0,16]],"attack":[[0,4],[1,8],[2,4],[3,15],[3,15],[3,8],[4,8]],"crit":[[0,4],[1,8],[2,4],[3,15],[3,15],[3,8],[4,8]],"dodge":[[5,4],[6,16],[5,4]]},"hitStep":5,"critHitStep":5,"syntheticCrit":false,"syntheticDodge":false}

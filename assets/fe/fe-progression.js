@@ -1,0 +1,584 @@
+/**
+ * Fire Emblem GBA Progression Engine:
+ * 5 Starters, Infinite Chapters, Defeat-to-Recruit, Tower of Valni,
+ * Per-Unit Level Up & Split Promotion, Bag/Convoy & 3-Tab FE8 Shop.
+ */
+(function () {
+  const DEFAULT_STARTER_IDS = ['lyn', 'franz', 'ross', 'lute', 'neimi'];
+  const STARTER_WEAPONS = {
+    myrmidon: 'iron_sword',
+    cavalier: 'iron_lance',
+    fighter: 'iron_axe',
+    mage: 'fire',
+    archer: 'iron_bow',
+    soldier: 'iron_lance',
+    knight: 'iron_lance',
+    pegasus_knight: 'iron_lance',
+    wyvern_rider: 'iron_lance',
+    monk: 'lightning',
+    shaman: 'flux',
+    brawler: 'iron_axe',
+    swordmaster: 'steel_sword',
+    assassin: 'killing_edge',
+    vanguard: 'steel_sword',
+    lord_hector: 'steel_axe',
+    lord_eliwood: 'steel_sword',
+    lord_ephraim: 'steel_lance',
+    lord_eirika: 'steel_sword',
+    lord_roy: 'steel_sword',
+    lord_chrom: 'steel_sword',
+    lord_alm: 'steel_sword',
+    lord_micaiah: 'shine',
+    lord_camilla: 'steel_axe',
+    lord_edelgard: 'steel_axe',
+    halberdier: 'steel_lance',
+    falcoknight: 'steel_lance',
+    wyvern_lord: 'steel_lance',
+    paladin: 'steel_lance',
+    general: 'steel_lance',
+    sniper: 'steel_bow',
+    bishop: 'shine',
+    druid: 'luna_tome',
+    manakete: 'fire',
+    fan_beatrix: 'steel_sword',
+    fan_sephiroth: 'killing_edge',
+    fan_youli: 'shine',
+    fan_dancer: 'iron_sword',
+    trueblade: 'silver_sword',
+    dread_fighter: 'steel_sword',
+    fan_witch: 'flux',
+    kitsune: 'iron_sword',
+  };
+
+  function cloneStats(s) {
+    return {
+      hp: s.hp || 18,
+      atk: s.atk || 6,
+      skl: s.skl || 6,
+      spd: s.spd || 6,
+      lck: s.lck || 4,
+      def: s.def || 4,
+      res: s.res || 2,
+    };
+  }
+
+  function resolveCatalogHeroAndClass(catalog, unitOrId) {
+    const uid = typeof unitOrId === 'string' ? unitOrId : unitOrId?.id;
+    const hero = catalog.heroes.find((h) => h.id === uid);
+    if (hero) {
+      const cid = typeof unitOrId === 'object' && unitOrId?.classId ? unitOrId.classId : hero.classId;
+      return { hero, cls: catalog.classes[cid], isVault: false };
+    }
+    const repo = window.FE_FULL_REPO;
+    const entry = repo?.entries?.find((e) => e.id === uid);
+    if (entry) {
+      const varIdx = (typeof unitOrId === 'object' ? unitOrId?.variantIdx : 0) || 0;
+      const variant = entry.v[varIdx] || entry.v[0] || ['Default', '', ''];
+      const catName = repo.categories?.[entry.c] || 'Custom';
+      const statsObj = {
+        hp: entry.b[0], atk: entry.b[1], skl: entry.b[2],
+        spd: entry.b[3], lck: entry.b[4], def: entry.b[5], res: entry.b[6],
+      };
+      return {
+        isVault: true,
+        hero: {
+          id: entry.id,
+          name: entry.n,
+          title: entry.a || 'FEUniverse Custom',
+          classId: entry.id,
+          portrait: entry.p,
+          bio: `หมวด: ${catName} · ผู้สร้าง: ${entry.a} (${entry.v.length} รูปแบบอาวุธ)`,
+          quotes: {
+            intro: 'เตรียมรับมือไว้ให้ดี!',
+            defeat: 'ฝีมือไม่ธรรมดาเลย...',
+            recruit: 'ร่วมเดินทางไปด้วยกันเถอะ!',
+          },
+        },
+        cls: {
+          id: entry.id,
+          name: entry.n,
+          tier: entry.t || 1,
+          weaponTypes: entry.w || ['sword'],
+          promotesTo: [],
+          skill: entry.s || 'sol',
+          base: statsObj,
+          growth: { hp: 75, atk: 55, skl: 55, spd: 55, lck: 45, def: 40, res: 35 },
+          previewGif: variant[1],
+          idleRel: variant[2],
+          variants: entry.v,
+          isRepoUrl: true,
+          classCard: '',
+        },
+      };
+    }
+    return { hero: catalog.heroes[0], cls: catalog.classes[catalog.heroes[0].classId], isVault: false };
+  }
+
+  function makeUnitInstance(catalog, heroId, chapterRecruited = 1, variantIdx = 0) {
+    const resolved = resolveCatalogHeroAndClass(catalog, { id: heroId, variantIdx });
+    const hero = resolved.hero;
+    const cls = resolved.cls;
+    const stats = cloneStats(cls.base);
+    const wexp = {};
+    const startWexp = cls.tier >= 3 ? 75 : cls.tier === 2 ? 40 : 0;
+    for (const wt of cls.weaponTypes) {
+      wexp[wt] = startWexp;
+    }
+
+    const primaryType = cls.weaponTypes[0] || 'sword';
+    const typeStarterMap = { sword: 'iron_sword', lance: 'iron_lance', axe: 'iron_axe', bow: 'iron_bow', anima: 'fire', light: 'lightning', dark: 'flux' };
+    const startWeaponId = STARTER_WEAPONS[cls.id] || typeStarterMap[primaryType] || 'iron_sword';
+    const wDef = catalog.items.find((i) => i.id === startWeaponId);
+    const vulnDef = catalog.items.find((i) => i.id === 'vulnerary');
+
+    const inv = [];
+    if (wDef) inv.push({ id: wDef.id, uses: wDef.uses });
+    if (vulnDef) inv.push({ id: vulnDef.id, uses: vulnDef.uses });
+
+    return {
+      id: hero.id,
+      classId: cls.id,
+      variantIdx: variantIdx || 0,
+      lv: 1,
+      exp: 0,
+      hp: stats.hp,
+      stats,
+      wexp,
+      inv,
+      kills: 0,
+      wins: 0,
+      chapterRecruited,
+      retreated: false,
+    };
+  }
+
+  function createInitialSave(catalog) {
+    const starterIds = catalog.heroes.filter((h) => h.isStarter).map((h) => h.id);
+    const partyIds = starterIds.length ? starterIds.slice(0, 5) : catalog.heroes.slice(0, 5).map((h) => h.id);
+    const units = partyIds.map((id) => makeUnitInstance(catalog, id, 1));
+    const save = {
+      v: 1,
+      gold: 800,
+      combo: 0,
+      mode: 'chapter', // 'chapter' | 'tower'
+      chapter: 1,
+      wave: 1,
+      maxWaves: 9,
+      biomeId: catalog.biomes[0]?.id || 'plains',
+      towerFloor: 1,
+      towerWave: 1,
+      towerMaxWaves: 5,
+      activeParty: units.map((u) => u.id),
+      activeUnitId: units[0]?.id || 'lyn',
+      units,
+      convoy: [{ id: 'vulnerary', uses: 3 }],
+      currentEnemy: null,
+      stats: { totalCards: 0, totalWins: 0, maxChapter: 1 },
+      updatedAt: Date.now(),
+    };
+    save.currentEnemy = spawnNextEnemy(catalog, save);
+    return save;
+  }
+
+  function scaleEnemyStats(baseStats, targetLv, isBoss, isEpicBoss) {
+    const growthScale = Math.max(0, targetLv - 1);
+    const mult = isEpicBoss ? 1.55 : isBoss ? 1.25 : 1.0;
+    const hp = Math.round((baseStats.hp + growthScale * 2.4) * (isEpicBoss ? 1.85 : isBoss ? 1.45 : 1.0));
+    return {
+      hp,
+      atk: Math.round((baseStats.atk + growthScale * 0.85) * mult),
+      skl: Math.round((baseStats.skl + growthScale * 0.75) * mult),
+      spd: Math.round((baseStats.spd + growthScale * 0.65) * mult),
+      lck: Math.round((baseStats.lck + growthScale * 0.4) * mult),
+      def: Math.round((baseStats.def + growthScale * 0.6) * mult),
+      res: Math.round((baseStats.res + growthScale * 0.5) * mult),
+    };
+  }
+
+  function pickBiomeForChapter(catalog, ch) {
+    const bList = catalog.biomes || [];
+    if (!bList.length) return { id: 'plains', name: 'Plains', bg: '', platform: '' };
+    return bList[(ch - 1) % bList.length];
+  }
+
+  function spawnNextEnemy(catalog, state) {
+    const isTower = state.mode === 'tower';
+    const levelBase = isTower
+      ? Math.max(1, (state.towerFloor - 1) * 3 + Math.floor(state.towerWave / 2))
+      : Math.max(1, (state.chapter - 1) * 2 + Math.floor(state.wave / 2));
+
+    const isBoss = isTower ? state.towerWave >= state.towerMaxWaves : state.wave >= state.maxWaves;
+    const isEpicBoss = !isTower && isBoss && state.chapter % 5 === 0;
+
+    if (!isTower && isBoss && !isEpicBoss) {
+      // Chapter Boss is a Recruitable Hero (prioritize unrecruited ones)
+      const owned = new Set(state.units.map((u) => u.id));
+      const pool = catalog.heroes.filter((h) => !owned.has(h.id));
+      const chosen = pool.length
+        ? pool[(state.chapter - 1) % pool.length]
+        : catalog.heroes[(state.chapter * 3) % catalog.heroes.length];
+      const cls = catalog.classes[chosen.classId];
+      const stats = scaleEnemyStats(cls.base, levelBase + 2, true, false);
+      return {
+        id: chosen.id,
+        name: chosen.name,
+        title: chosen.title,
+        classId: cls.id,
+        lv: levelBase + 2,
+        hp: stats.hp,
+        maxHp: stats.hp,
+        stats,
+        isBoss: true,
+        isEpicBoss: false,
+        recruitHeroId: chosen.id,
+        portrait: chosen.portrait,
+        quotes: chosen.quotes,
+      };
+    }
+
+    // 50% chance on regular waves to spawn a random enemy from the 2,030 FE-Repo Vault!
+    const fullRepo = window.FE_FULL_REPO;
+    if (!isBoss && !isEpicBoss && fullRepo?.entries?.length && Math.random() < 0.5) {
+      const enemyCats = new Set();
+      (fullRepo.categories || []).forEach((cn, idx) => {
+        if (/Monster|Brigs|Pirates|Dark-Type|Knights|Soldiers|Wyverns/i.test(cn)) enemyCats.add(idx);
+      });
+      const pool = fullRepo.entries.filter((e) => enemyCats.has(e.c));
+      if (pool.length) {
+        const pick = pool[Math.floor(Math.random() * pool.length)];
+        const stats = scaleEnemyStats({
+          hp: pick.b[0], atk: pick.b[1], skl: pick.b[2],
+          spd: pick.b[3], lck: pick.b[4], def: pick.b[5], res: pick.b[6],
+        }, levelBase, false, false);
+        return {
+          id: pick.id,
+          name: pick.n,
+          title: fullRepo.categories?.[pick.c] || 'Vault Foe',
+          classId: pick.id,
+          lv: levelBase,
+          hp: stats.hp,
+          maxHp: stats.hp,
+          stats,
+          isBoss: false,
+          isEpicBoss: false,
+          recruitHeroId: null,
+          portrait: pick.p,
+          quotes: { intro: 'เตรียมรับมือ!', defeat: 'อึก...' },
+        };
+      }
+    }
+
+    const regularPool = catalog.enemies.filter((e) => !e.isEpicBoss);
+    const epicPool = catalog.enemies.filter((e) => e.isEpicBoss);
+    const chosen = isEpicBoss && epicPool.length
+      ? epicPool[(Math.floor(state.chapter / 5) - 1) % epicPool.length]
+      : regularPool[((isTower ? state.towerFloor * 7 + state.towerWave : state.chapter * 11 + state.wave)) % regularPool.length];
+
+    const cls = catalog.classes[chosen.classId];
+    const stats = scaleEnemyStats(cls.base, levelBase + (isBoss ? 3 : 0), isBoss, isEpicBoss);
+    return {
+      id: chosen.id,
+      name: isBoss ? `${chosen.name} Boss` : chosen.name,
+      title: isEpicBoss ? 'Epic Guardian' : (isBoss ? 'Tower Boss' : cls.name),
+      classId: cls.id,
+      lv: levelBase + (isBoss ? 3 : 0),
+      hp: stats.hp,
+      maxHp: stats.hp,
+      stats,
+      isBoss,
+      isEpicBoss,
+      recruitHeroId: null,
+      portrait: chosen.portrait,
+      quotes: chosen.quotes,
+    };
+  }
+
+  function grantExpAndLevelUp(catalog, unit, expAmount) {
+    const cls = resolveCatalogHeroAndClass(catalog, unit).cls;
+    const growths = cls?.growth || { hp: 70, atk: 50, skl: 50, spd: 50, lck: 40, def: 35, res: 30 };
+    unit.exp += expAmount;
+    const levelUps = [];
+    while (unit.exp >= 100 && unit.lv < 20) {
+      unit.exp -= 100;
+      unit.lv += 1;
+      const gains = {};
+      for (const stat of ['hp', 'atk', 'skl', 'spd', 'lck', 'def', 'res']) {
+        const rate = growths[stat] || 40;
+        const inc = Math.random() * 100 < rate ? 1 : 0;
+        if (inc > 0) {
+          unit.stats[stat] += inc;
+          gains[stat] = inc;
+        }
+      }
+      if (gains.hp) unit.hp = Math.min(unit.stats.hp, unit.hp + gains.hp);
+      levelUps.push({ lv: unit.lv, gains });
+    }
+    if (unit.lv >= 20) unit.exp = 0;
+    return levelUps;
+  }
+
+  function healEntireParty(state) {
+    for (const u of state.units) {
+      u.hp = u.stats.hp;
+      u.retreated = false;
+    }
+    if (state.activeParty.length) {
+      state.activeUnitId = state.activeParty[0];
+    }
+  }
+
+  function findAlivePartyMember(state) {
+    for (const uid of state.activeParty) {
+      const u = state.units.find((x) => x.id === uid);
+      if (u && u.hp > 0 && !u.retreated) return u;
+    }
+    return null;
+  }
+
+  function handleEnemyDefeated(catalog, state, activeUnit, enemy) {
+    activeUnit.kills = (activeUnit.kills || 0) + 1;
+    activeUnit.wins = (activeUnit.wins || 0) + 1;
+    state.stats.totalWins = (state.stats.totalWins || 0) + 1;
+
+    const events = {
+      chapterCleared: false,
+      towerCleared: false,
+      recruitedHero: null,
+      duplicateSeal: false,
+      epicDrops: [],
+      biomeChanged: false,
+    };
+
+    if (state.mode === 'tower') {
+      if (state.towerWave >= state.towerMaxWaves) {
+        events.towerCleared = true;
+        state.towerWave = 1;
+        state.gold += 150 * state.towerFloor;
+        healEntireParty(state);
+      } else {
+        state.towerWave += 1;
+      }
+      state.currentEnemy = spawnNextEnemy(catalog, state);
+      return events;
+    }
+
+    // Chapter progression
+    if (enemy.isBoss) {
+      events.chapterCleared = true;
+
+      if (enemy.recruitHeroId) {
+        const already = state.units.find((u) => u.id === enemy.recruitHeroId);
+        if (!already) {
+          const newHero = makeUnitInstance(catalog, enemy.recruitHeroId, state.chapter);
+          state.units.push(newHero);
+          events.recruitedHero = catalog.heroes.find((h) => h.id === enemy.recruitHeroId);
+        } else {
+          state.convoy.push({ id: 'master_seal', uses: 1 });
+          state.gold += 350;
+          events.duplicateSeal = true;
+        }
+      }
+
+      if (enemy.isEpicBoss) {
+        state.convoy.push({ id: 'master_seal', uses: 1 });
+        const rarePool = catalog.items.filter((i) => i.rank === 'B' || i.rank === 'S');
+        if (rarePool.length) {
+          const drop = rarePool[Math.floor(Math.random() * rarePool.length)];
+          state.convoy.push({ id: drop.id, uses: drop.uses });
+          events.epicDrops.push(drop.name);
+        }
+        events.epicDrops.push('Master Seal');
+      }
+
+      state.chapter += 1;
+      state.stats.maxChapter = Math.max(state.stats.maxChapter || 1, state.chapter);
+      state.wave = 1;
+      const newBiome = pickBiomeForChapter(catalog, state.chapter);
+      state.biomeId = newBiome.id;
+      events.biomeChanged = true;
+      healEntireParty(state);
+    } else {
+      state.wave += 1;
+    }
+
+    state.currentEnemy = spawnNextEnemy(catalog, state);
+    return events;
+  }
+
+  function hasMasterSeal(state, unit) {
+    const inUnit = unit.inv.findIndex((s) => s.id === 'master_seal');
+    if (inUnit >= 0) return { where: 'unit', idx: inUnit };
+    const inConvoy = state.convoy.findIndex((s) => s.id === 'master_seal');
+    if (inConvoy >= 0) return { where: 'convoy', idx: inConvoy };
+    return null;
+  }
+
+  function promoteUnit(catalog, state, unit, targetClassId) {
+    const oldCls = catalog.classes[unit.classId];
+    const newCls = catalog.classes[targetClassId];
+    if (!oldCls || !newCls || !oldCls.promotesTo.includes(targetClassId)) {
+      return { ok: false, msg: 'ไม่สามารถเปลี่ยนเป็นคลาสนี้ได้' };
+    }
+    if (unit.lv < 10) {
+      return { ok: false, msg: 'ต้องมี LV >= 10 ก่อนเปลี่ยนคลาส' };
+    }
+    const sealLoc = hasMasterSeal(state, unit);
+    if (!sealLoc) {
+      return { ok: false, msg: 'ต้องใช้ Master Seal (ซื้อได้ที่ Secret Shop)' };
+    }
+
+    if (sealLoc.where === 'unit') unit.inv.splice(sealLoc.idx, 1);
+    else state.convoy.splice(sealLoc.idx, 1);
+
+    unit.classId = newCls.id;
+    unit.lv = 1;
+    unit.exp = 0;
+    unit.stats.hp += 3;
+    unit.stats.atk += 2;
+    unit.stats.skl += 2;
+    unit.stats.spd += 2;
+    unit.stats.def += 2;
+    unit.stats.res += 2;
+    unit.hp = unit.stats.hp;
+    unit.wexp = unit.wexp || {};
+    for (const wt of newCls.weaponTypes) {
+      unit.wexp[wt] = Math.max(unit.wexp[wt] || 0, newCls.tier >= 3 ? 75 : 40);
+    }
+    return { ok: true, newClassName: newCls.name };
+  }
+
+  function getShopUnlockTier(state) {
+    const maxCh = Math.max(state.chapter || 1, state.stats?.maxChapter || 1);
+    return {
+      maxRankIdx: maxCh >= 6 ? 5 : maxCh >= 4 ? 4 : maxCh >= 2 ? 3 : 2,
+      secretOpen: maxCh >= 1,
+    };
+  }
+
+  function computeSellPrice(itemDef, uses) {
+    if (!itemDef || !itemDef.price) return 0;
+    const ratio = itemDef.uses > 0 ? Math.max(0, Math.min(1, uses / itemDef.uses)) : 1;
+    return Math.max(10, Math.floor(itemDef.price * 0.5 * ratio));
+  }
+
+  function buyItem(catalog, state, targetUnitId, itemId) {
+    const def = catalog.items.find((i) => i.id === itemId);
+    if (!def) return { ok: false, msg: 'ไม่พบไอเท็ม' };
+    if (state.gold < def.price) return { ok: false, msg: 'Gold ไม่เพียงพอ' };
+
+    const unit = state.units.find((u) => u.id === targetUnitId);
+    const entry = { id: def.id, uses: def.uses };
+    if (unit && unit.inv.length < 4) {
+      unit.inv.push(entry);
+      state.gold -= def.price;
+      return { ok: true, msg: `ซื้อ ${def.name} ให้ ${unit.id} แล้ว` };
+    }
+    state.convoy.push(entry);
+    state.gold -= def.price;
+    return { ok: true, msg: `ซื้อ ${def.name} เก็บเข้า Convoy (คลังกลาง) แล้ว` };
+  }
+
+  function sellItem(catalog, state, sourceType, unitId, slotIdx) {
+    let arr = state.convoy;
+    if (sourceType === 'unit') {
+      const u = state.units.find((x) => x.id === unitId);
+      if (!u) return { ok: false, msg: 'ไม่พบตัวละคร' };
+      arr = u.inv;
+    }
+    const slot = arr[slotIdx];
+    if (!slot) return { ok: false, msg: 'ไม่พบไอเท็ม' };
+    const def = catalog.items.find((i) => i.id === slot.id);
+    const price = computeSellPrice(def, slot.uses);
+    arr.splice(slotIdx, 1);
+    state.gold += price;
+    return { ok: true, gold: price, msg: `ขาย ${def?.name || slot.id} ได้ +${price}G` };
+  }
+
+  function useConsumable(catalog, state, unit, slotIdx, fromConvoy = false) {
+    const arr = fromConvoy ? state.convoy : unit.inv;
+    const slot = arr[slotIdx];
+    if (!slot) return { ok: false, msg: 'ไม่พบไอเท็ม' };
+    const def = catalog.items.find((i) => i.id === slot.id);
+    if (!def) return { ok: false, msg: 'ข้อมูลไอเท็มไม่ถูกต้อง' };
+
+    if (def.kind === 'heal') {
+      if (unit.hp >= unit.stats.hp) return { ok: false, msg: 'HP เต็มอยู่แล้ว' };
+      const before = unit.hp;
+      unit.hp = Math.min(unit.stats.hp, unit.hp + def.mt);
+      slot.uses -= 1;
+      if (slot.uses <= 0) arr.splice(slotIdx, 1);
+      return { ok: true, kind: 'heal', healed: unit.hp - before, msg: `ฟื้นฟู HP +${unit.hp - before}` };
+    }
+
+    if (def.kind === 'booster') {
+      const statKey = def.type;
+      unit.stats[statKey] = (unit.stats[statKey] || 0) + def.mt;
+      if (statKey === 'hp') unit.hp += def.mt;
+      arr.splice(slotIdx, 1);
+      return { ok: true, kind: 'booster', msg: `${def.name}: ${statKey.toUpperCase()} +${def.mt} ถาวร!` };
+    }
+
+    if (def.kind === 'repair') {
+      const targetSlot = unit.inv.find((s) => {
+        const d = catalog.items.find((i) => i.id === s.id);
+        return d && d.repairable && s.uses < d.uses;
+      });
+      if (!targetSlot) return { ok: false, msg: 'ไม่มีอาวุธ S-Rank ที่สึกหรอในตัวละครนี้' };
+      const td = catalog.items.find((i) => i.id === targetSlot.id);
+      targetSlot.uses = td.uses;
+      slot.uses -= 1;
+      if (slot.uses <= 0) arr.splice(slotIdx, 1);
+      return { ok: true, kind: 'repair', msg: `ซ่อม ${td.name} กลับมา ${td.uses}/${td.uses} แล้ว!` };
+    }
+
+    return { ok: false, msg: 'ไม่สามารถกดใช้ไอเท็มนี้ได้โดยตรง' };
+  }
+
+  function transferItem(state, fromType, fromUnitId, slotIdx, toType, toUnitId) {
+    const srcArr = fromType === 'convoy' ? state.convoy : (state.units.find((u) => u.id === fromUnitId)?.inv);
+    const dstArr = toType === 'convoy' ? state.convoy : (state.units.find((u) => u.id === toUnitId)?.inv);
+    if (!srcArr || !dstArr || !srcArr[slotIdx]) return { ok: false, msg: 'ไม่พบไอเท็ม' };
+    if (toType === 'unit' && dstArr.length >= 4) return { ok: false, msg: 'กระเป๋าตัวละครเต็ม (สูงสุด 4 ช่อง)' };
+    const [item] = srcArr.splice(slotIdx, 1);
+    dstArr.push(item);
+    return { ok: true, msg: 'ย้ายไอเท็มสำเร็จ' };
+  }
+
+  function recruitVaultUnit(catalog, state, repoId, variantIdx = 0, freeSandbox = false) {
+    const existing = state.units.find((u) => u.id === repoId);
+    if (existing) {
+      existing.variantIdx = variantIdx;
+      return { ok: true, unit: existing, msg: 'อัปเดตรูปแบบอาวุธแล้ว' };
+    }
+    const cost = freeSandbox ? 0 : 400;
+    if (state.gold < cost) {
+      return { ok: false, msg: `ต้องใช้ ${cost}G (หรือเปิดโหมด Free Sandbox)` };
+    }
+    state.gold -= cost;
+    const unit = makeUnitInstance(catalog, repoId, state.chapter, variantIdx);
+    state.units.push(unit);
+    return { ok: true, unit, msg: `Recruit สำเร็จ${cost ? ` (-${cost}G)` : ' (Sandbox ฟรี)'}!` };
+  }
+
+  window.FEProgression = {
+    DEFAULT_STARTER_IDS,
+    createInitialSave,
+    resolveCatalogHeroAndClass,
+    makeUnitInstance,
+    recruitVaultUnit,
+    pickBiomeForChapter,
+    spawnNextEnemy,
+    grantExpAndLevelUp,
+    healEntireParty,
+    findAlivePartyMember,
+    handleEnemyDefeated,
+    hasMasterSeal,
+    promoteUnit,
+    getShopUnlockTier,
+    computeSellPrice,
+    buyItem,
+    sellItem,
+    useConsumable,
+    transferItem,
+  };
+})();

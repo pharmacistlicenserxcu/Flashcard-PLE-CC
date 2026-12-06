@@ -108,6 +108,11 @@ function doGet(e) {
       return jsonResponse_(handleGetReportHistory_());
     }
 
+    // 7. Action: โหลดเซฟเกม Fire Emblem GBA (Cloud Sync)
+    if (action === 'feCloudRead') {
+      return jsonResponse_(handleFeCloudRead_(params));
+    }
+
     return jsonResponse_({ success: true, message: 'PharmaCU Flashcard API is Live 🚀', timestamp: new Date().toISOString() });
   } catch (err) {
     return jsonResponse_({ success: false, error: err.toString() });
@@ -131,6 +136,13 @@ function doPost(e) {
     }
 
     const action = data.action || '';
+    if ((action === 'feCloudRead' || action === 'feCloudWrite') && data.username && !data.token) {
+      if (action === 'feCloudRead') return jsonResponse_(handleFeCloudRead_(data));
+      return jsonResponse_(handleFeCloudWrite_(data));
+    }
+    if (/^feCloud/.test(action)) {
+      return jsonResponse_(handleFECloud_(data));
+    }
     if (action === 'ping') {
       return jsonResponse_({ success: true, message: 'PharmaCU Flashcard API is Live 🚀 (POST)', timestamp: new Date().toISOString() });
     }
@@ -151,6 +163,12 @@ function doPost(e) {
     }
     if (action === 'getReportHistory') {
       return jsonResponse_(handleGetReportHistory_());
+    }
+    if (action === 'feCloudRead') {
+      return jsonResponse_(handleFeCloudRead_(data));
+    }
+    if (action === 'feCloudWrite') {
+      return jsonResponse_(handleFeCloudWrite_(data));
     }
 
     return jsonResponse_({ success: false, error: 'Unknown POST action: ' + action });
@@ -827,4 +845,71 @@ function extractInCellImagesFromXlsx_() {
 
 function jsonResponse_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// =========================================================================
+// FIRE EMBLEM GBA MODE — CLOUD SAVE SYNC (FE_Game_Saves)
+// =========================================================================
+
+function getOrCreateFeSaveSheet_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sheet = ss.getSheetByName('FE_Game_Saves');
+  if (!sheet) {
+    sheet = ss.insertSheet('FE_Game_Saves');
+    sheet.appendRow(['username', 'updatedAt', 'saveJson']);
+    sheet.setFrozenRows(1);
+  }
+  return sheet;
+}
+
+function handleFeCloudRead_(data) {
+  const username = String(data.username || '').trim().toLowerCase();
+  if (!username || username === 'anonymous') {
+    return { ok: false, code: 'invalid_username' };
+  }
+  const sheet = getOrCreateFeSaveSheet_();
+  const lastRow = sheet.getLastRow();
+  if (lastRow < 2) return { ok: true, saveJson: '' };
+  const rows = sheet.getRange(2, 1, lastRow - 1, 3).getValues();
+  for (let i = 0; i < rows.length; i++) {
+    if (String(rows[i][0] || '').trim().toLowerCase() === username) {
+      return {
+        ok: true,
+        updatedAt: Number(rows[i][1]) || 0,
+        saveJson: String(rows[i][2] || ''),
+      };
+    }
+  }
+  return { ok: true, saveJson: '' };
+}
+
+function handleFeCloudWrite_(data) {
+  const username = String(data.username || '').trim().toLowerCase();
+  const saveJson = String(data.saveJson || '');
+  const updatedAt = Number(data.updatedAt) || Date.now();
+  if (!username || username === 'anonymous') {
+    return { ok: false, code: 'invalid_username' };
+  }
+  if (!saveJson || saveJson.length > 48000) {
+    return { ok: false, code: 'payload_too_large' };
+  }
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sheet = getOrCreateFeSaveSheet_();
+    const lastRow = sheet.getLastRow();
+    if (lastRow >= 2) {
+      const names = sheet.getRange(2, 1, lastRow - 1, 1).getValues();
+      for (let i = 0; i < names.length; i++) {
+        if (String(names[i][0] || '').trim().toLowerCase() === username) {
+          sheet.getRange(i + 2, 2, 1, 2).setValues([[updatedAt, saveJson]]);
+          return { ok: true, updatedAt: updatedAt };
+        }
+      }
+    }
+    sheet.appendRow([username, updatedAt, saveJson]);
+    return { ok: true, updatedAt: updatedAt };
+  } finally {
+    lock.releaseLock();
+  }
 }

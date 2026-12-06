@@ -1,0 +1,5 @@
+tools/__pycache__/
+google_apps_script/.clasp.json
+*.pyc
+.DS_Store
+Thumbs.db
