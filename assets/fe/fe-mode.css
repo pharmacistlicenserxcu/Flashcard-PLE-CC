@@ -149,27 +149,40 @@ body.fe-theme-active #studyView .subtopic-dropdown {
   box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.28), 0 10px 26px rgba(220, 38, 38, 0.16) !important;
 }
 
-/* Desktop 2-Column Split (Left = 38% 3:2 Battle Screen, Right = 62% Large Cream Flashcard) */
+/* Desktop 2-Column Balanced 50/50 Split (Left = 50% Battle Arena, Right = 50% Maximized Flashcard + Compact Controls) */
 @media (min-width: 960px) {
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView {
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .topbar {
+    padding: 7px 16px;
+  }
   body.fe-theme-active #studyView .study-viewport {
     display: grid !important;
-    grid-template-columns: minmax(420px, 0.92fr) minmax(540px, 1.38fr);
-    column-gap: 22px;
-    row-gap: 8px;
-    max-width: 1440px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto minmax(0, 1fr) auto auto auto;
+    column-gap: 18px;
+    row-gap: 6px;
+    max-width: min(1680px, 100%);
     width: 100%;
-    margin: 0 auto;
-    align-items: start;
-    align-content: start;
-    padding: 14px 22px 20px;
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: 820px;
+    margin: auto;
+    align-items: stretch;
+    align-content: stretch;
+    padding: 10px 18px 12px;
+    overflow: hidden;
   }
   body.fe-theme-active #studyView .study-viewport > #feBattleArena {
     grid-column: 1;
-    grid-row: 1 / span 12;
-    max-width: 100%;
-    margin: 0;
-    position: sticky;
-    top: 12px;
+    grid-row: 1 / -1;
+    width: 100%;
+    max-width: min(100%, calc((100dvh - 185px) * 1.5 + 16px));
+    margin: auto;
+    align-self: center;
   }
   body.fe-theme-active #studyView .study-viewport > :not(#feBattleArena) {
     grid-column: 2;
@@ -186,24 +199,153 @@ body.fe-theme-active #studyView .subtopic-dropdown {
   body.fe-theme-active #studyView .bottombar {
     max-width: 100%;
   }
-  body.fe-theme-active #studyView .card-wrap,
-  body.fe-theme-active #studyView .card {
-    min-height: clamp(460px, calc(100dvh - 285px), 660px);
+
+  /* Compact right-column controls so the Flashcard gets maximum height & fits in 1 screen */
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .study-mode-segmented {
+    margin: 0;
+    padding: 3px;
+    gap: 3px;
+    border-radius: 9px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .sm-seg-btn {
+    padding: 4px 10px;
+    font-size: 11.5px;
+    gap: 5px;
+    border-radius: 6px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .subtopic-selector-row {
+    margin: 0;
+    gap: 6px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .subtopic-select-wrap select.subtopic-dropdown {
+    padding: 5px 28px 5px 10px;
+    font-size: 11.5px;
+    border-radius: 7px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .btn-eval-subtopic {
+    padding: 5px 10px;
+    font-size: 11.5px;
+    border-radius: 7px;
+    gap: 4px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .progress-row {
+    margin: 0;
+    gap: 8px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .progress-count {
+    font-size: 11px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .progress-track {
+    height: 4px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .stage {
+    height: 100%;
+    min-height: 0;
+    justify-content: flex-start;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .card-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .card {
+    flex: 1 1 auto;
+    min-height: 100%;
+    height: 100%;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .card-nav {
+    margin: 6px auto 0;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .nav-arrow {
+    width: 32px;
+    height: 28px;
+    border-radius: 7px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .nav-arrow svg {
+    width: 15px;
+    height: 15px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .card-index {
+    font-size: 11.5px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .actions {
+    margin: 0;
+    gap: 8px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .action-btn {
+    min-height: 36px;
+    height: 36px;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 10px;
+    gap: 6px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .action-btn svg {
+    width: 15px;
+    height: 15px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .kbd-hints-bar {
+    margin: 0;
+    gap: 8px;
+    font-size: 10px;
+    opacity: 0.78;
+    line-height: 1.2;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .kbd-chip kbd {
+    padding: 1px 4px;
+    font-size: 9.5px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .bottombar {
+    margin: 0;
+    padding-top: 0;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .bottombar .left-tools {
+    gap: 8px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .bottombar .left-tools button {
+    flex-direction: row;
+    gap: 5px;
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 7px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .bottombar .left-tools button svg {
+    width: 14px;
+    height: 14px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .more-btn {
+    width: 28px;
+    height: 28px;
+  }
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .more-btn svg {
+    width: 15px;
+    height: 15px;
   }
 
   /* Collapsed Arena -> Expand Flashcard across wide focus column */
   body.fe-theme-active.fe-arena-collapsed #studyView .study-viewport {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
     max-width: 1040px;
+    max-height: none;
+    height: auto;
+    overflow: visible;
+    margin: 0 auto;
+    align-content: start;
   }
   body.fe-theme-active.fe-arena-collapsed #studyView .study-viewport > #feBattleArena {
     grid-column: 1;
     grid-row: 1;
+    max-width: 100%;
     position: static;
-    margin-bottom: 6px;
+    margin: 0 0 6px;
   }
   body.fe-theme-active.fe-arena-collapsed #studyView .study-viewport > :not(#feBattleArena) {
     grid-column: 1;
+  }
+  body.fe-theme-active.fe-arena-collapsed #studyView .card-wrap,
+  body.fe-theme-active.fe-arena-collapsed #studyView .card {
+    min-height: clamp(460px, calc(100dvh - 285px), 660px);
   }
 }
 
