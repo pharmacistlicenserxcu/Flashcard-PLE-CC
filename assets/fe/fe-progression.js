@@ -502,18 +502,30 @@
     if (!def) return { ok: false, msg: 'ข้อมูลไอเท็มไม่ถูกต้อง' };
 
     if (def.kind === 'heal') {
-      if (unit.hp >= unit.stats.hp) return { ok: false, msg: 'HP เต็มอยู่แล้ว' };
-      const before = unit.hp;
-      unit.hp = Math.min(unit.stats.hp, unit.hp + def.mt);
+      if (unit.hp >= unit.stats.hp && !unit.retreated) return { ok: false, msg: 'HP เต็มอยู่แล้ว' };
+      const wasKo = !!(unit.retreated || unit.hp <= 0);
+      const before = Math.max(0, unit.hp);
+      unit.hp = Math.min(unit.stats.hp, before + def.mt);
+      if (unit.hp > 0) unit.retreated = false;
       slot.uses -= 1;
       if (slot.uses <= 0) arr.splice(slotIdx, 1);
-      return { ok: true, kind: 'heal', healed: unit.hp - before, msg: `ฟื้นฟู HP +${unit.hp - before}` };
+      const gained = unit.hp - before;
+      return {
+        ok: true,
+        kind: 'heal',
+        healed: gained,
+        revived: wasKo && unit.hp > 0,
+        msg: (wasKo && unit.hp > 0) ? `ฟื้นคืนชีพ! HP +${gained}` : `ฟื้นฟู HP +${gained}`,
+      };
     }
 
     if (def.kind === 'booster') {
       const statKey = def.type;
       unit.stats[statKey] = (unit.stats[statKey] || 0) + def.mt;
-      if (statKey === 'hp') unit.hp += def.mt;
+      if (statKey === 'hp') {
+        unit.hp = Math.max(0, unit.hp) + def.mt;
+        if (unit.hp > 0) unit.retreated = false;
+      }
       arr.splice(slotIdx, 1);
       return { ok: true, kind: 'booster', msg: `${def.name}: ${statKey.toUpperCase()} +${def.mt} ถาวร!` };
     }

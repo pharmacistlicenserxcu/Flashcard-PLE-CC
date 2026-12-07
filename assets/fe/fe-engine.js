@@ -28,6 +28,7 @@
     playerClassId: null,
     playerVariantIdx: 0,
     enemyClassId: null,
+    enemyVariantIdx: 0,
     playerHpRatio: 1,
     enemyHpRatio: 1,
     playerDisplayRatio: 1,
@@ -45,10 +46,12 @@
     shakeMag: 0,
     promoGlowMs: 0,
     spellVfx: null,
+    slashVfx: null,
+    lungeAnim: null, // { side, targetSide, elapsedMs, durMs, hitAtMs, act }
     floaters: [],
     activeQueue: [],
     currentAction: null,
-    activeGifOverlay: null, // { side, src, untilMs }
+    activeGifOverlay: null, // kept unused for combat; sprites animate cleanly on canvas
   };
 
   function encodeRepoPath(relPath) {
@@ -267,8 +270,10 @@
     let acc = (side === 'player' ? state.playerTickAcc : state.enemyTickAcc) + dtMs;
     if (step >= seq.length) step = 0;
 
-    const frameDurMs = (seq[step][1] || 4) * TICK_MS;
-    if (acc >= frameDurMs) {
+    let guard = 0;
+    while (guard++ < 8) {
+      const frameDurMs = Math.max(16, (seq[step][1] || 4) * TICK_MS);
+      if (acc < frameDurMs) break;
       acc -= frameDurMs;
       step++;
       if (step >= seq.length) {
@@ -336,6 +341,15 @@
     if (act.spellType && catalog?.spells?.[act.spellType]) {
       ensureImg(catalog.spells[act.spellType].src);
       state.spellVfx = { id: act.spellType, targetSide: act.targetSide, elapsedMs: 0, durMs: 420 };
+    } else {
+      state.slashVfx = {
+        x: act.targetSide === 'enemy' ? ENEMY_X : PLAYER_X,
+        y: GROUND_Y - 26,
+        side: act.side,
+        isCrit: !!act.isCrit,
+        elapsedMs: 0,
+        durMs: 260,
+      };
     }
 
     if (window.FEAudio) {
@@ -381,35 +395,62 @@
 
     if (bundle) {
       resetAnim(next.side, next.isCrit ? 'crit' : 'attack');
-    } else if (String(classId).startsWith('repo_')) {
-      // Extended Vault unit: play animated GIF overlay + timed hit impact
-      triggerVaultGifOverlay(next.side, classId, state.playerVariantIdx, 950);
-      setTimeout(() => {
-        if (state.currentAction === next && !next.hitFired) {
-          next.hitFired = true;
-          fireActionImpact(next);
-        }
-      }, 420);
-      setTimeout(() => {
-        hideVaultGifOverlay();
-        if (state.currentAction === next) onSideAnimDone(next.side);
-      }, 950);
     } else {
-      fireActionImpact(next);
-      if (typeof next.onComplete === 'function') next.onComplete();
-      state.currentAction = null;
-      startNextQueuedAction();
+      // Extended Vault repo_* unit or sprite still loading: animate fluid canvas dash lunge + slash VFX!
+      state.lungeAnim = {
+        side: next.side,
+        targetSide: next.targetSide,
+        elapsedMs: 0,
+        durMs: 680,
+        hitAtMs: 280,
+        act: next,
+      };
     }
   }
 
+  function computeLungeOffset(side) {
+    const la = state.lungeAnim;
+    if (!la) return { x: 0, y: 0, trails: [] };
+    const p = Math.max(0, Math.min(1, la.elapsedMs / la.durMs));
+    const dir = side === 'enemy' ? 1 : -1;
+    if (la.side === side) {
+      let dist = 0;
+      let hop = 0;
+      if (p < 0.2) {
+        dist = -10 * (p / 0.2);
+      } else if (p < 0.42) {
+        const t = (p - 0.2) / 0.22;
+        dist = -10 + 102 * t;
+        hop = -Math.sin(t * Math.PI) * 10;
+      } else if (p < 0.65) {
+        const t = (p - 0.42) / 0.23;
+        dist = 92 - 14 * t;
+      } else {
+        const t = (p - 0.65) / 0.35;
+        dist = 78 * (1 - t);
+        hop = -Math.sin(t * Math.PI) * 6;
+      }
+      const x = dir * dist;
+      const trails = (p >= 0.22 && p <= 0.58)
+        ? [{ x: x - dir * 12, y: hop * 0.7, a: 0.38 }, { x: x - dir * 24, y: hop * 0.4, a: 0.18 }]
+        : [];
+      return { x, y: hop, trails };
+    }
+    if (la.targetSide === side && p >= 0.38 && p <= 0.65) {
+      const dodged = la.act?.dodged;
+      return { x: dodged ? -dir * 16 : -dir * 4, y: dodged ? -4 : 0, trails: [] };
+    }
+    return { x: 0, y: 0, trails: [] };
+  }
+
   function drawUnit(side) {
-    // If Vault GIF overlay is currently playing for this side, skip static idle draw
     if (state.activeGifOverlay && state.activeGifOverlay.side === side) return;
 
     const classId = side === 'player' ? state.playerClassId : state.enemyClassId;
     const baseX = side === 'player' ? PLAYER_X : ENEMY_X;
     const baseY = GROUND_Y;
     const flashMs = side === 'player' ? state.playerFlashMs : state.enemyFlashMs;
+    const lunge = computeLungeOffset(side);
 
     const bundle = syncSprites.get(classId);
     if (bundle) {
@@ -420,12 +461,21 @@
       const { fw, fh, anchorX, anchorY } = bundle.meta;
       const scale = fh > 92 ? 92 / fh : 1;
 
-      let offsetX = 0, offsetY = 0;
+      let offsetX = lunge.x, offsetY = lunge.y;
       if (animName === 'dodge' && bundle.meta.syntheticDodge) {
-        offsetX = side === 'player' ? 12 : -12;
-        offsetY = -3;
+        offsetX += side === 'player' ? 12 : -12;
+        offsetY -= 3;
       } else if (animName === 'crit' && bundle.meta.syntheticCrit) {
-        offsetY = -Math.sin((step / Math.max(1, seq.length)) * Math.PI) * 8;
+        offsetY -= Math.sin((step / Math.max(1, seq.length)) * Math.PI) * 8;
+      }
+
+      for (const tr of lunge.trails) {
+        ctx.save();
+        ctx.globalAlpha = tr.a;
+        ctx.translate(Math.round(baseX + tr.x), Math.round(baseY + tr.y));
+        ctx.scale(side === 'enemy' ? -scale : scale, scale);
+        ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+        ctx.restore();
       }
 
       ctx.save();
@@ -437,15 +487,23 @@
       return;
     }
 
-    // Extended Vault Unit idle frame
+    // Extended Vault Unit idle / lunge dash frame
     if (String(classId).startsWith('repo_')) {
-      const repoBundle = repoIdleCache.get(`${classId}:${state.playerVariantIdx}`);
+      const vIdx = side === 'player' ? state.playerVariantIdx : (state.enemyVariantIdx || 0);
+      const repoBundle = repoIdleCache.get(`${classId}:${vIdx}`);
       if (repoBundle?.canvas) {
-        const cw = repoBundle.canvas.width;
         const ch = repoBundle.canvas.height;
         const scale = ch > 105 ? 92 / ch : 1;
+        for (const tr of lunge.trails) {
+          ctx.save();
+          ctx.globalAlpha = tr.a;
+          ctx.translate(Math.round(baseX + tr.x), Math.round(baseY + tr.y));
+          ctx.scale(side === 'enemy' ? -scale : scale, scale);
+          ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
+          ctx.restore();
+        }
         ctx.save();
-        ctx.translate(baseX, baseY);
+        ctx.translate(Math.round(baseX + lunge.x), Math.round(baseY + lunge.y));
         ctx.scale(side === 'enemy' ? -scale : scale, scale);
         if (flashMs > 0) ctx.filter = 'brightness(2.8)';
         ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
@@ -470,6 +528,19 @@
       } else {
         advanceSide('player', dtMs);
         advanceSide('enemy', dtMs);
+        if (state.lungeAnim) {
+          const la = state.lungeAnim;
+          la.elapsedMs += dtMs;
+          if (!la.act.hitFired && la.elapsedMs >= la.hitAtMs) {
+            la.act.hitFired = true;
+            fireActionImpact(la.act);
+          }
+          if (la.elapsedMs >= la.durMs) {
+            const doneSide = la.side;
+            state.lungeAnim = null;
+            onSideAnimDone(doneSide);
+          }
+        }
       }
 
       state.playerDisplayRatio += (state.playerHpRatio - state.playerDisplayRatio) * Math.min(1, dtMs * 0.015);
@@ -552,6 +623,30 @@
           ctx.restore();
         }
         if (state.spellVfx.elapsedMs >= state.spellVfx.durMs) state.spellVfx = null;
+      }
+
+      // 3b. Melee Slash Arc VFX
+      if (state.slashVfx) {
+        const sv = state.slashVfx;
+        sv.elapsedMs += dtMs;
+        const prog = Math.min(1, sv.elapsedMs / sv.durMs);
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, 1 - prog);
+        ctx.translate(sv.x, sv.y);
+        if (sv.side === 'player') ctx.scale(-1, 1);
+        ctx.strokeStyle = sv.isCrit ? '#fde047' : (sv.side === 'enemy' ? '#f87171' : '#93c5fd');
+        ctx.lineWidth = sv.isCrit ? 4 : 3;
+        ctx.beginPath();
+        ctx.arc(0, 0, 18 + prog * 10, -Math.PI * 0.45, Math.PI * 0.4);
+        ctx.stroke();
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(-14, -14);
+        ctx.lineTo(14 * prog + 6, 14 * prog + 6);
+        ctx.stroke();
+        ctx.restore();
+        if (sv.elapsedMs >= sv.durMs) state.slashVfx = null;
       }
 
       // 4. Promotion Glow
@@ -676,6 +771,7 @@
       }
       if (enemyClassId) {
         state.enemyClassId = enemyClassId;
+        state.enemyVariantIdx = 0;
         ensureSprite(enemyClassId, 0);
       }
       if (typeof playerHpRatio === 'number') {
@@ -694,6 +790,8 @@
     enqueueSequence(actions, interrupt = true) {
       if (interrupt) {
         hideVaultGifOverlay();
+        state.lungeAnim = null;
+        state.slashVfx = null;
         if (state.currentAction) {
           if (!state.currentAction.hitFired && typeof state.currentAction.onHit === 'function') state.currentAction.onHit();
           if (typeof state.currentAction.onComplete === 'function') state.currentAction.onComplete();
