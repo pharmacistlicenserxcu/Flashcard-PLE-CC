@@ -170,9 +170,7 @@ CLINIC_TAB_NAMES = [
   "5. Gastrointestinal", "6. Hematologic", "7. Immunologic", "8. Infectious diseases",
   "9. Neurologic", "10. Psychiatric", "11. Pulmonary", "12. Gynaecologic/Genitourinary",
   "13. Eye disorder", "14. Oncologic", "15. Renal", "16. Others & Toxic",
-  "17. Medicinal Chemistry", "18. Clinical Nutrition", "19. Herbal Medicine", "20. Toxicology & Poisoning",
-  "21. Basic Pharm, ANS & PGx", "22. Antimicrobial Pharmacology", "23. ENT Disorders",
-  "24. Obstetrics & Pediatrics", "25. Critical Care & Emergency"
+  "17. Medicinal Chemistry", "18. Clinical Nutrition", "19. Herbal Medicine", "20. Toxicology & Poisoning"
 ]
 
 PRODUCT_TAB_NAMES = [
