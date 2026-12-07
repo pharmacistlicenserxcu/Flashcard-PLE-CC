@@ -174,8 +174,18 @@
           spellType: h.spellType,
           onHit() {
             enemy.hp = Math.max(0, enemy.hp - h.dmg);
-            if (res.healedHp > 0 && idx === 0) {
-              unit.hp = Math.min(unit.stats.hp, unit.hp + res.healedHp);
+            if (idx === 0) {
+              if (res.effMult > 1) {
+                window.FEEngine.floatText('enemy', `EFFECTIVE x${res.effMult}!`, '#facc15');
+              }
+              if (res.healedHp > 0) {
+                unit.hp = Math.min(unit.stats.hp, unit.hp + res.healedHp);
+                window.FEEngine.floatText('player', `+${res.healedHp} HP`, '#4ade80');
+              }
+              if (res.backfireDmg > 0) {
+                unit.hp = Math.max(1, unit.hp - res.backfireDmg);
+                window.FEEngine.floatText('player', `Devil -${res.backfireDmg}`, '#f87171');
+              }
             }
             window.FEEngine.updateHpRatios(unit.hp / unit.stats.hp, enemy.hp / enemy.maxHp);
             window.FEUI.updateHpBarsOnly(unit, enemy, res.healedHp > 0 && idx === 0 ? 'heal' : 'enemy-hurt');
@@ -244,6 +254,9 @@
             isBlocked: res.blocked,
             onHit() {
               unit.hp = Math.max(0, unit.hp - res.dmg);
+              if (res.miracleTriggered) {
+                window.FEEngine.floatText('player', 'MIRACLE!', '#fde047');
+              }
               window.FEEngine.updateHpRatios(unit.hp / unit.stats.hp, enemy.hp / enemy.maxHp);
               window.FEUI.updateHpBarsOnly(unit, enemy, res.dmg > 0 ? 'player-hurt' : '');
             },

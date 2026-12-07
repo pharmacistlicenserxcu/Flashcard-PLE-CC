@@ -377,7 +377,7 @@
     if (!canvasEl) return;
     const oldClassId = opts.oldClassId;
     const newClassId = opts.newClassId;
-    const variantIdx = opts.variantIdx || 0;
+    const isReclass = opts.mode === 'reclass';
     const reduced = isReducedMotion();
 
     Promise.all([
@@ -391,11 +391,11 @@
 
       const W = 240;
       const H = 160;
-      const PLAT_X = 132;
-      const PLAT_Y = 96;
+      const PLAT_X = 126;
+      const PLAT_Y = 106;
       const stars = Array.from({ length: 28 }, (_, i) => ({
         x: (i * 47 + 19) % W,
-        y: (i * 29 + 11) % 102,
+        y: (i * 29 + 11) % 108,
         p: i * 0.7,
       }));
       const sparks = [];
@@ -403,16 +403,15 @@
       let atkDone = false;
       let atkStep = 0;
       let atkAcc = 0;
-      let lastVisibleIdx = 0;
-      const frameBoundsCache = new Map();
+      const emptyFrameCache = new Map();
       const startTs = performance.now();
       let prevTs = startTs;
 
-      function getFrameBox(bundle, fIdx) {
+      function isFrameEmpty(bundle, fIdx) {
         const key = `${bundle.meta?.id || ''}:${fIdx}`;
-        if (frameBoundsCache.has(key)) return frameBoundsCache.get(key);
+        if (emptyFrameCache.has(key)) return emptyFrameCache.get(key);
         const { fw, fh } = bundle.meta;
-        let box = null;
+        let empty = true;
         try {
           const off = document.createElement('canvas');
           off.width = fw;
@@ -420,23 +419,29 @@
           const og = off.getContext('2d');
           og.drawImage(bundle.img, fIdx * fw, 0, fw, fh, 0, 0, fw, fh);
           const data = og.getImageData(0, 0, fw, fh).data;
-          let minX = fw, minY = fh, maxX = -1, maxY = -1;
-          for (let y = 0; y < fh; y += 2) {
-            for (let x = 0; x < fw; x += 2) {
+          for (let y = 0; y < fh && empty; y += 3) {
+            for (let x = 0; x < fw; x += 3) {
               if (data[(y * fw + x) * 4 + 3] > 20) {
-                if (x < minX) minX = x;
-                if (x > maxX) maxX = x;
-                if (y < minY) minY = y;
-                if (y > maxY) maxY = y;
+                empty = false;
+                break;
               }
             }
           }
-          if (maxX >= minX && maxY >= minY) {
-            box = { minX, maxX, minY, maxY, w: maxX - minX + 1, h: maxY - minY + 1 };
-          }
-        } catch (_) {}
-        frameBoundsCache.set(key, box);
-        return box;
+        } catch (_) {
+          empty = false;
+        }
+        emptyFrameCache.set(key, empty);
+        return empty;
+      }
+
+      function computeStageScale(bundle) {
+        if (!bundle || !bundle.meta) return 1;
+        const idleIdx = bundle.meta.anims?.idle?.[0]?.[0] || 0;
+        const bnd = getIdleContentBounds(bundle, idleIdx);
+        const ch = Math.max(16, bnd.bh || 48);
+        if (ch > 68) return 68 / ch;
+        if (ch < 36) return Math.min(1.45, 44 / ch);
+        return 1;
       }
 
       if (!reduced && window.FEAudio) {
@@ -450,15 +455,16 @@
 
       function drawPlatform(cx, cy, glowAlpha) {
         g.save();
-        // GBA promotion pedestal stone slab
         g.fillStyle = '#1e293b';
         g.fillRect(cx - 46, cy + 2, 92, 10);
         g.fillStyle = '#334155';
         g.fillRect(cx - 44, cy - 2, 88, 6);
-        g.fillStyle = '#64748b';
+        g.fillStyle = isReclass ? '#38bdf8' : '#64748b';
         g.fillRect(cx - 42, cy - 2, 84, 2);
         if (glowAlpha > 0) {
-          g.fillStyle = `rgba(253, 224, 71, ${glowAlpha * 0.55})`;
+          g.fillStyle = isReclass
+            ? `rgba(56, 189, 248, ${glowAlpha * 0.55})`
+            : `rgba(253, 224, 71, ${glowAlpha * 0.55})`;
           g.beginPath();
           g.ellipse(cx, cy, 42, 7, 0, 0, Math.PI * 2);
           g.fill();
@@ -473,12 +479,12 @@
         }
         const dt = Math.min(50, ts - prevTs);
         prevTs = ts;
-        const elapsed = reduced ? 3600 : (ts - startTs);
+        const elapsed = reduced ? 4000 : (ts - startTs);
 
         // Background starry void
         const bgGrad = g.createLinearGradient(0, 0, 0, H);
-        bgGrad.addColorStop(0, '#070b19');
-        bgGrad.addColorStop(0.65, '#101d3b');
+        bgGrad.addColorStop(0, isReclass ? '#07111e' : '#070b19');
+        bgGrad.addColorStop(0.65, isReclass ? '#0f2744' : '#101d3b');
         bgGrad.addColorStop(1, '#090e1c');
         g.fillStyle = bgGrad;
         g.fillRect(0, 0, W, H);
@@ -489,10 +495,9 @@
           g.fillRect(st.x, st.y, 1.5, 1.5);
         }
 
-        // Phase logic
-        const chargeDur = 1280;
-        const flashPeak = 1350;
-        const atkStart = 1650;
+        const chargeDur = 1150;
+        const flashPeak = 1220;
+        const atkStart = 1480;
 
         if (!transformed && elapsed >= flashPeak) {
           transformed = true;
@@ -508,7 +513,7 @@
               vy: Math.sin(ang) * spd - 0.5,
               life: 700,
               maxLife: 700,
-              col: i % 2 === 0 ? '#fde047' : '#38bdf8',
+              col: i % 2 === 0 ? (isReclass ? '#38bdf8' : '#fde047') : '#f8fafc',
             });
           }
         }
@@ -518,20 +523,23 @@
 
         // Rising light pillar & rings during charge
         if (!transformed) {
-          const bw = 18 + chargeRatio * 28;
+          const bw = 18 + chargeRatio * 26;
           const pGrad = g.createLinearGradient(PLAT_X - bw, 0, PLAT_X + bw, 0);
           pGrad.addColorStop(0, 'rgba(56, 189, 248, 0)');
-          pGrad.addColorStop(0.5, `rgba(253, 224, 71, ${(0.22 + chargeRatio * 0.48).toFixed(2)})`);
+          pGrad.addColorStop(0.5, isReclass
+            ? `rgba(56, 189, 248, ${(0.22 + chargeRatio * 0.48).toFixed(2)})`
+            : `rgba(253, 224, 71, ${(0.22 + chargeRatio * 0.48).toFixed(2)})`);
           pGrad.addColorStop(1, 'rgba(56, 189, 248, 0)');
           g.fillStyle = pGrad;
           g.fillRect(PLAT_X - bw, 0, bw * 2, PLAT_Y + 2);
 
-          // Ascending rings
           for (let r = 0; r < 3; r++) {
             const prog = ((elapsed / 420) + r * 0.33) % 1;
             const ry = PLAT_Y - prog * 56;
             const rw = 28 - prog * 10;
-            g.strokeStyle = `rgba(253, 224, 71, ${(1 - prog).toFixed(2)})`;
+            g.strokeStyle = isReclass
+              ? `rgba(125, 211, 252, ${(1 - prog).toFixed(2)})`
+              : `rgba(253, 224, 71, ${(1 - prog).toFixed(2)})`;
             g.lineWidth = 1.5;
             g.beginPath();
             g.ellipse(PLAT_X, ry, rw, 5, 0, 0, Math.PI * 2);
@@ -539,69 +547,53 @@
           }
         }
 
-        // Select sprite & frame
+        // Select sprite & frame safely anchored to pedestal center
         const bundle = transformed ? (newBundle || oldBundle) : (oldBundle || newBundle);
         if (bundle && bundle.meta) {
           const { fw, fh, anchorX, anchorY, anims } = bundle.meta;
-          let frameIdx = anims?.idle?.[0]?.[0] || 0;
+          const idleIdx = anims?.idle?.[0]?.[0] || 0;
+          const scale = computeStageScale(bundle);
+          let frameIdx = idleIdx;
           let drawX = PLAT_X;
           let drawY = PLAT_Y;
 
           if (!transformed) {
-            const jit = chargeRatio > 0.45 ? Math.sin(elapsed * 0.14) * chargeRatio * 2.2 : 0;
+            const jit = chargeRatio > 0.45 ? Math.sin(elapsed * 0.14) * chargeRatio * 1.6 : 0;
             drawX += jit;
-            lastVisibleIdx = frameIdx;
           } else if (elapsed >= atkStart && !atkDone) {
-            const seq = anims?.attack && anims.attack.length ? anims.attack : anims?.idle;
+            const seq = anims?.attack && anims.attack.length > 1 ? anims.attack : anims?.idle;
             if (seq && seq.length > 1) {
               atkAcc += dt;
               const fDur = Math.max(18, (seq[atkStep]?.[1] || 4) * TICK_MS);
               if (atkAcc >= fDur) {
                 atkAcc -= fDur;
                 atkStep += 1;
-                if (atkStep >= seq.length || elapsed - atkStart >= 1850) {
+                if (atkStep >= seq.length || elapsed - atkStart >= 3400) {
                   atkDone = true;
                   if (typeof opts.onDone === 'function') opts.onDone();
                 }
               }
-              frameIdx = seq[Math.min(atkStep, seq.length - 1)]?.[0] || 0;
+              frameIdx = seq[Math.min(atkStep, seq.length - 1)]?.[0] ?? idleIdx;
             } else {
               atkDone = true;
               if (typeof opts.onDone === 'function') opts.onDone();
             }
           } else if (atkDone) {
             const breath = Math.sin(ts / 360);
-            drawY += breath > 0.35 ? -0.5 : 0;
+            drawY += breath > 0.35 ? -0.6 : 0;
           }
 
-          let box = getFrameBox(bundle, frameIdx);
-          let isAfterimage = false;
-          if (!box) {
-            frameIdx = lastVisibleIdx || (anims?.idle?.[0]?.[0] || 0);
-            box = getFrameBox(bundle, frameIdx);
-            isAfterimage = true;
-          } else {
-            lastVisibleIdx = frameIdx;
+          if (!isFrameEmpty(bundle, frameIdx)) {
+            g.save();
+            g.translate(Math.round(drawX), Math.round(drawY));
+            g.scale(scale, scale);
+            if (!transformed && chargeRatio > 0.28) {
+              const bright = (1 + chargeRatio * 2.2).toFixed(2);
+              g.filter = `brightness(${bright}) contrast(1.15)`;
+            }
+            g.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+            g.restore();
           }
-
-          // Clamp horizontally so even wide sword/mounted dash frames stay visibly centered on stage
-          if (box) {
-            const leftEdge = drawX - anchorX + box.minX;
-            const rightEdge = drawX - anchorX + box.maxX;
-            if (leftEdge < 26) drawX += 26 - leftEdge;
-            if (rightEdge > W - 26) drawX -= rightEdge - (W - 26);
-          }
-
-          g.save();
-          if (isAfterimage) g.globalAlpha = 0.55;
-          g.translate(Math.round(drawX), Math.round(drawY));
-          g.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
-          if (!transformed && chargeRatio > 0.25) {
-            g.globalCompositeOperation = 'source-atop';
-            g.fillStyle = `rgba(255, 255, 255, ${Math.min(0.85, chargeRatio * 0.85).toFixed(2)})`;
-            g.fillRect(-anchorX, -anchorY, fw, fh);
-          }
-          g.restore();
         }
 
         // Radial sparks
@@ -621,12 +613,12 @@
           g.globalAlpha = 1;
         }
 
-        // Whiteout Flash during transformation (1240..1620 ms)
-        if (!reduced && elapsed >= 1220 && elapsed <= 1650) {
-          const wAlpha = elapsed < 1350
-            ? (elapsed - 1220) / 130
-            : Math.max(0, 1 - (elapsed - 1350) / 300);
-          g.fillStyle = `rgba(255, 255, 255, ${Math.min(1, wAlpha).toFixed(2)})`;
+        // Clean Whiteout Flash across transformation peak
+        if (!reduced && elapsed >= 1100 && elapsed <= 1500) {
+          const wAlpha = elapsed < flashPeak
+            ? (elapsed - 1100) / 120
+            : Math.max(0, 1 - (elapsed - flashPeak) / 280);
+          g.fillStyle = `rgba(255, 255, 255, ${Math.min(0.95, Math.max(0, wAlpha)).toFixed(2)})`;
           g.fillRect(0, 0, W, H);
         }
 
@@ -1416,7 +1408,7 @@
         rafId = requestAnimationFrame(renderFrame);
       }
     },
-    setScene({ biome, playerClassId, playerVariantIdx, enemyClassId, enemyEntranceType, playerHpRatio, enemyHpRatio }) {
+    setScene({ biome, playerClassId, playerVariantIdx, enemyClassId, enemyVariantIdx, enemyEntranceType, playerHpRatio, enemyHpRatio }) {
       if (biome) {
         state.biome = biome;
         preloadBiome(biome);
@@ -1427,11 +1419,12 @@
         ensureSprite(playerClassId, state.playerVariantIdx);
       }
       if (enemyClassId) {
-        const enemyChanged = state.enemyClassId !== enemyClassId;
+        const nextVarIdx = typeof enemyVariantIdx === 'number' ? enemyVariantIdx : 0;
+        const enemyChanged = state.enemyClassId !== enemyClassId || state.enemyVariantIdx !== nextVarIdx;
         state.enemyClassId = enemyClassId;
-        state.enemyVariantIdx = 0;
+        state.enemyVariantIdx = nextVarIdx;
         if (enemyEntranceType) state.enemyEntranceType = enemyEntranceType;
-        ensureSprite(enemyClassId, 0);
+        ensureSprite(enemyClassId, state.enemyVariantIdx);
         if (enemyChanged) {
           triggerEnemyEntrance(enemyEntranceType || state.enemyEntranceType);
         }

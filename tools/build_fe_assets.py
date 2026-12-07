@@ -937,6 +937,21 @@ def build_all():
     enemies_list = []
     generic_port = compile_portrait("enemy_generic", ["Bandit (Sideburns)", "Bandit (Version 1)"], ["Generic Characters (Villagers, Goons, and Loons)"])
     boss_port = compile_portrait("boss_dragon", ["Duma (Part 1)", "Duma"], ["FE02, 15 Mugs (Gaiden, Echoes)"])
+    def infer_enemy_traits(eid: str, cid: str) -> list[str]:
+        s = f"{eid} {cid}".lower()
+        t = []
+        if any(k in s for k in ("dragon", "idunn", "manakete", "wyvern", "draco")):
+            t.append("dragon")
+        if any(k in s for k in ("revenant", "entombed", "bonewalker", "wight", "bael", "gargoyle", "deathgoyle", "cyclops", "gorgon", "maelduin", "demon", "duma", "necro", "zombie", "skeleton")):
+            t.append("undead")
+        if any(k in s for k in ("knight", "general", "baron", "great_knight", "armor", "spartan", "hector", "edelgard")):
+            t.append("armor")
+        if any(k in s for k in ("cavalier", "paladin", "great_knight", "dark_knight", "gold_knight", "ranger", "valkyrie", "maelduin", "nomad")):
+            t.append("cavalry")
+        if any(k in s for k in ("pegasus", "falco", "wyvern", "griffon", "harrier", "malig", "dark_flier", "gargoyle", "deathgoyle")):
+            t.append("flying")
+        return t
+
     for eid, ename, cid, is_epic, p_pats, q_intro, q_defeat in ENEMY_SPECS:
         if cid not in classes_dict:
             continue
@@ -947,6 +962,7 @@ def build_all():
             "classId": cid,
             "isEpicBoss": is_epic,
             "entranceType": infer_entrance_type(eid, cid, is_epic),
+            "traits": infer_enemy_traits(eid, cid),
             "portrait": p or "",
             "quotes": {"intro": q_intro, "defeat": q_defeat},
         })
@@ -1210,10 +1226,93 @@ def build_all():
         seen_item_names.add(iname.lower())
         ITEM_SPECS.append((iid, iname, ikind, wtype, "E", mt_val, 100, 0, 1, price_g, flds, pats))
 
+    def infer_weapon_meta(iid: str, iname: str, ikind: str, wtype: str, rank: str, crit: int) -> dict:
+        if ikind != "weapon":
+            return {"effective": [], "traits": [], "statBonus": {}, "minTier": 1, "effectDesc": ""}
+        s = f"{iid} {iname}".lower()
+        eff = []
+        traits = []
+        stat_bonus = {}
+        min_tier = 2 if rank == "S" else 1
+
+        if any(k in s for k in ("wyrmslayer", "wyrm", "dragon", "draco", "falchion", "durandal", "book of naga", "binding blade", "audhulma")):
+            eff.append("dragon")
+        if any(k in s for k in ("shine", "divine", "purge", "aura", "luce", "ivaldi", "seraphim", "aureola", "abraxas", "book of naga", "audhulma", "vidofnir", "garm", "nidhogg", "excalibur", "sieglinde", "siegmund", "shadowkiller", "fiendcleaver", "bright lance", "beacon bow", "crusader", "blessed", "holy", "saint")):
+            eff.append("undead")
+        if any(k in s for k in ("armorslayer", "heavy spear", "hammer", "rapier", "regal blade", "mani katti", "sol katti", "wing spear", "stiletto", "armads", "eckesachs")):
+            eff.append("armor")
+        if any(k in s for k in ("zanbato", "horseslayer", "halberd", "rapier", "poleaxe", "wing spear", "mani katti", "sol katti", "regal")):
+            eff.append("cavalry")
+        if wtype == "bow" or any(k in s for k in ("aircalibur", "excalibur", "wind", "tornado", "gigascalibur", "forseti", "rexcalibur")):
+            eff.append("flying")
+
+        if any(k in s for k in ("lancereaver", "axereaver", "swordreaver", "reaver")):
+            traits.append("reaver")
+        if any(k in s for k in ("runesword", "light brand", "wind sword", "sonic sword", "levin sword", "flame lance", "bolt axe", "bolt naginata", "shining bow")):
+            traits.append("magic")
+        if any(k in s for k in ("brave", "dire thunder", "celica's gale", "amiti")):
+            traits.append("brave")
+        if any(k in s for k in ("nosferatu", "runesword", "aversa", "blood drain", "sol ", "eclipse")):
+            if "eclipse" not in s:
+                traits.append("drain")
+        if iid == "luna_tome" or (wtype == "dark" and "luna" in s):
+            traits.append("pierceRes")
+        if any(k in s for k in ("devil axe", "devil bow")):
+            traits.append("devil")
+        if crit >= 25:
+            traits.append("highCrit")
+
+        STAT_WEAPON_MAP = {
+            "audhulma": {"res": 5},
+            "vidofnir": {"def": 5},
+            "garm": {"spd": 5},
+            "nidhogg": {"lck": 5},
+            "excalibur": {"spd": 5},
+            "ivaldi": {"def": 5},
+            "gleipnir": {"skl": 5},
+            "forblaze": {"lck": 5},
+        }
+        for key, sb in STAT_WEAPON_MAP.items():
+            if key in s:
+                stat_bonus.update(sb)
+                break
+
+        eff = list(dict.fromkeys(eff))
+        traits = list(dict.fromkeys(traits))
+        parts = []
+        eff_labels = {"dragon": "มังกร", "undead": "Undead/ปีศาจ", "armor": "เกราะหนัก", "cavalry": "ทหารม้า", "flying": "หน่วยบิน"}
+        if eff:
+            parts.append("x2 " + "/".join(eff_labels[e] for e in eff))
+        if "reaver" in traits:
+            parts.append("กลับสามเหลี่ยม (โบนัส x2)")
+        if "magic" in traits:
+            parts.append("ตีเวท (คิด RES)")
+        if "brave" in traits:
+            parts.append("ตี 2 รอบ")
+        if "drain" in traits:
+            parts.append("ดูดเลือด 50%")
+        if "pierceRes" in traits:
+            parts.append("เจาะ RES 100%")
+        if "devil" in traits:
+            parts.append("พลังสูง (เสี่ยงสะท้อน)")
+        if crit >= 25:
+            parts.append(f"Crit +{crit}")
+        if stat_bonus:
+            parts.append(" ".join(f"{k.upper()}+{v}" for k, v in stat_bonus.items()))
+
+        return {
+            "effective": eff,
+            "traits": traits,
+            "statBonus": stat_bonus,
+            "minTier": min_tier,
+            "effectDesc": " · ".join(parts),
+        }
+
     items_list = []
     for iid, iname, ikind, wtype, rank, mt, hit, crit, uses, price, folders, pats in ITEM_SPECS:
         icon_path = compile_icon(iid, folders, pats, ICONS_DIR)
         is_weapon = ikind == "weapon"
+        wmeta = infer_weapon_meta(iid, iname, ikind, wtype, rank, crit)
         items_list.append({
             "id": iid,
             "name": iname,
@@ -1227,13 +1326,17 @@ def build_all():
             "price": price,
             "infinite": is_weapon,
             "repairable": False,
-            "effective": ["armor"] if iid in ("armorslayer", "heavy_spear", "hammer") else [],
+            "effective": wmeta["effective"],
+            "traits": wmeta["traits"],
+            "statBonus": wmeta["statBonus"],
+            "minTier": wmeta["minTier"],
+            "effectDesc": wmeta["effectDesc"],
             "icon": icon_path or "",
         })
 
-    # 5. Skills + Skill Icons
+    # 5. Skills + Skill Icons (Proc + Passive Mastery)
     SKILL_SPECS = [
-        ("astra", "Astra", "โจมตีรัว 5 ฮิตต่อเนื่อง (ฮิตละ 50% DMG)", "skl_half", ["Astra"]),
+        ("astra", "Astra", "โจมตีรัว 5 ฮิตต่อเนื่อง (ฮิตละ 55% DMG)", "skl_half", ["Astra"]),
         ("luna", "Luna", "ทะลวงเกราะศัตรู (เพิกเฉย DEF/RES 100%)", "skl", ["Luna"]),
         ("sol", "Sol", "โจมตีพร้อมดูดเลือดฟื้นฟู HP 50% ของดาเมจ", "skl", ["Sol"]),
         ("lethality", "Lethality", "ปลิดชีพศัตรูทันที (บอสรับดาเมจ x2.5)", "skl_quarter", ["Lethality", "Bane"]),
@@ -1241,7 +1344,19 @@ def build_all():
         ("aether", "Aether", "Sol + Luna 2 ฮิตต่อเนื่อง (ดูดเลือด + เจาะเกราะ)", "skl_half", ["Aether"]),
         ("flare", "Flare", "เวททะลวง RES ศัตรู 50% และฟื้นฟู HP 50% ของดาเมจ", "skl", ["Flare", "Blue Flame", "Crest of Flames"]),
         ("great_shield", "Great Shield", "ตั้งโล่ป้องกันความเสียหายจากศัตรูเป็น 0", "def", ["Pavise", "Aegis", "Great Shield"]),
-        ("vantage", "Vantage", "เสริมโอกาส Crit +10% เมื่อ HP ต่ำกว่า 50%", "passive", ["Vantage"]),
+        ("vantage", "Vantage", "Passive: เสริมโอกาส Crit +15% เมื่อ HP ต่ำกว่า 50%", "passive", ["Vantage"]),
+        ("adept", "Adept", "มีโอกาสโจมตีซ้ำเพิ่มอีก 1 ฮิตทันที (SPD%)", "spd", ["Skill Card - Adept", "Adept"]),
+        ("dragon_fang", "Dragon Fang", "พลังมังกรเสริม ATK +50% ในฮิตนั้น (SKL%)", "skl_half", ["Skill Card - Dragon Fang", "Dragon Fang"]),
+        ("ignis", "Ignis", "ผสาน +50% RES/DEF เสริมดาเมจโจมตี (SKL%)", "skl_half", ["Skill Card - Ignis", "Ignis"]),
+        ("vengeance", "Vengeance", "เสริมดาเมจ +50% ของ HP ที่เสียไป (SKL%)", "skl", ["Skill Card - Vengeance", "Vengeance"]),
+        ("sure_shot", "Sure Shot", "ยิง/ตีแม่นยำ 100% พร้อมเสริม DMG +30% (SKL%)", "skl_half", ["Skill Card - Sure Shot", "Sure Shot"]),
+        ("wrath", "Wrath", "Passive: เมื่อ HP ต่ำกว่า 50% เพิ่ม Crit +25%", "passive", ["Wrath"]),
+        ("miracle", "Miracle", "มีโอกาสรอดตายเหลือ 1 HP เมื่อโดนโจมตีถึงตาย (LCK%)", "lck", ["Miracle"]),
+        ("renewal", "Renewal", "Passive: ฟื้นฟู HP +15% ทุกเทิร์นที่ตอบมั่นใจ", "passive", ["Renewal"]),
+        ("paragon", "Paragon", "Passive: ได้รับ EXP คูณ x1.5 จากการสู้และการฝึก", "passive", ["Paragon"]),
+        ("slayer", "Slayer", "Passive: โจมตี Effective x2 ต่อ Undead & ปีศาจทุกชนิด", "passive", ["Dragonskin", "Dragon Scale", "Charisma"]),
+        ("death_blow", "Death Blow", "Passive: เพิ่ม ATK +4 และ Crit +8 เมื่อบุกโจมตี", "passive", ["Salvage Blow", "Crit +20"]),
+        ("weapon_faire", "Weapon Mastery", "Passive: เพิ่ม DMG +4 และ Hit +5% เมื่อใช้อาวุธถนัด", "passive", ["Sword Crit +10", "Crit +25"]),
     ]
     skills_dict = {}
     for sid, sname, sdesc, sproc, spats in SKILL_SPECS:

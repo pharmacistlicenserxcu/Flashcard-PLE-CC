@@ -12,6 +12,7 @@
   let statusUnitId = null;
   let statusPage = 1;
   let statusShowAttack = false;
+  let reclassFilter = 'recommended'; // 'recommended' | 'all'
 
   let dexMode = 'story'; // 'story' | 'vault'
   let dexView = 'podium'; // 'podium' | 'grid'
@@ -201,6 +202,7 @@
           <img class="cut-icon fe-pixel" id="feCutInIcon" src="" alt="">
           <span id="feCutInName">ASTRA</span>
         </div>
+        <div class="fe-battle-eff-tags" id="feBattleEffTags"></div>
         <div class="fe-stage-hint" id="feStageHint"></div>
         <div class="fe-dialogue-box" id="feDialogueBox" onclick="window.FEEngine.hideDialogue()">
           <img id="feDlgPortrait" class="fe-pixel" src="" alt="">
@@ -228,6 +230,7 @@
             <span id="feSelectorLabel">Lyn · Myrmidon (5/5)</span>
             <span class="fe-selector-caret">เปลี่ยนตัว ▾</span>
           </button>
+          <div class="fe-quick-skills" id="feQuickSkills" onclick="window.FEUI.openActiveProfile()" title="คลิกเพื่อจัดสกิลที่สวมใส่"></div>
           <button type="button" class="fe-revive-pill" id="feReviveQuickBtn" onclick="window.FEUI.reviveAllKo()" style="display:none;" title="ใช้ Gold ชุบชีวิตตัวละครที่ KO ทันที"></button>
         </div>
         <div class="fe-inv-strip" id="feInvStrip"></div>
@@ -457,9 +460,10 @@
     document.getElementById('fePromoBackdrop')?.classList.remove('show');
   }
 
-  function openPromoTheater({ hero, oldCls, newCls, gains, variantIdx = 0, isPreview = false }) {
+  function openPromoTheater({ hero, oldCls, newCls, gains, variantIdx = 0, isPreview = false, mode = 'promote' }) {
     ensurePromoOverlayDOM();
     clearTimerList(promoTimers);
+    const isReclass = mode === 'reclass';
     const pb = document.getElementById('fePromoBackdrop');
     const cv = document.getElementById('fePromoCanvas');
     const titleEl = document.getElementById('fePromoHeroTitle');
@@ -471,9 +475,12 @@
     const gainsRow = document.getElementById('fePromoGainsRow');
     const noteEl = document.getElementById('fePromoStatusNote');
 
-    if (titleEl) titleEl.textContent = `${hero?.name || 'Hero'} · ${isPreview ? 'Promotion Preview' : 'Class Promotion!'}`;
+    const modeTitle = isReclass
+      ? (isPreview ? 'Reclass Preview' : 'Second Seal Reclass!')
+      : (isPreview ? 'Promotion Preview' : 'Class Promotion!');
+    if (titleEl) titleEl.textContent = `${hero?.name || 'Hero'} · ${modeTitle}`;
     if (bannerEl) {
-      bannerEl.textContent = 'AWAKENING CLASS...';
+      bannerEl.textContent = isReclass ? 'RECLASSING SEAL...' : 'AWAKENING CLASS...';
       bannerEl.classList.remove('transformed');
     }
     if (oldNameEl) oldNameEl.textContent = oldCls?.name || '';
@@ -483,20 +490,20 @@
     }
     if (oldTagEl) oldTagEl.textContent = `T${oldCls?.tier || 1}`;
     if (newTagEl) newTagEl.textContent = `T${newCls?.tier || 2}`;
-    if (noteEl) noteEl.textContent = 'กำลังปลุกพลังแห่งแสง...';
+    if (noteEl) noteEl.textContent = isReclass ? 'กำลังเปลี่ยนสายอาชีพด้วย Second Seal...' : 'กำลังปลุกพลังแห่งแสง...';
 
     const gainEntries = [
-      ['HP', gains?.hp ?? 3],
-      ['ATK', gains?.atk ?? 2],
-      ['SKL', gains?.skl ?? 2],
-      ['SPD', gains?.spd ?? 2],
-      ['DEF', gains?.def ?? 2],
-      ['RES', gains?.res ?? 2],
+      ['HP', gains?.hp ?? 0],
+      ['ATK', gains?.atk ?? 0],
+      ['SKL', gains?.skl ?? 0],
+      ['SPD', gains?.spd ?? 0],
+      ['DEF', gains?.def ?? 0],
+      ['RES', gains?.res ?? 0],
     ];
     if (gainsRow) {
       gainsRow.innerHTML = gainEntries.map(([lbl, val], idx) => `
         <div class="fe-promo-gain-cell" data-pgain="${idx}">
-          <span>${lbl}</span><b>+${val}</b>
+          <span>${lbl}</span><b>${val >= 0 ? `+${val}` : val}</b>
         </div>
       `).join('');
     }
@@ -506,16 +513,17 @@
       oldClassId: oldCls?.id,
       newClassId: newCls?.id,
       variantIdx,
+      mode,
       onTransformed() {
         if (bannerEl) {
-          bannerEl.textContent = `${newCls?.name || 'PROMOTED'}!`;
+          bannerEl.textContent = `${newCls?.name || (isReclass ? 'RECLASSED' : 'PROMOTED')}!`;
           bannerEl.classList.add('transformed');
         }
         if (newNameEl) {
           newNameEl.textContent = newCls?.name || '';
           newNameEl.classList.add('revealed');
         }
-        if (noteEl) noteEl.textContent = `เปลี่ยนคลาสเป็น ${newCls?.name || ''} สำเร็จ! กำลังแสดงท่วงท่าใหม่...`;
+        if (noteEl) noteEl.textContent = `เปลี่ยนสายเป็น ${newCls?.name || ''} สำเร็จ! กำลังแสดงท่วงท่าใหม่...`;
       },
       onDone() {
         if (noteEl) noteEl.textContent = `${hero?.name || 'Hero'} พร้อมรบในฐานะ ${newCls?.name || ''} แล้ว!`;
@@ -612,7 +620,8 @@
     document.getElementById('fePlayerHit').textContent = fc.pHit;
     document.getElementById('fePlayerDmg').textContent = fc.pDmg;
     document.getElementById('fePlayerCrt').textContent = fc.pCrit;
-    document.getElementById('fePlayerWeaponName').textContent = fc.pWeapon.name;
+    const pWepLabel = `${fc.pWeapon.name}${fc.pWeapon.rank ? ` (${fc.pWeapon.rank})` : ''}`;
+    document.getElementById('fePlayerWeaponName').textContent = pWepLabel;
     const pwImg = document.getElementById('fePlayerWepIcon');
     if (pwImg) {
       pwImg.src = fc.pWeapon.icon || '';
@@ -622,6 +631,17 @@
     if (pArr) {
       pArr.className = 'fe-tri-arrow ' + (fc.pTri > 0 ? 'up' : fc.pTri < 0 ? 'down' : '');
       pArr.textContent = fc.pTri > 0 ? '▲' : fc.pTri < 0 ? '▼' : '';
+    }
+
+    const effBar = document.getElementById('feBattleEffTags');
+    if (effBar) {
+      if (fc.activeTags?.length) {
+        effBar.style.display = 'flex';
+        effBar.innerHTML = fc.activeTags.map((tg) => `<span class="fe-eff-pill ${/x2/.test(tg) ? 'is-effective' : ''}">${esc(tg)}</span>`).join('');
+      } else {
+        effBar.style.display = 'none';
+        effBar.innerHTML = '';
+      }
     }
 
     document.getElementById('feEnemyHit').textContent = fc.eHit;
@@ -650,6 +670,18 @@
     if (selPort) selPort.src = resolveImg(hero?.portrait) || '';
     if (selLbl) selLbl.textContent = `${hero?.name || unit.id} · ${uCls?.name || ''} (${state.activeParty.length}/5)`;
 
+    const skStrip = document.getElementById('feQuickSkills');
+    if (skStrip && window.FECombat?.getUnitSkillIds) {
+      const skIds = window.FECombat.getUnitSkillIds(catalog, unit);
+      skStrip.innerHTML = skIds.map((sid) => {
+        const s = catalog.skills?.[sid];
+        if (!s) return '';
+        return s.icon
+          ? `<img class="fe-wicon-mini fe-pixel" src="${s.icon}" alt="${esc(s.name)}" title="${esc(s.name)}: ${esc(s.desc)}">`
+          : `<span class="fe-skill-chip-mini" title="${esc(s.name)}">${esc(s.name)}</span>`;
+      }).join('');
+    }
+
     const revBtn = document.getElementById('feReviveQuickBtn');
     if (revBtn && window.FEProgression?.computeReviveAllCost) {
       const koUnits = state.units.filter((u) => u.retreated || u.hp <= 0);
@@ -669,10 +701,13 @@
         const def = catalog.items.find((i) => i.id === slot.id);
         if (!def) return '';
         const isEq = eq && eq.slotIndex === idx;
+        const cond = def.kind === 'weapon' ? window.FECombat.checkWeaponConditions(catalog, unit, def) : { usable: true, reasons: [] };
         const usesStr = formatUses(def, slot.uses);
         const iconHtml = def.icon ? `<img class="fe-wicon-mini fe-pixel" src="${def.icon}" alt="">` : '';
-        return `<button type="button" class="fe-inv-btn ${isEq ? 'equipped' : ''}" onclick="window.FEUI.quickUseOrEquip(${idx})" title="${esc(def.name)}">
-          ${iconHtml}<span>${esc(def.name.split(' ')[0])}</span><span class="fe-inv-uses">${usesStr}</span>
+        const rankTag = def.kind === 'weapon' ? `<span class="fe-inv-rank">${esc(def.rank)}</span>` : '';
+        const condTip = !cond.usable ? ` (ใช้งานไม่ได้: ${cond.reasons.join(', ')})` : (def.effectDesc ? ` · ${def.effectDesc}` : '');
+        return `<button type="button" class="fe-inv-btn ${isEq ? 'equipped' : ''} ${!cond.usable ? 'unusable' : ''}" onclick="window.FEUI.quickUseOrEquip(${idx})" title="${esc(def.name + condTip)}">
+          ${iconHtml}<span>${esc(def.name.split(' ')[0])}</span>${rankTag}<span class="fe-inv-uses">${usesStr}</span>
         </button>`;
       }).join('');
     }
@@ -682,6 +717,7 @@
       playerClassId: unit.classId,
       playerVariantIdx: unit.variantIdx || 0,
       enemyClassId: enemy?.classId,
+      enemyVariantIdx: enemy?.variantIdx || 0,
       enemyEntranceType: enemy?.entranceType,
       playerHpRatio: unit.hp / unit.stats.hp,
       enemyHpRatio: enemy ? enemy.hp / enemy.maxHp : 1,
@@ -1164,7 +1200,38 @@
 
       titleEl.innerHTML = `<span>${esc(hero.name)} — ${esc(hero.title)}</span>`;
 
-      const pageTitles = { 1: 'Personal Data', 2: 'Items & Gear', 3: 'Weapon Ranks & Promote' };
+      const pageTitles = { 1: 'Personal Data & Skills', 2: 'Items, Conditions & Effects', 3: 'Proficiency, Promote & Reclass' };
+      const getSkillProcLabel = (sk) => {
+        if (!sk) return '';
+        if (sk.proc === 'passive') return 'Passive';
+        if (sk.proc === 'skl') return `${unit.stats.skl || 0}%`;
+        if (sk.proc === 'skl_half') return `${Math.max(8, Math.floor((unit.stats.skl || 0) * 0.6))}%`;
+        if (sk.proc === 'skl_quarter') return `${Math.max(5, Math.floor((unit.stats.skl || 0) * 0.35))}%`;
+        if (sk.proc === 'def') return `${unit.stats.def || 0}%`;
+        if (sk.proc === 'spd') return `${unit.stats.spd || 0}%`;
+        if (sk.proc === 'lck') return `${Math.max(12, (unit.stats.lck || 0) * 2)}%`;
+        return '';
+      };
+      const formatEffPills = (def) => {
+        if (!def) return '';
+        const pills = [];
+        const effLbls = window.FECombat?.EFF_LABELS || { dragon: 'มังกร', undead: 'Undead', armor: 'เกราะหนัก', cavalry: 'ม้า', flying: 'บิน' };
+        if (Array.isArray(def.effective) && def.effective.length) {
+          pills.push(`<span class="fe-cond-pill eff">⚡ x2 ${esc(def.effective.map((e) => effLbls[e] || e).join('/'))}</span>`);
+        }
+        if (def.traits?.includes('reaver')) pills.push(`<span class="fe-cond-pill sp">🔄 กลับสามเหลี่ยม</span>`);
+        if (def.traits?.includes('magic')) pills.push(`<span class="fe-cond-pill sp">✨ ตีเวท RES</span>`);
+        if (def.traits?.includes('brave')) pills.push(`<span class="fe-cond-pill sp">⚔️ ตี 2 รอบ</span>`);
+        if (def.traits?.includes('drain')) pills.push(`<span class="fe-cond-pill sp">🩸 ดูดเลือด</span>`);
+        if (def.traits?.includes('pierceRes')) pills.push(`<span class="fe-cond-pill sp">💥 เจาะ RES</span>`);
+        if (def.traits?.includes('devil')) pills.push(`<span class="fe-cond-pill warn">☠️ เสี่ยงสะท้อน</span>`);
+        if (def.crit >= 25) pills.push(`<span class="fe-cond-pill sp">🎯 Crit +${def.crit}</span>`);
+        if (def.statBonus && Object.keys(def.statBonus).length) {
+          const sbTxt = Object.entries(def.statBonus).map(([k, v]) => `${k.toUpperCase()}+${v}`).join(' ');
+          pills.push(`<span class="fe-cond-pill ok">${esc(sbTxt)}</span>`);
+        }
+        return pills.join('');
+      };
       let rightContent = `
         <div class="fe-status-page-head">
           <span class="fe-page-title">${pageTitles[statusPage]}</span>
@@ -1177,7 +1244,9 @@
       `;
 
       if (statusPage === 1) {
-        const sk = catalog.skills?.[cls.skill];
+        window.FEProgression.ensureUnitSkills?.(catalog, unit);
+        const equippedIds = unit.equippedSkills || (cls?.skill ? [cls.skill] : []);
+        const learnedIds = unit.learnedSkills || equippedIds;
         const sCell = (lbl, k) => {
           const val = unit.stats[k] || 0;
           const cap = caps[k] || 30;
@@ -1201,12 +1270,33 @@
             ${sCell('HP', 'hp')}
             <div class="fe-gba-stat-item"><span class="lbl">EXP</span><span class="val">${unit.exp}/100</span></div>
           </div>
-          <div style="font-size:11px;color:#94a3b8;">ค่าพลัง <span class="fe-stat-capped" style="font-weight:700;">สีเขียว</span> = เต็มเพดานคลาส (เลเวลอัปต่อได้ไม่จำกัด · เปลี่ยนคลาสเพื่อปลดเพดาน Stat)</div>
-          <div style="font-size:12px;color:#cbd5e1;line-height:1.5;">${esc(hero.bio)}</div>
-          <div>
-            <div style="font-size:12px;font-weight:700;color:#fde68a;margin-bottom:4px;">Class Skill</div>
-            ${sk ? `<div class="fe-gba-item-row">${sk.icon ? `<img class="fe-wicon-mini fe-pixel" src="${sk.icon}">` : ''}<span><b>${esc(sk.name)}</b> — ${esc(sk.desc)}</span></div>` : '<span style="font-size:11px;">---</span>'}
+          <div style="font-size:11px;color:#94a3b8;">ค่าพลัง <span class="fe-stat-capped" style="font-weight:700;">สีเขียว</span> = เต็มเพดานคลาส · อาวุธถนัด: <b style="color:#fde68a;">${(cls.weaponTypes || []).map((wt) => `${wt.toUpperCase()}(${window.FECombat.rankFromWexp(unit.wexp?.[wt] || 0)})`).join(', ')}</b></div>
+          <div class="fe-skill-manager">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px;">
+              <span style="font-size:12px;font-weight:700;color:#fde68a;">Equipped Skills (${equippedIds.length}/4) — คลิกเพื่อเลือก/สลับ</span>
+              <span style="font-size:10.5px;color:#93c5fd;">Reclass / Promote เพื่อเรียนสกิลเพิ่ม</span>
+            </div>
+            <div class="fe-skill-list">
+              ${learnedIds.map((sid) => {
+                const s = catalog.skills?.[sid];
+                if (!s) return '';
+                const isEq = equippedIds.includes(sid);
+                const procTxt = getSkillProcLabel(s);
+                return `<button type="button" class="fe-skill-pick-btn ${isEq ? 'equipped' : ''}" onclick="window.FEUI.toggleSkill('${unit.id}', '${sid}')">
+                  ${s.icon ? `<img class="fe-wicon-mini fe-pixel" src="${s.icon}" alt="">` : ''}
+                  <div style="text-align:left;min-width:0;flex:1;">
+                    <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                      <b style="color:${isEq ? '#fde68a' : '#e2e8f0'};font-size:12px;">${esc(s.name)}</b>
+                      <span class="fe-mono" style="font-size:10px;color:#7dd3fc;">[${esc(procTxt)}]</span>
+                      ${isEq ? '<span class="fe-cond-pill ok">สวมใส่ ✓</span>' : '<span class="fe-cond-pill sec">คลิกใส่</span>'}
+                    </div>
+                    <div style="font-size:11px;color:#cbd5e1;line-height:1.35;">${esc(s.desc)}</div>
+                  </div>
+                </button>`;
+              }).join('')}
+            </div>
           </div>
+          <div style="font-size:11.5px;color:#94a3b8;line-height:1.45;">${esc(hero.bio)}</div>
         `;
       } else if (statusPage === 2) {
         rightContent += `<div>`;
@@ -1214,51 +1304,117 @@
         unit.inv.forEach((slot, idx) => {
           const def = catalog.items.find((i) => i.id === slot.id);
           const isEq = eq && eq.slotIndex === idx;
+          const isWep = def?.kind === 'weapon';
+          const cond = isWep ? window.FECombat.checkWeaponConditions(catalog, unit, def) : { usable: true, reasons: [] };
           const usesDisplay = isWeaponInfinite(def) ? '∞' : `${slot.uses}/${def?.uses || slot.uses}`;
-          rightContent += `<div class="fe-gba-item-row">
-            <div style="display:flex;align-items:center;gap:7px;">
-              ${def?.icon ? `<img class="fe-wicon-mini fe-pixel" src="${def.icon}">` : ''}
-              <span>${esc(def?.name || slot.id)}</span>
+          const wepMeta = isWep ? `${def.type.toUpperCase()} · Rank ${def.rank} · Mt ${def.mt} · Hit ${def.hit} · Crit ${def.crit}` : '';
+          const effHtml = isWep ? formatEffPills(def) : '';
+          const condPill = isWep
+            ? (cond.usable
+              ? `<span class="fe-cond-pill ok">${isEq ? 'สวมใส่อยู่ ✓' : 'ใช้ได้ ✓'}</span>`
+              : `<span class="fe-cond-pill bad">✗ ${esc(cond.reasons.join(' / '))}</span>`)
+            : '';
+          rightContent += `<div class="fe-gba-item-row ${!cond.usable ? 'unusable' : ''}" style="flex-direction:column;align-items:stretch;gap:4px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+              <div style="display:flex;align-items:center;gap:7px;min-width:0;">
+                ${def?.icon ? `<img class="fe-wicon-mini fe-pixel" src="${def.icon}">` : ''}
+                <span style="font-weight:700;">${esc(def?.name || slot.id)}</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+                <span class="fe-mono" style="color:#7dd3fc;">${usesDisplay} ${isEq ? '<b style="color:#fde68a;">E</b>' : ''}</span>
+                <button type="button" class="fe-btn-sm" ${isWep && !cond.usable ? 'style="opacity:0.55;"' : ''} onclick="window.FEUI.statusUseOrEquip('${unit.id}', ${idx})">${isWep ? 'ใส่' : 'ใช้'}</button>
+                <button type="button" class="fe-btn-sm sec" onclick="window.FEUI.sendToConvoy('${unit.id}', ${idx})">คลัง</button>
+              </div>
             </div>
-            <div style="display:flex;align-items:center;gap:6px;">
-              <span class="fe-mono" style="color:#7dd3fc;">${usesDisplay} ${isEq ? '<b style="color:#fde68a;">E</b>' : ''}</span>
-              <button type="button" class="fe-btn-sm" onclick="window.FEUI.statusUseOrEquip('${unit.id}', ${idx})">${def?.kind === 'weapon' ? 'ใส่' : 'ใช้'}</button>
-              <button type="button" class="fe-btn-sm sec" onclick="window.FEUI.sendToConvoy('${unit.id}', ${idx})">คลัง</button>
-            </div>
+            ${(wepMeta || effHtml || condPill) ? `<div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:11px;color:#cbd5e1;">
+              ${wepMeta ? `<span class="fe-mono" style="color:#94a3b8;">${wepMeta}</span>` : ''}
+              ${condPill}
+              ${effHtml}
+            </div>` : ''}
           </div>`;
         });
         rightContent += `</div>
           <div class="fe-equip-summary">
-            <div><span class="lbl">Equipment</span></div><div><span class="lbl">Rng</span> <span class="val">1-2</span></div>
-            <div><span class="lbl">Atk</span> <span class="val">${fc.pDmg}</span></div><div><span class="lbl">Crit</span> <span class="val">${fc.pCrit}</span></div>
+            <div><span class="lbl">Equipment</span></div><div><span class="lbl">Rank</span> <span class="val">${fc.unitRank || 'E'}</span></div>
+            <div><span class="lbl">Atk</span> <span class="val">${fc.pDmg}${fc.effMult > 1 ? ' ⚡x2' : ''}</span></div><div><span class="lbl">Crit</span> <span class="val">${fc.pCrit}</span></div>
             <div><span class="lbl">Hit</span> <span class="val">${fc.pHit}</span></div><div><span class="lbl">Avoid</span> <span class="val">${unit.stats.spd * 2 + unit.stats.lck}</span></div>
           </div>`;
       } else {
+        const thresholds = window.FECombat.WEXP_THRESHOLDS;
+        const rOrder = window.FECombat.RANK_ORDER;
+        const allWepTypes = Array.from(new Set([...(cls.weaponTypes || []), ...Object.keys(unit.wexp || {})]));
+        const secondSealsCount = (unit.inv || []).filter((s) => s.id === 'second_seal').length + (state.convoy || []).filter((s) => s.id === 'second_seal').length;
+        const hasSecSeal = !!window.FEProgression.hasSecondSeal?.(state, unit);
+        const reclassAll = window.FEProgression.getReclassOptions?.(catalog, unit) || [];
+        const reclassShown = reclassFilter === 'all' ? reclassAll : reclassAll.filter((r) => r.isRecommended);
+
         rightContent += `
           <div>
-            <div style="font-size:12.5px;font-weight:700;color:#fde68a;margin-bottom:5px;">Weapon Ranks (E → S)</div>
-            ${cls.weaponTypes.map((wt) => {
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:5px;">
+              <span style="font-size:12.5px;font-weight:700;color:#fde68a;">Weapon Proficiency (E → S)</span>
+              <span style="font-size:10.5px;color:#94a3b8;">Rank S: Hit +5% · Crit +5%</span>
+            </div>
+            ${allWepTypes.map((wt) => {
               const wexp = unit.wexp?.[wt] || 0;
-              return `<div class="fe-gba-item-row"><span>${wt.toUpperCase()}</span><span class="fe-mono" style="color:#fde68a;">Rank ${window.FECombat.rankFromWexp(wexp)} (${wexp} WEXP)</span></div>`;
+              const curRank = window.FECombat.rankFromWexp(wexp);
+              const rIdx = rOrder.indexOf(curRank);
+              const curMin = thresholds[curRank] || 0;
+              const nextRank = rOrder[rIdx + 1] || null;
+              const nextReq = nextRank ? thresholds[nextRank] : 180;
+              const pct = nextRank ? Math.min(100, Math.max(0, Math.round(((wexp - curMin) / Math.max(1, nextReq - curMin)) * 100))) : 100;
+              const isClassType = (cls.weaponTypes || []).includes(wt);
+              return `<div class="fe-gba-item-row" style="flex-direction:column;align-items:stretch;gap:4px;opacity:${isClassType ? '1' : '0.62'};">
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span><b>${wt.toUpperCase()}</b> ${isClassType ? '' : '<small style="color:#94a3b8;">(สายเดิม)</small>'}</span>
+                  <span class="fe-mono" style="color:#fde68a;">Rank <b>${curRank}</b> · ${wexp}${nextRank ? `/${nextReq} (→${nextRank})` : ' MAX'}</span>
+                </div>
+                <div class="fe-wexp-track"><div class="fe-wexp-fill" style="width:${pct}%"></div></div>
+              </div>`;
             }).join('')}
           </div>
         `;
         if (cls.promotesTo?.length) {
           const canProm = unit.lv >= 10 && !!window.FEProgression.hasMasterSeal(state, unit);
-          rightContent += `<div style="padding:10px;border:1px solid rgba(212,175,55,0.45);border-radius:10px;background:rgba(217,119,6,0.12);">
+          rightContent += `<div style="padding:9px 10px;border:1px solid rgba(212,175,55,0.45);border-radius:10px;background:rgba(217,119,6,0.12);">
             <div style="font-size:12px;font-weight:700;color:#fde68a;margin-bottom:6px;">Class Promotion (LV ≥ 10 + Master Seal)</div>
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
               ${cls.promotesTo.map((tcId) => {
                 const tc = catalog.classes[tcId];
                 if (!tc) return '';
                 return `<button type="button" class="fe-btn-sm gold" ${canProm ? '' : 'disabled'} onclick="window.FEUI.doPromote('${unit.id}', '${tcId}')">เป็น ${esc(tc.name)} (T${tc.tier})</button>
-                        <button type="button" class="fe-btn-sm sec" onclick="window.FEUI.previewPromotion('${unit.id}', '${tcId}')" title="ดูตัวอย่างอนิเมชันเปลี่ยนคลาส">ดูตัวอย่างเปลี่ยนคลาส</button>`;
+                        <button type="button" class="fe-btn-sm sec" onclick="window.FEUI.previewPromotion('${unit.id}', '${tcId}')" title="ดูตัวอย่างอนิเมชันเปลี่ยนคลาส">ดูตัวอย่าง</button>`;
               }).join('')}
             </div>
           </div>`;
-        } else {
-          rightContent += `<div style="font-size:12px;color:#94a3b8;">คลาสนี้อยู่ในขั้นสูงสุดหรือสายเฉพาะตัวแล้ว</div>`;
         }
+        rightContent += `
+          <div style="padding:9px 10px;border:1px solid rgba(56,189,248,0.42);border-radius:10px;background:rgba(14,116,144,0.14);">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+              <span style="font-size:12px;font-weight:700;color:#7dd3fc;">Reclass ด้วย Second Seal (มี ${secondSealsCount} ชิ้น)</span>
+              <div style="display:flex;gap:4px;">
+                <button type="button" class="fe-btn-sm ${reclassFilter === 'recommended' ? '' : 'sec'}" style="padding:3px 7px;font-size:10.5px;" onclick="window.FEUI.setReclassFilter('recommended')">สายแนะนำ</button>
+                <button type="button" class="fe-btn-sm ${reclassFilter === 'all' ? '' : 'sec'}" style="padding:3px 7px;font-size:10.5px;" onclick="window.FEUI.setReclassFilter('all')">ทั้งหมด Tier ${cls.tier} (${reclassAll.length})</button>
+              </div>
+            </div>
+            <div style="font-size:11px;color:#cbd5e1;margin-bottom:6px;">คง LV เดิมไว้ · เปลี่ยนสายอาวุธและเรียนรู้สกิลประจำคลาสใหม่เก็บไว้ถาวร (ซื้อ Second Seal ได้ที่ Shop)</div>
+            <div class="fe-reclass-list">
+              ${reclassShown.map(({ cls: rc }) => {
+                const rcSk = catalog.skills?.[rc.skill];
+                const learned = (unit.learnedSkills || []).includes(rc.skill);
+                return `<div class="fe-reclass-row">
+                  <div style="min-width:0;flex:1;">
+                    <div style="font-size:12px;font-weight:700;color:#f8fafc;">${esc(rc.name)} <small class="fe-mono" style="color:#93c5fd;">[${(rc.weaponTypes || []).map((w) => w.toUpperCase()).join('/')}]</small></div>
+                    <div style="font-size:10.5px;color:#cbd5e1;">สกิล: <b>${esc(rcSk?.name || rc.skill || '-')}</b> ${learned ? '<span style="color:#4ade80;">(เรียนแล้ว)</span>' : '<span style="color:#fde68a;">(ปลดล็อกใหม่!)</span>'}</div>
+                  </div>
+                  <div style="display:flex;gap:4px;flex-shrink:0;">
+                    <button type="button" class="fe-btn-sm" ${hasSecSeal ? '' : 'disabled'} onclick="window.FEUI.doReclass('${unit.id}', '${rc.id}')">Reclass</button>
+                    <button type="button" class="fe-btn-sm sec" onclick="window.FEUI.previewReclass('${unit.id}', '${rc.id}')">ตัวอย่าง</button>
+                  </div>
+                </div>`;
+              }).join('') || '<div style="font-size:11.5px;color:#94a3b8;">ไม่พบคลาสอื่นใน Tier นี้</div>'}
+            </div>
+          </div>
+        `;
       }
 
       bodyEl.innerHTML = `
@@ -1318,6 +1474,24 @@
       const activeTab = isShop ? shopCat : supplyCat;
       const unlock = window.FEProgression.getShopUnlockTier(state);
 
+      const renderSupplyItemMeta = (item) => {
+        if (!item) return '';
+        if (item.kind !== 'weapon') {
+          const statDesc = item.type === 'all' ? 'All Stats' : String(item.type || '').toUpperCase();
+          if (item.kind === 'heal') return `<div style="font-size:12px;color:#94a3b8;">ฟื้น HP ${item.mt >= 999 ? 'Full' : '+' + item.mt} · Uses ${item.uses}</div>`;
+          if (item.id === 'second_seal') return `<div style="font-size:12px;color:#7dd3fc;">Second Seal · เปลี่ยนสาย Reclass ข้ามอาชีพใน Tier เดียวกัน</div>`;
+          if (item.kind === 'seal') return `<div style="font-size:12px;color:#94a3b8;">Promotion Seal · เปลี่ยนคลาสขั้นสูงเมื่อ LV ≥ 10</div>`;
+          return `<div style="font-size:12px;color:#94a3b8;">${statDesc} +${item.mt} ถาวร · Uses ${item.uses}</div>`;
+        }
+        const cond = window.FECombat.checkWeaponConditions(catalog, unit, item);
+        const condBadge = cond.usable
+          ? `<span class="fe-cond-pill ok">✓ ${esc(resolved.hero?.name)} ใช้ได้</span>`
+          : `<span class="fe-cond-pill bad">✗ ${esc(cond.reasons[0] || 'ไม่ตรงเงื่อนไข')}</span>`;
+        const effBadge = item.effectDesc ? `<span class="fe-cond-pill eff">⚡ ${esc(item.effectDesc)}</span>` : '';
+        return `<div style="font-size:11.5px;color:#94a3b8;">${item.type.toUpperCase()} · Rank ${item.rank} · Mt ${item.mt} · Hit ${item.hit} · Crit ${item.crit} · ∞</div>
+                <div style="display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:3px;">${condBadge}${effBadge}</div>`;
+      };
+
       let rightListHtml = '';
       if (!isShop) {
         const filteredConvoy = state.convoy.map((s, idx) => ({ slot: s, idx })).filter(({ slot }) => {
@@ -1331,11 +1505,11 @@
           const def = catalog.items.find((i) => i.id === slot.id);
           const usesStr = isWeaponInfinite(def) ? '∞' : `${slot.uses}/${def?.uses || slot.uses}`;
           rightListHtml += `<div class="fe-supply-item">
-            <div style="display:flex;align-items:center;gap:8px;">
+            <div style="display:flex;align-items:center;gap:8px;min-width:0;">
               ${def?.icon ? `<img class="fe-wicon-mini fe-pixel" src="${def.icon}">` : ''}
-              <span>${esc(def?.name || slot.id)}</span>
+              <div style="min-width:0;"><div><b>${esc(def?.name || slot.id)}</b></div>${renderSupplyItemMeta(def)}</div>
             </div>
-            <div style="display:flex;align-items:center;gap:6px;">
+            <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
               <span class="fe-mono" style="color:#7dd3fc;">${usesStr}</span>
               ${['heal', 'booster'].includes(def?.kind) ? `<button type="button" class="fe-btn-sm green" onclick="window.FEUI.bagUseItem('${unit.id}', ${idx}, true)">ใช้</button>` : ''}
               <button type="button" class="fe-btn-sm" onclick="window.FEUI.takeFromConvoy(${idx}, '${unit.id}')">หยิบ</button>
@@ -1388,16 +1562,10 @@
           const rIdx = window.FECombat.rankIdx(item.rank);
           const unlocked = ['seal', 'booster', 'heal'].includes(item.kind) || rIdx <= unlock.maxRankIdx;
           const canBuy = unlocked && state.gold >= item.price;
-          const statDesc = item.type === 'all' ? 'All Stats' : String(item.type || '').toUpperCase();
-          const info = item.kind === 'weapon'
-            ? `${item.type.toUpperCase()} · Rank ${item.rank} · Mt ${item.mt} · Hit ${item.hit} · Crit ${item.crit} · ∞ ถาวร`
-            : (item.kind === 'heal'
-              ? `ฟื้น HP ${item.mt >= 999 ? 'Full' : '+' + item.mt} · Uses ${item.uses}`
-              : (item.kind === 'seal' ? `Promotion Seal · Uses ${item.uses}` : `${statDesc} +${item.mt} ถาวร · Uses ${item.uses}`));
           rightListHtml += `<div class="fe-supply-item" style="${unlocked ? '' : 'opacity:0.48;'}">
             <div style="display:flex;align-items:center;gap:8px;min-width:0;">
               ${item.icon ? `<img class="fe-wicon-mini fe-pixel" src="${item.icon}">` : ''}
-              <div style="min-width:0;"><div style="font-size:13.5px;"><b>${esc(item.name)}</b></div><div style="font-size:12px;color:#94a3b8;">${info}</div></div>
+              <div style="min-width:0;"><div style="font-size:13.5px;"><b>${esc(item.name)}</b></div>${renderSupplyItemMeta(item)}</div>
             </div>
             <button type="button" class="fe-btn-sm gold fe-mono" ${canBuy ? '' : 'disabled'} onclick="window.FEUI.doBuy('${item.id}')">${unlocked ? `${item.price.toLocaleString()}G` : `Ch.${rIdx >= 5 ? 5 : rIdx === 4 ? 3 : 2}+`}</button>
           </div>`;
@@ -1690,8 +1858,9 @@
       const def = ctxRef.catalog.items.find((i) => i.id === slot.id);
       if (!def) return;
       if (def.kind === 'weapon') {
-        if (!window.FECombat.canUnitUseWeapon(ctxRef.catalog, unit, def)) {
-          showHint(`ต้องใช้ Rank ${def.rank} (${def.type})`);
+        const cond = window.FECombat.checkWeaponConditions(ctxRef.catalog, unit, def);
+        if (!cond.usable) {
+          showHint(cond.reasons[0] || `ต้องใช้ Rank ${def.rank} (${def.type})`);
           return;
         }
         unit.inv.splice(slotIdx, 1);
@@ -1715,8 +1884,9 @@
       if (!slot) return;
       const def = ctxRef.catalog.items.find((i) => i.id === slot.id);
       if (def?.kind === 'weapon') {
-        if (!window.FECombat.canUnitUseWeapon(ctxRef.catalog, unit, def)) {
-          showToast('ไม่สามารถสวมใส่ได้', `ต้องการ Weapon Rank ${def.rank}`);
+        const cond = window.FECombat.checkWeaponConditions(ctxRef.catalog, unit, def);
+        if (!cond.usable) {
+          showToast('ไม่สามารถสวมใส่ได้', cond.reasons.join(' · '));
           return;
         }
         unit.inv.splice(idx, 1);
@@ -1798,9 +1968,10 @@
     previewPromotion(uid, targetClassId) {
       const st = ctxRef.getState();
       const unit = st.units.find((u) => u.id === uid);
-      const oldCls = ctxRef.catalog.classes[unit?.classId];
+      const resolved = window.FEProgression.resolveCatalogHeroAndClass(ctxRef.catalog, unit);
+      const oldCls = ctxRef.catalog.classes[unit?.classId] || resolved.cls;
       const newCls = ctxRef.catalog.classes[targetClassId];
-      const hero = window.FEProgression.resolveCatalogHeroAndClass(ctxRef.catalog, unit).hero;
+      const hero = resolved.hero;
       if (!oldCls || !newCls) return;
       openPromoTheater({
         hero,
@@ -1809,6 +1980,78 @@
         gains: { hp: 3, atk: 2, skl: 2, spd: 2, def: 2, res: 2 },
         variantIdx: unit?.variantIdx || 0,
         isPreview: true,
+        mode: 'promote',
+      });
+    },
+    setReclassFilter(f) {
+      reclassFilter = f === 'all' ? 'all' : 'recommended';
+      renderModalContent();
+    },
+    toggleSkill(uid, skillId) {
+      const st = ctxRef.getState();
+      const unit = st.units.find((u) => u.id === uid);
+      if (!unit) return;
+      const res = window.FEProgression.toggleEquipSkill(ctxRef.catalog, unit, skillId);
+      if (!res.ok) {
+        if (window.FEAudio) window.FEAudio.play('cancel');
+        showToast('ไม่สามารถปรับสกิล', res.msg);
+        return;
+      }
+      if (window.FEAudio) window.FEAudio.play('confirm');
+      ctxRef.saveAndRefresh();
+      renderModalContent();
+    },
+    doReclass(uid, targetClassId) {
+      const st = ctxRef.getState();
+      const unit = st.units.find((u) => u.id === uid);
+      const resolved = window.FEProgression.resolveCatalogHeroAndClass(ctxRef.catalog, unit);
+      const oldCls = ctxRef.catalog.classes[unit?.classId] || resolved.cls;
+      const hero = resolved.hero;
+      const res = window.FEProgression.reclassUnit(ctxRef.catalog, st, unit, targetClassId);
+      if (!res.ok) {
+        if (window.FEAudio) window.FEAudio.play('cancel');
+        showToast('ไม่สามารถ Reclass', res.msg);
+        return;
+      }
+      const newCls = ctxRef.catalog.classes[res.newClassId];
+      window.FEEngine.triggerPromotionGlow();
+      ctxRef.saveAndRefresh();
+      renderModalContent();
+      openPromoTheater({
+        hero,
+        oldCls,
+        newCls,
+        gains: res.gains,
+        variantIdx: unit.variantIdx || 0,
+        isPreview: false,
+        mode: 'reclass',
+      });
+      const extraNote = res.grantedWeapon ? ` · ได้รับ ${res.grantedWeapon}` : '';
+      showToast('Reclass สำเร็จ', `เปลี่ยนสายเป็น <b>${esc(res.newClassName)}</b>${extraNote}`);
+    },
+    previewReclass(uid, targetClassId) {
+      const st = ctxRef.getState();
+      const unit = st.units.find((u) => u.id === uid);
+      const resolved = window.FEProgression.resolveCatalogHeroAndClass(ctxRef.catalog, unit);
+      const oldCls = ctxRef.catalog.classes[unit?.classId] || resolved.cls;
+      const newCls = ctxRef.catalog.classes[targetClassId];
+      const hero = resolved.hero;
+      if (!oldCls || !newCls) return;
+      openPromoTheater({
+        hero,
+        oldCls,
+        newCls,
+        gains: {
+          hp: (newCls.base?.hp || 18) - (oldCls.base?.hp || 18),
+          atk: (newCls.base?.atk || 8) - (oldCls.base?.atk || 8),
+          skl: (newCls.base?.skl || 8) - (oldCls.base?.skl || 8),
+          spd: (newCls.base?.spd || 8) - (oldCls.base?.spd || 8),
+          def: (newCls.base?.def || 6) - (oldCls.base?.def || 6),
+          res: (newCls.base?.res || 4) - (oldCls.base?.res || 4),
+        },
+        variantIdx: unit?.variantIdx || 0,
+        isPreview: true,
+        mode: 'reclass',
       });
     },
     closePromoTheater,

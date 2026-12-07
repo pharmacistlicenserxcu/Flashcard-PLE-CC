@@ -114,6 +114,71 @@
     return { hero: catalog.heroes[0], cls: catalog.classes[catalog.heroes[0].classId], isVault: false };
   }
 
+  function innateSkillForClass(cls) {
+    if (!cls) return 'paragon';
+    const id = String(cls.id || '').toLowerCase();
+    const mt = String(cls.moveType || '').toLowerCase();
+    const wts = cls.weaponTypes || [];
+    if (/(monk|cleric|bishop|troubadour|valkyrie|micaiah)/.test(id) || wts.includes('light')) return 'slayer';
+    if (/(myrmidon|swordmaster|assassin|thief|rogue|trueblade|samurai|ronin)/.test(id)) return 'adept';
+    if (/(fighter|berserker|warrior|oni|pirate|gladiator|brigand)/.test(id)) return 'wrath';
+    if (mt === 'heavy' || /(knight|general|baron|spartan|hector|edelgard)/.test(id)) return 'renewal';
+    if (/(mage|sage|druid|shaman|necromancer|archsage|arcanist|summoner)/.test(id)) return 'ignis';
+    if (/(archer|sniper|ranger|marksman|ballista|nomad)/.test(id)) return 'sure_shot';
+    if (mt === 'flying' || /(pegasus|falco|wyvern|griffon|harrier|malig)/.test(id)) return 'death_blow';
+    if (mt === 'cavalry' || /(cavalier|paladin|lord_)/.test(id)) return 'weapon_faire';
+    return 'paragon';
+  }
+
+  function ensureUnitSkills(catalog, unit) {
+    if (!unit) return unit;
+    const cls = resolveCatalogHeroAndClass(catalog, unit)?.cls;
+    if (!Array.isArray(unit.learnedSkills)) unit.learnedSkills = [];
+    if (!Array.isArray(unit.equippedSkills)) unit.equippedSkills = [];
+
+    const addLearn = (sid) => {
+      if (!sid) return;
+      if (catalog?.skills && !catalog.skills[sid]) return;
+      if (!unit.learnedSkills.includes(sid)) unit.learnedSkills.push(sid);
+    };
+    addLearn(cls?.skill);
+    addLearn(innateSkillForClass(cls));
+
+    const validLearned = unit.learnedSkills.filter((sid) => !catalog?.skills || catalog.skills[sid]);
+    unit.learnedSkills = Array.from(new Set(validLearned));
+
+    if (!unit.equippedSkills.length && unit.learnedSkills.length) {
+      unit.equippedSkills = unit.learnedSkills.slice(0, 4);
+    } else {
+      unit.equippedSkills = Array.from(new Set(unit.equippedSkills.filter((sid) => unit.learnedSkills.includes(sid)))).slice(0, 4);
+      if (!unit.equippedSkills.length && unit.learnedSkills.length) {
+        unit.equippedSkills = unit.learnedSkills.slice(0, 4);
+      }
+    }
+    return unit;
+  }
+
+  function toggleEquipSkill(catalog, unit, skillId) {
+    if (!unit || !skillId) return { ok: false, msg: 'ไม่พบสกิล' };
+    ensureUnitSkills(catalog, unit);
+    if (!unit.learnedSkills.includes(skillId)) {
+      return { ok: false, msg: 'ตัวละครนี้ยังไม่เคยเรียนรู้สกิลนี้ (Promote/Reclass เพื่อปลดล็อก)' };
+    }
+    const idx = unit.equippedSkills.indexOf(skillId);
+    if (idx >= 0) {
+      if (unit.equippedSkills.length <= 1) {
+        return { ok: false, msg: 'ต้องติดตั้งสกิลไว้อย่างน้อย 1 ช่อง' };
+      }
+      unit.equippedSkills.splice(idx, 1);
+      return { ok: true, equipped: false, msg: 'ถอดสกิลออกแล้ว' };
+    }
+    if (unit.equippedSkills.length >= 4) {
+      return { ok: false, msg: 'ติดตั้งสกิลได้สูงสุด 4 ช่อง (ถอดสกิลเดิมออกก่อน)' };
+    }
+    unit.equippedSkills.push(skillId);
+    return { ok: true, equipped: true, msg: 'ติดตั้งสกิลสำเร็จ' };
+  }
+
   function makeUnitInstance(catalog, heroId, chapterRecruited = 1, variantIdx = 0) {
     const resolved = resolveCatalogHeroAndClass(catalog, { id: heroId, variantIdx });
     const hero = resolved.hero;
@@ -135,7 +200,7 @@
     if (wDef) inv.push({ id: wDef.id, uses: wDef.infinite || wDef.kind === 'weapon' ? 999 : wDef.uses });
     if (vulnDef) inv.push({ id: vulnDef.id, uses: vulnDef.uses });
 
-    return {
+    const unit = {
       id: hero.id,
       classId: cls.id,
       variantIdx: variantIdx || 0,
@@ -145,11 +210,14 @@
       stats,
       wexp,
       inv,
+      learnedSkills: [],
+      equippedSkills: [],
       kills: 0,
       wins: 0,
       chapterRecruited,
       retreated: false,
     };
+    return ensureUnitSkills(catalog, unit);
   }
 
   function createInitialSave(catalog) {
@@ -172,6 +240,7 @@
       activeUnitId: units[0]?.id || 'lyn',
       units,
       convoy: [{ id: 'vulnerary', uses: 3 }],
+      recentEnemyIds: [],
       currentEnemy: null,
       stats: { totalCards: 0, totalWins: 0, maxChapter: 1 },
       updatedAt: Date.now(),
@@ -275,6 +344,7 @@
           const fallback = STARTER_WEAPONS[u.classId] || 'iron_sword';
           if (itemMap.has(fallback)) u.inv.unshift({ id: fallback, uses: 999 });
         }
+        ensureUnitSkills(catalog, u);
         cleanedUnits.push(u);
       }
       save.units = cleanedUnits;
@@ -287,10 +357,60 @@
       }
     }
     save.convoy = normalizeInv(save.convoy);
+    if (!Array.isArray(save.recentEnemyIds)) save.recentEnemyIds = [];
     if (save.currentEnemy) {
       save.currentEnemy.entranceType = inferEntranceType(catalog, save.currentEnemy);
     }
     return save;
+  }
+
+  function inferEnemyTraitsFromText(s, moveType = '') {
+    const text = String(s || '').toLowerCase();
+    const mt = String(moveType || '').toLowerCase();
+    const t = [];
+    if (/(dragon|idunn|manakete|wyvern|draco)/.test(text)) t.push('dragon');
+    if (/(revenant|entombed|bonewalker|wight|bael|gargoyle|deathgoyle|cyclops|gorgon|maelduin|demon|duma|zombie|skeleton|necro|monster|dark-type|dismounted, monsters)/.test(text) || mt === 'burrower') {
+      t.push('undead');
+    }
+    if (/(knight|general|baron|great_knight|spartan|armor|hector|edelgard)/.test(text) || mt === 'heavy') {
+      t.push('armor');
+    }
+    if (/(cavalier|paladin|great_knight|dark_knight|gold_knight|ranger|valkyrie|maelduin|nomad|cavs|valks)/.test(text) || mt === 'cavalry') {
+      t.push('cavalry');
+    }
+    if (/(pegas|falco|wyvern|griffon|harrier|malig|dark_flier|gargoyle|deathgoyle|pegs)/.test(text) || mt === 'flying') {
+      t.push('flying');
+    }
+    return Array.from(new Set(t));
+  }
+
+  function inferWeaponFromVariant(variantLabel, fallbackTypes) {
+    const lbl = String(variantLabel || '').toLowerCase();
+    if (/sword|blade|knife|dagger/.test(lbl)) return 'sword';
+    if (/lance|spear|scythe|naginata/.test(lbl)) return 'lance';
+    if (/axe|hammer|club/.test(lbl)) return 'axe';
+    if (/bow|crossbow|ballista/.test(lbl)) return 'bow';
+    if (/dark/.test(lbl)) return 'dark';
+    if (/light|staff/.test(lbl)) return 'light';
+    if (/anima|magic|fire|thunder|wind/.test(lbl)) return 'anima';
+    const list = Array.isArray(fallbackTypes) && fallbackTypes.length ? fallbackTypes : ['sword'];
+    return list[Math.floor(Math.random() * list.length)];
+  }
+
+  function pickNonRepeating(pool, recentSet) {
+    if (!pool || !pool.length) return null;
+    const fresh = pool.filter((item) => !recentSet.has(item.id));
+    const src = fresh.length ? fresh : pool;
+    return src[Math.floor(Math.random() * src.length)];
+  }
+
+  function recordRecentEnemy(state, enemyId) {
+    if (!state || !enemyId) return;
+    if (!Array.isArray(state.recentEnemyIds)) state.recentEnemyIds = [];
+    state.recentEnemyIds.push(enemyId);
+    if (state.recentEnemyIds.length > 20) {
+      state.recentEnemyIds = state.recentEnemyIds.slice(-20);
+    }
   }
 
   function spawnNextEnemy(catalog, state) {
@@ -301,6 +421,7 @@
 
     const isBoss = isTower ? state.towerWave >= state.towerMaxWaves : state.wave >= state.maxWaves;
     const isEpicBoss = !isTower && isBoss && state.chapter % 5 === 0;
+    const recentSet = new Set(Array.isArray(state.recentEnemyIds) ? state.recentEnemyIds : []);
 
     if (!isTower && isBoss && !isEpicBoss) {
       // Chapter Boss is a Recruitable Hero (prioritize unrecruited ones)
@@ -311,11 +432,17 @@
         : catalog.heroes[(state.chapter * 3) % catalog.heroes.length];
       const cls = catalog.classes[chosen.classId];
       const stats = scaleEnemyStats(cls.base, levelBase + 2, true, false);
+      const weaponType = (cls.weaponTypes || ['sword'])[0];
+      const traits = inferEnemyTraitsFromText(`${chosen.id} ${cls.id} ${cls.name}`, cls.moveType);
+      recordRecentEnemy(state, chosen.id);
       return {
         id: chosen.id,
         name: chosen.name,
         title: chosen.title,
         classId: cls.id,
+        variantIdx: 0,
+        weaponType,
+        traits,
         lv: levelBase + 2,
         hp: stats.hp,
         maxHp: stats.hp,
@@ -329,29 +456,76 @@
       };
     }
 
-    // 50% chance on regular waves to spawn a random enemy from the 2,030 FE-Repo Vault!
+    // Epic Boss (every 5th Chapter) or Tower Floor Boss
+    if (isBoss) {
+      const regularPool = catalog.enemies.filter((e) => !e.isEpicBoss);
+      const epicPool = catalog.enemies.filter((e) => e.isEpicBoss);
+      const chosen = isEpicBoss && epicPool.length
+        ? epicPool[(Math.floor(state.chapter / 5) - 1) % epicPool.length]
+        : regularPool[(state.towerFloor * 7 + state.towerWave) % regularPool.length];
+      const cls = catalog.classes[chosen.classId];
+      const stats = scaleEnemyStats(cls.base, levelBase + 3, true, isEpicBoss);
+      const weaponType = (cls.weaponTypes || ['axe'])[0];
+      const traits = Array.isArray(chosen.traits) && chosen.traits.length
+        ? chosen.traits
+        : inferEnemyTraitsFromText(`${chosen.id} ${cls.id} ${cls.name}`, cls.moveType);
+      recordRecentEnemy(state, chosen.id);
+      return {
+        id: chosen.id,
+        name: isEpicBoss ? chosen.name : `${chosen.name} Boss`,
+        title: isEpicBoss ? 'Epic Guardian' : 'Tower Boss',
+        classId: cls.id,
+        variantIdx: 0,
+        weaponType,
+        traits,
+        lv: levelBase + 3,
+        hp: stats.hp,
+        maxHp: stats.hp,
+        stats,
+        isBoss: true,
+        isEpicBoss,
+        entranceType: chosen.entranceType || inferEntranceType(catalog, chosen),
+        recruitHeroId: null,
+        portrait: chosen.portrait,
+        quotes: chosen.quotes,
+      };
+    }
+
+    // Regular Wave: Mix 40% Animated Catalog Heroes/Classes + 40% FE-Repo Vault (22 Fantasy Categories) + 20% Classic Monsters
+    const roll = Math.random();
     const fullRepo = window.FE_FULL_REPO;
-    if (!isBoss && !isEpicBoss && fullRepo?.entries?.length && Math.random() < 0.5) {
-      const enemyCats = new Set();
+
+    // Pool B (40%): Extended FE-Repo Vault (~1,979 fantasy characters across 22 categories, excluding Advance Wars)
+    if (roll >= 0.4 && roll < 0.8 && fullRepo?.entries?.length) {
+      const fantasyCats = new Set();
       (fullRepo.categories || []).forEach((cn, idx) => {
-        if (/Monster|Brigs|Pirates|Dark-Type|Knights|Soldiers|Wyverns/i.test(cn)) enemyCats.add(idx);
+        if (!/Advance Wars/i.test(cn)) fantasyCats.add(idx);
       });
-      const pool = fullRepo.entries.filter((e) => enemyCats.has(e.c));
-      if (pool.length) {
-        const pick = pool[Math.floor(Math.random() * pool.length)];
+      const pool = fullRepo.entries.filter((e) => fantasyCats.has(e.c));
+      const pick = pickNonRepeating(pool, recentSet);
+      if (pick) {
+        const variantCount = Array.isArray(pick.v) ? pick.v.length : 1;
+        const variantIdx = Math.floor(Math.random() * Math.max(1, variantCount));
+        const variantLabel = pick.v?.[variantIdx]?.[0] || '';
+        const vaultTitle = fullRepo.categories?.[pick.c] || 'Outrealm Foe';
+        const weaponType = inferWeaponFromVariant(variantLabel, pick.w);
+        const traits = inferEnemyTraitsFromText(`${vaultTitle} ${pick.n} ${pick.raw || ''}`);
         const stats = scaleEnemyStats({
           hp: pick.b[0], atk: pick.b[1], skl: pick.b[2],
           spd: pick.b[3], lck: pick.b[4], def: pick.b[5], res: pick.b[6],
         }, levelBase, false, false);
-        const vaultTitle = fullRepo.categories?.[pick.c] || 'Vault Foe';
-        const vEnt = /Monster|Spider|Bael|Zombie/i.test(vaultTitle + ' ' + pick.n)
+        const vEnt = traits.includes('undead') && /Monster|Basic Types/i.test(vaultTitle)
           ? 'burrower'
-          : (/Pegs|Wyvern|Griffon|Gargoyle/i.test(vaultTitle + ' ' + pick.n) ? 'flying' : 'humanoid');
+          : (traits.includes('flying') ? 'flying' : 'humanoid');
+        recordRecentEnemy(state, pick.id);
         return {
           id: pick.id,
           name: pick.n,
           title: vaultTitle,
           classId: pick.id,
+          variantIdx,
+          weaponType,
+          traits,
           lv: levelBase,
           hp: stats.hp,
           maxHp: stats.hp,
@@ -366,25 +540,73 @@
       }
     }
 
-    const regularPool = catalog.enemies.filter((e) => !e.isEpicBoss);
-    const epicPool = catalog.enemies.filter((e) => e.isEpicBoss);
-    const chosen = isEpicBoss && epicPool.length
-      ? epicPool[(Math.floor(state.chapter / 5) - 1) % epicPool.length]
-      : regularPool[((isTower ? state.towerFloor * 7 + state.towerWave : state.chapter * 11 + state.wave)) % regularPool.length];
+    // Pool A (40% or fallback if Vault absent): Animated Heroes & Non-Boss Catalog Classes (Full Spritesheets!)
+    if (roll < 0.4 || (!fullRepo?.entries?.length && roll < 0.75)) {
+      const animatedPool = [];
+      (catalog.heroes || []).forEach((h) => {
+        const c = catalog.classes[h.classId];
+        if (c) animatedPool.push({ id: `chal_${h.id}`, baseId: h.id, name: h.name, title: h.title, cls: c, portrait: h.portrait, quotes: h.quotes });
+      });
+      Object.values(catalog.classes || {}).forEach((c) => {
+        if (!c || /^(enemy_|boss_)/.test(c.id)) return;
+        animatedPool.push({ id: `cls_${c.id}`, baseId: c.id, name: c.name, title: `Outrealm ${c.name}`, cls: c, portrait: '', quotes: null });
+      });
+      const pick = pickNonRepeating(animatedPool, recentSet);
+      if (pick) {
+        const cls = pick.cls;
+        const wList = cls.weaponTypes?.length ? cls.weaponTypes : ['sword'];
+        const weaponType = wList[Math.floor(Math.random() * wList.length)];
+        const traits = inferEnemyTraitsFromText(`${pick.name} ${cls.id} ${cls.name}`, cls.moveType);
+        const stats = scaleEnemyStats(cls.base, levelBase, false, false);
+        const entType = cls.moveType === 'flying' ? 'flying' : 'humanoid';
+        recordRecentEnemy(state, pick.id);
+        return {
+          id: pick.id,
+          name: pick.name,
+          title: pick.title,
+          classId: cls.id,
+          variantIdx: 0,
+          weaponType,
+          traits,
+          lv: levelBase,
+          hp: stats.hp,
+          maxHp: stats.hp,
+          stats,
+          isBoss: false,
+          isEpicBoss: false,
+          entranceType: entType,
+          recruitHeroId: null,
+          portrait: pick.portrait || '',
+          quotes: pick.quotes || { intro: 'มาประลองฝีมือกัน!', defeat: 'ยอมรับในฝีมือ...' },
+        };
+      }
+    }
 
+    // Pool C (20%): Classic Monsters
+    const regularPool = catalog.enemies.filter((e) => !e.isEpicBoss);
+    const chosen = pickNonRepeating(regularPool, recentSet) || regularPool[((isTower ? state.towerFloor * 7 + state.towerWave : state.chapter * 11 + state.wave)) % regularPool.length];
     const cls = catalog.classes[chosen.classId];
-    const stats = scaleEnemyStats(cls.base, levelBase + (isBoss ? 3 : 0), isBoss, isEpicBoss);
+    const stats = scaleEnemyStats(cls.base, levelBase, false, false);
+    const wList = cls.weaponTypes?.length ? cls.weaponTypes : ['axe'];
+    const weaponType = wList[Math.floor(Math.random() * wList.length)];
+    const traits = Array.isArray(chosen.traits) && chosen.traits.length
+      ? chosen.traits
+      : inferEnemyTraitsFromText(`${chosen.id} ${cls.id} ${cls.name}`, cls.moveType);
+    recordRecentEnemy(state, chosen.id);
     return {
       id: chosen.id,
-      name: isBoss ? `${chosen.name} Boss` : chosen.name,
-      title: isEpicBoss ? 'Epic Guardian' : (isBoss ? 'Tower Boss' : cls.name),
+      name: chosen.name,
+      title: cls.name,
       classId: cls.id,
-      lv: levelBase + (isBoss ? 3 : 0),
+      variantIdx: 0,
+      weaponType,
+      traits,
+      lv: levelBase,
       hp: stats.hp,
       maxHp: stats.hp,
       stats,
-      isBoss,
-      isEpicBoss,
+      isBoss: false,
+      isEpicBoss: false,
       entranceType: chosen.entranceType || inferEntranceType(catalog, chosen),
       recruitHeroId: null,
       portrait: chosen.portrait,
@@ -470,12 +692,13 @@
     return levelUps;
   }
 
-  function healEntireParty(state) {
+  function healEntireParty(state, preserveActive = true) {
     for (const u of state.units) {
       u.hp = u.stats.hp;
       u.retreated = false;
     }
-    if (state.activeParty.length) {
+    const curExists = state.units.some((u) => u.id === state.activeUnitId);
+    if ((!preserveActive || !curExists) && state.activeParty.length) {
       state.activeUnitId = state.activeParty[0];
     }
   }
@@ -602,6 +825,7 @@
     for (const wt of newCls.weaponTypes) {
       unit.wexp[wt] = Math.max(unit.wexp[wt] || 0, newCls.tier >= 3 ? 75 : 40);
     }
+    ensureUnitSkills(catalog, unit);
     return {
       ok: true,
       oldClassId: oldCls.id,
@@ -609,6 +833,119 @@
       oldClassName: oldCls.name,
       newClassName: newCls.name,
       gains: actualGains,
+    };
+  }
+
+  function hasSecondSeal(state, unit) {
+    const inUnit = unit?.inv?.findIndex((s) => s.id === 'second_seal');
+    if (inUnit >= 0) return { where: 'unit', idx: inUnit };
+    const inConvoy = state?.convoy?.findIndex((s) => s.id === 'second_seal');
+    if (inConvoy >= 0) return { where: 'convoy', idx: inConvoy };
+    return null;
+  }
+
+  function getReclassOptions(catalog, unit) {
+    if (!catalog?.classes || !unit) return [];
+    const resolved = resolveCatalogHeroAndClass(catalog, unit);
+    const curCls = resolved?.cls;
+    const curTier = curCls?.tier || 1;
+    const curMove = curCls?.moveType || 'infantry';
+    const curWeapons = new Set(curCls?.weaponTypes || []);
+    const isMagic = curWeapons.has('anima') || curWeapons.has('light') || curWeapons.has('dark');
+
+    const candidates = Object.values(catalog.classes).filter((c) => {
+      if (!c || c.id === unit.classId) return false;
+      if (/^(enemy_|boss_)/.test(c.id)) return false;
+      return (c.tier || 1) === curTier;
+    });
+
+    return candidates
+      .map((c) => {
+        const cWts = c.weaponTypes || [];
+        const sharesWeapon = cWts.some((w) => curWeapons.has(w));
+        const sameMove = (c.moveType || 'infantry') === curMove;
+        const cIsMag = cWts.includes('anima') || cWts.includes('light') || cWts.includes('dark');
+        const isRecommended = sharesWeapon || sameMove || (isMagic && cIsMag);
+        return { cls: c, isRecommended };
+      })
+      .sort((a, b) => {
+        if (a.isRecommended !== b.isRecommended) return a.isRecommended ? -1 : 1;
+        return a.cls.name.localeCompare(b.cls.name);
+      });
+  }
+
+  function reclassUnit(catalog, state, unit, targetClassId, opts = {}) {
+    if (!unit) return { ok: false, msg: 'ไม่พบตัวละคร' };
+    const resolved = resolveCatalogHeroAndClass(catalog, unit);
+    const oldCls = catalog.classes[unit.classId] || resolved?.cls;
+    const newCls = catalog.classes[targetClassId];
+    if (!oldCls || !newCls) return { ok: false, msg: 'ไม่พบคลาสปลายทาง' };
+    if (newCls.id === unit.classId) return { ok: false, msg: 'ตัวละครนี้อยู่ในคลาสนี้อยู่แล้ว' };
+    if (/^(enemy_|boss_)/.test(newCls.id)) return { ok: false, msg: 'ไม่สามารถเปลี่ยนเป็นคลาสมอนสเตอร์/บอสได้' };
+
+    if (!opts.free) {
+      const sealLoc = hasSecondSeal(state, unit);
+      if (!sealLoc) {
+        return { ok: false, msg: 'ต้องใช้ Second Seal (ซื้อได้ที่ Shop หมวด Seal/Boost)' };
+      }
+      if (sealLoc.where === 'unit') unit.inv.splice(sealLoc.idx, 1);
+      else state.convoy.splice(sealLoc.idx, 1);
+    }
+
+    const oldStats = cloneStats(unit.stats);
+    const newCaps = getStatCaps(catalog, newCls);
+    const statDiffs = {};
+    for (const k of STAT_KEYS) {
+      const baseDelta = (newCls.base?.[k] || 0) - (oldCls.base?.[k] || 0);
+      const minFloor = newCls.base?.[k] || 1;
+      const maxCap = newCaps[k] || 40;
+      const nextVal = Math.max(minFloor, Math.min(maxCap, (unit.stats[k] || minFloor) + baseDelta));
+      statDiffs[k] = nextVal - (unit.stats[k] || 0);
+      unit.stats[k] = nextVal;
+    }
+
+    unit.classId = newCls.id;
+    unit.hp = Math.min(unit.stats.hp, Math.max(1, (unit.hp || unit.stats.hp) + (statDiffs.hp || 0)));
+    unit.retreated = false;
+    unit.wexp = unit.wexp || {};
+    const minWexp = newCls.tier >= 3 ? 75 : (newCls.tier === 2 ? 40 : 0);
+    for (const wt of newCls.weaponTypes || []) {
+      unit.wexp[wt] = Math.max(unit.wexp[wt] || 0, minWexp);
+    }
+
+    const prevLearned = new Set(unit.learnedSkills || []);
+    ensureUnitSkills(catalog, unit);
+    const newlyLearned = (unit.learnedSkills || []).filter((sid) => !prevLearned.has(sid));
+
+    // Ensure unit has at least one usable weapon for the new class
+    const typeStarterMap = { sword: 'iron_sword', lance: 'iron_lance', axe: 'iron_axe', bow: 'iron_bow', anima: 'fire', light: 'lightning', dark: 'flux' };
+    const hasUsableInInv = unit.inv.some((slot) => {
+      const d = catalog.items?.find((i) => i.id === slot.id);
+      return d && d.kind === 'weapon' && (newCls.weaponTypes || []).includes(d.type);
+    });
+    let grantedWeapon = null;
+    if (!hasUsableInInv) {
+      const primaryType = newCls.weaponTypes?.[0] || 'sword';
+      const fallbackId = STARTER_WEAPONS[newCls.id] || typeStarterMap[primaryType] || 'iron_sword';
+      const wDef = catalog.items?.find((i) => i.id === fallbackId);
+      if (wDef) {
+        const entry = { id: wDef.id, uses: 999 };
+        if (unit.inv.length < 4) unit.inv.unshift(entry);
+        else state.convoy.push(entry);
+        grantedWeapon = wDef.name;
+      }
+    }
+
+    return {
+      ok: true,
+      oldClassId: oldCls.id,
+      newClassId: newCls.id,
+      oldClassName: oldCls.name,
+      newClassName: newCls.name,
+      oldStats,
+      gains: statDiffs,
+      newlyLearned,
+      grantedWeapon,
     };
   }
 
@@ -833,6 +1170,12 @@
     handleEnemyDefeated,
     hasMasterSeal,
     promoteUnit,
+    hasSecondSeal,
+    getReclassOptions,
+    reclassUnit,
+    ensureUnitSkills,
+    toggleEquipSkill,
+    innateSkillForClass,
     getShopUnlockTier,
     computeSellPrice,
     computeReviveCost,

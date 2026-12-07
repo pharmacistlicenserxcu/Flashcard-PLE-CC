@@ -1055,6 +1055,182 @@ body.fe-theme-active #studyView .subtopic-dropdown {
   background: #1f335c;
   color: #fde68a;
 }
+.fe-inv-btn.unusable {
+  border-color: rgba(248, 113, 113, 0.45);
+  background: rgba(127, 29, 29, 0.25);
+  opacity: 0.72;
+}
+.fe-inv-rank {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fde68a;
+}
+
+/* Active Weapon Effect Banner on Battle Stage */
+.fe-battle-eff-tags {
+  position: absolute;
+  top: 13.5%;
+  right: 2.2%;
+  display: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+  max-width: 58%;
+  z-index: 9;
+  pointer-events: none;
+}
+.fe-eff-pill {
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(56, 189, 248, 0.6);
+  color: #bae6fd;
+  font-size: 10px;
+  font-weight: 700;
+  text-shadow: 0 1px 2px #000;
+  white-space: nowrap;
+}
+.fe-eff-pill.is-effective {
+  background: rgba(113, 63, 18, 0.92);
+  border-color: #facc15;
+  color: #fef08a;
+  box-shadow: 0 0 8px rgba(250, 204, 21, 0.45);
+}
+
+.fe-quick-skills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 6px;
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  cursor: pointer;
+}
+.fe-quick-skills:hover {
+  border-color: #fde68a;
+}
+.fe-skill-chip-mini {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fde68a;
+  padding: 0 4px;
+}
+
+/* Condition & Effect Pills inside Modals */
+.fe-cond-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.fe-cond-pill.ok {
+  background: rgba(21, 128, 61, 0.25);
+  border: 1px solid rgba(74, 222, 128, 0.48);
+  color: #86efac;
+}
+.fe-cond-pill.bad {
+  background: rgba(153, 27, 27, 0.3);
+  border: 1px solid rgba(248, 113, 113, 0.5);
+  color: #fca5a5;
+}
+.fe-cond-pill.eff {
+  background: rgba(180, 83, 9, 0.3);
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  color: #fde68a;
+}
+.fe-cond-pill.sp {
+  background: rgba(30, 64, 175, 0.3);
+  border: 1px solid rgba(96, 165, 250, 0.48);
+  color: #bfdbfe;
+}
+.fe-cond-pill.warn {
+  background: rgba(133, 77, 14, 0.35);
+  border: 1px solid rgba(251, 146, 60, 0.5);
+  color: #fdba74;
+}
+.fe-cond-pill.sec {
+  background: rgba(51, 65, 85, 0.45);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  color: #cbd5e1;
+}
+
+/* Skill Picker Panel */
+.fe-skill-manager {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+.fe-skill-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+  max-height: 175px;
+  overflow-y: auto;
+}
+.fe-skill-pick-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(30, 41, 59, 0.72);
+  color: #f8fafc;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+.fe-skill-pick-btn:hover {
+  border-color: #fde68a;
+}
+.fe-skill-pick-btn.equipped {
+  border-color: #22c55e;
+  background: rgba(20, 83, 45, 0.38);
+}
+
+/* WEXP Bar & Reclass Panel */
+.fe-wexp-track {
+  width: 100%;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(15, 23, 42, 0.85);
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+.fe-wexp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #fde047);
+  border-radius: 3px;
+  transition: width 0.25s ease;
+}
+.fe-reclass-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 185px;
+  overflow-y: auto;
+}
+.fe-reclass-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
 .fe-inv-uses {
   font-family: 'IBM Plex Mono', monospace;
   color: #7dd3fc;
