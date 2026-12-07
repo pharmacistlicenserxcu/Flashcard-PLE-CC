@@ -200,7 +200,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "1. Titrations",
     "track": "Product",
-    "count": 92,
+    "count": 94,
     "subtopics": [
       "Acid-Base Titration",
       "Complexometric Titration",
@@ -212,8 +212,9 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "2. Chromatography",
     "track": "Product",
-    "count": 66,
+    "count": 67,
     "subtopics": [
+      "2.3 GC",
       "2.4 System Suitability Testing",
       "2.5 Chromatographic QA",
       "GC",
@@ -224,9 +225,11 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "3. Spectroscopy & Optics",
     "track": "Product",
-    "count": 86,
+    "count": 96,
     "subtopics": [
       "3.1 UV-Vis Spectroscopy",
+      "3.2 IR",
+      "3.3 NMR & MS",
       "3.5 Refractometry",
       "IR",
       "MS",
@@ -238,7 +241,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "4. Preformulation & GMP",
     "track": "Product",
-    "count": 116,
+    "count": 119,
     "subtopics": [
       "4.1 Excipients classification",
       "4.3 Stability testing",
@@ -252,7 +255,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "5. Pharmaceutical Calc",
     "track": "Product",
-    "count": 72,
+    "count": 73,
     "subtopics": [
       "5.2 Assay & Concentration",
       "5.4 Uniformity of Dosage Units",
@@ -264,7 +267,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "6. Solid Dosage Forms",
     "track": "Product",
-    "count": 91,
+    "count": 95,
     "subtopics": [
       "6.1 Tablet Manufacturing",
       "6.2 Tablet Defects",
@@ -305,7 +308,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "9. Sterile & Special Forms",
     "track": "Product",
-    "count": 76,
+    "count": 78,
     "subtopics": [
       "9.1 Sterile Cleanroom specs",
       "9.2 Autoclave & Sterilization",
@@ -317,7 +320,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "10. Biotech Products",
     "track": "Product",
-    "count": 63,
+    "count": 66,
     "subtopics": [
       "10.1 Recombinant DNA",
       "10.4 Pharmacokinetics of proteins",
@@ -330,7 +333,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "11. Herbal Products",
     "track": "Product",
-    "count": 50,
+    "count": 53,
     "subtopics": [
       "11.1 Herb classification & Law",
       "11.2 Traditional Medicine",
@@ -23226,6 +23229,30 @@ window.OFFLINE_CARDS = {
       "answer": "ถ้าเติม Starch เร็วเกินไปตั้งแต่ $I_2$ เข้มข้นสูง Iodine จะจับแน่นอยู่ในเกลียวแป้งจนปลดปล่อยออกช้า ทำให้จุดยุติคลาดเคลื่อน",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "1. Titrations::95",
+      "itemNo": "93",
+      "group": "1. Titrations",
+      "subTopic": "Equilibrium & Stoichiometry",
+      "track": "Product",
+      "question": "การทดสอบ Loss on Drying (USP &lt;731&gt;) สำหรับยาเม็ด ต้องสุ่มบดผงจากยาเม็ดอย่างน้อยกี่เม็ด?",
+      "questionImage": "",
+      "answer": "ไม่น้อยกว่า 4 เม็ด (วัดปริมาณสารระเหยทุกชนิดด้วยน้ำหนัก)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1. Titrations::96",
+      "itemNo": "94",
+      "group": "1. Titrations",
+      "subTopic": "Equilibrium & Stoichiometry",
+      "track": "Product",
+      "question": "ความแตกต่างระหว่าง Loss on Drying (USP &lt;731&gt;) กับ Water Determination (USP &lt;921&gt;) คืออะไร?",
+      "questionImage": "",
+      "answer": "• &lt;731&gt; LOD: วัดสารระเหยทุกชนิด (น้ำ + ตัวทำละลาย)<br>• &lt;921&gt; Water determination: ใช้เมื่อน้ำเป็นสารระเหยเพียงอย่างเดียว (Karl Fischer, Azeotropic-toluene, Gravimetric)",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "2. Chromatography": [
@@ -24018,6 +24045,18 @@ window.OFFLINE_CARDS = {
       "question": "Detector ใน GC ชนิดใดที่ไวต่อสารอินทรีย์ทั่วไป (Universal for organics) vs สารที่มีฮาโลเจน (Cl, Br, F)?",
       "questionImage": "",
       "answer": "• ทั่วไป: FID (Flame Ionization Detector)<br>• มีฮาโลเจน/ไนโตรเจนสูง: ECD (Electron Capture Detector — ไวมากกับยาฆ่าแมลง)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Chromatography::69",
+      "itemNo": "67",
+      "group": "2. Chromatography",
+      "subTopic": "2.3 GC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Residual Solvents (USP &lt;467&gt;) นิยมใช้เครื่องมือวิเคราะห์ใดเป็นหลัก และเกณฑ์ Methanol / Chloroform คือเท่าใด?",
+      "questionImage": "",
+      "answer": "ใช้ Gas Chromatography (GC) — เกณฑ์ Methanol (Class 2) max 3,000 ppm, Chloroform max 60–100 ppm",
       "answerImage": "",
       "note": ""
     }
@@ -25052,6 +25091,126 @@ window.OFFLINE_CARDS = {
       "question": "ความยาวคลื่นแสงที่ใช้เป็นมาตรฐานในการวัดค่า $n^{20}_D$ คือแสงจากธาตุใดและความยาวคลื่นเท่าใด?",
       "questionImage": "",
       "answer": "Sodium D-line ที่ความยาวคลื่น $589.3\\text{ nm}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::89",
+      "itemNo": "87",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "การสอบเทียบ (Calibration) เครื่อง UV-Vis Spectrophotometer ด้าน &#039;ความยาวคลื่น&#039; และ &#039;ค่าการดูดกลืนแสง&#039; ใช้สารใด?",
+      "questionImage": "",
+      "answer": "• Wavelength calibration: Holmium glass / Holmium perchlorate<br>• Absorbance calibration: สารละลาย $\\text{K}_2\\text{Cr}_2\\text{O}_7$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::90",
+      "itemNo": "88",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "ปรากฏการณ์ Stray Light ใน UV-Vis Spectrophotometer ทำให้กราฟ Beer-Lambert เบี่ยงเบนอย่างไร?",
+      "questionImage": "",
+      "answer": "เกิด Negative deviation (กราฟโค้งต่ำกว่าเส้นตรงที่ความเข้มข้นสูง)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::91",
+      "itemNo": "89",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "การวิเคราะห์ด้วย Fluorescence Spectroscopy มีช่วงความเข้มข้นที่แปรผันตรง (Linear) เท่าใด และถ้าสูงเกินไปจะเกิดอะไร?",
+      "questionImage": "",
+      "answer": "Linear ที่ความเข้มข้น $&lt; 0.02\\text{ M}$ — หากเข้มข้นสูงเกินไปจะเกิด Inner filter effect (Negative deviation)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::92",
+      "itemNo": "90",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "หน้าต่าง Sample cell ช่วง Mid-IR ต้องทำจากวัสดุใด และเหตุใดจึงห้ามใช้ Quartz?",
+      "questionImage": "",
+      "answer": "ใช้ Alkali halide (KBr, NaCl) — <b style=\"color:#dc2626;\">ห้ามใช้</b> Quartz เพราะ Quartz ดูดกลืนรังสี IR",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::93",
+      "itemNo": "91",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "อัตราส่วนผสมตัวอย่างในเทคนิค KBr Pellet (Dry grinding) และ Nujol Mull ใน IR คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• KBr pellet: ตัวอย่าง 1–2 mg + KBr 200 mg (อัดแผ่นขนาด 1 cm)<br>• Mull: ตัวอย่างต่อ Mulling agent = 1:10",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::94",
+      "itemNo": "92",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "ตาม Hooke&#039;s law ตำแหน่ง Wavenumber และ Intensity ของพันธะคู่ $\\text{C=O}$, $\\text{C=N}$, $\\text{C=C}$ เรียงลำดับอย่างไร?",
+      "questionImage": "",
+      "answer": "$\\text{C=O} &gt; \\text{C=N} &gt; \\text{C=C}$ (โดย $\\text{C=O}$ ของ Saturated aliphatic ketone อยู่ที่ ~1715–1745 $\\text{cm}^{-1}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::95",
+      "itemNo": "93",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "เหตุใดเภสัชตำรับ USP ของ Simethicone จึงใช้เทคนิค IR ในการวิเคราะห์แทน UV?",
+      "questionImage": "",
+      "answer": "เพราะ Simethicone ไม่มีหมู่ Chromophore (จึงไม่ดูดกลืนแสง UV)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::96",
+      "itemNo": "94",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "ผลของ Inductive/Steric effect เทียบกับ Resonance/Hydrogen bond ทำให้ IR peak เลื่อนไปทางใด?",
+      "questionImage": "",
+      "answer": "• Inductive &amp; Steric effect $\\rightarrow$ Higher frequency<br>• Resonance &amp; Hydrogen bond $\\rightarrow$ Lower frequency",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::97",
+      "itemNo": "95",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.3 NMR & MS",
+      "track": "Product",
+      "question": "จุดลวง Monograph: สามารถใช้ $^{13}\\text{C}$-NMR เพื่อแยกและหาปริมาณ Impurity ปริมาณน้อยมากในยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ได้ (ไม่นิยมใช้แยก Impurity ใน Monograph เพราะความไวต่ำกว่าวิธีโครมาโทกราฟีมาก)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::98",
+      "itemNo": "96",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.5 Refractometry",
+      "track": "Product",
+      "question": "จุดลวงคลาสสิก: Polarimeter กับ Refractometer วัดค่าอะไรและใช้หน่วยใดต่างกัน?",
+      "questionImage": "",
+      "answer": "• Polarimeter: วัด Optical rotation ($+\\dots^\\circ / -\\dots^\\circ$) เพื่อแยก Enantiomer<br>• Refractometer: วัดดัชนีหักเห ($n$) เพื่อหาความเข้มข้น (เช่น °Brix = % w/w น้ำตาล)",
       "answerImage": "",
       "note": ""
     }
@@ -26448,6 +26607,42 @@ window.OFFLINE_CARDS = {
       "answer": "• Part I (9 บท): Medicinal Products (ยาสำเร็จรูป)<br>• Part II (20 บท): Active Pharmaceutical Ingredients (APIs / ตัวยาสำคัญ)",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::119",
+      "itemNo": "117",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เกณฑ์ Water Conductivity (USP &lt;645&gt;) และ TOC (USP &lt;643&gt;) ของ Purified Water (PW) และ WFI ตาม USP คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Conductivity (USP): $\\leq 1.3\\ \\mu\\text{S/cm}$ ที่ $25^\\circ\\text{C}$<br>• TOC (USP): $\\leq 500\\text{ ppb}$ ($\\leq 0.5\\text{ mg/L}$), pH 5–7",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::120",
+      "itemNo": "118",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "จุดลวงเทียบ EP: เกณฑ์ Conductivity ของ PW และ WFI ตาม EP และวิธีผลิต WFI ตาม EP ต่างจาก USP อย่างไร?",
+      "questionImage": "",
+      "answer": "• EP Conductivity ($20^\\circ\\text{C}$): PW $&lt; 4.3\\ \\mu\\text{S/cm}$, WFI $\\leq 1.1\\ \\mu\\text{S/cm}$<br>• วิธีผลิต WFI ตาม EP: ต้องใช้ Distillation เท่านั้น (USP อนุญาต RO ได้)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::121",
+      "itemNo": "119",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เกณฑ์แนะนำ Microbial Limit ของ Purified Water (PW) vs Water for Injection (WFI) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• PW: $&lt; 100\\text{ CFU/mL}$<br>• WFI: $&lt; 10\\text{ CFU/100 mL}$ (และ Endotoxin $&lt; 0.25\\text{ EU/mL}$)",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "5. Pharmaceutical Calc": [
@@ -27312,6 +27507,18 @@ window.OFFLINE_CARDS = {
       "question": "ยาน้ำแขวนตะกอน Omeprazole ที่เตรียมเฉพาะราย (Water-containing oral formulation ไม่มีสารกันเสีย) ต้องเก็บที่ใดและมี BUD กี่วัน?",
       "questionImage": "",
       "answer": "เก็บในตู้เย็น ($2 - 8^\\circ\\text{C}$) และกำหนด BUD ไม่เกิน 14 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "5. Pharmaceutical Calc::75",
+      "itemNo": "73",
+      "group": "5. Pharmaceutical Calc",
+      "subTopic": "5.2 Assay & Concentration",
+      "track": "Product",
+      "question": "สูตรคำนวณปรับ Isotonicity ด้วยวิธี Freezing-Point Depression (ค่า $T_{f1\\%}$ ของ NaCl = $0.58^\\circ\\text{C}$) คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\%\\text{ NaCl ที่ต้องเติม} = \\frac{0.52 - (\\text{Conc}\\%_{\\text{ยา}} \\times T_{f1\\%\\text{ ยา}})}{0.58}$",
       "answerImage": "",
       "note": ""
     }
@@ -28406,6 +28613,54 @@ window.OFFLINE_CARDS = {
       "question": "Coating defect &#039;Filling&#039; (ฟิล์มอุดร่องตัวอักษร/ขีดแบ่งเม็ด) และ &#039;Erosion&#039; (ผิวเม็ดสึก) เกิดจากอะไร?",
       "questionImage": "",
       "answer": "• Filling: Spray drying มากไป (หัวพ่นไกล/ลมแรง/ของแข็งสูงเกิน) จนผงฟิล์มอุดร่อง<br>• Erosion: ความเร็วหม้อเคลือบเร็วเกินไปหรือแกนเม็ดยาเปราะ (High friability)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::94",
+      "itemNo": "92",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.2 Tablet Defects",
+      "track": "Product",
+      "question": "จุดลวง Friability (&lt;1216&gt;): หากคำนวณ %Friability ได้ 0.08% (น้อยกว่า 1%) แต่พบเม็ดยา 1 เม็ดแตก/บิ่น/Capping จะสรุปผลอย่างไร?",
+      "questionImage": "",
+      "answer": "Fail ทันที (ต้องไม่มีเม็ดยาแตก ร้าว บิ่น หรือ Capping โดยเด็ดขาด แม้ % น้ำหนักที่หายจะ $&lt; 1.0\\%$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::95",
+      "itemNo": "93",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.2 Tablet Defects",
+      "track": "Product",
+      "question": "หากทดสอบ Friability ครั้งแรกได้ &gt; 1.0% ต้องทำซ้ำอย่างไรจึงจะสรุปผลได้?",
+      "questionImage": "",
+      "answer": "ทำซ้ำเพิ่มอีก 2 ครั้ง (รวม 3 ครั้ง) แล้วนำค่าทั้ง 3 ครั้งมาหาค่าเฉลี่ย — ค่าเฉลี่ยต้อง $\\leq 1.0\\%$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::96",
+      "itemNo": "94",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.3 Tablet Coating",
+      "track": "Product",
+      "question": "จุดเด่นของพอลิเมอร์เคลือบฟิล์ม Kollicoat IR (PVA-PEG graft copolymer) คือเหตุใดจึงไม่ต้องเติม External plasticizer?",
+      "questionImage": "",
+      "answer": "เพราะมี PEG 25% ต่ออยู่ในโครงสร้างเป็น Internal plasticizer อยู่แล้ว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::97",
+      "itemNo": "95",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.5 Powders & Granules",
+      "track": "Product",
+      "question": "การทดสอบ Hardness, Thickness, Appearance ของยาเม็ดจัดเป็นข้อกำหนดแบบใด (Compendial vs In-house/IPC)?",
+      "questionImage": "",
+      "answer": "เป็น In-house / In-Process Control (IPC) — ไม่ใช่ข้อกำหนดบังคับใน Finished product monograph ของยาเม็ดทุกตำรับ",
       "answerImage": "",
       "note": ""
     }
@@ -31642,6 +31897,30 @@ window.OFFLINE_CARDS = {
       "answer": "ค่า Tonicity ผิดปกติ (ไม่ใช่ Isotonic / Hypertonic หรือ Hypotonic เกินไป) หรือ pH ไม่เหมาะสม",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "9. Sterile & Special Forms::79",
+      "itemNo": "77",
+      "group": "9. Sterile & Special Forms",
+      "subTopic": "9.4 Parenterals & Ophthalmic",
+      "track": "Product",
+      "question": "เกณฑ์ Particulate Matter (USP &lt;788&gt;) สำหรับยาฉีด Small-Volume Injections (SVP) กำหนดจำนวนอนุภาคสูงสุดต่อขวดเท่าใด?",
+      "questionImage": "",
+      "answer": "• ขนาด $\\geq 10\\ \\mu\\text{m}$: ไม่เกิน 6,000 particles/container<br>• ขนาด $\\geq 25\\ \\mu\\text{m}$: ไม่เกิน 600 particles/container",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Sterile & Special Forms::80",
+      "itemNo": "78",
+      "group": "9. Sterile & Special Forms",
+      "subTopic": "9.3 Sterility & Pyrogen testing",
+      "track": "Product",
+      "question": "จุดลวง PLE-CC1: ยาฉีดรูปแบบสารละลายต้องทดสอบ &#039;Microbial Limit Test&#039; หรือ &#039;Sterility Test&#039;?",
+      "questionImage": "",
+      "answer": "ต้องทำ Sterility Test (&lt;71&gt;) เท่านั้น ไม่ต้องทำ Microbial Limit Test",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "10. Biotech Products": [
@@ -32400,6 +32679,42 @@ window.OFFLINE_CARDS = {
       "answer": "Size-Exclusion Chromatography (SEC-HPLC) และ Capillary Electrophoresis-SDS (CE-SDS)",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "10. Biotech Products::66",
+      "itemNo": "64",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ N-Glycan ของ Monoclonal Antibodies นิยมใช้เอนไซม์ใดตัด, สารใดติดฉลาก, และเครื่องมือใด?",
+      "questionImage": "",
+      "answer": "ตัดด้วยเอนไซม์ PNGase F $\\rightarrow$ ติดฉลากเรืองแสงด้วย 2-AB $\\rightarrow$ วิเคราะห์ด้วย HILIC-Fluorescence (330/420 nm)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::67",
+      "itemNo": "65",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การตัดโครงสร้าง IgG ด้วยเอนไซม์ Papain ที่ตำแหน่ง Hinge region จะได้ชิ้นส่วนใดบ้าง?",
+      "questionImage": "",
+      "answer": "ได้ 2 Fab fragments + 1 Fc fragment",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::68",
+      "itemNo": "66",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "เทคนิคใดใช้วัด Binding Affinity ($K_D$) ระหว่าง Antibody กับ Antigen แบบ Real-time?",
+      "questionImage": "",
+      "answer": "Surface Plasmon Resonance (SPR)",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "11. Herbal Products": [
@@ -33000,6 +33315,42 @@ window.OFFLINE_CARDS = {
       "question": "Residual Solvent Class 1, 2, 3 ตาม ICH Q3C มีระดับความเป็นพิษต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Class 1 (<b style=\"color:#dc2626;\">ห้ามใช้</b>): Benzene, $\\text{CCl}_4$ (ก่อมะเร็ง)<br>• Class 2 (จำกัดปริมาณ): Methanol, Hexane, Chloroform, Acetonitrile<br>• Class 3 (พิษต่ำ ยอมรับ $\\leq 5,000\\text{ ppm}$): Ethanol, Ethyl acetate, Acetone",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::53",
+      "itemNo": "51",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "จุดลวง Microscopic QC สมุนไพร: ผงยาจาก &#039;ส่วนใบ&#039; (เช่น พญายอ, ฟ้าทะลายโจร) ควรพบโครงสร้างใดและไม่ควรพบอะไร?",
+      "questionImage": "",
+      "answer": "ควรพบ Stomata (ปากใบ) และ Palisade cells — ไม่ควรพบ Cork cells หรือ Sclereids",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::54",
+      "itemNo": "52",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "เกณฑ์จุลินทรีย์ในผลิตภัณฑ์สมุนไพร กลุ่ม A/B (ภายนอก/ลดเชื้อ) vs กลุ่ม C (ภายในทั่วไป) และเชื้อที่ห้ามพบคืออะไร?",
+      "questionImage": "",
+      "answer": "• กลุ่ม A/B: Bacteria $\\leq 5\\times 10^7$, Yeast/Mold $\\leq 5\\times 10^4$<br>• กลุ่ม C: Bacteria $\\leq 5\\times 10^6$, Yeast/Mold $\\leq 5\\times 10^3$<br>• ทั้งสองกลุ่มห้ามพบ <b style=\"color:#7c3aed;\"><i>S. aureus</i></b> และ <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::55",
+      "itemNo": "53",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "สารสกัดสมุนไพรรูปแบบ Liquid extract และ Tincture (BP) ต้องตรวจสารปนเปื้อนชนิดใดเพิ่มเติมเป็นพิเศษ?",
+      "questionImage": "",
+      "answer": "ต้องตรวจปริมาณ Methanol (ป้องกันพิษ) และ Dry residue",
       "answerImage": "",
       "note": ""
     }
@@ -58449,6 +58800,30 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "1. Titrations::95",
+      "itemNo": "93",
+      "group": "1. Titrations",
+      "subTopic": "Equilibrium & Stoichiometry",
+      "track": "Product",
+      "question": "การทดสอบ Loss on Drying (USP &lt;731&gt;) สำหรับยาเม็ด ต้องสุ่มบดผงจากยาเม็ดอย่างน้อยกี่เม็ด?",
+      "questionImage": "",
+      "answer": "ไม่น้อยกว่า 4 เม็ด (วัดปริมาณสารระเหยทุกชนิดด้วยน้ำหนัก)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1. Titrations::96",
+      "itemNo": "94",
+      "group": "1. Titrations",
+      "subTopic": "Equilibrium & Stoichiometry",
+      "track": "Product",
+      "question": "ความแตกต่างระหว่าง Loss on Drying (USP &lt;731&gt;) กับ Water Determination (USP &lt;921&gt;) คืออะไร?",
+      "questionImage": "",
+      "answer": "• &lt;731&gt; LOD: วัดสารระเหยทุกชนิด (น้ำ + ตัวทำละลาย)<br>• &lt;921&gt; Water determination: ใช้เมื่อน้ำเป็นสารระเหยเพียงอย่างเดียว (Karl Fischer, Azeotropic-toluene, Gravimetric)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "2. Chromatography::3",
       "itemNo": "1",
       "group": "2. Chromatography",
@@ -59237,6 +59612,18 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Detector ใน GC ชนิดใดที่ไวต่อสารอินทรีย์ทั่วไป (Universal for organics) vs สารที่มีฮาโลเจน (Cl, Br, F)?",
       "questionImage": "",
       "answer": "• ทั่วไป: FID (Flame Ionization Detector)<br>• มีฮาโลเจน/ไนโตรเจนสูง: ECD (Electron Capture Detector — ไวมากกับยาฆ่าแมลง)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Chromatography::69",
+      "itemNo": "67",
+      "group": "2. Chromatography",
+      "subTopic": "2.3 GC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Residual Solvents (USP &lt;467&gt;) นิยมใช้เครื่องมือวิเคราะห์ใดเป็นหลัก และเกณฑ์ Methanol / Chloroform คือเท่าใด?",
+      "questionImage": "",
+      "answer": "ใช้ Gas Chromatography (GC) — เกณฑ์ Methanol (Class 2) max 3,000 ppm, Chloroform max 60–100 ppm",
       "answerImage": "",
       "note": ""
     },
@@ -60269,6 +60656,126 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความยาวคลื่นแสงที่ใช้เป็นมาตรฐานในการวัดค่า $n^{20}_D$ คือแสงจากธาตุใดและความยาวคลื่นเท่าใด?",
       "questionImage": "",
       "answer": "Sodium D-line ที่ความยาวคลื่น $589.3\\text{ nm}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::89",
+      "itemNo": "87",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "การสอบเทียบ (Calibration) เครื่อง UV-Vis Spectrophotometer ด้าน &#039;ความยาวคลื่น&#039; และ &#039;ค่าการดูดกลืนแสง&#039; ใช้สารใด?",
+      "questionImage": "",
+      "answer": "• Wavelength calibration: Holmium glass / Holmium perchlorate<br>• Absorbance calibration: สารละลาย $\\text{K}_2\\text{Cr}_2\\text{O}_7$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::90",
+      "itemNo": "88",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "ปรากฏการณ์ Stray Light ใน UV-Vis Spectrophotometer ทำให้กราฟ Beer-Lambert เบี่ยงเบนอย่างไร?",
+      "questionImage": "",
+      "answer": "เกิด Negative deviation (กราฟโค้งต่ำกว่าเส้นตรงที่ความเข้มข้นสูง)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::91",
+      "itemNo": "89",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "การวิเคราะห์ด้วย Fluorescence Spectroscopy มีช่วงความเข้มข้นที่แปรผันตรง (Linear) เท่าใด และถ้าสูงเกินไปจะเกิดอะไร?",
+      "questionImage": "",
+      "answer": "Linear ที่ความเข้มข้น $&lt; 0.02\\text{ M}$ — หากเข้มข้นสูงเกินไปจะเกิด Inner filter effect (Negative deviation)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::92",
+      "itemNo": "90",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "หน้าต่าง Sample cell ช่วง Mid-IR ต้องทำจากวัสดุใด และเหตุใดจึงห้ามใช้ Quartz?",
+      "questionImage": "",
+      "answer": "ใช้ Alkali halide (KBr, NaCl) — <b style=\"color:#dc2626;\">ห้ามใช้</b> Quartz เพราะ Quartz ดูดกลืนรังสี IR",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::93",
+      "itemNo": "91",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "อัตราส่วนผสมตัวอย่างในเทคนิค KBr Pellet (Dry grinding) และ Nujol Mull ใน IR คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• KBr pellet: ตัวอย่าง 1–2 mg + KBr 200 mg (อัดแผ่นขนาด 1 cm)<br>• Mull: ตัวอย่างต่อ Mulling agent = 1:10",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::94",
+      "itemNo": "92",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "ตาม Hooke&#039;s law ตำแหน่ง Wavenumber และ Intensity ของพันธะคู่ $\\text{C=O}$, $\\text{C=N}$, $\\text{C=C}$ เรียงลำดับอย่างไร?",
+      "questionImage": "",
+      "answer": "$\\text{C=O} &gt; \\text{C=N} &gt; \\text{C=C}$ (โดย $\\text{C=O}$ ของ Saturated aliphatic ketone อยู่ที่ ~1715–1745 $\\text{cm}^{-1}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::95",
+      "itemNo": "93",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "เหตุใดเภสัชตำรับ USP ของ Simethicone จึงใช้เทคนิค IR ในการวิเคราะห์แทน UV?",
+      "questionImage": "",
+      "answer": "เพราะ Simethicone ไม่มีหมู่ Chromophore (จึงไม่ดูดกลืนแสง UV)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::96",
+      "itemNo": "94",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "ผลของ Inductive/Steric effect เทียบกับ Resonance/Hydrogen bond ทำให้ IR peak เลื่อนไปทางใด?",
+      "questionImage": "",
+      "answer": "• Inductive &amp; Steric effect $\\rightarrow$ Higher frequency<br>• Resonance &amp; Hydrogen bond $\\rightarrow$ Lower frequency",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::97",
+      "itemNo": "95",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.3 NMR & MS",
+      "track": "Product",
+      "question": "จุดลวง Monograph: สามารถใช้ $^{13}\\text{C}$-NMR เพื่อแยกและหาปริมาณ Impurity ปริมาณน้อยมากในยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ได้ (ไม่นิยมใช้แยก Impurity ใน Monograph เพราะความไวต่ำกว่าวิธีโครมาโทกราฟีมาก)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::98",
+      "itemNo": "96",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.5 Refractometry",
+      "track": "Product",
+      "question": "จุดลวงคลาสสิก: Polarimeter กับ Refractometer วัดค่าอะไรและใช้หน่วยใดต่างกัน?",
+      "questionImage": "",
+      "answer": "• Polarimeter: วัด Optical rotation ($+\\dots^\\circ / -\\dots^\\circ$) เพื่อแยก Enantiomer<br>• Refractometer: วัดดัชนีหักเห ($n$) เพื่อหาความเข้มข้น (เช่น °Brix = % w/w น้ำตาล)",
       "answerImage": "",
       "note": ""
     },
@@ -61665,6 +62172,42 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "4. Preformulation & GMP::119",
+      "itemNo": "117",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เกณฑ์ Water Conductivity (USP &lt;645&gt;) และ TOC (USP &lt;643&gt;) ของ Purified Water (PW) และ WFI ตาม USP คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Conductivity (USP): $\\leq 1.3\\ \\mu\\text{S/cm}$ ที่ $25^\\circ\\text{C}$<br>• TOC (USP): $\\leq 500\\text{ ppb}$ ($\\leq 0.5\\text{ mg/L}$), pH 5–7",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::120",
+      "itemNo": "118",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "จุดลวงเทียบ EP: เกณฑ์ Conductivity ของ PW และ WFI ตาม EP และวิธีผลิต WFI ตาม EP ต่างจาก USP อย่างไร?",
+      "questionImage": "",
+      "answer": "• EP Conductivity ($20^\\circ\\text{C}$): PW $&lt; 4.3\\ \\mu\\text{S/cm}$, WFI $\\leq 1.1\\ \\mu\\text{S/cm}$<br>• วิธีผลิต WFI ตาม EP: ต้องใช้ Distillation เท่านั้น (USP อนุญาต RO ได้)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::121",
+      "itemNo": "119",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เกณฑ์แนะนำ Microbial Limit ของ Purified Water (PW) vs Water for Injection (WFI) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• PW: $&lt; 100\\text{ CFU/mL}$<br>• WFI: $&lt; 10\\text{ CFU/100 mL}$ (และ Endotoxin $&lt; 0.25\\text{ EU/mL}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "5. Pharmaceutical Calc::3",
       "itemNo": "1",
       "group": "5. Pharmaceutical Calc",
@@ -62525,6 +63068,18 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาน้ำแขวนตะกอน Omeprazole ที่เตรียมเฉพาะราย (Water-containing oral formulation ไม่มีสารกันเสีย) ต้องเก็บที่ใดและมี BUD กี่วัน?",
       "questionImage": "",
       "answer": "เก็บในตู้เย็น ($2 - 8^\\circ\\text{C}$) และกำหนด BUD ไม่เกิน 14 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "5. Pharmaceutical Calc::75",
+      "itemNo": "73",
+      "group": "5. Pharmaceutical Calc",
+      "subTopic": "5.2 Assay & Concentration",
+      "track": "Product",
+      "question": "สูตรคำนวณปรับ Isotonicity ด้วยวิธี Freezing-Point Depression (ค่า $T_{f1\\%}$ ของ NaCl = $0.58^\\circ\\text{C}$) คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\%\\text{ NaCl ที่ต้องเติม} = \\frac{0.52 - (\\text{Conc}\\%_{\\text{ยา}} \\times T_{f1\\%\\text{ ยา}})}{0.58}$",
       "answerImage": "",
       "note": ""
     },
@@ -63617,6 +64172,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Coating defect &#039;Filling&#039; (ฟิล์มอุดร่องตัวอักษร/ขีดแบ่งเม็ด) และ &#039;Erosion&#039; (ผิวเม็ดสึก) เกิดจากอะไร?",
       "questionImage": "",
       "answer": "• Filling: Spray drying มากไป (หัวพ่นไกล/ลมแรง/ของแข็งสูงเกิน) จนผงฟิล์มอุดร่อง<br>• Erosion: ความเร็วหม้อเคลือบเร็วเกินไปหรือแกนเม็ดยาเปราะ (High friability)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::94",
+      "itemNo": "92",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.2 Tablet Defects",
+      "track": "Product",
+      "question": "จุดลวง Friability (&lt;1216&gt;): หากคำนวณ %Friability ได้ 0.08% (น้อยกว่า 1%) แต่พบเม็ดยา 1 เม็ดแตก/บิ่น/Capping จะสรุปผลอย่างไร?",
+      "questionImage": "",
+      "answer": "Fail ทันที (ต้องไม่มีเม็ดยาแตก ร้าว บิ่น หรือ Capping โดยเด็ดขาด แม้ % น้ำหนักที่หายจะ $&lt; 1.0\\%$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::95",
+      "itemNo": "93",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.2 Tablet Defects",
+      "track": "Product",
+      "question": "หากทดสอบ Friability ครั้งแรกได้ &gt; 1.0% ต้องทำซ้ำอย่างไรจึงจะสรุปผลได้?",
+      "questionImage": "",
+      "answer": "ทำซ้ำเพิ่มอีก 2 ครั้ง (รวม 3 ครั้ง) แล้วนำค่าทั้ง 3 ครั้งมาหาค่าเฉลี่ย — ค่าเฉลี่ยต้อง $\\leq 1.0\\%$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::96",
+      "itemNo": "94",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.3 Tablet Coating",
+      "track": "Product",
+      "question": "จุดเด่นของพอลิเมอร์เคลือบฟิล์ม Kollicoat IR (PVA-PEG graft copolymer) คือเหตุใดจึงไม่ต้องเติม External plasticizer?",
+      "questionImage": "",
+      "answer": "เพราะมี PEG 25% ต่ออยู่ในโครงสร้างเป็น Internal plasticizer อยู่แล้ว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::97",
+      "itemNo": "95",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.5 Powders & Granules",
+      "track": "Product",
+      "question": "การทดสอบ Hardness, Thickness, Appearance ของยาเม็ดจัดเป็นข้อกำหนดแบบใด (Compendial vs In-house/IPC)?",
+      "questionImage": "",
+      "answer": "เป็น In-house / In-Process Control (IPC) — ไม่ใช่ข้อกำหนดบังคับใน Finished product monograph ของยาเม็ดทุกตำรับ",
       "answerImage": "",
       "note": ""
     },
@@ -66849,6 +67452,30 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "9. Sterile & Special Forms::79",
+      "itemNo": "77",
+      "group": "9. Sterile & Special Forms",
+      "subTopic": "9.4 Parenterals & Ophthalmic",
+      "track": "Product",
+      "question": "เกณฑ์ Particulate Matter (USP &lt;788&gt;) สำหรับยาฉีด Small-Volume Injections (SVP) กำหนดจำนวนอนุภาคสูงสุดต่อขวดเท่าใด?",
+      "questionImage": "",
+      "answer": "• ขนาด $\\geq 10\\ \\mu\\text{m}$: ไม่เกิน 6,000 particles/container<br>• ขนาด $\\geq 25\\ \\mu\\text{m}$: ไม่เกิน 600 particles/container",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Sterile & Special Forms::80",
+      "itemNo": "78",
+      "group": "9. Sterile & Special Forms",
+      "subTopic": "9.3 Sterility & Pyrogen testing",
+      "track": "Product",
+      "question": "จุดลวง PLE-CC1: ยาฉีดรูปแบบสารละลายต้องทดสอบ &#039;Microbial Limit Test&#039; หรือ &#039;Sterility Test&#039;?",
+      "questionImage": "",
+      "answer": "ต้องทำ Sterility Test (&lt;71&gt;) เท่านั้น ไม่ต้องทำ Microbial Limit Test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "10. Biotech Products::3",
       "itemNo": "1",
       "group": "10. Biotech Products",
@@ -67605,6 +68232,42 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "10. Biotech Products::66",
+      "itemNo": "64",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ N-Glycan ของ Monoclonal Antibodies นิยมใช้เอนไซม์ใดตัด, สารใดติดฉลาก, และเครื่องมือใด?",
+      "questionImage": "",
+      "answer": "ตัดด้วยเอนไซม์ PNGase F $\\rightarrow$ ติดฉลากเรืองแสงด้วย 2-AB $\\rightarrow$ วิเคราะห์ด้วย HILIC-Fluorescence (330/420 nm)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::67",
+      "itemNo": "65",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การตัดโครงสร้าง IgG ด้วยเอนไซม์ Papain ที่ตำแหน่ง Hinge region จะได้ชิ้นส่วนใดบ้าง?",
+      "questionImage": "",
+      "answer": "ได้ 2 Fab fragments + 1 Fc fragment",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::68",
+      "itemNo": "66",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "เทคนิคใดใช้วัด Binding Affinity ($K_D$) ระหว่าง Antibody กับ Antigen แบบ Real-time?",
+      "questionImage": "",
+      "answer": "Surface Plasmon Resonance (SPR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "11. Herbal Products::3",
       "itemNo": "1",
       "group": "11. Herbal Products",
@@ -68201,6 +68864,42 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Residual Solvent Class 1, 2, 3 ตาม ICH Q3C มีระดับความเป็นพิษต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Class 1 (<b style=\"color:#dc2626;\">ห้ามใช้</b>): Benzene, $\\text{CCl}_4$ (ก่อมะเร็ง)<br>• Class 2 (จำกัดปริมาณ): Methanol, Hexane, Chloroform, Acetonitrile<br>• Class 3 (พิษต่ำ ยอมรับ $\\leq 5,000\\text{ ppm}$): Ethanol, Ethyl acetate, Acetone",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::53",
+      "itemNo": "51",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "จุดลวง Microscopic QC สมุนไพร: ผงยาจาก &#039;ส่วนใบ&#039; (เช่น พญายอ, ฟ้าทะลายโจร) ควรพบโครงสร้างใดและไม่ควรพบอะไร?",
+      "questionImage": "",
+      "answer": "ควรพบ Stomata (ปากใบ) และ Palisade cells — ไม่ควรพบ Cork cells หรือ Sclereids",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::54",
+      "itemNo": "52",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "เกณฑ์จุลินทรีย์ในผลิตภัณฑ์สมุนไพร กลุ่ม A/B (ภายนอก/ลดเชื้อ) vs กลุ่ม C (ภายในทั่วไป) และเชื้อที่ห้ามพบคืออะไร?",
+      "questionImage": "",
+      "answer": "• กลุ่ม A/B: Bacteria $\\leq 5\\times 10^7$, Yeast/Mold $\\leq 5\\times 10^4$<br>• กลุ่ม C: Bacteria $\\leq 5\\times 10^6$, Yeast/Mold $\\leq 5\\times 10^3$<br>• ทั้งสองกลุ่มห้ามพบ <b style=\"color:#7c3aed;\"><i>S. aureus</i></b> และ <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::55",
+      "itemNo": "53",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "สารสกัดสมุนไพรรูปแบบ Liquid extract และ Tincture (BP) ต้องตรวจสารปนเปื้อนชนิดใดเพิ่มเติมเป็นพิเศษ?",
+      "questionImage": "",
+      "answer": "ต้องตรวจปริมาณ Methanol (ป้องกันพิษ) และ Dry residue",
       "answerImage": "",
       "note": ""
     },
@@ -93637,6 +94336,30 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "1. Titrations::95",
+      "itemNo": "93",
+      "group": "1. Titrations",
+      "subTopic": "Equilibrium & Stoichiometry",
+      "track": "Product",
+      "question": "การทดสอบ Loss on Drying (USP &lt;731&gt;) สำหรับยาเม็ด ต้องสุ่มบดผงจากยาเม็ดอย่างน้อยกี่เม็ด?",
+      "questionImage": "",
+      "answer": "ไม่น้อยกว่า 4 เม็ด (วัดปริมาณสารระเหยทุกชนิดด้วยน้ำหนัก)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1. Titrations::96",
+      "itemNo": "94",
+      "group": "1. Titrations",
+      "subTopic": "Equilibrium & Stoichiometry",
+      "track": "Product",
+      "question": "ความแตกต่างระหว่าง Loss on Drying (USP &lt;731&gt;) กับ Water Determination (USP &lt;921&gt;) คืออะไร?",
+      "questionImage": "",
+      "answer": "• &lt;731&gt; LOD: วัดสารระเหยทุกชนิด (น้ำ + ตัวทำละลาย)<br>• &lt;921&gt; Water determination: ใช้เมื่อน้ำเป็นสารระเหยเพียงอย่างเดียว (Karl Fischer, Azeotropic-toluene, Gravimetric)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "2. Chromatography::3",
       "itemNo": "1",
       "group": "2. Chromatography",
@@ -94425,6 +95148,18 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Detector ใน GC ชนิดใดที่ไวต่อสารอินทรีย์ทั่วไป (Universal for organics) vs สารที่มีฮาโลเจน (Cl, Br, F)?",
       "questionImage": "",
       "answer": "• ทั่วไป: FID (Flame Ionization Detector)<br>• มีฮาโลเจน/ไนโตรเจนสูง: ECD (Electron Capture Detector — ไวมากกับยาฆ่าแมลง)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Chromatography::69",
+      "itemNo": "67",
+      "group": "2. Chromatography",
+      "subTopic": "2.3 GC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Residual Solvents (USP &lt;467&gt;) นิยมใช้เครื่องมือวิเคราะห์ใดเป็นหลัก และเกณฑ์ Methanol / Chloroform คือเท่าใด?",
+      "questionImage": "",
+      "answer": "ใช้ Gas Chromatography (GC) — เกณฑ์ Methanol (Class 2) max 3,000 ppm, Chloroform max 60–100 ppm",
       "answerImage": "",
       "note": ""
     },
@@ -95457,6 +96192,126 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความยาวคลื่นแสงที่ใช้เป็นมาตรฐานในการวัดค่า $n^{20}_D$ คือแสงจากธาตุใดและความยาวคลื่นเท่าใด?",
       "questionImage": "",
       "answer": "Sodium D-line ที่ความยาวคลื่น $589.3\\text{ nm}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::89",
+      "itemNo": "87",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "การสอบเทียบ (Calibration) เครื่อง UV-Vis Spectrophotometer ด้าน &#039;ความยาวคลื่น&#039; และ &#039;ค่าการดูดกลืนแสง&#039; ใช้สารใด?",
+      "questionImage": "",
+      "answer": "• Wavelength calibration: Holmium glass / Holmium perchlorate<br>• Absorbance calibration: สารละลาย $\\text{K}_2\\text{Cr}_2\\text{O}_7$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::90",
+      "itemNo": "88",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "ปรากฏการณ์ Stray Light ใน UV-Vis Spectrophotometer ทำให้กราฟ Beer-Lambert เบี่ยงเบนอย่างไร?",
+      "questionImage": "",
+      "answer": "เกิด Negative deviation (กราฟโค้งต่ำกว่าเส้นตรงที่ความเข้มข้นสูง)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::91",
+      "itemNo": "89",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.1 UV-Vis Spectroscopy",
+      "track": "Product",
+      "question": "การวิเคราะห์ด้วย Fluorescence Spectroscopy มีช่วงความเข้มข้นที่แปรผันตรง (Linear) เท่าใด และถ้าสูงเกินไปจะเกิดอะไร?",
+      "questionImage": "",
+      "answer": "Linear ที่ความเข้มข้น $&lt; 0.02\\text{ M}$ — หากเข้มข้นสูงเกินไปจะเกิด Inner filter effect (Negative deviation)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::92",
+      "itemNo": "90",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "หน้าต่าง Sample cell ช่วง Mid-IR ต้องทำจากวัสดุใด และเหตุใดจึงห้ามใช้ Quartz?",
+      "questionImage": "",
+      "answer": "ใช้ Alkali halide (KBr, NaCl) — <b style=\"color:#dc2626;\">ห้ามใช้</b> Quartz เพราะ Quartz ดูดกลืนรังสี IR",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::93",
+      "itemNo": "91",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "อัตราส่วนผสมตัวอย่างในเทคนิค KBr Pellet (Dry grinding) และ Nujol Mull ใน IR คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• KBr pellet: ตัวอย่าง 1–2 mg + KBr 200 mg (อัดแผ่นขนาด 1 cm)<br>• Mull: ตัวอย่างต่อ Mulling agent = 1:10",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::94",
+      "itemNo": "92",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "ตาม Hooke&#039;s law ตำแหน่ง Wavenumber และ Intensity ของพันธะคู่ $\\text{C=O}$, $\\text{C=N}$, $\\text{C=C}$ เรียงลำดับอย่างไร?",
+      "questionImage": "",
+      "answer": "$\\text{C=O} &gt; \\text{C=N} &gt; \\text{C=C}$ (โดย $\\text{C=O}$ ของ Saturated aliphatic ketone อยู่ที่ ~1715–1745 $\\text{cm}^{-1}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::95",
+      "itemNo": "93",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "เหตุใดเภสัชตำรับ USP ของ Simethicone จึงใช้เทคนิค IR ในการวิเคราะห์แทน UV?",
+      "questionImage": "",
+      "answer": "เพราะ Simethicone ไม่มีหมู่ Chromophore (จึงไม่ดูดกลืนแสง UV)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::96",
+      "itemNo": "94",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.2 IR",
+      "track": "Product",
+      "question": "ผลของ Inductive/Steric effect เทียบกับ Resonance/Hydrogen bond ทำให้ IR peak เลื่อนไปทางใด?",
+      "questionImage": "",
+      "answer": "• Inductive &amp; Steric effect $\\rightarrow$ Higher frequency<br>• Resonance &amp; Hydrogen bond $\\rightarrow$ Lower frequency",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::97",
+      "itemNo": "95",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.3 NMR & MS",
+      "track": "Product",
+      "question": "จุดลวง Monograph: สามารถใช้ $^{13}\\text{C}$-NMR เพื่อแยกและหาปริมาณ Impurity ปริมาณน้อยมากในยาได้หรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ได้ (ไม่นิยมใช้แยก Impurity ใน Monograph เพราะความไวต่ำกว่าวิธีโครมาโทกราฟีมาก)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Spectroscopy & Optics::98",
+      "itemNo": "96",
+      "group": "3. Spectroscopy & Optics",
+      "subTopic": "3.5 Refractometry",
+      "track": "Product",
+      "question": "จุดลวงคลาสสิก: Polarimeter กับ Refractometer วัดค่าอะไรและใช้หน่วยใดต่างกัน?",
+      "questionImage": "",
+      "answer": "• Polarimeter: วัด Optical rotation ($+\\dots^\\circ / -\\dots^\\circ$) เพื่อแยก Enantiomer<br>• Refractometer: วัดดัชนีหักเห ($n$) เพื่อหาความเข้มข้น (เช่น °Brix = % w/w น้ำตาล)",
       "answerImage": "",
       "note": ""
     },
@@ -96853,6 +97708,42 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "4. Preformulation & GMP::119",
+      "itemNo": "117",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เกณฑ์ Water Conductivity (USP &lt;645&gt;) และ TOC (USP &lt;643&gt;) ของ Purified Water (PW) และ WFI ตาม USP คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Conductivity (USP): $\\leq 1.3\\ \\mu\\text{S/cm}$ ที่ $25^\\circ\\text{C}$<br>• TOC (USP): $\\leq 500\\text{ ppb}$ ($\\leq 0.5\\text{ mg/L}$), pH 5–7",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::120",
+      "itemNo": "118",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "จุดลวงเทียบ EP: เกณฑ์ Conductivity ของ PW และ WFI ตาม EP และวิธีผลิต WFI ตาม EP ต่างจาก USP อย่างไร?",
+      "questionImage": "",
+      "answer": "• EP Conductivity ($20^\\circ\\text{C}$): PW $&lt; 4.3\\ \\mu\\text{S/cm}$, WFI $\\leq 1.1\\ \\mu\\text{S/cm}$<br>• วิธีผลิต WFI ตาม EP: ต้องใช้ Distillation เท่านั้น (USP อนุญาต RO ได้)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::121",
+      "itemNo": "119",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เกณฑ์แนะนำ Microbial Limit ของ Purified Water (PW) vs Water for Injection (WFI) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• PW: $&lt; 100\\text{ CFU/mL}$<br>• WFI: $&lt; 10\\text{ CFU/100 mL}$ (และ Endotoxin $&lt; 0.25\\text{ EU/mL}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "5. Pharmaceutical Calc::3",
       "itemNo": "1",
       "group": "5. Pharmaceutical Calc",
@@ -97713,6 +98604,18 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาน้ำแขวนตะกอน Omeprazole ที่เตรียมเฉพาะราย (Water-containing oral formulation ไม่มีสารกันเสีย) ต้องเก็บที่ใดและมี BUD กี่วัน?",
       "questionImage": "",
       "answer": "เก็บในตู้เย็น ($2 - 8^\\circ\\text{C}$) และกำหนด BUD ไม่เกิน 14 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "5. Pharmaceutical Calc::75",
+      "itemNo": "73",
+      "group": "5. Pharmaceutical Calc",
+      "subTopic": "5.2 Assay & Concentration",
+      "track": "Product",
+      "question": "สูตรคำนวณปรับ Isotonicity ด้วยวิธี Freezing-Point Depression (ค่า $T_{f1\\%}$ ของ NaCl = $0.58^\\circ\\text{C}$) คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\%\\text{ NaCl ที่ต้องเติม} = \\frac{0.52 - (\\text{Conc}\\%_{\\text{ยา}} \\times T_{f1\\%\\text{ ยา}})}{0.58}$",
       "answerImage": "",
       "note": ""
     },
@@ -98805,6 +99708,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Coating defect &#039;Filling&#039; (ฟิล์มอุดร่องตัวอักษร/ขีดแบ่งเม็ด) และ &#039;Erosion&#039; (ผิวเม็ดสึก) เกิดจากอะไร?",
       "questionImage": "",
       "answer": "• Filling: Spray drying มากไป (หัวพ่นไกล/ลมแรง/ของแข็งสูงเกิน) จนผงฟิล์มอุดร่อง<br>• Erosion: ความเร็วหม้อเคลือบเร็วเกินไปหรือแกนเม็ดยาเปราะ (High friability)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::94",
+      "itemNo": "92",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.2 Tablet Defects",
+      "track": "Product",
+      "question": "จุดลวง Friability (&lt;1216&gt;): หากคำนวณ %Friability ได้ 0.08% (น้อยกว่า 1%) แต่พบเม็ดยา 1 เม็ดแตก/บิ่น/Capping จะสรุปผลอย่างไร?",
+      "questionImage": "",
+      "answer": "Fail ทันที (ต้องไม่มีเม็ดยาแตก ร้าว บิ่น หรือ Capping โดยเด็ดขาด แม้ % น้ำหนักที่หายจะ $&lt; 1.0\\%$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::95",
+      "itemNo": "93",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.2 Tablet Defects",
+      "track": "Product",
+      "question": "หากทดสอบ Friability ครั้งแรกได้ &gt; 1.0% ต้องทำซ้ำอย่างไรจึงจะสรุปผลได้?",
+      "questionImage": "",
+      "answer": "ทำซ้ำเพิ่มอีก 2 ครั้ง (รวม 3 ครั้ง) แล้วนำค่าทั้ง 3 ครั้งมาหาค่าเฉลี่ย — ค่าเฉลี่ยต้อง $\\leq 1.0\\%$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::96",
+      "itemNo": "94",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.3 Tablet Coating",
+      "track": "Product",
+      "question": "จุดเด่นของพอลิเมอร์เคลือบฟิล์ม Kollicoat IR (PVA-PEG graft copolymer) คือเหตุใดจึงไม่ต้องเติม External plasticizer?",
+      "questionImage": "",
+      "answer": "เพราะมี PEG 25% ต่ออยู่ในโครงสร้างเป็น Internal plasticizer อยู่แล้ว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "6. Solid Dosage Forms::97",
+      "itemNo": "95",
+      "group": "6. Solid Dosage Forms",
+      "subTopic": "6.5 Powders & Granules",
+      "track": "Product",
+      "question": "การทดสอบ Hardness, Thickness, Appearance ของยาเม็ดจัดเป็นข้อกำหนดแบบใด (Compendial vs In-house/IPC)?",
+      "questionImage": "",
+      "answer": "เป็น In-house / In-Process Control (IPC) — ไม่ใช่ข้อกำหนดบังคับใน Finished product monograph ของยาเม็ดทุกตำรับ",
       "answerImage": "",
       "note": ""
     },
@@ -102037,6 +102988,30 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "9. Sterile & Special Forms::79",
+      "itemNo": "77",
+      "group": "9. Sterile & Special Forms",
+      "subTopic": "9.4 Parenterals & Ophthalmic",
+      "track": "Product",
+      "question": "เกณฑ์ Particulate Matter (USP &lt;788&gt;) สำหรับยาฉีด Small-Volume Injections (SVP) กำหนดจำนวนอนุภาคสูงสุดต่อขวดเท่าใด?",
+      "questionImage": "",
+      "answer": "• ขนาด $\\geq 10\\ \\mu\\text{m}$: ไม่เกิน 6,000 particles/container<br>• ขนาด $\\geq 25\\ \\mu\\text{m}$: ไม่เกิน 600 particles/container",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Sterile & Special Forms::80",
+      "itemNo": "78",
+      "group": "9. Sterile & Special Forms",
+      "subTopic": "9.3 Sterility & Pyrogen testing",
+      "track": "Product",
+      "question": "จุดลวง PLE-CC1: ยาฉีดรูปแบบสารละลายต้องทดสอบ &#039;Microbial Limit Test&#039; หรือ &#039;Sterility Test&#039;?",
+      "questionImage": "",
+      "answer": "ต้องทำ Sterility Test (&lt;71&gt;) เท่านั้น ไม่ต้องทำ Microbial Limit Test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "10. Biotech Products::3",
       "itemNo": "1",
       "group": "10. Biotech Products",
@@ -102793,6 +103768,42 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "10. Biotech Products::66",
+      "itemNo": "64",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ N-Glycan ของ Monoclonal Antibodies นิยมใช้เอนไซม์ใดตัด, สารใดติดฉลาก, และเครื่องมือใด?",
+      "questionImage": "",
+      "answer": "ตัดด้วยเอนไซม์ PNGase F $\\rightarrow$ ติดฉลากเรืองแสงด้วย 2-AB $\\rightarrow$ วิเคราะห์ด้วย HILIC-Fluorescence (330/420 nm)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::67",
+      "itemNo": "65",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การตัดโครงสร้าง IgG ด้วยเอนไซม์ Papain ที่ตำแหน่ง Hinge region จะได้ชิ้นส่วนใดบ้าง?",
+      "questionImage": "",
+      "answer": "ได้ 2 Fab fragments + 1 Fc fragment",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::68",
+      "itemNo": "66",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "เทคนิคใดใช้วัด Binding Affinity ($K_D$) ระหว่าง Antibody กับ Antigen แบบ Real-time?",
+      "questionImage": "",
+      "answer": "Surface Plasmon Resonance (SPR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "11. Herbal Products::3",
       "itemNo": "1",
       "group": "11. Herbal Products",
@@ -103389,6 +104400,42 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Residual Solvent Class 1, 2, 3 ตาม ICH Q3C มีระดับความเป็นพิษต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Class 1 (<b style=\"color:#dc2626;\">ห้ามใช้</b>): Benzene, $\\text{CCl}_4$ (ก่อมะเร็ง)<br>• Class 2 (จำกัดปริมาณ): Methanol, Hexane, Chloroform, Acetonitrile<br>• Class 3 (พิษต่ำ ยอมรับ $\\leq 5,000\\text{ ppm}$): Ethanol, Ethyl acetate, Acetone",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::53",
+      "itemNo": "51",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "จุดลวง Microscopic QC สมุนไพร: ผงยาจาก &#039;ส่วนใบ&#039; (เช่น พญายอ, ฟ้าทะลายโจร) ควรพบโครงสร้างใดและไม่ควรพบอะไร?",
+      "questionImage": "",
+      "answer": "ควรพบ Stomata (ปากใบ) และ Palisade cells — ไม่ควรพบ Cork cells หรือ Sclereids",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::54",
+      "itemNo": "52",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "เกณฑ์จุลินทรีย์ในผลิตภัณฑ์สมุนไพร กลุ่ม A/B (ภายนอก/ลดเชื้อ) vs กลุ่ม C (ภายในทั่วไป) และเชื้อที่ห้ามพบคืออะไร?",
+      "questionImage": "",
+      "answer": "• กลุ่ม A/B: Bacteria $\\leq 5\\times 10^7$, Yeast/Mold $\\leq 5\\times 10^4$<br>• กลุ่ม C: Bacteria $\\leq 5\\times 10^6$, Yeast/Mold $\\leq 5\\times 10^3$<br>• ทั้งสองกลุ่มห้ามพบ <b style=\"color:#7c3aed;\"><i>S. aureus</i></b> และ <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "11. Herbal Products::55",
+      "itemNo": "53",
+      "group": "11. Herbal Products",
+      "subTopic": "11.4 Quality Control of Herbs",
+      "track": "Product",
+      "question": "สารสกัดสมุนไพรรูปแบบ Liquid extract และ Tincture (BP) ต้องตรวจสารปนเปื้อนชนิดใดเพิ่มเติมเป็นพิเศษ?",
+      "questionImage": "",
+      "answer": "ต้องตรวจปริมาณ Methanol (ป้องกันพิษ) และ Dry residue",
       "answerImage": "",
       "note": ""
     },
