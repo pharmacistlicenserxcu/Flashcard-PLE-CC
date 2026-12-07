@@ -6,7 +6,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "1. Musculoskeleton",
     "track": "Clinic",
-    "count": 225,
+    "count": 224,
     "subtopics": [
       "Gout & Hyperuricemia",
       "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -663,18 +663,6 @@ window.OFFLINE_CARDS = {
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
-      "question": "เอนไซม์หลักที่ทำหน้าที่ย่อยสลายกระดูกอ่อนผิวข้อในโรคข้อเสื่อมคือกลุ่มใด?",
-      "questionImage": "",
-      "answer": "Matrix Metalloproteinases (โดยเฉพาะ MMP-13) และ Aggrecanases (ADAMTS-4, ADAMTS-5)<br> ออกฤทธิ์ตัดย่อย Type II Collagen และ Proteoglycans ในกระดูกอ่อน",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "1. Musculoskeleton::15",
-      "itemNo": "13",
-      "group": "1. Musculoskeleton",
-      "subTopic": "Osteoarthritis",
-      "track": "Clinic",
       "question": "ไซโตไคน์สำคัญ 2 ชนิดที่กระตุ้นการอักเสบและการทำลายข้อในโรคข้อเสื่อมคืออะไร?",
       "questionImage": "",
       "answer": "Interleukin-1 beta (IL-1 beta) และ Tumor Necrosis Factor-alpha (TNF-alpha)<br> กระตุ้น Chondrocytes ให้หลั่งเอนไซม์ MMPs และยับยั้งการสร้างคอลลาเจนใหม่",
@@ -682,8 +670,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::16",
-      "itemNo": "14",
+      "id": "1. Musculoskeleton::15",
+      "itemNo": "13",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -694,8 +682,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::17",
-      "itemNo": "15",
+      "id": "1. Musculoskeleton::16",
+      "itemNo": "14",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -706,8 +694,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::18",
-      "itemNo": "16",
+      "id": "1. Musculoskeleton::17",
+      "itemNo": "15",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -718,8 +706,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::19",
-      "itemNo": "17",
+      "id": "1. Musculoskeleton::18",
+      "itemNo": "16",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -730,8 +718,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::20",
-      "itemNo": "18",
+      "id": "1. Musculoskeleton::19",
+      "itemNo": "17",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -742,8 +730,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::21",
-      "itemNo": "19",
+      "id": "1. Musculoskeleton::20",
+      "itemNo": "18",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -754,8 +742,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::22",
-      "itemNo": "20",
+      "id": "1. Musculoskeleton::21",
+      "itemNo": "19",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -766,8 +754,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::23",
-      "itemNo": "21",
+      "id": "1. Musculoskeleton::22",
+      "itemNo": "20",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -778,8 +766,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::24",
-      "itemNo": "22",
+      "id": "1. Musculoskeleton::23",
+      "itemNo": "21",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -790,8 +778,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::25",
-      "itemNo": "23",
+      "id": "1. Musculoskeleton::24",
+      "itemNo": "22",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -802,8 +790,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::26",
-      "itemNo": "24",
+      "id": "1. Musculoskeleton::25",
+      "itemNo": "23",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -814,8 +802,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::27",
-      "itemNo": "25",
+      "id": "1. Musculoskeleton::26",
+      "itemNo": "24",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -826,8 +814,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::28",
-      "itemNo": "26",
+      "id": "1. Musculoskeleton::27",
+      "itemNo": "25",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -838,8 +826,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::29",
-      "itemNo": "27",
+      "id": "1. Musculoskeleton::28",
+      "itemNo": "26",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -850,8 +838,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::30",
-      "itemNo": "28",
+      "id": "1. Musculoskeleton::29",
+      "itemNo": "27",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -862,8 +850,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::31",
-      "itemNo": "29",
+      "id": "1. Musculoskeleton::30",
+      "itemNo": "28",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -874,8 +862,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::32",
-      "itemNo": "30",
+      "id": "1. Musculoskeleton::31",
+      "itemNo": "29",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -886,8 +874,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::33",
-      "itemNo": "31",
+      "id": "1. Musculoskeleton::32",
+      "itemNo": "30",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -898,8 +886,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::34",
-      "itemNo": "32",
+      "id": "1. Musculoskeleton::33",
+      "itemNo": "31",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -910,8 +898,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::35",
-      "itemNo": "33",
+      "id": "1. Musculoskeleton::34",
+      "itemNo": "32",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -922,8 +910,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::36",
-      "itemNo": "34",
+      "id": "1. Musculoskeleton::35",
+      "itemNo": "33",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -934,8 +922,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::37",
-      "itemNo": "35",
+      "id": "1. Musculoskeleton::36",
+      "itemNo": "34",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -946,8 +934,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::38",
-      "itemNo": "36",
+      "id": "1. Musculoskeleton::37",
+      "itemNo": "35",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -958,8 +946,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::39",
-      "itemNo": "37",
+      "id": "1. Musculoskeleton::38",
+      "itemNo": "36",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -970,8 +958,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::40",
-      "itemNo": "38",
+      "id": "1. Musculoskeleton::39",
+      "itemNo": "37",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -982,8 +970,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::41",
-      "itemNo": "39",
+      "id": "1. Musculoskeleton::40",
+      "itemNo": "38",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -994,8 +982,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::42",
-      "itemNo": "40",
+      "id": "1. Musculoskeleton::41",
+      "itemNo": "39",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -1006,8 +994,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::43",
-      "itemNo": "41",
+      "id": "1. Musculoskeleton::42",
+      "itemNo": "40",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -1018,8 +1006,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::44",
-      "itemNo": "42",
+      "id": "1. Musculoskeleton::43",
+      "itemNo": "41",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -1030,8 +1018,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::45",
-      "itemNo": "43",
+      "id": "1. Musculoskeleton::44",
+      "itemNo": "42",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1042,8 +1030,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::46",
-      "itemNo": "44",
+      "id": "1. Musculoskeleton::45",
+      "itemNo": "43",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1054,8 +1042,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::47",
-      "itemNo": "45",
+      "id": "1. Musculoskeleton::46",
+      "itemNo": "44",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1066,8 +1054,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::48",
-      "itemNo": "46",
+      "id": "1. Musculoskeleton::47",
+      "itemNo": "45",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1078,8 +1066,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::49",
-      "itemNo": "47",
+      "id": "1. Musculoskeleton::48",
+      "itemNo": "46",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1090,8 +1078,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::50",
-      "itemNo": "48",
+      "id": "1. Musculoskeleton::49",
+      "itemNo": "47",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1102,8 +1090,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::51",
-      "itemNo": "49",
+      "id": "1. Musculoskeleton::50",
+      "itemNo": "48",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1114,8 +1102,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::52",
-      "itemNo": "50",
+      "id": "1. Musculoskeleton::51",
+      "itemNo": "49",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1126,20 +1114,20 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::53",
-      "itemNo": "51",
+      "id": "1. Musculoskeleton::52",
+      "itemNo": "50",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
       "question": "ยากลุ่ม PPIs เมื่อใช้ติดต่อกันเป็นเวลานานเพิ่มความเสี่ยงกระดูกพรุนผ่านกลไกใด?",
       "questionImage": "",
       "answer": "ลดความเป็นกรดในกระเพาะอาหาร ทำให้การละลายและการดูดซึม Calcium carbonate ลดลง<br> ควรแนะนำให้เปลี่ยนมาใช้ Calcium citrate ซึ่งดูดซึมได้โดยไม่ต้องพึ่งกรด",
-      "answerImage": "",
+      "answerImage": "images/struct_omeprazole.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::54",
-      "itemNo": "52",
+      "id": "1. Musculoskeleton::53",
+      "itemNo": "51",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1150,8 +1138,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::55",
-      "itemNo": "53",
+      "id": "1. Musculoskeleton::54",
+      "itemNo": "52",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1162,8 +1150,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::56",
-      "itemNo": "54",
+      "id": "1. Musculoskeleton::55",
+      "itemNo": "53",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1174,8 +1162,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::57",
-      "itemNo": "55",
+      "id": "1. Musculoskeleton::56",
+      "itemNo": "54",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1186,8 +1174,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::58",
-      "itemNo": "56",
+      "id": "1. Musculoskeleton::57",
+      "itemNo": "55",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1198,8 +1186,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::59",
-      "itemNo": "57",
+      "id": "1. Musculoskeleton::58",
+      "itemNo": "56",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1210,8 +1198,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::60",
-      "itemNo": "58",
+      "id": "1. Musculoskeleton::59",
+      "itemNo": "57",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1222,8 +1210,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::61",
-      "itemNo": "59",
+      "id": "1. Musculoskeleton::60",
+      "itemNo": "58",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1234,8 +1222,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::62",
-      "itemNo": "60",
+      "id": "1. Musculoskeleton::61",
+      "itemNo": "59",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1246,8 +1234,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::63",
-      "itemNo": "61",
+      "id": "1. Musculoskeleton::62",
+      "itemNo": "60",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1258,8 +1246,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::64",
-      "itemNo": "62",
+      "id": "1. Musculoskeleton::63",
+      "itemNo": "61",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1270,8 +1258,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::65",
-      "itemNo": "63",
+      "id": "1. Musculoskeleton::64",
+      "itemNo": "62",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1282,8 +1270,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::66",
-      "itemNo": "64",
+      "id": "1. Musculoskeleton::65",
+      "itemNo": "63",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1294,8 +1282,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::67",
-      "itemNo": "65",
+      "id": "1. Musculoskeleton::66",
+      "itemNo": "64",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1306,8 +1294,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::68",
-      "itemNo": "66",
+      "id": "1. Musculoskeleton::67",
+      "itemNo": "65",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1318,8 +1306,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::69",
-      "itemNo": "67",
+      "id": "1. Musculoskeleton::68",
+      "itemNo": "66",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1330,8 +1318,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::70",
-      "itemNo": "68",
+      "id": "1. Musculoskeleton::69",
+      "itemNo": "67",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1342,8 +1330,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::71",
-      "itemNo": "69",
+      "id": "1. Musculoskeleton::70",
+      "itemNo": "68",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1354,8 +1342,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::72",
-      "itemNo": "70",
+      "id": "1. Musculoskeleton::71",
+      "itemNo": "69",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1366,8 +1354,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::73",
-      "itemNo": "71",
+      "id": "1. Musculoskeleton::72",
+      "itemNo": "70",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1378,8 +1366,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::74",
-      "itemNo": "72",
+      "id": "1. Musculoskeleton::73",
+      "itemNo": "71",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1390,8 +1378,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::75",
-      "itemNo": "73",
+      "id": "1. Musculoskeleton::74",
+      "itemNo": "72",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1402,8 +1390,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::76",
-      "itemNo": "74",
+      "id": "1. Musculoskeleton::75",
+      "itemNo": "73",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1414,8 +1402,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::77",
-      "itemNo": "75",
+      "id": "1. Musculoskeleton::76",
+      "itemNo": "74",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1426,8 +1414,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::78",
-      "itemNo": "76",
+      "id": "1. Musculoskeleton::77",
+      "itemNo": "75",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1438,8 +1426,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::79",
-      "itemNo": "77",
+      "id": "1. Musculoskeleton::78",
+      "itemNo": "76",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1450,8 +1438,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::80",
-      "itemNo": "78",
+      "id": "1. Musculoskeleton::79",
+      "itemNo": "77",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1462,8 +1450,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::81",
-      "itemNo": "79",
+      "id": "1. Musculoskeleton::80",
+      "itemNo": "78",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1474,8 +1462,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::82",
-      "itemNo": "80",
+      "id": "1. Musculoskeleton::81",
+      "itemNo": "79",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1486,8 +1474,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::83",
-      "itemNo": "81",
+      "id": "1. Musculoskeleton::82",
+      "itemNo": "80",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1498,8 +1486,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::84",
-      "itemNo": "82",
+      "id": "1. Musculoskeleton::83",
+      "itemNo": "81",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1510,8 +1498,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::85",
-      "itemNo": "83",
+      "id": "1. Musculoskeleton::84",
+      "itemNo": "82",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1522,8 +1510,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::86",
-      "itemNo": "84",
+      "id": "1. Musculoskeleton::85",
+      "itemNo": "83",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1534,8 +1522,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::87",
-      "itemNo": "85",
+      "id": "1. Musculoskeleton::86",
+      "itemNo": "84",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1546,8 +1534,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::88",
-      "itemNo": "86",
+      "id": "1. Musculoskeleton::87",
+      "itemNo": "85",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1558,8 +1546,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::89",
-      "itemNo": "87",
+      "id": "1. Musculoskeleton::88",
+      "itemNo": "86",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -1570,8 +1558,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::90",
-      "itemNo": "88",
+      "id": "1. Musculoskeleton::89",
+      "itemNo": "87",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1582,8 +1570,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::91",
-      "itemNo": "89",
+      "id": "1. Musculoskeleton::90",
+      "itemNo": "88",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1594,8 +1582,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::92",
-      "itemNo": "90",
+      "id": "1. Musculoskeleton::91",
+      "itemNo": "89",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1606,8 +1594,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::93",
-      "itemNo": "91",
+      "id": "1. Musculoskeleton::92",
+      "itemNo": "90",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1618,8 +1606,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::94",
-      "itemNo": "92",
+      "id": "1. Musculoskeleton::93",
+      "itemNo": "91",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1630,8 +1618,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::95",
-      "itemNo": "93",
+      "id": "1. Musculoskeleton::94",
+      "itemNo": "92",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1642,8 +1630,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::96",
-      "itemNo": "94",
+      "id": "1. Musculoskeleton::95",
+      "itemNo": "93",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1654,8 +1642,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::97",
-      "itemNo": "95",
+      "id": "1. Musculoskeleton::96",
+      "itemNo": "94",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1666,8 +1654,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::98",
-      "itemNo": "96",
+      "id": "1. Musculoskeleton::97",
+      "itemNo": "95",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1678,8 +1666,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::99",
-      "itemNo": "97",
+      "id": "1. Musculoskeleton::98",
+      "itemNo": "96",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1690,8 +1678,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::100",
-      "itemNo": "98",
+      "id": "1. Musculoskeleton::99",
+      "itemNo": "97",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1702,8 +1690,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::101",
-      "itemNo": "99",
+      "id": "1. Musculoskeleton::100",
+      "itemNo": "98",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1714,8 +1702,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::102",
-      "itemNo": "100",
+      "id": "1. Musculoskeleton::101",
+      "itemNo": "99",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1726,8 +1714,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::103",
-      "itemNo": "101",
+      "id": "1. Musculoskeleton::102",
+      "itemNo": "100",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1738,8 +1726,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::104",
-      "itemNo": "102",
+      "id": "1. Musculoskeleton::103",
+      "itemNo": "101",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1750,8 +1738,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::105",
-      "itemNo": "103",
+      "id": "1. Musculoskeleton::104",
+      "itemNo": "102",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1762,8 +1750,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::106",
-      "itemNo": "104",
+      "id": "1. Musculoskeleton::105",
+      "itemNo": "103",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1774,8 +1762,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::107",
-      "itemNo": "105",
+      "id": "1. Musculoskeleton::106",
+      "itemNo": "104",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1786,8 +1774,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::108",
-      "itemNo": "106",
+      "id": "1. Musculoskeleton::107",
+      "itemNo": "105",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1798,8 +1786,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::109",
-      "itemNo": "107",
+      "id": "1. Musculoskeleton::108",
+      "itemNo": "106",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1810,8 +1798,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::110",
-      "itemNo": "108",
+      "id": "1. Musculoskeleton::109",
+      "itemNo": "107",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1822,8 +1810,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::111",
-      "itemNo": "109",
+      "id": "1. Musculoskeleton::110",
+      "itemNo": "108",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1834,8 +1822,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::112",
-      "itemNo": "110",
+      "id": "1. Musculoskeleton::111",
+      "itemNo": "109",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1846,8 +1834,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::113",
-      "itemNo": "111",
+      "id": "1. Musculoskeleton::112",
+      "itemNo": "110",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1858,8 +1846,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::114",
-      "itemNo": "112",
+      "id": "1. Musculoskeleton::113",
+      "itemNo": "111",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1870,8 +1858,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::115",
-      "itemNo": "113",
+      "id": "1. Musculoskeleton::114",
+      "itemNo": "112",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1882,8 +1870,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::116",
-      "itemNo": "114",
+      "id": "1. Musculoskeleton::115",
+      "itemNo": "113",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1894,8 +1882,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::117",
-      "itemNo": "115",
+      "id": "1. Musculoskeleton::116",
+      "itemNo": "114",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1906,8 +1894,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::118",
-      "itemNo": "116",
+      "id": "1. Musculoskeleton::117",
+      "itemNo": "115",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1918,8 +1906,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::119",
-      "itemNo": "117",
+      "id": "1. Musculoskeleton::118",
+      "itemNo": "116",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1930,8 +1918,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::120",
-      "itemNo": "118",
+      "id": "1. Musculoskeleton::119",
+      "itemNo": "117",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1942,20 +1930,20 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::121",
-      "itemNo": "119",
+      "id": "1. Musculoskeleton::120",
+      "itemNo": "118",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
       "question": "กลไกการออกฤทธิ์และวิธีล้างยาอย่างเร่งด่วน (Washout) ของ Leflunomide คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Dihydroorotate dehydrogenase (DHODH) ขัดขวางการสร้าง Pyrimidine ของเม็ดเลือดขาว<br> ล้างยาเร่งด่วนด้วย Cholestyramine 8 g วันละ 3 ครั้ง นาน 11 วัน",
-      "answerImage": "",
+      "answerImage": "images/struct_methotrexate.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::122",
-      "itemNo": "120",
+      "id": "1. Musculoskeleton::121",
+      "itemNo": "119",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1966,8 +1954,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::123",
-      "itemNo": "121",
+      "id": "1. Musculoskeleton::122",
+      "itemNo": "120",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1978,8 +1966,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::124",
-      "itemNo": "122",
+      "id": "1. Musculoskeleton::123",
+      "itemNo": "121",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1990,8 +1978,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::125",
-      "itemNo": "123",
+      "id": "1. Musculoskeleton::124",
+      "itemNo": "122",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2002,8 +1990,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::126",
-      "itemNo": "124",
+      "id": "1. Musculoskeleton::125",
+      "itemNo": "123",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2014,8 +2002,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::127",
-      "itemNo": "125",
+      "id": "1. Musculoskeleton::126",
+      "itemNo": "124",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2026,8 +2014,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::128",
-      "itemNo": "126",
+      "id": "1. Musculoskeleton::127",
+      "itemNo": "125",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2038,8 +2026,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::129",
-      "itemNo": "127",
+      "id": "1. Musculoskeleton::128",
+      "itemNo": "126",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2050,8 +2038,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::130",
-      "itemNo": "128",
+      "id": "1. Musculoskeleton::129",
+      "itemNo": "127",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2062,8 +2050,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::131",
-      "itemNo": "129",
+      "id": "1. Musculoskeleton::130",
+      "itemNo": "128",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2074,8 +2062,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::132",
-      "itemNo": "130",
+      "id": "1. Musculoskeleton::131",
+      "itemNo": "129",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2086,8 +2074,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::133",
-      "itemNo": "131",
+      "id": "1. Musculoskeleton::132",
+      "itemNo": "130",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2098,8 +2086,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::134",
-      "itemNo": "132",
+      "id": "1. Musculoskeleton::133",
+      "itemNo": "131",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2110,8 +2098,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::135",
-      "itemNo": "133",
+      "id": "1. Musculoskeleton::134",
+      "itemNo": "132",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2122,8 +2110,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::136",
-      "itemNo": "134",
+      "id": "1. Musculoskeleton::135",
+      "itemNo": "133",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2134,8 +2122,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::137",
-      "itemNo": "135",
+      "id": "1. Musculoskeleton::136",
+      "itemNo": "134",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2146,8 +2134,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::138",
-      "itemNo": "136",
+      "id": "1. Musculoskeleton::137",
+      "itemNo": "135",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2158,8 +2146,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::139",
-      "itemNo": "137",
+      "id": "1. Musculoskeleton::138",
+      "itemNo": "136",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2170,8 +2158,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::140",
-      "itemNo": "138",
+      "id": "1. Musculoskeleton::139",
+      "itemNo": "137",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2182,8 +2170,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::141",
-      "itemNo": "139",
+      "id": "1. Musculoskeleton::140",
+      "itemNo": "138",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2194,8 +2182,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::142",
-      "itemNo": "140",
+      "id": "1. Musculoskeleton::141",
+      "itemNo": "139",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2206,8 +2194,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::143",
-      "itemNo": "141",
+      "id": "1. Musculoskeleton::142",
+      "itemNo": "140",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2218,8 +2206,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::144",
-      "itemNo": "142",
+      "id": "1. Musculoskeleton::143",
+      "itemNo": "141",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2230,8 +2218,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::145",
-      "itemNo": "143",
+      "id": "1. Musculoskeleton::144",
+      "itemNo": "142",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2242,8 +2230,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::146",
-      "itemNo": "144",
+      "id": "1. Musculoskeleton::145",
+      "itemNo": "143",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2254,8 +2242,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::147",
-      "itemNo": "145",
+      "id": "1. Musculoskeleton::146",
+      "itemNo": "144",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2266,8 +2254,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::148",
-      "itemNo": "146",
+      "id": "1. Musculoskeleton::147",
+      "itemNo": "145",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2278,8 +2266,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::149",
-      "itemNo": "147",
+      "id": "1. Musculoskeleton::148",
+      "itemNo": "146",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2290,8 +2278,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::150",
-      "itemNo": "148",
+      "id": "1. Musculoskeleton::149",
+      "itemNo": "147",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2302,8 +2290,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::151",
-      "itemNo": "149",
+      "id": "1. Musculoskeleton::150",
+      "itemNo": "148",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2314,8 +2302,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::152",
-      "itemNo": "150",
+      "id": "1. Musculoskeleton::151",
+      "itemNo": "149",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2326,8 +2314,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::153",
-      "itemNo": "151",
+      "id": "1. Musculoskeleton::152",
+      "itemNo": "150",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2338,8 +2326,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::154",
-      "itemNo": "152",
+      "id": "1. Musculoskeleton::153",
+      "itemNo": "151",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2350,8 +2338,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::155",
-      "itemNo": "153",
+      "id": "1. Musculoskeleton::154",
+      "itemNo": "152",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2362,8 +2350,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::156",
-      "itemNo": "154",
+      "id": "1. Musculoskeleton::155",
+      "itemNo": "153",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2374,8 +2362,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::157",
-      "itemNo": "155",
+      "id": "1. Musculoskeleton::156",
+      "itemNo": "154",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2386,8 +2374,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::158",
-      "itemNo": "156",
+      "id": "1. Musculoskeleton::157",
+      "itemNo": "155",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2398,8 +2386,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::159",
-      "itemNo": "157",
+      "id": "1. Musculoskeleton::158",
+      "itemNo": "156",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2410,8 +2398,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::160",
-      "itemNo": "158",
+      "id": "1. Musculoskeleton::159",
+      "itemNo": "157",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2422,8 +2410,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::161",
-      "itemNo": "159",
+      "id": "1. Musculoskeleton::160",
+      "itemNo": "158",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2434,8 +2422,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::162",
-      "itemNo": "160",
+      "id": "1. Musculoskeleton::161",
+      "itemNo": "159",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2446,8 +2434,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::163",
-      "itemNo": "161",
+      "id": "1. Musculoskeleton::162",
+      "itemNo": "160",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2458,8 +2446,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::164",
-      "itemNo": "162",
+      "id": "1. Musculoskeleton::163",
+      "itemNo": "161",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2470,20 +2458,20 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::165",
-      "itemNo": "163",
+      "id": "1. Musculoskeleton::164",
+      "itemNo": "162",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
       "question": "กลไกการออกฤทธิ์ของยา Allopurinol ในการลดระดับกรดยูริกคืออะไร?",
       "questionImage": "",
       "answer": "เป็น Purine analog ถูกเปลี่ยนเป็น Oxypurinol ออกฤทธิ์ยับยั้งเอนไซม์ Xanthine Oxidase<br> ลดการเปลี่ยน Hypoxanthine เป็น Xanthine และกรดยูริก",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::166",
-      "itemNo": "164",
+      "id": "1. Musculoskeleton::165",
+      "itemNo": "163",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2494,8 +2482,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::167",
-      "itemNo": "165",
+      "id": "1. Musculoskeleton::166",
+      "itemNo": "164",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2506,8 +2494,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::168",
-      "itemNo": "166",
+      "id": "1. Musculoskeleton::167",
+      "itemNo": "165",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2518,20 +2506,20 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::169",
-      "itemNo": "167",
+      "id": "1. Musculoskeleton::168",
+      "itemNo": "166",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
       "question": "กลไกและข้อได้เปรียบของ Febuxostat เมื่อเทียบกับ Allopurinol คืออะไร?",
       "questionImage": "",
       "answer": "เป็น Non-purine selective inhibitor ของ Xanthine Oxidase มีประสิทธิภาพลดกรดยูริกสูงกว่า<br> ขับออกทางตับเป็นหลัก จึงไม่ต้องปรับขนาดยาในผู้ป่วยไตเสื่อมระดับเล็กน้อยถึงปานกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::170",
-      "itemNo": "168",
+      "id": "1. Musculoskeleton::169",
+      "itemNo": "167",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2542,8 +2530,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::171",
-      "itemNo": "169",
+      "id": "1. Musculoskeleton::170",
+      "itemNo": "168",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2554,8 +2542,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::172",
-      "itemNo": "170",
+      "id": "1. Musculoskeleton::171",
+      "itemNo": "169",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2566,8 +2554,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::173",
-      "itemNo": "171",
+      "id": "1. Musculoskeleton::172",
+      "itemNo": "170",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2578,8 +2566,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::174",
-      "itemNo": "172",
+      "id": "1. Musculoskeleton::173",
+      "itemNo": "171",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2590,8 +2578,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::175",
-      "itemNo": "173",
+      "id": "1. Musculoskeleton::174",
+      "itemNo": "172",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2602,8 +2590,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::176",
-      "itemNo": "174",
+      "id": "1. Musculoskeleton::175",
+      "itemNo": "173",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2614,8 +2602,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::177",
-      "itemNo": "175",
+      "id": "1. Musculoskeleton::176",
+      "itemNo": "174",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2626,8 +2614,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::178",
-      "itemNo": "176",
+      "id": "1. Musculoskeleton::177",
+      "itemNo": "175",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2638,8 +2626,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::179",
-      "itemNo": "177",
+      "id": "1. Musculoskeleton::178",
+      "itemNo": "176",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2650,7 +2638,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::180",
+      "id": "1. Musculoskeleton::179",
       "itemNo": "178",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2658,11 +2646,11 @@ window.OFFLINE_CARDS = {
       "question": "การตรวจยีน HLA-B*58:01 ตามแนวทางเภสัชกรรมคลินิกประเทศไทย มีความจำเป็นก่อนเริ่มยาใดและป้องกันการแพ้แบบใด?",
       "questionImage": "",
       "answer": "ต้องตรวจก่อนเริ่มยา Allopurinol (ความชุกอัลลีลในไทย ~16.33%) เพื่อป้องกัน Severe Cutaneous Adverse Reactions (SCARs) ได้แก่ SJS, TEN และ DRESS (อัตราเสียชีวิตราว 11.4%)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::181",
+      "id": "1. Musculoskeleton::180",
       "itemNo": "179",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2670,11 +2658,11 @@ window.OFFLINE_CARDS = {
       "question": "หากผลตรวจ HLA-B*58:01 เป็นบวก (Positive) และผู้ป่วยจำเป็นต้องใช้ยาลดกรดยูริก ควรเปลี่ยนไปใช้ยาใด?",
       "questionImage": "",
       "answer": "หลีกเลี่ยง Allopurinol โดยเด็ดขาด และพิจารณาเปลี่ยนเป็น Febuxostat (ไม่เกิด cross-reactivity กับ HLA-B*58:01) หรือยาขับยูริก (เช่น Benzbromarone / Probenecid หาก CrCl เพียงพอ)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::182",
+      "id": "1. Musculoskeleton::181",
       "itemNo": "180",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2686,7 +2674,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::183",
+      "id": "1. Musculoskeleton::182",
       "itemNo": "181",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2698,7 +2686,7 @@ window.OFFLINE_CARDS = {
       "note": "Bone Physiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::184",
+      "id": "1. Musculoskeleton::183",
       "itemNo": "182",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2710,7 +2698,7 @@ window.OFFLINE_CARDS = {
       "note": "Joint Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::185",
+      "id": "1. Musculoskeleton::184",
       "itemNo": "183",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2722,7 +2710,7 @@ window.OFFLINE_CARDS = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::186",
+      "id": "1. Musculoskeleton::185",
       "itemNo": "184",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2734,7 +2722,7 @@ window.OFFLINE_CARDS = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::187",
+      "id": "1. Musculoskeleton::186",
       "itemNo": "185",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2746,7 +2734,7 @@ window.OFFLINE_CARDS = {
       "note": "NSAIDs Physiology"
     },
     {
-      "id": "1. Musculoskeleton::188",
+      "id": "1. Musculoskeleton::187",
       "itemNo": "186",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2754,11 +2742,11 @@ window.OFFLINE_CARDS = {
       "question": "เส้นทางการสังเคราะห์กรดยูริก (Purine -&gt; Hypoxanthine -&gt; Xanthine -&gt; Uric Acid) และการขับออกทางไต (URAT1 vs GLUT9)?",
       "questionImage": "",
       "answer": "• Purine ถูกเปลี่ยนโดย Xanthine oxidase (XO) เป็น Uric acid (เป็นเป้าหมายของ Allopurinol และ Febuxostat)\\n• ที่ท่อหน่วยไต PCT: กรดยูริก 90% ถูกดูดกลับผ่านตัวขนส่ง URAT1 และ GLUT9 (Probenecid/Benzbromarone ยับยั้ง URAT1; และ Losartan/Fenofibrate ยับยั้ง URAT1 อ่อนๆ ช่วยขับยูริกได้ด้วย! ส่วน <b style=\"color:#0284c7;\">Pyrazinamide</b>/Thiazide/Low-dose ASA เพิ่มการดูดกลับยูริกทำให้ Gout กำเริบ!)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Gout Physiology"
     },
     {
-      "id": "1. Musculoskeleton::189",
+      "id": "1. Musculoskeleton::188",
       "itemNo": "187",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2770,7 +2758,7 @@ window.OFFLINE_CARDS = {
       "note": "Rheumatology Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::190",
+      "id": "1. Musculoskeleton::189",
       "itemNo": "188",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2782,7 +2770,7 @@ window.OFFLINE_CARDS = {
       "note": "Bone Pathophysiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::191",
+      "id": "1. Musculoskeleton::190",
       "itemNo": "189",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2794,7 +2782,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::192",
+      "id": "1. Musculoskeleton::191",
       "itemNo": "190",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2806,7 +2794,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::193",
+      "id": "1. Musculoskeleton::192",
       "itemNo": "191",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2818,7 +2806,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::194",
+      "id": "1. Musculoskeleton::193",
       "itemNo": "192",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2826,11 +2814,11 @@ window.OFFLINE_CARDS = {
       "question": "การแยก NSAIDs ตามความจำเพาะต่อ COX-2 (Non-selective, Preferential COX-2, Selective COX-2) และยาใดที่ลดความเสี่ยง GI / CV ต่างกัน?",
       "questionImage": "",
       "answer": "• Non-selective: Ibuprofen, Naproxen (ปลอดภัยต่อหัวใจที่สุดในกลุ่มนี้ แต่อันตราย GI/ห้ามคู่กับ Low-dose Aspirin แบบทับเวลา!), Indomethacin, Ketorolac (แรงมาก ห้ามใช้นานเกิน 5 วัน!), Piroxicam (t1/2 ยาว GI bleeding สูงมาก!)\\n• Preferential COX-2: Meloxicam ($\\leq 7.5\\text{–}15$ mg), Nimesulide (พิษตับ!), Nabumetone\\n• Selective COX-2 (Coxibs): Celecoxib (เสี่ยง CV ต่ำสุดใน Coxib และปลอดภัยต่อ GI ดี, ห้ามแพ้ Sulfonamide รุนแรง), Etoricoxib (ความดันโลหิตสูง/บวมน้ำเด่น!), Parecoxib (IV/IM)",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::195",
+      "id": "1. Musculoskeleton::194",
       "itemNo": "193",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2838,11 +2826,11 @@ window.OFFLINE_CARDS = {
       "question": "ปฏิกิริยาระหว่าง Ibuprofen (หรือ Naproxen) กับ Low-dose Aspirin (81 mg) และวิธีบริหารยาที่ถูกต้องหากต้องกินร่วมกัน?",
       "questionImage": "",
       "answer": "Ibuprofen/Naproxen แย่งจับที่ Active site ของ COX-1 บนเกล็ดเลือดแบบชั่วคราว ทำให้ Aspirin (ซึ่งจับแบบถาวร) เข้าไป Acetylate COX-1 ไม่ได้ -&gt; สูญเสียฤทธิ์ป้องกันหัวใจขาดเลือด! (ต่างจาก Celecoxib/Diclofenac ที่ไม่แย่งจับ);\\n• หากจำเป็นต้องกิน Ibuprofen คู่ Aspirin: กิน Aspirin ชนิด Immediate-release ก่อนอย่างน้อย 30–60 นาที (หรือกิน Ibuprofen หลัง Aspirin $\\geq 2$ ชม. / ก่อน Aspirin $\\geq 8$ ชม.)",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": "Pharmacology / DI"
     },
     {
-      "id": "1. Musculoskeleton::196",
+      "id": "1. Musculoskeleton::195",
       "itemNo": "194",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2854,7 +2842,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::197",
+      "id": "1. Musculoskeleton::196",
       "itemNo": "195",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2862,11 +2850,11 @@ window.OFFLINE_CARDS = {
       "question": "ยาลดกรดยูริก (Urate-Lowering Therapy): Allopurinol vs Febuxostat vs Probenecid vs Benzbromarone ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Allopurinol (Purine XO inhibitor): 1st-line ราคาถูก ปลอดภัยต่อหัวใจ แต่เสี่ยง `HLA-B*58:01` SCARs -&gt; เริ่มขนาดต่ำ ($\\leq 100$ mg; $\\leq 50$ mg ถ้า $\\text{CrCl} &lt; 30$) และไต่ขึ้นทุก 2–5 สัปดาห์; ห้ามคู่ Azathioprine/6-MP!\\n• Febuxostat (Non-purine XO inhibitor): ขับทางตับ ไม่ต้องปรับขนาดถ้า $\\text{CrCl} \\geq 30$ และไม่เกิด SCAR จาก `HLA-B*58:01`, แต่มี FDA Boxed Warning เพิ่มอัตราตายจากโรคหัวใจ (CV death สูงกว่า Allopurinol ใน CARES trial -&gt; ใช้เมื่อทน/แพ้ Allopurinol)\\n• Probenecid / Benzbromarone (Uricosurics): ห้ามในผู้มีประวัตินิ่วไต; Benzbromarone ระวัง Hepatotoxicity รุนแรง; Probenecid ใช้ไม่ได้ผลเมื่อ $\\text{CrCl} &lt; 30\\text{–}50$",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Pharmacology / Gout (273)"
     },
     {
-      "id": "1. Musculoskeleton::198",
+      "id": "1. Musculoskeleton::197",
       "itemNo": "196",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2878,7 +2866,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::199",
+      "id": "1. Musculoskeleton::198",
       "itemNo": "197",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2890,7 +2878,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::200",
+      "id": "1. Musculoskeleton::199",
       "itemNo": "198",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2898,11 +2886,11 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบ csDMARDs อื่นๆ ใน RA: Leflunomide vs Sulfasalazine vs Hydroxychloroquine (จุดเด่น พิษจำเพาะ และการล้างพิษ)?",
       "questionImage": "",
       "answer": "• Leflunomide: ยับยั้ง DHODH (Pyrimidine synthesis); Teratogenic รุนแรง + ค่าครึ่งชีวิตยาวมาก (2 สัปดาห์ — Enterohepatic recirculation) -&gt; หากต้องการตั้งครรภ์หรือเกิดพิษตับ ต้องล้างพิษด้วย &#039;Cholestyramine 8 g TID x 11 วัน&#039; ให้ระดับยา $&lt; 0.02\\text{ mg/L}$!\\n• Sulfasalazine: แยกเป็น 5-ASA + Sulfapyridine -&gt; ใช้ได้ปลอดภัยในตั้งครรภ์! (เสริม Folic acid; ระวังแพ้ Sulfa, <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b>, สเปิร์มลดลงชั่วคราว, ปัสสาวะสีส้ม)\\n• Hydroxychloroquine: ปลอดภัยในตั้งครรภ์และไม่กดไขกระดูก, แต่ต้องตรวจตา &#039;Retinopathy&#039; (Bull&#039;s eye maculopathy; ใช้ขนาด $\\leq 5\\text{ mg/kg/วัน}$)",
-      "answerImage": "",
+      "answerImage": "images/struct_methotrexate.png",
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::201",
+      "id": "1. Musculoskeleton::200",
       "itemNo": "199",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2914,7 +2902,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::202",
+      "id": "1. Musculoskeleton::201",
       "itemNo": "200",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2926,7 +2914,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::203",
+      "id": "1. Musculoskeleton::202",
       "itemNo": "201",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2938,7 +2926,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::204",
+      "id": "1. Musculoskeleton::203",
       "itemNo": "202",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2950,7 +2938,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (386)"
     },
     {
-      "id": "1. Musculoskeleton::205",
+      "id": "1. Musculoskeleton::204",
       "itemNo": "203",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2962,7 +2950,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::206",
+      "id": "1. Musculoskeleton::205",
       "itemNo": "204",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2974,7 +2962,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (398)"
     },
     {
-      "id": "1. Musculoskeleton::207",
+      "id": "1. Musculoskeleton::206",
       "itemNo": "205",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2986,7 +2974,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::208",
+      "id": "1. Musculoskeleton::207",
       "itemNo": "206",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2998,7 +2986,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Bone"
     },
     {
-      "id": "1. Musculoskeleton::209",
+      "id": "1. Musculoskeleton::208",
       "itemNo": "207",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -3010,7 +2998,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::210",
+      "id": "1. Musculoskeleton::209",
       "itemNo": "208",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3022,7 +3010,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::211",
+      "id": "1. Musculoskeleton::210",
       "itemNo": "209",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3034,7 +3022,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::212",
+      "id": "1. Musculoskeleton::211",
       "itemNo": "210",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3046,7 +3034,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::213",
+      "id": "1. Musculoskeleton::212",
       "itemNo": "211",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -3054,11 +3042,11 @@ window.OFFLINE_CARDS = {
       "question": "[Thai HLA-B*58:01 2564] ความชุกของยีน HLA-B*58:01 ในคนไทย อัตราเพิ่มความเสี่ยง SJS/TEN และข้อแนะนำก่อนสั่งจ่าย Allopurinol?",
       "questionImage": "",
       "answer": "• คนไทยมีความถี่อัลลีล HLA-B*58:01 สูงถึง 16.33%!\\n• ผู้มียีน HLA-B*58:01 เสี่ยงเกิดแพ้ยารุนแรง (SCARs) จาก Allopurinol สูงกว่าคนไม่มีอัลลีลนี้ถึง 579 เท่า (SJS/TEN), 430 เท่า (DRESS) และ 144 เท่า (MPE) โดยอัตราเสียชีวิตจาก SCAR เฉลี่ย 11.39%\\n• แนะนำตรวจคัดกรอง `HLA-B*58:01` ก่อนเริ่ม Allopurinol ในคนไทยทุกราย (เฉพาะอย่างยิ่งผู้ป่วย CKD!); หากผลบวกให้เลี่ยงไปใช้ Febuxostat หรือ Benzbromarone/Probenecid แทน!",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai HLA-B*58:01 2564 (273)"
     },
     {
-      "id": "1. Musculoskeleton::214",
+      "id": "1. Musculoskeleton::213",
       "itemNo": "212",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -3070,7 +3058,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR Gout 2020"
     },
     {
-      "id": "1. Musculoskeleton::215",
+      "id": "1. Musculoskeleton::214",
       "itemNo": "213",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -3082,7 +3070,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR 2019 / NICE 2022 / Thai OA (241/386/398)"
     },
     {
-      "id": "1. Musculoskeleton::216",
+      "id": "1. Musculoskeleton::215",
       "itemNo": "214",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -3094,7 +3082,7 @@ window.OFFLINE_CARDS = {
       "note": "NICE 2022 / ACR 2019 / Thai 2562"
     },
     {
-      "id": "1. Musculoskeleton::217",
+      "id": "1. Musculoskeleton::216",
       "itemNo": "215",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3106,7 +3094,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::218",
+      "id": "1. Musculoskeleton::217",
       "itemNo": "216",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3118,7 +3106,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::219",
+      "id": "1. Musculoskeleton::218",
       "itemNo": "217",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3130,7 +3118,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::220",
+      "id": "1. Musculoskeleton::219",
       "itemNo": "218",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3142,7 +3130,7 @@ window.OFFLINE_CARDS = {
       "note": "ASAS-EULAR"
     },
     {
-      "id": "1. Musculoskeleton::221",
+      "id": "1. Musculoskeleton::220",
       "itemNo": "219",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3154,7 +3142,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR GIOP / Thai 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::222",
+      "id": "1. Musculoskeleton::221",
       "itemNo": "220",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3166,7 +3154,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::223",
+      "id": "1. Musculoskeleton::222",
       "itemNo": "221",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3178,7 +3166,7 @@ window.OFFLINE_CARDS = {
       "note": "Endocrine / Bone Lab"
     },
     {
-      "id": "1. Musculoskeleton::224",
+      "id": "1. Musculoskeleton::223",
       "itemNo": "222",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -3190,7 +3178,7 @@ window.OFFLINE_CARDS = {
       "note": "IDSA / Orthopedic Guide"
     },
     {
-      "id": "1. Musculoskeleton::225",
+      "id": "1. Musculoskeleton::224",
       "itemNo": "223",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -3202,7 +3190,7 @@ window.OFFLINE_CARDS = {
       "note": "ACP Low Back Pain"
     },
     {
-      "id": "1. Musculoskeleton::226",
+      "id": "1. Musculoskeleton::225",
       "itemNo": "224",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3214,7 +3202,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR Reproductive 2020"
     },
     {
-      "id": "1. Musculoskeleton::227",
+      "id": "1. Musculoskeleton::226",
       "itemNo": "225",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -3680,7 +3668,7 @@ window.OFFLINE_CARDS = {
       "question": "ข้อแตกต่างระหว่างยาขับปัสสาวะ Spironolactone และ Eplerenone คืออะไร?",
       "questionImage": "",
       "answer": "Spironolactone ปิดกั้นตัวรับฮอร์โมนเพศด้วย จึงทำให้เต้านมโตเจ็บ (Gynecomastia) ในเพศชาย<br> Eplerenone มีความจำเพาะสูงต่อตัวรับ Mineralocorticoid จึงไม่ทำให้เต้านมโต",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -4088,7 +4076,7 @@ window.OFFLINE_CARDS = {
       "question": "ข้อแตกต่างทางเภสัชจลนศาสตร์ระหว่าง Hydrophilic และ Lipophilic Statins คืออะไร?",
       "questionImage": "",
       "answer": "Hydrophilic (Pravastatin, Rosuvastatin): ชอบน้ำ ขับออกทางไตสูง ไม่ผ่าน Blood-Brain Barrier ผลข้างเคียงปวดกล้ามเนื้อน้อยกว่า<br> Lipophilic (Simvastatin, Atorvastatin): ชอบไขมัน ผ่านตับ CYP3A4 สูง เกิดอันตรกิริยาระหว่างยาได้ง่ายกว่า",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": ""
     },
     {
@@ -4148,7 +4136,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดจึงห้ามสั่งใช้ Gemfibrozil ร่วมกับยาสแตติน แต่ Fenofibrate สามารถใช้ร่วมกันได้ปลอดภัย?",
       "questionImage": "",
       "answer": "Gemfibrozil ยับยั้งกระบวนการ Glucuronidation (UGT1A1/1A3) และ OATP1B1 ของสแตติน ทำให้ระดับสแตตินในเลือดพุ่งสูง เสี่ยงกล้ามเนื้อสลาย<br> ส่วน Fenofibrate ไม่รบกวนวิถีนี้ จึงปลอดภัยกว่า",
-      "answerImage": "",
+      "answerImage": "images/struct_gemfibrozil.png",
       "note": ""
     },
     {
@@ -4184,7 +4172,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ของยา Bempedoic Acid คืออะไรและเหตุใดจึงไม่ปวดกล้ามเนื้อเหมือนสแตติน?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ ATP Citrate Lyase (ACL) ในวิถีสังเคราะห์คอเลสเตอรอลก่อนถึงขั้น HMG-CoA<br> เป็น Prodrug ที่ถูกเปลี่ยนเป็นรูปออกฤทธิ์เฉพาะในตับเท่านั้น ไม่ทำงานในกล้ามเนื้อ จึงไม่ก่อให้เกิดอาการปวดกล้ามเนื้อ",
-      "answerImage": "",
+      "answerImage": "images/struct_bempedoic_acid.png",
       "note": ""
     },
     {
@@ -4628,7 +4616,7 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบข้อแตกต่างระหว่าง P2Y12 Inhibitors: Clopidogrel, Prasugrel, และ Ticagrelor?",
       "questionImage": "",
       "answer": "Clopidogrel: Prodrug ต้องผ่าน CYP2C19 ออกฤทธิ์ช้า ประสิทธิภาพแปรปรวน<br> Prasugrel: Prodrug ออกฤทธิ์เร็วและแรงกว่า ห้ามใช้ในคนเคย Stroke<br> Ticagrelor: Direct-acting ไม่ต้องเปลี่ยนรูป ออกฤทธิ์เร็ว ย้อนกลับได้ ทานวันละ 2 ครั้ง",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -4796,7 +4784,7 @@ window.OFFLINE_CARDS = {
       "question": "อันตรกิริยาระหว่าง Clopidogrel กับยาลดกรด PPIs ตัวใดที่ต้องหลีกเลี่ยง และตัวใดปลอดภัย?",
       "questionImage": "",
       "answer": "หลีกเลี่ยง: Omeprazole และ Esomeprazole เพราะยับยั้งเอนไซม์ CYP2C19 อย่างแรง ลดการเปลี่ยน Clopidogrel เป็นรูปออกฤทธิ์<br> ปลอดภัย: Pantoprazole เป็นตัวเลือกที่ปลอดภัยที่สุดเนื่องจากยับยั้ง CYP2C19 น้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -6404,7 +6392,7 @@ window.OFFLINE_CARDS = {
       "question": "Beta-blocker ตัวใดที่มี Intrinsic Sympathomimetic Activity (ISA / Partial agonist) และตัวใดละลายไขมันสูงผ่าน BBB มากสุด?",
       "questionImage": "",
       "answer": "• ISA (ลด HR ขณะพักน้อยกว่า): Pindolol, Acebutolol (ห้ามใช้ใน MI/HFrEF)\\n• ผ่าน BBB สูง (ฝันร้าย/ซึมเศร้า แต่ช่วยรักษา Essential tremor / Migraine / Performance anxiety / Thyroid storm): Propranolol\\n• ละลายน้ำ (ขับทางไต ต้องปรับใน CKD): Atenolol, Nadolol, Sotalol",
-      "answerImage": "",
+      "answerImage": "images/struct_propranolol.png",
       "note": "Pharmacology"
     },
     {
@@ -6452,7 +6440,7 @@ window.OFFLINE_CARDS = {
       "question": "ยีน CYP2C19 ส่งผลต่อประสิทธิภาพและความปลอดภัยของยา Clopidogrel อย่างไร?",
       "questionImage": "",
       "answer": "Clopidogrel เป็น Prodrug ที่ต้องถูก CYP2C19 กระตุ้น; ผู้ที่เป็น CYP2C19 Poor/Intermediate Metabolizer (*2/*3 allele) จะสร้าง Active metabolite น้อยลง -&gt; เสี่ยงหลอดเลือดอุดตันซ้ำ (แนะนำเปลี่ยนเป็น Prasugrel หรือ Ticagrelor ใน ACS)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "CPIC / PGx"
     },
     {
@@ -6620,7 +6608,7 @@ window.OFFLINE_CARDS = {
       "question": "ความแตกต่างด้านเภสัชวิทยาระหว่าง Thiazide (HCTZ) vs Thiazide-like diuretics (Chlorthalidone, Indapamide) คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ยับยั้ง $\\text{Na}^+/\\text{Cl}^-$ cotransporter ที่ DCT (ลดการขับ $\\text{Ca}^{2+}$ จึงใช้ป้องกันนิ่วแคลเซียม; เพิ่มกรดยูริก/น้ำตาล/ไขมัน และเกิด Hypokalemia/Hyponatremia); Chlorthalidone และ Indapamide ออกฤทธิ์นานกว่า 24–72 ชม. และมีหลักฐานลด CV events ดีกว่า HCTZ (Indapamide ยังไม่กวนน้ำตาล/ไขมันมากและใช้ได้ที่ eGFR ต่ำกว่า)",
-      "answerImage": "",
+      "answerImage": "images/struct_hctz.png",
       "note": "Pharmacology"
     },
     {
@@ -6728,7 +6716,7 @@ window.OFFLINE_CARDS = {
       "question": "Statin ตัวใดบ้างที่ละลายน้ำ (Hydrophilic — เกิดปวดกล้ามเนื้อและ DI น้อยกว่า) vs ผ่าน CYP3A4 เยอะ?",
       "questionImage": "",
       "answer": "• Hydrophilic: Rosuvastatin (CYP2C9 น้อย) และ Pravastatin (ไม่ผ่าน CYP -&gt; DI น้อยมาก เหมาะใน HIV/Transplant!)\\n• Lipophilic ผ่าน CYP3A4 สูง: Simvastatin, Lovastatin, Atorvastatin (Simvastatin/Lovastatin ห้ามร่วม Strong CYP3A4 inhibitors เช่น <b style=\"color:#0284c7;\">Clarithromycin</b>, Ritonavir, Itraconazole)",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -6752,7 +6740,7 @@ window.OFFLINE_CARDS = {
       "question": "Icosapent ethyl (EPA บริสุทธิ์) vs Fibrate (Fenofibrate vs Gemfibrozil) มีบทบาทลด TG และความเสี่ยง CV ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Fenofibrate (ปลอดภัยกว่า Gemfibrozil เมื่อใช้คู่ Statin เพราะไม่ยับยั้ง Statin glucuronidation): ใช้ลด $\\text{TG} &gt; 500$ mg/dL ป้องกัน Pancreatitis (ระวังเพิ่ม sCr เทียมและห้ามใน $\\text{eGFR} &lt; 30$)\\n• Icosapent ethyl 4 g/วัน (REDUCE-IT): ลด CV events ในผู้มี ASCVD/DM + Statin ที่มี $\\text{TG } 135\\text{–}499$ mg/dL (ระวังเพิ่มเสี่ยง AF และเลือดออกเล็กน้อย)",
-      "answerImage": "",
+      "answerImage": "images/struct_gemfibrozil.png",
       "note": "Pharmacology / Thai DLP 2567"
     },
     {
@@ -6764,7 +6752,7 @@ window.OFFLINE_CARDS = {
       "question": "Antiplatelets: Aspirin, Clopidogrel, Prasugrel, Ticagrelor ออกฤทธิ์ต่างกันอย่างไร และตัวใด Reversible vs ห้ามใน Stroke?",
       "questionImage": "",
       "answer": "• Aspirin: ยับยั้ง COX-1 แบบ Irreversible ลด $\\text{TXA}_2$\\n• P2Y12 inhibitors: Clopidogrel &amp; Prasugrel เป็น Irreversible prodrugs (Prasugrel ห้ามในประวัติ Stroke/TIA!, เสี่ยงเลือดออกสูงในอายุ $\\geq 75$ / นน. $&lt;60$ kg); Ticagrelor เป็น Reversible direct-acting (ไม่พึ่ง CYP2C19, กินวันละ 2 ครั้ง, ห้ามให้คู่ Aspirin $&gt; 100$ mg/วัน, ระวัง Dyspnea &amp; Bradycardia)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "Pharmacology"
     },
     {
@@ -6800,7 +6788,7 @@ window.OFFLINE_CARDS = {
       "question": "ความแตกต่างของยา Spironolactone vs Eplerenone ในกลุ่ม Steroidal MRAs คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ปิดกั้น Aldosterone ที่ Collecting duct (ลดพังผืดหัวใจและลดตายใน HFrEF; ระวัง Hyperkalemia); Spironolactone ไม่จำเพาะจึงจับตัวรับ Androgen/Progesterone ด้วย เกิด Gynecomastia/ปวดคัดเต้านม (~10%) ส่วน Eplerenone จำเพาะต่อ MR จึงไม่เกิด Gynecomastia (แต่ห้ามร่วม Strong CYP3A4 inhibitors)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Pharmacology"
     },
     {
@@ -6956,7 +6944,7 @@ window.OFFLINE_CARDS = {
       "question": "[ACS / CAD] สูตร Dual Antiplatelet Therapy (DAPT) และการเลือก P2Y12 inhibitor ในผู้ป่วย Acute Coronary Syndrome (ACS) ที่ทำ PCI คืออย่างไร?",
       "questionImage": "",
       "answer": "Aspirin 81–100 mg/วัน ร่วมกับ Potent P2Y12 inhibitor (Ticagrelor หรือ Prasugrel — ดีกว่า Clopidogrel เว้นเสี่ยงเลือดออกสูงหรือต้องกิน Oral anticoagulant ด้วย) เป็นระยะเวลา 12 เดือน (หากเสี่ยงเลือดออกสูง HBR อาจลดเหลือ 1–6 เดือน แล้วต่อด้วย P2Y12 หรือ Aspirin)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "ESC / ACC ACS Guideline"
     },
     {
@@ -7016,7 +7004,7 @@ window.OFFLINE_CARDS = {
       "question": "[AF + ACS (Triple Therapy)] ผู้ป่วย AF ที่กิน DOAC อยู่แล้วเกิด ACS ต้องใส่ขดลวด (PCI) แนวทางจัดการ Antithrombotic ทำอย่างไร?",
       "questionImage": "",
       "answer": "ให้ Triple therapy (Aspirin + Clopidogrel + DOAC) ระยะสั้นมากที่สุด (ช่วงนอน รพ. หรือไม่เกิน 1 สัปดาห์ ถึง 1 เดือนถ้าเสี่ยงลิ่มเลือดสูงมาก) จากนั้นหยุด Aspirin เหลือ Dual therapy (Clopidogrel + DOAC) จนครบ 6–12 เดือน แล้วต่อด้วย DOAC ตัวเดียวตลอดชีวิต (เลือก Clopidogrel แทน Ticagrelor/Prasugrel และใส่ PPI ป้องกันเลือดออก GI เสมอ)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "ESC / ACC AF & ACS"
     }
   ],
@@ -7342,7 +7330,7 @@ window.OFFLINE_CARDS = {
       "question": "ห้ามใช้ยา Oral Isotretinoin ร่วมกับยาปฏิชีวนะกลุ่มใดเด็ดขาด และเพราะเหตุใด?",
       "questionImage": "",
       "answer": "ห้ามใช้ร่วมกับกลุ่ม Tetracyclines (เช่น <b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>) เด็ดขาด<br> เพราะจะเพิ่มความเสี่ยงเกิดความดันในกะโหลกศีรษะสูงชนิดไม่ทราบสาเหตุ (Pseudotumor cerebri)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": ""
     },
     {
@@ -7366,7 +7354,7 @@ window.OFFLINE_CARDS = {
       "question": "Spironolactone มีบทบาทในการรักษาสิวอย่างไร และต้องตรวจติดตามค่าใด?",
       "questionImage": "",
       "answer": "ออกฤทธิ์ต้าน Androgen receptor และยับยั้ง 5-alpha-reductase ในผู้หญิง<br> ต้องระวังและตรวจติดตามระดับโพแทสเซียมในเลือด (Serum Potassium) และความดันโลหิต",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -8038,7 +8026,7 @@ window.OFFLINE_CARDS = {
       "question": "Ciclopirox olamine ออกฤทธิ์ต้านเชื้อราด้วยกลไกใด?",
       "questionImage": "",
       "answer": "จับกับโลหะประจุบวกหลายประจุ (Chelation of polyvalent cations เช่น Fe3+, Al3+)<br> ยับยั้งการทำงานของเอนไซม์ในกระบวนการหายใจระดับเซลล์ของเชื้อรา",
-      "answerImage": "",
+      "answerImage": "images/struct_ciclopirox.png",
       "note": ""
     },
     {
@@ -8110,7 +8098,7 @@ window.OFFLINE_CARDS = {
       "question": "ยา Valacyclovir มีข้อได้เปรียบเหนือยา Acyclovir ในแง่เภสัชจลนศาสตร์อย่างไร?",
       "questionImage": "",
       "answer": "เป็น Prodrug ของ Acyclovir มีชีวประสิทธิผล (Oral bioavailability) สูงกว่า 3-5 เท่า<br> ทำให้กินยาวันละ 1-2 ครั้งได้ ช่วยเพิ่มความร่วมมือในการกินยาของผู้ป่วย",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": ""
     },
     {
@@ -8458,7 +8446,7 @@ window.OFFLINE_CARDS = {
       "question": "เพราะเหตุใดจึงห้ามผสม Topical Salicylic acid ร่วมกับ Calcipotriol ในหลอดยาเดียวกัน?",
       "questionImage": "",
       "answer": "Salicylic acid มีฤทธิ์เป็นกรด จะทำให้โครงสร้างของ Calcipotriol สลายตัวหมดฤทธิ์<br> หากจำเป็นต้องใช้ ให้ทาห่างกันคนละเวลาระหว่างวัน",
-      "answerImage": "",
+      "answerImage": "images/struct_calcipotriol.png",
       "note": ""
     },
     {
@@ -8530,7 +8518,7 @@ window.OFFLINE_CARDS = {
       "question": "Apremilast (Otezla) ออกฤทธิ์รักษาโรคสะเก็ดเงินด้วยกลไกใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Phosphodiesterase-4 (Oral PDE-4 inhibitor)<br> ช่วยเพิ่ม cAMP ในเซลล์และลดการสร้างไซโตไคน์อักเสบ",
-      "answerImage": "",
+      "answerImage": "images/struct_apremilast.png",
       "note": ""
     },
     {
@@ -8542,7 +8530,7 @@ window.OFFLINE_CARDS = {
       "question": "อาการไม่พึงประสงค์ที่พบบ่อยและข้อควรระวังทางจิตเวชของยา Apremilast คืออะไร?",
       "questionImage": "",
       "answer": "คลื่นไส้ ท้องเสีย น้ำหนักตัวลด และอาจเพิ่มความเสี่ยงต่อภาวะซึมเศร้าหรือความคิดฆ่าตัวตาย<br> ควรติดตามพฤติกรรมและอารมณ์ของผู้ป่วยอย่างใกล้ชิด",
-      "answerImage": "",
+      "answerImage": "images/struct_apremilast.png",
       "note": ""
     },
     {
@@ -9130,7 +9118,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาต้านฮิสตามีนกลุ่ม Second-generation ตัวใดที่ ขับออกทางไตเป็นหลัก โดยแทบไม่ผ่านการเปลี่ยนแปลงที่ตับ?",
       "questionImage": "",
       "answer": "Cetirizine, Levocetirizine, และ Fexofenadine<br> ปลอดภัยสำหรับผู้ป่วยที่มีภาวะตับบกพร่อง แต่ต้องปรับขนาดยาในผู้ป่วยโรคไต",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": ""
     },
     {
@@ -9514,7 +9502,7 @@ window.OFFLINE_CARDS = {
       "question": "พยาธิสรีรวิทยาของสิว (Acne Vulgaris) 4 ปัจจัยหลัก และจุดออกฤทธิ์ของยาแต่ละกลุ่ม?",
       "questionImage": "",
       "answer": "1) Follicular hyperkeratinization (รูขุมขนอุดตันเกิด Comedone -&gt; แก้ด้วย Retinoids, BPO, Salicylic acid)\\n2) Sebum overproduction (ฮอร์โมน Androgens กระตุ้นต่อมไขมัน -&gt; แก้ด้วย Oral Isotretinoin, COCs/Spironolactone)\\n3) Cutibacterium acnes (C. acnes เจริญในรูขุมขน -&gt; แก้ด้วย BPO, Topical/Oral Antibiotics)\\n4) Inflammation (สารสื่ออักเสบ -&gt; ตุ่มหนอง/ซีสต์)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Acne Pathophysiology (298)"
     },
     {
@@ -9682,7 +9670,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาปฏิชีวนะกินรักษาสิว (<b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>, Sarecycline) และยาปรับฮอร์โมน (COCs, Spironolactone) มีข้อควรระวังอะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Doxycycline</b> (100 mg OD–BID): ห้ามในตั้งครรภ์และเด็ก $&lt;8$ ปี (ฟันเหลือง/กระดูก), กินพร้อมน้ำเต็มแก้วและห้ามนอน 30 นาที (Esophagitis!), ไวต่อแสงแดด (Photosensitivity) และห้ามคู่ Isotretinoin! (จำกัดกินไม่เกิน 3–4 เดือนเพื่อกันเชื้อดื้อยา + ใช้คู่ BPO)\\n• <b style=\"color:#0284c7;\">Minocycline</b>: เสี่ยง Drug-induced lupus, เม็ดสีผิวคล้ำ, เวียนศีรษะ\\n• Spironolactone (50–100 mg/วัน — Anti-androgen): ใช้ในสิวฮอร์โมนผู้หญิง (ต้องคุมกำเนิดเพราะทำให้ทารกเพศชายเกิด Feminization!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology / Acne (298)"
     },
     {
@@ -9718,7 +9706,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไก ยาทาสะเก็ดเงิน: Calcipotriol (Vitamin D3 analog) vs Coal Tar vs Tazarotene vs Dithranol (Anthralin)?",
       "questionImage": "",
       "answer": "• Calcipotriol / Calcitriol: จับ Vitamin D receptor ลดการแบ่งตัว Keratinocyte (ระวัง Hypercalcemia หากทามากเกิน 100 g/สัปดาห์; มักผสมกับ Betamethasone — สูตร Enstilar/Daivobet ทำให้ได้ผลดีกว่าทาเดี่ยว แต่ห้ามใช้คู่ Salicylic acid เพราะกรดทำลาย Calcipotriol!)\\n• Coal tar / Anthralin: ลดการแบ่งตัวของ Keratinocytes (เหม็น/เปื้อนเสื้อผ้า ระคายเคือง); <b style=\"color:#dc2626;\">ห้ามใช้</b> Anthralin บนใบหน้า/ซอกพับ/Pustular psoriasis",
-      "answerImage": "",
+      "answerImage": "images/struct_calcipotriol.png",
       "note": "Pharmacology / Psoriasis (270)"
     },
     {
@@ -9826,7 +9814,7 @@ window.OFFLINE_CARDS = {
       "question": "[Thai Acne 2554] แนวทางการเลือกยารักษาสิวแบบ Stepwise ตามความรุนแรง (Comedonal vs Mild-Moderate Papulopustular vs Nodulocystic)?",
       "questionImage": "",
       "answer": "• Comedonal (สิวอุดตันไม่อักเสบ): Topical Retinoids (0.01%–0.1%) หรือ BPO (2.5%–5%) หรือ Azelaic acid\\n• Mild–Moderate Inflammatory: BPO + Topical Retinoid + Topical Antibiotic (<b style=\"color:#0284c7;\">Clindamycin</b> 1% / <b style=\"color:#0284c7;\">Erythromycin</b> — ห้ามใช้ยาฆ่าเชื้อทาร่วมกันโดยไม่มี BPO!)\\n• Moderate–Severe Inflammatory: Oral Antibiotic (<b style=\"color:#0284c7;\">Doxycycline</b>/<b style=\"color:#0284c7;\">Minocycline</b> นาน $\\leq 3\\text{–}4$ เดือน) + BPO + Topical Retinoid (หญิงพิจารณายาคุมหรือ Spironolactone)\\n• Severe Nodulocystic / Scarring / ดื้อยา: Oral Isotretinoin (0.5–1 mg/kg/วัน จนสะสม 120–150 mg/kg)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Thai Acne 2554 (298)"
     },
     {
@@ -10188,7 +10176,7 @@ window.OFFLINE_CARDS = {
       "question": "ยากลุ่ม Sulfonylureas (เช่น Glipizide, Glimepiride) ออกฤทธิ์ลดน้ำตาลด้วยกลไกใด?",
       "questionImage": "",
       "answer": "จับกับ SUR1 receptor บนเบต้าเซลล์ของตับอ่อน กระตุ้นการหลั่งอินซูลินออกมาในกระแสเลือด<br> เป็นยากระตุ้นการหลั่งอินซูลิน (Insulin secretagogues)",
-      "answerImage": "",
+      "answerImage": "images/struct_glipizide.png",
       "note": ""
     },
     {
@@ -10404,7 +10392,7 @@ window.OFFLINE_CARDS = {
       "question": "ผู้ป่วยเบาหวานที่กินยา Acarbose แล้วเกิดภาวะน้ำตาลในเลือดต่ำ ต้องแก้ไขด้วยสิ่งใด?",
       "questionImage": "",
       "answer": "ต้องให้ กลูโคสบริสุทธิ์ (Pure D-glucose / Dextrose) ลูกอมกลูโคส หรือนม<br> ห้ามใช้น้ำตาลทราย (Sucrose) เนื่องจากยา Acarbose ขัดขวางการย่อยน้ำตาลโมเลกุลคู่",
-      "answerImage": "",
+      "answerImage": "images/struct_acarbose.png",
       "note": ""
     },
     {
@@ -10800,7 +10788,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาทางเลือกแรกมาตรฐานในการรักษาภาวะขาดฮอร์โมนไทรอยด์ (<b style=\"color:#dc2626;\">Hypothyroidism</b>) คือยาใด?",
       "questionImage": "",
       "answer": "<b style=\"color:#0284c7;\">Levothyroxine</b> (L-T4 ชนิดรับประทาน)<br> เป็นฮอร์โมนสังเคราะห์ T4 ที่มีความคงตัวสูงและเปลี่ยนเป็น T3 ตามความต้องการของร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": ""
     },
     {
@@ -10836,7 +10824,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาหรือแร่ธาตุใดบ้างที่ต้องเว้นระยะห่างในการรับประทานจาก <b style=\"color:#0284c7;\">Levothyroxine</b> อย่างน้อย 4 ชั่วโมง?",
       "questionImage": "",
       "answer": "แคลเซียมคาร์บอเนต (Calcium), ยาบำรุงธาตุเหล็ก (Ferrous), ยาลดกรดอลูมิเนียม/แมกนีเซียม, และ Cholestyramine<br> เพราะจะเกิดการจับตัวและขัดขวางการดูดซึมยา <b style=\"color:#0284c7;\">Levothyroxine</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": ""
     },
     {
@@ -11604,7 +11592,7 @@ window.OFFLINE_CARDS = {
       "question": "ยากลุ่ม Sulfonylureas (Glipizide, Gliclazide, Glimepiride, Glibenclamide) ออกฤทธิ์อย่างไร และตัวใดเสี่ยง Hypoglycemia มากสุด vs ปลอดภัยสุดในไต?",
       "questionImage": "",
       "answer": "จับ SUR1 subunit ปิด ATP-sensitive $\\text{K}^+$ channel ($K_{\\text{ATP}}$) บน $\\beta$-cell -&gt; Depolarization เปิด $\\text{Ca}^{2+}$ channel หลั่ง Insulin โดยไม่ขึ้นกับระดับน้ำตาล (เสี่ยง Hypoglycemia และน้ำหนักเพิ่ม!);\\n• Glibenclamide: สร้าง Active metabolite ขับทางไต ค่าครึ่งชีวิตยาว -&gt; เสี่ยงน้ำตาลต่ำรุนแรงสุด (ห้ามในผู้สูงอายุ/CKD!)\\n• Glipizide / Gliclazide MR: ปลอดภัยกว่าในผู้ป่วยไตเสื่อมปานกลาง",
-      "answerImage": "",
+      "answerImage": "images/struct_glipizide.png",
       "note": "Pharmacology"
     },
     {
@@ -11628,7 +11616,7 @@ window.OFFLINE_CARDS = {
       "question": "Acarbose (Alpha-glucosidase inhibitor) ออกฤทธิ์อย่างไร และถ้าผู้ป่วยเกิด Hypoglycemia ต้องแก้ไขด้วยน้ำตาลชนิดใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ $\\alpha$-glucosidase ที่ Brush border ของลำไส้เล็ก ชะลอการย่อยแป้ง/ซูโครส (ลด Postprandial hyperglycemia) -&gt; กินพร้อมอาหารคำแรก; ADR: ท้องอืด ผายลมมาก;\\n• หากกินร่วมกับ Sulfonylurea/Insulin แล้วเกิดน้ำตาลต่ำ ต้องแก้ด้วย Glucose บริสุทธิ์ (Dextrose tablet/กลูโคสเหลว/น้ำผึ้ง) เท่านั้น ห้ามใช้น้ำตาลทราย (Sucrose) เพราะ Acarbose บล็อกการย่อย Sucrose!",
-      "answerImage": "",
+      "answerImage": "images/struct_acarbose.png",
       "note": "Pharmacology"
     },
     {
@@ -11712,7 +11700,7 @@ window.OFFLINE_CARDS = {
       "question": "คำแนะนำการรับประทานยา <b style=\"color:#0284c7;\">Levothyroxine</b> ($L\\text{-T}_4$) ที่ถูกต้องเพื่อไม่ให้ถูกรบกวนการดูดซึมคืออะไร?",
       "questionImage": "",
       "answer": "กินขณะท้องว่างตอนเช้าก่อนอาหาร 30–60 นาที (หรือก่อนนอนหลังอาหาร 3–4 ชม.) ด้วยน้ำเปล่า; ต้องกินห่างจาก ธาตุเหล็ก ($\\text{Fe}^{2+}$), แคลเซียม ($\\text{Ca}^{2+}$), ยาลดกรด ($\\text{Al/Mg}$), Sucralfate, Cholestyramine และ PPI อย่างน้อย 4 ชม. เพราะเกิด Chelation/ลดการดูดซึม (และตรวจ TSH ซ้ำหลังปรับขนาด 4–6 สัปดาห์)",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": "Pharmacology"
     },
     {
@@ -11772,7 +11760,7 @@ window.OFFLINE_CARDS = {
       "question": "Bexagliflozin หรือ Finerenone (Non-steroidal MRA) มีบทบาทต่อผู้ป่วย T2DM ที่มี Diabetic Kidney Disease (DKD) อย่างไร?",
       "questionImage": "",
       "answer": "Finerenone (Non-steroidal selective MRA) บล็อก Mineralocorticoid receptor ลดการอักเสบและพังผืดในไตและหัวใจ โดยเกิด Hyperkalemia และ Gynecomastia น้อยกว่า Spironolactone -&gt; แนะนำเพิ่มใน T2DM + CKD ($\\text{eGFR} \\geq 25$) ที่มี Albuminuria ($\\text{UACR} \\geq 30\\text{ mg/g}$) และ $\\text{K}^+ \\leq 4.8\\text{ mEq/L}$",
-      "answerImage": "",
+      "answerImage": "images/struct_finerenone.png",
       "note": "Pharmacology / KDIGO"
     },
     {
@@ -12134,7 +12122,7 @@ window.OFFLINE_CARDS = {
       "question": "ยา Misoprostol (Cytotec) ออกฤทธิ์ป้องกันแผลจาก NSAIDs ด้วยกลไกใด?",
       "questionImage": "",
       "answer": "เป็นสารสังเคราะห์เลียนแบบโพรสตาแกลนดิน (Prostaglandin E1 analogue)<br> ช่วยเพิ่มการหลั่งเมือกและไบคาร์บอเนต และลดการหลั่งกรดในกระเพาะอาหาร",
-      "answerImage": "",
+      "answerImage": "images/struct_misoprostol.png",
       "note": ""
     },
     {
@@ -12434,7 +12422,7 @@ window.OFFLINE_CARDS = {
       "question": "เพราะเหตุใดจึงไม่ควรใช้ยาลดกรดชนิดเคี้ยวพร้อมกับยากลุ่ม PPIs ในเวลาเดียวกัน?",
       "questionImage": "",
       "answer": "ยาลดกรดจะไปปรับลดความเป็นกรดในกระเพาะอาหารอย่างรวดเร็ว<br> ทำให้เม็ดเคลือบของยา PPI แตกตัวก่อนเวลาและตัวยาถูกทำลายก่อนดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": ""
     },
     {
@@ -12674,7 +12662,7 @@ window.OFFLINE_CARDS = {
       "question": "ยา Loperamide (Imodium) ออกฤทธิ์หยุดถ่ายด้วยกลไกใด?",
       "questionImage": "",
       "answer": "กระตุ้นตัวรับ Mu-opioid receptor ที่ระบบประสาทในผนังลำไส้ (Myenteric plexus)<br> ลดการบีบตัวเคลื่อนไหวของลำไส้ และเพิ่มการดูดซึมน้ำกลับเข้าสู่ร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/struct_loperamide.png",
       "note": ""
     },
     {
@@ -12914,7 +12902,7 @@ window.OFFLINE_CARDS = {
       "question": "อาการไม่พึงประสงค์ทางระบบประสาทที่สำคัญที่สุดของยา Metoclopramide คืออะไร?",
       "questionImage": "",
       "answer": "กลุ่มอาการ Extrapyramidal Symptoms (EPS) เช่น คอบิด ตาค้าง กล้ามเนื้อเกร็งกระตุก (Acute dystonia)<br> เนื่องจากตัวยาสามารถผ่านเข้าสู่สมอง (BBB) ไปยับยั้งตัวรับโดปามีนในสมองส่วนกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -12926,7 +12914,7 @@ window.OFFLINE_CARDS = {
       "question": "ยา Domperidone (Motilium) มีข้อได้เปรียบเด่นเหนือยา Metoclopramide อย่างไร?",
       "questionImage": "",
       "answer": "ยาไม่สามารถผ่านเข้าสู่สมองส่วนกลาง (Poor BBB penetration)<br> จึงแทบไม่ทำให้เกิดผลข้างเคียงทางระบบประสาทกลุ่ม EPS หรืออาการง่วงซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -13070,7 +13058,7 @@ window.OFFLINE_CARDS = {
       "question": "ยา Sulfasalazine ประกอบด้วยโมเลกุลของสารใดเชื่อมกันด้วยพันธะไดอะโซ (Diazo bond)?",
       "questionImage": "",
       "answer": "5-Aminosalicylic acid (Mesalazine) เชื่อมกับ Sulfapyridine<br> โดยแบคทีเรียในลำไส้ใหญ่จะตัดพันธะปล่อย 5-ASA ออกฤทธิ์ต้านการอักเสบเฉพาะที่",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": ""
     },
     {
@@ -13094,7 +13082,7 @@ window.OFFLINE_CARDS = {
       "question": "อาการไม่พึงประสงค์สำคัญของยา Sulfasalazine ที่เกิดจากส่วนประกอบของ Sulfapyridine คืออะไร?",
       "questionImage": "",
       "answer": "คลื่นไส้ ปวดศีรษะ ผื่นแพ้ <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b> และภาวะจำนวนอสุจิลดลงชั่วคราวในเพศชาย (Reversible oligospermia)<br> สามารถเปลี่ยนไปใช้ยา Mesalazine เดี่ยวๆ เพื่อลดผลข้างเคียงนี้ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": ""
     },
     {
@@ -13154,7 +13142,7 @@ window.OFFLINE_CARDS = {
       "question": "ก่อนเริ่มยา Azathioprine (AZA) หรือ 6-Mercaptopurine ควรตรวจพันธุกรรมของเอนไซม์ใดในคนไทย?",
       "questionImage": "",
       "answer": "เอนไซม์ NUDT15 และเอนไซม์ TPMT (Thiopurine S-methyltransferase)<br> หากพบการกลายพันธุ์จะเกิดการคั่งของ 6-TGN ทำให้เกิดภาวะไขกระดูกฝ่อขั้นรุนแรงถึงแก่ชีวิต",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": ""
     },
     {
@@ -13226,7 +13214,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาต้านไวรัสตับอักเสบบีชนิดรับประทานที่เป็นทางเลือกแรก (<b style=\"color:#16a34a;\">First-line</b>) มีตัวใดบ้าง?",
       "questionImage": "",
       "answer": "Entecavir (ETV), Tenofovir Disoproxil Fumarate (TDF), และ Tenofovir Alafenamide (TAF)<br> เนื่องจากมีแนวกั้นต่อการดื้อยาสูงมาก (High genetic barrier to resistance)",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": ""
     },
     {
@@ -13250,7 +13238,7 @@ window.OFFLINE_CARDS = {
       "question": "Tenofovir Alafenamide (TAF) มีข้อได้เปรียบเด่นเหนือยา TDF ในด้านใด?",
       "questionImage": "",
       "answer": "มีระดับยาในกระแสเลือดต่ำกว่าถึง 90% แต่เข้าสู่เซลล์ตับได้เข้มข้นกว่า<br> ส่งผลให้เกิดพิษต่อไตและกระดูกน้อยกว่า TDF อย่างชัดเจน เหมาะกับผู้สูงอายุและผู้ป่วยโรคไต",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": ""
     },
     {
@@ -13526,7 +13514,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกของ Proton Pump Inhibitors (PPIs) และเหตุใดจึงต้องกินก่อนอาหารมื้อแรก 30–60 นาที?",
       "questionImage": "",
       "answer": "PPI เป็น Prodrug ที่เข้าสู่ Canaliculi ของ Parietal cell แล้วถูกกรดเปลี่ยนเป็น Sulfenamide จับแบบ Irreversible กับ $\\text{H}^+/\\text{K}^+$-ATPase; ยาต้องดูดซึมไปรอในเลือดช่วงที่อาหารกระตุ้นให้ Proton pump ออกมาทำงานมากที่สุด (เช้าก่อนอาหาร 30–60 นาที)",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": "Pharmacology"
     },
     {
@@ -13610,7 +13598,7 @@ window.OFFLINE_CARDS = {
       "question": "Prokinetics: เปรียบเทียบ Metoclopramide กับ Domperidone ในแง่การผ่าน BBB และพิษเด่น?",
       "questionImage": "",
       "answer": "ทั้งคู่บล็อก $D_2$ receptor (เร่ง Gastric emptying และกันอาเจียน):\\n• Metoclopramide (5-HT4 agonist ด้วย): ผ่าน BBB ได้ -&gt; เกิด EPS (Dystonia/Akathisia) และ Tardive dyskinesia ถาวรหากใช้นานเกิน 12 สัปดาห์!\\n• Domperidone: แทบไม่ผ่าน BBB (EPS น้อยมาก) แต่เสี่ยง QTc prolongation / Sudden cardiac death (ห้ามร่วม Strong CYP3A4i และจำกัดขนาด $\\leq 30$ mg/วัน ไม่เกิน 1 สัปดาห์)",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": "Pharmacology"
     },
     {
@@ -13646,7 +13634,7 @@ window.OFFLINE_CARDS = {
       "question": "Antidiarrheals: Loperamide vs Diphenoxylate/Atropine vs Racecadotril vs Bismuth ออกฤทธิ์ต่างกันอย่างไร และห้ามใช้ Loperamide เมื่อใด?",
       "questionImage": "",
       "answer": "• Loperamide ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ -&gt; ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / C. difficile) เพราะกักเชื้อ/สารพิษ\\n• Racecadotril: Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)",
-      "answerImage": "",
+      "answerImage": "images/struct_loperamide.png",
       "note": "Pharmacology"
     },
     {
@@ -13706,7 +13694,7 @@ window.OFFLINE_CARDS = {
       "question": "5-Aminosalicylates (Sulfasalazine vs Mesalamine) ในโรค IBD: ความแตกต่างและคำแนะนำเมื่อแพ้ยากลุ่ม Sulfa คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ออกฤทธิ์ต้านอักเสบเฉพาะที่เยื่อบุลำไส้ (5-ASA — ยาหลักใน Mild-to-Moderate Ulcerative Colitis):\\n• Sulfasalazine = 5-ASA เชื่อมกับ Sulfapyridine -&gt; มีพิษจาก Sulfa (แพ้ยา Sulfa <b style=\"color:#dc2626;\">ห้ามใช้</b>!, ไขกระดูก, ปวดหัว, ลดจำนวนอสุจิชั่วคราว, ปัสสาวะสีส้มเหลือง, กินคู่ Folic acid)\\n• Mesalamine (5-ASA บริสุทธิ์): ไม่มีหมู่ Sulfa ปลอดภัยกว่าในคนแพ้ Sulfa",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": "Pharmacology"
     },
     {
@@ -13874,7 +13862,7 @@ window.OFFLINE_CARDS = {
       "question": "[Thai HBV 2567] ลำดับการเลือกยาต้านไวรัส HBV 3 ตัวหลัก (TAF, TDF, Entecavir) ตามแนวทางไทยปี 2567 เมื่อไตเสื่อมหรือดื้อ Lamivudine?",
       "questionImage": "",
       "answer": "1) Tenofovir alafenamide (TAF) 25 mg OD: ปลอดภัยต่อไต/กระดูก ใช้ได้ถึง $\\text{eGFR} \\geq 15$ (รวมฟอกไต) และใช้ได้แม้เคยดื้อ Lamivudine\\n2) Tenofovir disoproxil fumarate (TDF) 300 mg OD: ห้าม/เลี่ยงในไตเสื่อม/กระดูกพรุน (ใช้ในหญิงตั้งครรภ์ $\\text{HBV DNA} &gt; 200,000$)\\n3) Entecavir (ETV) 0.5 mg OD (ท้องว่าง): เลี่ยงในผู้ที่เคยดื้อ Lamivudine (จะดื้อข้ามกัน!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
@@ -13958,7 +13946,7 @@ window.OFFLINE_CARDS = {
       "question": "[Acetaminophen Hepatotoxicity] เกณฑ์การส่งต่อและ Antidote เมื่อผู้ป่วยโรคตับแข็งต้องการยาแก้ปวดลดไข้ใช้ Paracetamol ได้หรือไม่?",
       "questionImage": "",
       "answer": "ใช้ Paracetamol ได้อย่างปลอดภัยกว่า NSAIDs ในผู้ป่วยตับแข็ง (NSAIDs ห้ามใช้เพราะทำให้ไตวาย HRS และเลือดออก GI!) โดยลดขนาดสูงสุดของ Paracetamol เหลือไม่เกิน 2,000 mg/วัน (2 g/วัน) และงดดื่มแอลกอฮอล์",
-      "answerImage": "",
+      "answerImage": "images/comp_paracetamol_napqi.png",
       "note": "AASLD / Clinical Guidance"
     },
     {
@@ -14920,7 +14908,7 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบยาขับเหล็ก (Iron Chelators) 3 ตัวหลัก: Deferoxamine, Deferasirox และ Deferiprone ในแง่วิธีบริหารและพิษสำคัญ?",
       "questionImage": "",
       "answer": "• Deferoxamine (DFO): ฉีด SC/IV ช้าๆ 8–12 ชม. -&gt; พิษตา/หู (Optic/<b style=\"color:#dc2626;\">Ototoxicity</b>), น้ำปัสสาวะสีส้มแดง (Vin rose), เสี่ยงติดเชื้อ Yersinia/Mucor\\n• Deferasirox (DFX): กินวันละครั้ง (ละลายน้ำ/เม็ดเคลือบ) -&gt; พิษไต (เพิ่ม sCr), ตับอักเสบ, แผล GI\\n• Deferiprone (DFP): กินวันละ 3 ครั้ง (ขับเหล็กจากหัวใจดีที่สุด!) -&gt; พิษรุนแรงคือ Agranulocytosis/Neutropenia ($\\text{ANC} &lt; 500\\text{–}1,000$), ปวดข้อ (ต้องตรวจ CBC สม่ำเสมอ!)",
-      "answerImage": "",
+      "answerImage": "images/struct_deferasirox.png",
       "note": "Pharmacology / Thai Thal 2568"
     },
     {
@@ -14944,7 +14932,7 @@ window.OFFLINE_CARDS = {
       "question": "Warfarin ออกฤทธิ์ยับยั้งเอนไซม์ใด, Enantiomer ใดแรงกว่า, และยา/อาหารใดเพิ่ม-ลด INR ที่ออกสอบบ่อยที่สุด?",
       "questionImage": "",
       "answer": "ยับยั้ง VKORC1 ป้องกัน Vitamin K epoxide รีไซเคิล ($\\text{S-warfarin}$ แรงกว่า R-warfarin 2–5 เท่า ผ่าน CYP2C9):\\n• เพิ่ม INR (เลือดออก): Amiodarone, <b style=\"color:#0284c7;\">Metronidazole</b>, TMP-SMX, Fluconazole/Voriconazole, <b style=\"color:#0284c7;\">Ciprofloxacin</b>, Paracetamol ขนาดสูง, แปะก๊วย/กระเทียม/ขิง\\n• ลด INR (ลิ่มเลือด): <b style=\"color:#0284c7;\">Rifampicin</b>, Carbamazepine, Phenobarbital, St. John&#039;s wort, อาหาร Vit K สูงมากไม่สม่ำเสมอ (ผักใบเขียวเข้ม, ชาเขียว, ไข่แดง/ตับ)",
-      "answerImage": "",
+      "answerImage": "images/comp_warfarin_enantiomers.png",
       "note": "Pharmacology"
     },
     {
@@ -14968,7 +14956,7 @@ window.OFFLINE_CARDS = {
       "question": "DOACs 4 ตัว (Dabigatran, Rivaroxaban, Apixaban, Edoxaban): เปรียบเทียบเป้าหมาย, Food requirement, Renal clearance และ Antidote?",
       "questionImage": "",
       "answer": "• Dabigatran (Direct Thrombin IIa inhibitor): Prodrug, ขับทางไต 80%, ห้ามแกะแคปซูล (ดูดซึมพุ่ง 75%!), Antidote = Idarucizumab\\n• Rivaroxaban (Xa): ขนาด 15 และ 20 mg ต้องกิน &#039;พร้อมอาหาร&#039;, ขับทางไต 35%, Antidote = Andexanet alfa\\n• Apixaban (Xa): ขับทางไตน้อยสุด ~27%, Antidote = Andexanet alfa\\n• Edoxaban (Xa): ขับทางไต 50%, ห้ามใช้ใน NVAF ที่ $\\text{CrCl} &gt; 95\\text{ mL/min}$ (ประสิทธิภาพลดลง!)",
-      "answerImage": "",
+      "answerImage": "images/struct_dabigatran.png",
       "note": "Pharmacology"
     },
     {
@@ -16098,7 +16086,7 @@ window.OFFLINE_CARDS = {
       "question": "Mycophenolate Mofetil (MMF) ออกฤทธิ์อย่างไร และ ADR เด่น 2 อย่างที่ต้องแจ้งผู้ป่วยคืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้ง IMPDH (ยับยั้งการสร้าง Purine ของ T และ B cell) — ADR เด่น: คลื่นไส้อาเจียน/ท้องเสีย และ <b style=\"color:#dc2626;\">กดไขกระดูก</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_mycophenolate.png",
       "note": ""
     },
     {
@@ -16194,7 +16182,7 @@ window.OFFLINE_CARDS = {
       "question": "การตรวจยีน TPMT และ NUDT15 มีความสำคัญก่อนเริ่มยากลุ่มใด (โดยเฉพาะ NUDT15 ในคนเอเชีย)?",
       "questionImage": "",
       "answer": "สำคัญก่อนเริ่ม Thiopurines (Azathioprine, 6-Mercaptopurine); หากขาดเอนไซม์ TPMT หรือมี NUDT15 deficiency (พบบ่อยในคนไทย/เอเชีย!) ยาจะสะสมทำให้เกิด <b style=\"color:#dc2626;\">Myelosuppression</b> / เม็ดเลือดขาวต่ำรุนแรง ต้องลดขนาดยาลงอย่างมากหรือเลี่ยง",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": "CPIC / PGx"
     },
     {
@@ -16338,7 +16326,7 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบยาต้านฮีสตามีน H1-antihistamines รุ่นที่ 1 (Chlorpheniramine, Hydroxyzine, Diphenhydramine) vs รุ่นที่ 2 (Cetirizine, Loratadine, Fexofenadine, Bilastine)?",
       "questionImage": "",
       "answer": "• รุ่นที่ 1: ผ่าน Blood-Brain Barrier สูง -&gt; ง่วงซึมมาก, Anticholinergic เด่น (ปากแห้ง ปัสสาวะคั่ง สับสนในผู้สูงอายุ)\\n• รุ่นที่ 2 (Inverse agonists ที่จำเพาะ $H_1$ ส่วนปลาย): ง่วงน้อยมาก/ไม่ง่วงเลย (Fexofenadine &amp; Bilastine แทบไม่ผ่าน BBB), ออกฤทธิ์นานวันละครั้ง (Cetirizine อาจง่วงเล็กน้อย ~10% และปรับลดในไต; Bilastine ต้องกินขณะท้องว่าง!)",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "Pharmacology"
     },
     {
@@ -16350,7 +16338,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดการกิน Bilastine หรือ Fexofenadine พร้อมน้ำผลไม้ (ส้ม, แอปเปิล, เกรปฟรุต) จึงทำให้ยาลดประสิทธิภาพลงมาก?",
       "questionImage": "",
       "answer": "น้ำผลไม้ยับยั้ง OATP1A2 transporter ที่ผนังลำไส้เล็ก ทำให้การดูดซึม Fexofenadine และ Bilastine ลดลงถึง 30–70%! จึงแนะนำกิน Bilastine ก่อนอาหาร 1 ชม. หรือหลังอาหาร 2 ชม. ด้วยน้ำเปล่าเท่านั้น",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "Pharmacology / PK"
     },
     {
@@ -16410,7 +16398,7 @@ window.OFFLINE_CARDS = {
       "question": "Mycophenolate mofetil (MMF) vs Enteric-coated Mycophenolate sodium (EC-MPS): กลไกการออกฤทธิ์และ ADR/ข้อควรระวัง?",
       "questionImage": "",
       "answer": "เปลี่ยนเป็น MPA ยับยั้งเอนไซม์ IMPDH แบบผันกลับได้ ยับยั้ง De novo purine synthesis (จำเพาะ T/B lymphocytes);\\n• ADR: ท้องเสีย/ปวดท้อง (เปลี่ยนเป็น EC-MPS ช่วยลดได้), <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b> (Leukopenia), โอกาสติดเชื้อ CMV/BKV\\n• ห้ามใช้ในหญิงตั้งครรภ์ (REMS/Teratogen รุนแรง) และระวัง Antacid/PPI/Cyclosporine ลดการดูดซึม/Enterohepatic recirculation",
-      "answerImage": "",
+      "answerImage": "images/struct_mycophenolate.png",
       "note": "Pharmacology / Transplant (102)"
     },
     {
@@ -16422,7 +16410,7 @@ window.OFFLINE_CARDS = {
       "question": "ก่อนให้ Azathioprine (หรือ 6-MP) ต้องระวังเอนไซม์พันธุกรรมใดและห้ามใช้ร่วมกับยาลดยูริกตัวใดเด็ดขาด?",
       "questionImage": "",
       "answer": "1) ตรวจยีน TPMT และ NUDT15 หากพร่องเอนไซม์จะเกิด Severe <b style=\"color:#dc2626;\">myelosuppression</b> กดไขกระดูกรุนแรง\\n2) ห้ามใช้ร่วมกับ Allopurinol (หรือ Febuxostat) เพราะยับยั้ง Xanthine oxidase ทำให้ 6-MP สะสม 3–4 เท่า -&gt; กดไขกระดูกเสียชีวิตได้ (หากจำเป็นต้องลดขนาด Azathioprine ลงเหลือ 25–33%)",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": "Pharmacology / PGx"
     },
     {
@@ -16458,7 +16446,7 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบฤทธิ์ Glucocorticoid potency, Mineralocorticoid activity และ Equivalent dose: Hydrocortisone, Prednisolone, Methylprednisolone, <b style=\"color:#0284c7;\">Dexamethasone</b>?",
       "questionImage": "",
       "answer": "• Hydrocortisone 20 mg: Potency 1, Salt-retaining สูง (ใช้ใน Adrenal crisis)\\n• Prednisolone 5 mg: Potency 4, Salt-retaining ปานกลาง\\n• Methylprednisolone 4 mg: Potency 5, Salt-retaining ต่ำ\\n• <b style=\"color:#0284c7;\">Dexamethasone</b> 0.75 mg: Potency 25–30, ออกฤทธิ์ยาว (~36–72 ชม.) ไม่มีฤทธิ์ Mineralocorticoid เลย",
-      "answerImage": "",
+      "answerImage": "images/comp_steroid_prednisolone_dex.png",
       "note": "Pharmacology"
     },
     {
@@ -16494,7 +16482,7 @@ window.OFFLINE_CARDS = {
       "question": "Cyclophosphamide (Alkylating agent) มีพิษจำเพาะใดที่ต้องป้องกันด้วย Mesna และ IV hydration (โดยเฉพาะ Pulse IV)?",
       "questionImage": "",
       "answer": "สารเมตาโบไลต์ Acrolein ตกค้างในกระเพาะปัสสาวะทำให้เกิด Hemorrhagic cystitis (ปัสสาวะเป็นเลือด) และเพิ่มความเสี่ยงมะเร็งกระเพาะปัสสาวะ -&gt; ป้องกันด้วย Aggressive IV hydration + Mesna (จับ Acrolein) รวมถึงระวัง <b style=\"color:#dc2626;\">Myelosuppression</b> และ Infertility/Gonadal toxicity",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": "Pharmacology / KDIGO (088/089)"
     },
     {
@@ -17924,7 +17912,7 @@ window.OFFLINE_CARDS = {
       "question": "ยากลุ่ม Azoles ทุกตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) มีผลต่อตับและหัวใจอย่างไร?",
       "questionImage": "",
       "answer": "เพิ่ม LFTs (Hepatotoxicity), ยับยั้ง CYP3A4 สูง, และทำให้ QTc prolongation",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": ""
     },
     {
@@ -18740,7 +18728,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการดื้อยา <b style=\"color:#0284c7;\">Vancomycin</b> ของเชื้อ <b style=\"color:#7c3aed;\">VRE</b> (<b style=\"color:#0284c7;\">Vancomycin</b>-resistant Enterococci) เกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "เชื้อเปลี่ยนปลายสาย D-Ala-D-Ala ของ Peptidoglycan เป็น D-Ala-D-Lac (ยีน <b style=\"color:#7c3aed;\">vanA</b>/<b style=\"color:#7c3aed;\">vanB</b>) ทำให้ <b style=\"color:#0284c7;\">Vancomycin</b> เกิดพันธะไฮโดรเจนจับไม่ได้",
-      "answerImage": "",
+      "answerImage": "images/struct_vancomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -18776,7 +18764,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการดื้อยากลุ่ม Fluoroquinolones ของแบคทีเรียเกิดจากอะไร?",
       "questionImage": "",
       "answer": "เกิด Mutation ที่ยีน <b style=\"color:#7c3aed;\">gyrA</b> (<b style=\"color:#7c3aed;\">DNA gyrase</b>) และ parC (<b style=\"color:#7c3aed;\">Topoisomerase IV</b>), ลด Porin channels หรือเพิ่ม <b style=\"color:#7c3aed;\">Efflux pump</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -18824,7 +18812,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ (MOA) ของยากลุ่ม Beta-lactams ทุกตัวคืออะไร?",
       "questionImage": "",
       "answer": "จับกับ <b style=\"color:#0284c7;\">Penicillin</b>-Binding Proteins (PBPs / Transpeptidase) แบบโควาเลนต์ ยับยั้งขั้นตอน Cross-linking ของสาย Peptidoglycan ทำให้ผนังเซลล์แตกสลาย (Bactericidal)",
-      "answerImage": "",
+      "answerImage": "images/medchem_betalactam_4classes.png",
       "note": "Pharmacology"
     },
     {
@@ -18836,7 +18824,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Penicillin G</b> เทียบกับ <b style=\"color:#0284c7;\">Penicillin</b> V ต่างกันอย่างไรในด้านการบริหารยาและ Spectrum?",
       "questionImage": "",
       "answer": "ทั้งคู่คลุม Gram+ (Streptococci, <b style=\"color:#7c3aed;\">MSSA</b> ไม่สร้าง $\\beta$-lactamase), Treponema pallidum (Syphilis); Pen G ไม่ทนกรดจึงใช้ฉีด IV/IM ส่วน Pen V ทนกรดกินได้",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "Pharmacology"
     },
     {
@@ -18848,7 +18836,7 @@ window.OFFLINE_CARDS = {
       "question": "Anti-staphylococcal Penicillins (<b style=\"color:#0284c7;\">Cloxacillin</b>, <b style=\"color:#0284c7;\">Dicloxacillin</b>, <b style=\"color:#0284c7;\">Nafcillin</b>, <b style=\"color:#0284c7;\">Oxacillin</b>) มีจุดเด่นและข้อจำกัดใด?",
       "questionImage": "",
       "answer": "มี bulky group ทน Staphylococcal penicillinase จึงเป็น <b style=\"color:#16a34a;\">Drug of Choice</b> สำหรับ <b style=\"color:#7c3aed;\">MSSA</b> แต่ไม่คลุม <b style=\"color:#7c3aed;\">MRSA</b>, Enterococci หรือ Gram- ส่วนใหญ่",
-      "answerImage": "",
+      "answerImage": "images/comp_antistaph_oxacillin.png",
       "note": "Pharmacology"
     },
     {
@@ -18860,7 +18848,7 @@ window.OFFLINE_CARDS = {
       "question": "Aminopenicillins (<b style=\"color:#0284c7;\">Ampicillin</b>, <b style=\"color:#0284c7;\">Amoxicillin</b>) ขยาย Spectrum เพิ่มจาก <b style=\"color:#0284c7;\">Penicillin G</b> อย่างไร และเมื่อรวมกับ Beta-lactamase inhibitor ได้ผลอย่างไร?",
       "questionImage": "",
       "answer": "เพิ่มฤทธิ์ต่อ Enterococci, Listeria และ Gram- บางตัว (<b style=\"color:#7c3aed;\"><i>E. coli</i></b>, <b style=\"color:#7c3aed;\"><i>H. influenzae</i></b> ที่ไม่สร้าง $\\beta$-lactamase); เมื่อรวม <b style=\"color:#0284c7;\">Clavulanate</b>/<b style=\"color:#0284c7;\">Sulbactam</b> จะคลุม <b style=\"color:#7c3aed;\">MSSA</b> และ Anaerobes (เช่น Bacteroides) เพิ่ม",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "Pharmacology"
     },
     {
@@ -18872,7 +18860,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Piperacillin</b>-<b style=\"color:#0284c7;\">Tazobactam</b> มีจุดเด่นทางคลินิกอย่างไร และต้องระวังผลข้างเคียงอะไรเมื่อใช้ร่วมกับ <b style=\"color:#0284c7;\">Vancomycin</b>?",
       "questionImage": "",
       "answer": "เป็น Antipseudomonal <b style=\"color:#0284c7;\">penicillin</b> ที่คลุมกว้างทั้ง Gram+ (<b style=\"color:#7c3aed;\">MSSA</b>, Enterococci), Gram- (รวม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>) และ Anaerobes; การใช้ร่วมกับ <b style=\"color:#0284c7;\">Vancomycin</b> เพิ่มความเสี่ยง Acute Kidney Injury (AKI)",
-      "answerImage": "",
+      "answerImage": "images/struct_piperacillin.png",
       "note": "Pharmacology"
     },
     {
@@ -18908,7 +18896,7 @@ window.OFFLINE_CARDS = {
       "question": "Cephalosporins Gen 2 แบ่งเป็นกลุ่มย่อยใดบ้าง (Cefuroxime vs Cefoxitin/Cefotetan) และ Spectrum ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Cefuroxime: คลุม <b style=\"color:#7c3aed;\"><i>H. influenzae</i></b>, M. catarrhalis, <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> เพิ่ม (URTI/CAP)\\n• Cephamycins (Cefoxitin, Cefotetan): คลุม Anaerobes (Bacteroides fragilis) สำหรับผ่าตัดช่องท้อง/อุ้งเชิงกราน",
-      "answerImage": "",
+      "answerImage": "images/medchem_cefuroxime.png",
       "note": "Pharmacology"
     },
     {
@@ -18920,7 +18908,7 @@ window.OFFLINE_CARDS = {
       "question": "ความแตกต่างระหว่าง <b style=\"color:#0284c7;\">Ceftriaxone</b> กับ <b style=\"color:#0284c7;\">Ceftazidime</b> (Gen 3 Cephalosporins) ในทางคลินิกคืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ceftriaxone</b>: คลุม Gram+ (<b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b>) และ Gram- ทั่วไปดี ขับทางน้ำดี (ไม่ต้องปรับในไตวาย) แต่ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และห้ามผสมสารละลายที่มี $\\text{Ca}^{2+}$ ในทารก\\n• <b style=\"color:#0284c7;\">Ceftazidime</b>: เด่นคลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ Burkholderia pseudomallei (Melioidosis) แต่คลุม Gram+ อ่อน",
-      "answerImage": "",
+      "answerImage": "images/struct_ceftriaxone.png",
       "note": "Pharmacology"
     },
     {
@@ -18956,7 +18944,7 @@ window.OFFLINE_CARDS = {
       "question": "กลุ่ม Beta-lactamase inhibitors ใหม่ (<b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam และ Ceftolozane-<b style=\"color:#0284c7;\">Tazobactam</b>) ใช้รักษาเชื้อดื้อยาใด?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam: คลุม <b style=\"color:#7c3aed;\">CRE</b> (KPC และ OXA-48) และ MDR <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> (ไม่คลุม MBL/NDM)\\n• Ceftolozane-<b style=\"color:#0284c7;\">Tazobactam</b>: เด่นมากต่อ MDR/XDR <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": "Pharmacology"
     },
     {
@@ -18968,7 +18956,7 @@ window.OFFLINE_CARDS = {
       "question": "Carbapenems (<b style=\"color:#0284c7;\">Imipenem</b>, <b style=\"color:#0284c7;\">Meropenem</b>, <b style=\"color:#0284c7;\">Ertapenem</b>, <b style=\"color:#0284c7;\">Doripenem</b>) คลุมเชื้อใดได้และตัวใดไม่คลุม Pseudomonas?",
       "questionImage": "",
       "answer": "คลุมกว้างที่สุด (Gram+, Gram-, <b style=\"color:#7c3aed;\">ESBL</b>, Anaerobes แต่ไม่คลุม <b style=\"color:#7c3aed;\">MRSA</b>/<b style=\"color:#7c3aed;\"><i>E. faecium</i></b>/Atypicals); <b style=\"color:#0284c7;\">Ertapenem</b> วันละ 1 ครั้ง ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ Acinetobacter",
-      "answerImage": "",
+      "answerImage": "images/medchem_meropenem.png",
       "note": "Pharmacology"
     },
     {
@@ -18980,7 +18968,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใด <b style=\"color:#0284c7;\">Imipenem</b> ต้องผสม Cilastatin เสมอ และ Carbapenem ตัวใดเสี่ยงชักมากที่สุด?",
       "questionImage": "",
       "answer": "Cilastatin ยับยั้งเอนไซม์ Renal dehydropeptidase-1 (DHP-1) ไม่ให้ทำลาย <b style=\"color:#0284c7;\">Imipenem</b> ที่ไตเป็นสารพิษ; <b style=\"color:#0284c7;\">Imipenem</b> มีความเสี่ยงชัก (<b style=\"color:#dc2626;\">Seizure</b>) สูงที่สุดในกลุ่ม โดยเฉพาะผู้ป่วยไตวายหรือโรค CNS",
-      "answerImage": "",
+      "answerImage": "images/struct_imipenem.png",
       "note": "Pharmacology"
     },
     {
@@ -19004,7 +18992,7 @@ window.OFFLINE_CARDS = {
       "question": "Aztreonam (Monobactam) มี Spectrum แคบอย่างไร และมีบทบาทสำคัญในผู้ป่วยกลุ่มใด?",
       "questionImage": "",
       "answer": "คลุมเฉพาะ Gram-negative aerobes (รวม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>) เท่านั้น ไม่คลุม Gram+ หรือ Anaerobes เลย; ไม่มี Cross-allergenicity กับ Penicillins/Cephalosporins จึงปลอดภัยในผู้แพ้ <b style=\"color:#0284c7;\">Penicillin</b> ชนิดรุนแรง",
-      "answerImage": "",
+      "answerImage": "images/medchem_aztreonam.png",
       "note": "Pharmacology"
     },
     {
@@ -19016,7 +19004,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Vancomycin</b> ออกฤทธิ์อย่างไร ต่างจาก Beta-lactams ตรงไหน และคลุมเชื้อกลุ่มใด?",
       "questionImage": "",
       "answer": "จับที่ปลาย D-Ala-D-Ala ของสาย Pentapeptide ป้องกัน Transglycosylation และ Transpeptidation (ไม่ใช่ <b style=\"color:#7c3aed;\">PBP</b>); คลุมเฉพาะ Gram+ เท่านั้น (<b style=\"color:#7c3aed;\">MRSA</b>, Enterococci, C. difficile แบบกิน)",
-      "answerImage": "",
+      "answerImage": "images/struct_vancomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -19064,7 +19052,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Fosfomycin</b> ออกฤทธิ์ยับยั้งการสร้างผนังเซลล์ที่ขั้นตอนใด และมีจุดเด่นทางคลินิกอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ MurA (Enolpyruvyl transferase) ซึ่งเป็นขั้นตอนแรกสุดในไซโตพลาซึมของการสังเคราะห์ Peptidoglycan; ความเข้มข้นสูงในปัสสาวะจึงกินครั้งเดียว 3 g รักษา Acute cystitis",
-      "answerImage": "",
+      "answerImage": "images/struct_fosfomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -19160,7 +19148,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ของ Tetracyclines (<b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>, Tetracycline) ที่หน่วยย่อย 30S คืออะไร?",
       "questionImage": "",
       "answer": "จับกับ 30S ribosome แบบ Reversible ป้องกันไม่ให้ Aminoacyl-tRNA เข้าจับที่ A-site จึงหยุดการยืดสายเปปไทด์ (Bacteriostatic)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -19172,7 +19160,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Doxycycline</b> มีจุดเด่นทางเภสัชจลนศาสตร์และ Spectrum เหนือกว่า Tetracycline อย่างไร?",
       "questionImage": "",
       "answer": "ดูดซึมดีแม้มีอาหาร (ยกเว้นนม/ประจุบวก), ค่าครึ่งชีวิตยาว (วันละ 2 ครั้ง), ขับออกทางอุจจาระ/น้ำดี จึงไม่ต้องปรับขนาดในไตวาย; คลุม Atypicals, Rickettsia/Scrub typhus, Leptospirosis, Chlamydia, CA-<b style=\"color:#7c3aed;\">MRSA</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -19184,7 +19172,7 @@ window.OFFLINE_CARDS = {
       "question": "อาการไม่พึงประสงค์และข้อห้ามใช้สำคัญของ Tetracyclines (และคำแนะนำการกิน <b style=\"color:#0284c7;\">Doxycycline</b>) คืออะไร?",
       "questionImage": "",
       "answer": "• จับ $\\text{Ca}^{2+}$ ทำให้ฟันเหลืองถาวรและยับยั้งการเจริญของกระดูก -&gt; ห้ามใช้ในหญิงตั้งครรภ์และเด็กอายุ $&lt; 8$ ปี\\n• Photosensitivity และ Esophageal ulceration -&gt; กินพร้อมน้ำมากๆ และนั่งตัวตรง 30 นาที (<b style=\"color:#0284c7;\">Minocycline</b> ระวัง Vertigo/Vestibular)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -19208,7 +19196,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ของ Macrolides (<b style=\"color:#0284c7;\">Erythromycin</b>, <b style=\"color:#0284c7;\">Clarithromycin</b>, <b style=\"color:#0284c7;\">Azithromycin</b>) ที่หน่วยย่อย 50S คืออะไร?",
       "questionImage": "",
       "answer": "จับกับ <b style=\"color:#7c3aed;\">23S rRNA</b> ของหน่วยย่อย 50S ยับยั้งขั้นตอน Translocation (การเลื่อนจาก A-site ไป P-site) (Bacteriostatic)",
-      "answerImage": "",
+      "answerImage": "images/comp_macrolides_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -19220,7 +19208,7 @@ window.OFFLINE_CARDS = {
       "question": "ความแตกต่างด้าน Drug Interaction และ GI tolerance ระหว่าง <b style=\"color:#0284c7;\">Erythromycin</b>, <b style=\"color:#0284c7;\">Clarithromycin</b> และ <b style=\"color:#0284c7;\">Azithromycin</b> คืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Erythromycin</b> &amp; <b style=\"color:#0284c7;\">Clarithromycin</b>: ยับยั้ง CYP3A4 รุนแรง (เพิ่มระดับ Statins, Warfarin, Digoxin, CCBs) และกระตุ้น Motilin ทำให้ปวดท้อง\\n• <b style=\"color:#0284c7;\">Azithromycin</b>: ไม่ยับยั้ง CYP3A4, t1/2 ยาว (วันละครั้ง 3–5 วัน), ระคายเคืองกระเพาะน้อยกว่า แต่ทั้งกลุ่มยืด QTc interval",
-      "answerImage": "",
+      "answerImage": "images/comp_macrolides_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -19256,7 +19244,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Linezolid</b> (Oxazolidinone) มีกลไกต่างจากยา 50S ตัวอื่นอย่างไร และไม่เกิด Cross-resistance เพราะเหตุใด?",
       "questionImage": "",
       "answer": "จับที่ <b style=\"color:#7c3aed;\">23S rRNA</b> ของ 50S ป้องกันการรวมตัวเป็น 70S initiation complex (จับคนละตำแหน่งจึงไม่ดื้อข้ามกับ Clinda/Macrolides); คลุม <b style=\"color:#7c3aed;\">MRSA</b> และ <b style=\"color:#7c3aed;\">VRE</b> ได้ 100% แบบกิน/ฉีด (Bioavailability 100%)",
-      "answerImage": "",
+      "answerImage": "images/struct_linezolid.png",
       "note": "Pharmacology"
     },
     {
@@ -19280,7 +19268,7 @@ window.OFFLINE_CARDS = {
       "question": "Chloramphenicol ออกฤทธิ์อย่างไร และเหตุใดจึงถูกจำกัดการใช้ในปัจจุบัน?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Peptidyl transferase ที่หน่วยย่อย 50S; เกิดพิษร้ายแรงคือ Gray baby syndrome ในทารกแรกเกิด (ขาดเอนไซม์ Glucuronidation) และ Idiosyncratic irreversible <b style=\"color:#dc2626;\">Aplastic anemia</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_chloramphenicol.png",
       "note": "Pharmacology"
     },
     {
@@ -19352,7 +19340,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ของยากลุ่ม Fluoroquinolones คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ <b style=\"color:#7c3aed;\">DNA gyrase</b> (Topoisomerase II — เด่นใน Gram-) และ <b style=\"color:#7c3aed;\">Topoisomerase IV</b> (เด่นใน Gram+) ทำให้ DNA ขาดเป็นท่อนและเซลล์ตาย (Bactericidal)",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -19364,7 +19352,7 @@ window.OFFLINE_CARDS = {
       "question": "ความแตกต่างของ Spectrum ระหว่าง <b style=\"color:#0284c7;\">Ciprofloxacin</b>, <b style=\"color:#0284c7;\">Levofloxacin</b> และ <b style=\"color:#0284c7;\">Moxifloxacin</b> คืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ciprofloxacin</b>: เด่นสุดต่อ Gram- (<b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>), ไม่คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b>\\n• <b style=\"color:#0284c7;\">Levofloxacin</b> (Respiratory FQ): คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> + Atypicals + <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>\\n• <b style=\"color:#0284c7;\">Moxifloxacin</b>: คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> + Anaerobes (เช่น B. fragilis), ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และไม่เข้าปัสสาวะ (ห้ามใช้รักษา UTI)",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -19388,7 +19376,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ของ Sulfamethoxazole + Trimethoprim (TMP-SMX / Co-trimoxazole) เป็นแบบ Synergism อย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งการสังเคราะห์กรดโฟลิกของแบคทีเรีย 2 ขั้นตอนต่อเนื่อง (Sequential blockade): Sulfamethoxazole ยับยั้ง DHPS และ Trimethoprim ยับยั้ง DHFR ทำให้ได้ฤทธิ์ Bactericidal",
-      "answerImage": "",
+      "answerImage": "images/struct_sulfamethoxazole.png",
       "note": "Pharmacology"
     },
     {
@@ -19424,7 +19412,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ของ <b style=\"color:#0284c7;\">Metronidazole</b> คืออะไร และเหตุใดจึงจำเพาะต่อ Anaerobes และ Protozoa เท่านั้น?",
       "questionImage": "",
       "answer": "ต้องอาศัยเอนไซม์ Pyruvate-ferredoxin oxidoreductase (มีเฉพาะในเชื้อไม่ใช้ออกซิเจน/Protozoa) รีดิวซ์หมู่ Nitro ให้เป็น Free radicals ไปทำลายสาย DNA",
-      "answerImage": "",
+      "answerImage": "images/struct_metronidazole.png",
       "note": "Pharmacology"
     },
     {
@@ -19448,7 +19436,7 @@ window.OFFLINE_CARDS = {
       "question": "Nitrofurantoin ออกฤทธิ์อย่างไร ใช้ได้เฉพาะโรคใด และห้ามใช้เมื่อใด?",
       "questionImage": "",
       "answer": "ถูกรีดิวซ์โดยเอนไซม์แบคทีเรียเป็นสารทำลาย Ribosome/DNA ในปัสสาวะเท่านั้น (ระดับในเลือดต่ำ จึงห้ามใช้ใน Pyelonephritis); ห้ามใช้เมื่อ $\\text{CrCl} &lt; 30$ mL/min, ตั้งครรภ์ไตรมาส 3 (ครบกำหนด), หรือขาด G6PD; ใช้นานเสี่ยง Pulmonary fibrosis",
-      "answerImage": "",
+      "answerImage": "images/struct_nitrofurantoin.png",
       "note": "Pharmacology"
     },
     {
@@ -19484,7 +19472,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Rifampicin</b> (<b style=\"color:#0284c7;\">Rifampin</b>) ออกฤทธิ์อย่างไร และเหตุใดห้ามใช้เดี่ยว (Monotherapy) ในการรักษาการติดเชื้อ?",
       "questionImage": "",
       "answer": "ยับยั้ง DNA-dependent <b style=\"color:#7c3aed;\">RNA polymerase</b> ($\\beta$-subunit) ของแบคทีเรีย (Bactericidal); ห้ามใช้เดี่ยวเพราะเชื้อเกิด Mutation ดื้อยาเร็วมากภายใน 1 step; เป็น Strong CYP3A4/2C9/P-gp inducer และเปลี่ยนสารคัดหลั่งเป็นสีส้มแดง",
-      "answerImage": "",
+      "answerImage": "images/struct_rifampicin.png",
       "note": "Pharmacology"
     },
     {
@@ -19520,7 +19508,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาฆ่าเชื้อกลุ่มใดที่มีฤทธิ์ &#039;Antipseudomonal&#039; สามารถฆ่าเชื้อ <b style=\"color:#7c3aed;\"><i>Pseudomonas aeruginosa</i></b> ได้?",
       "questionImage": "",
       "answer": "Pip-Tazo, <b style=\"color:#0284c7;\">Ceftazidime</b>, <b style=\"color:#0284c7;\">Cefepime</b>, Ceftolozane-Tazo, <b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam, <b style=\"color:#0284c7;\">Meropenem</b>/<b style=\"color:#0284c7;\">Imipenem</b> (ไม่ใช่ <b style=\"color:#0284c7;\">Ertapenem</b>!), Aztreonam, <b style=\"color:#0284c7;\">Ciprofloxacin</b>/<b style=\"color:#0284c7;\">Levofloxacin</b>, <b style=\"color:#0284c7;\">Tobramycin</b>/<b style=\"color:#0284c7;\">Amikacin</b>/<b style=\"color:#0284c7;\">Gentamicin</b>, <b style=\"color:#0284c7;\">Colistin</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": "Pharmacology"
     },
     {
@@ -19568,7 +19556,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ของยากลุ่ม Azoles (Fluconazole, Itraconazole, Voriconazole, Posaconazole) คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Lanosterol $14\\alpha$-demethylase (CYP51) ทำให้สร้าง Ergosterol ไม่ได้และสะสมสารพิษ Sterol แทน (ทุกตัวยับยั้ง CYP450, เสี่ยงพิษตับ และยืด QTc ยกเว้น Isavuconazole ทำให้ QTc สั้นลง)",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": "Pharmacology"
     },
     {
@@ -19580,7 +19568,7 @@ window.OFFLINE_CARDS = {
       "question": "การแยก Spectrum และข้อบ่งใช้เด่นของ Azoles แต่ละตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) คืออะไร?",
       "questionImage": "",
       "answer": "• Fluconazole: Candida (ยกเว้น C. krusei/บางส่วน C. glabrata), Cryptococcus (เข้า CSF ดีมาก, ไม่คลุม Aspergillus)\\n• Itraconazole: Histoplasmosis, Talaromyces marneffei, Onychomycosis (รูปแบบแคปซูลต้องกินพร้อมอาหาร/น้ำกรด; สารละลายกินท้องว่าง)\\n• Voriconazole: <b style=\"color:#16a34a;\">Drug of choice</b> สำหรับ Invasive Aspergillosis (ระวัง Visual disturbance, Hepatotox, CYP2C19/3A4 DI)\\n• Posaconazole/Isavuconazole: คลุม Mucorales (Mucormycosis) ด้วย",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": "Pharmacology"
     },
     {
@@ -19616,7 +19604,7 @@ window.OFFLINE_CARDS = {
       "question": "Acyclovir และ Valacyclovir ออกฤทธิ์ยับยั้งไวรัส Herpes (HSV, VZV) ด้วยกลไก 2 ขั้นตอนใด?",
       "questionImage": "",
       "answer": "ต้องถูก Viral thymidine kinase เปลี่ยนเป็น monophosphate ก่อน จากนั้นเอนไซม์เซลล์เจ้าบ้านเติมฟอสเฟตเป็น Triphosphate เพื่อยับยั้ง Viral DNA polymerase และเกิด Chain termination",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": "Pharmacology"
     },
     {
@@ -19640,7 +19628,7 @@ window.OFFLINE_CARDS = {
       "question": "Oseltamivir ออกฤทธิ์ต้านไวรัสไข้หวัดใหญ่ (Influenza A &amp; B) อย่างไร และควรเริ่มยาภายในกี่ชั่วโมง?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Neuraminidase ทำให้ไวรัสที่แบ่งตัวใหม่ไม่สามารถหลุดออกจากเซลล์เจ้าบ้านไปติดเซลล์อื่นได้ ควรเริ่มภายใน 48 ชม. แรกหลังมีอาการ",
-      "answerImage": "",
+      "answerImage": "images/struct_oseltamivir.png",
       "note": "Pharmacology"
     },
     {
@@ -19688,7 +19676,7 @@ window.OFFLINE_CARDS = {
       "question": "ข้อแตกต่างทางคลินิกและ ADR ระหว่าง TDF, TAF, AZT และ Abacavir (ABC) คืออะไร?",
       "questionImage": "",
       "answer": "• TDF: <b style=\"color:#dc2626;\">พิษต่อไต</b> (Fanconi syndrome) และกระดูกพรุน (BMD ลด); ใช้ร่วมรักษา HBV\\n• TAF: พิษไต/กระดูกน้อยกว่า TDF แต่อาจเพิ่มน้ำหนักและไขมัน\\n• AZT: <b style=\"color:#dc2626;\">กดไขกระดูก</b> (Anemia/Neutropenia)\\n• ABC: Fatal hypersensitivity -&gt; ต้องตรวจ HLA-B*57:01 ก่อนเริ่ม",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": "Pharmacology"
     },
     {
@@ -19712,7 +19700,7 @@ window.OFFLINE_CARDS = {
       "question": "ยากลุ่ม Integrase Strand Transfer Inhibitors (INSTIs: Dolutegravir, Bictegravir, Raltegravir) ออกฤทธิ์อย่างไร และมีปฏิกิริยาสำคัญใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Integrase ป้องกันการแทรกตัวของ Proviral DNA เข้า DNA ของเซลล์เจ้าบ้าน โดยจับ $\\text{Mg}^{2+}$ ที่ active site -&gt; จึงเกิด Chelation กับประจุบวก $\\text{Ca}^{2+}, \\text{Mg}^{2+}, \\text{Al}^{3+}, \\text{Fe}^{2+}$ (ต้องเว้นห่างยาลดกรด/แร่ธาตุ)",
-      "answerImage": "",
+      "answerImage": "images/struct_dolutegravir.png",
       "note": "Pharmacology"
     },
     {
@@ -19748,7 +19736,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Isoniazid</b> (INH) มีกลไกออกฤทธิ์ต้านวัณโรคอย่างไร และพิษหลัก 2 ข้อคืออะไร?",
       "questionImage": "",
       "answer": "Prodrug ที่ถูกกระตุ้นด้วยเอนไซม์ <b style=\"color:#7c3aed;\">KatG</b> ของเชื้อ เพื่อยับยั้งเอนไซม์ <b style=\"color:#7c3aed;\">InhA</b> ป้องกันการสังเคราะห์ Mycolic acid ที่ผนังเซลล์; พิษหลัก: <b style=\"color:#dc2626;\">Peripheral neuropathy</b> (ป้องกันด้วย <b style=\"color:#0284c7;\">Vitamin B6</b> 10–50 mg/วัน) และ Hepatotoxicity",
-      "answerImage": "",
+      "answerImage": "images/struct_isoniazid.png",
       "note": "Pharmacology"
     },
     {
@@ -19760,7 +19748,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Pyrazinamide</b> (PZA) ออกฤทธิ์ต้านวัณโรคในสภาวะใด และมีอาการไม่พึงประสงค์เด่น 2 ข้อใด?",
       "questionImage": "",
       "answer": "ถูก Pyrazinamidase ของเชื้อเปลี่ยนเป็น Pyrazinoic acid ออกฤทธิ์ดีในสภาวะกรดภายใน Macrophage; พิษเด่นคือ Hepatotoxicity รุนแรงสุดในกลุ่ม 1st-line และ Hyperuricemia/ปวดข้อ (แย่งขับกรดยูริกที่ท่อไต)",
-      "answerImage": "",
+      "answerImage": "images/struct_pyrazinamide.png",
       "note": "Pharmacology"
     },
     {
@@ -19772,7 +19760,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#0284c7;\">Ethambutol</b> (EMB) ออกฤทธิ์อย่างไร และ ADR ที่ต้องติดตามเป็นพิเศษคืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Arabinosyl transferase ป้องกันการสร้าง Arabinogalactan ที่ผนังเซลล์เชื้อวัณโรค (Bacteriostatic); เสี่ยง Optic neuritis (<b style=\"color:#dc2626;\">ตาบอดสีแดง-เขียว</b>, ลานสายตาแคบลง) ซึ่งเสี่ยงสูงขึ้นในผู้ป่วยไตวาย (ไม่มีพิษตับ)",
-      "answerImage": "",
+      "answerImage": "images/medchem_ethambutol.png",
       "note": "Pharmacology"
     },
     {
@@ -20230,7 +20218,7 @@ window.OFFLINE_CARDS = {
       "question": "เกิดปฏิสัมพันธ์ระหว่างยา (Drug Interaction) อย่างไรเมื่อรับประทาน Ibuprofen ร่วมกับ Low-dose Aspirin และมีแนวทางแก้ไขอย่างไร?",
       "questionImage": "",
       "answer": "Ibuprofen จะไปแย่งจับแบบแข่งขัน (Competitive inhibition) ที่ตำแหน่ง Acetylation site บนเอนไซม์ COX-1 ของเกล็ดเลือด ขัดขวางฤทธิ์ต้านเกล็ดเลือดของ Aspirin แก้ไขโดยให้รับประทาน Low-dose Aspirin ก่อน Ibuprofen อย่างน้อย 30 นาที",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": ""
     },
     {
@@ -20470,7 +20458,7 @@ window.OFFLINE_CARDS = {
       "question": "เพราะเหตุใดจึงไม่สามารถใช้โดปามีน (Dopamine) โดยตรงในการรักษาโรคพาร์กินสันได้?",
       "questionImage": "",
       "answer": "เพราะโดปามีนไม่สามารถผ่าน Blood-Brain Barrier: BBB ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -20506,7 +20494,7 @@ window.OFFLINE_CARDS = {
       "question": "Carbidopa มีกลไกสำคัญอย่างไรในการเสริมฤทธิ์ Levodopa?",
       "questionImage": "",
       "answer": "ยับยั้งการเปลี่ยน Levodopa เป็น Dopamine ในเนื้อเยื่อส่วนปลาย ทำให้ Levodopa เข้าสู่สมองได้มากขึ้น",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -20518,7 +20506,7 @@ window.OFFLINE_CARDS = {
       "question": "การให้ Carbidopa ร่วมกับ Levodopa ลดผลข้างเคียงของ Levodopa อย่างไร",
       "questionImage": "",
       "answer": "ลดการสร้างโดปามีนนอกสมอง",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -20710,7 +20698,7 @@ window.OFFLINE_CARDS = {
       "question": "Entacapone ต้องรับประทานสัมพันธ์กับยา Levodopa อย่างไร?",
       "questionImage": "",
       "answer": "ต้องรับประทานพร้อมกับยา Levodopa ในทุกๆ มื้อ",
-      "answerImage": "",
+      "answerImage": "images/struct_entacapone.png",
       "note": ""
     },
     {
@@ -21010,7 +20998,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาเพิ่มการเคลื่อนไหวของทางเดินอาหารชนิดใดที่ห้ามใช้ในผู้ป่วยพาร์กินสันเพราะทำให้เกิด Drug-induced parkinsonism",
       "questionImage": "",
       "answer": "Metoclopramide",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -21022,7 +21010,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาแก้คลื่นไส้ตัวใดที่ผ่าน BBB ได้น้อยมาก จึงสามารถใช้ลดอาการคลื่นไส้และช่วยเพิ่มความดันโลหิตได้",
       "questionImage": "",
       "answer": "Domperidone",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -21958,7 +21946,7 @@ window.OFFLINE_CARDS = {
       "question": "ปฏิกิริยาระหว่างยาของ Sodium Valproate เมื่อใช้ร่วมกับ Lamotrigine คืออะไรและต้องปรับยาอย่างไร?",
       "questionImage": "",
       "answer": "Valproate ยับยั้งกระบวนการ Glucuronidation ของ Lamotrigine ทำให้ระดับยา Lamotrigine สูงขึ้น 2 เท่า<br> ต้อง ลดขนาดยาเริ่มต้นของ Lamotrigine ลง 50% และปรับขึ้นช้าๆ เพื่อป้องกันการเกิดผื่นแพ้ SJS",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": ""
     },
     {
@@ -22462,7 +22450,7 @@ window.OFFLINE_CARDS = {
       "question": "Reversible AChE inhibitors: Physostigmine, Neostigmine, Pyridostigmine และ Donepezil ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Physostigmine (Tertiary amine): ผ่าน BBB ได้ -&gt; แก้ Anticholinergic toxicity ใน CNS\\n• Neostigmine / Pyridostigmine (Quaternary): ไม่ผ่าน BBB -&gt; รักษา Myasthenia gravis, Ileus, แก้ฤทธิ์ Non-depolarizing NMB\\n• Donepezil / Rivastigmine / Galantamine: ผ่าน BBB -&gt; รักษา Alzheimer&#039;s disease",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -22474,7 +22462,7 @@ window.OFFLINE_CARDS = {
       "question": "Edrophonium ใช้แยกภาวะ Myasthenic crisis ออกจาก Cholinergic crisis ในผู้ป่วย MG อย่างไร?",
       "questionImage": "",
       "answer": "ออกฤทธิ์สั้นมาก (5–15 นาที): เมื่อฉีดแล้วกล้ามเนื้อมีแรงขึ้น = Myasthenic crisis (ยาไม่พอ -&gt; เพิ่ม Pyridostigmine); หากอ่อนแรงลง/น้ำลายฟูมปาก = Cholinergic crisis (ยาเกิน -&gt; ให้ Atropine)",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -22534,7 +22522,7 @@ window.OFFLINE_CARDS = {
       "question": "ยีน CYP2D6 มีผลตรงกันข้ามระหว่างยา Prodrug (Codeine, Tramadol, Tamoxifen) กับยา Active form (TCAs, Metoprolol) อย่างไร?",
       "questionImage": "",
       "answer": "• Prodrug (Codeine -&gt; Morphine, Tamoxifen -&gt; Endoxifen): คนเป็น Poor metabolizer (PM) ยาไม่ได้ผล (Codeine ต้องระวัง Ultrarapid metabolizer ด้วย เพราะผลิต Morphine พุ่งจนกดการหายใจในเด็ก -&gt; ห้ามเด็ก $&lt;12$ ปี)\\n• Active form (Amitriptyline, Nortriptyline): คนเป็น PM ระดับยาสะสมเกิดพิษ",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": "CPIC / PGx"
     },
     {
@@ -22618,7 +22606,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกของระบบ Endocannabinoid ($CB_1$ vs $CB_2$ receptors) ในสมองและผลของ THC vs CBD?",
       "questionImage": "",
       "answer": "• $CB_1$ receptor (หนาแน่นใน CNS): ยับยั้งการหลั่งสารสื่อประสาทแบบ Retrograde; THC เป็น Partial agonist ที่ $CB_1$ ทำให้เมาเคลิ้ม (Psychoactive) ลดปวด ลดอาเจียน เพิ่มความอยากอาหาร\\n• $CB_2$ receptor (เซลล์ภูมิคุ้มกัน): ลดการอักเสบ; CBD จับ $CB_1/CB_2$ น้อยมาก (ไม่เมา) แต่ออกฤทธิ์ปรับ $5\\text{-HT}_{1A}$, TRPV1 และลดการสลาย Anandamide ช่วยต้านชักและลดวิตกกังวล",
-      "answerImage": "",
+      "answerImage": "images/comp_thc_cbd.png",
       "note": "Pharmacology / Cannabis 2567 (152)"
     },
     {
@@ -22642,7 +22630,7 @@ window.OFFLINE_CARDS = {
       "question": "จำแนกกลไกหลักของ Antiseizure Medications (ASMs) ทุกกลุ่ม (Na+ blocker, T-type Ca2+, SV2A, GABAergic, Broad-spectrum)?",
       "questionImage": "",
       "answer": "• $Na^+$ channel blockers (Fast inactivation): Phenytoin, Carbamazepine, Oxcarbazepine, Lamotrigine; (Slow inactivation): Lacosamide\\n• T-type $Ca^{2+}$ blocker: Ethosuximide (ใช้เฉพาะ Absence <b style=\"color:#dc2626;\">seizure</b>!)\\n• $\\alpha_2\\delta$ $Ca^{2+}$ subunit: Gabapentin, Pregabalin\\n• SV2A modulator: Levetiracetam, Brivaracetam\\n• GABA enhancers: Phenobarbital, Benzodiazepines, Vigabatrin (GABA-T inhibitor), Tiagabine\\n• Multimodal / Broad-spectrum: Valproate, Topiramate, Zonisamide, Perampanel (AMPA antagonist)",
-      "answerImage": "",
+      "answerImage": "images/struct_phenytoin.png",
       "note": "Pharmacology / Epilepsy"
     },
     {
@@ -22678,7 +22666,7 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบ Carbamazepine vs Oxcarbazepine (ความต่างเรื่อง CYP450, Autoinduction, Hyponatremia และ HLA-B*15:02)?",
       "questionImage": "",
       "answer": "• Carbamazepine: Strong CYP3A4/UGT inducer และเกิด Autoinduction (กระตุ้นการสลายตัวเองใน 3–5 สัปดาห์ ทำให้ต้องปรับเพิ่มขนาด!), มีพิษต่อตับ/ไขกระดูก (<b style=\"color:#dc2626;\">Aplastic anemia</b>), SIADH, ต้องตรวจ HLA-B*15:02\\n• Oxcarbazepine (Prodrug -&gt; Licarbazepine): ไม่ค่อยเกิด Autoinduction และรบกวน CYP น้อยกว่ามาก (แต่ยังลดระดับ OCP ได้!), เกิด Hyponatremia (SIADH) บ่อยกว่า Carbamazepine!, และยังเสี่ยง HLA-B*15:02 (Cross-reactivity 25–30%)",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "Pharmacology / Epilepsy (227)"
     },
     {
@@ -22702,7 +22690,7 @@ window.OFFLINE_CARDS = {
       "question": "ยากลุ่ม Non-ergot Dopamine Agonists (Pramipexole, Ropinirole, Rotigotine) เทียบกับ Levodopa/Carbidopa ในโรคพาร์กินสัน?",
       "questionImage": "",
       "answer": "• Levodopa/Carbidopa: ประสิทธิภาพสูงสุดในการแก้ Bradykinesia; Carbidopa ยับยั้ง Peripheral AADC ลดคลื่นไส้; กินนาน 5 ปีเกิด &#039;Wearing-off&#039; และ &#039;Dyskinesia&#039; (เลี่ยงกินพร้อมมื้อโปรตีนสูงเพราะแย่งตัวพา LAT1 ดูดซึมในลำไส้และสมอง!)\\n• Dopamine Agonists (Pramipexole/Ropinirole/Rotigotine patch): ชะลอการเกิด Dyskinesia ในคนอายุน้อย แต่เสี่ยงมากเรื่อง Impulse Control Disorders (ติดพนัน ซื้อของ เซ็กส์), Sleep attacks (หลับในกระทันหัน!), ประสาทหลอน และความดันตก",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": "Pharmacology / Parkinson"
     },
     {
@@ -22834,7 +22822,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาที่ใช้รักษา Myasthenia Gravis (Pyridostigmine) และวิธีแยก Cholinergic Crisis vs Myasthenic Crisis (Edrophonium / อาการ)?",
       "questionImage": "",
       "answer": "• Pyridostigmine: Reversible AChE inhibitor (ไม่ผ่าน BBB) เพิ่ม ACh ที่ Neuromuscular junction\\n• Myasthenic crisis (ยาไม่พอ/ติดเชื้อกระตุ้น): อ่อนแรงหายใจล้มเหลว รูม่านตาขยาย ท้องผูก (ดีขึ้นเมื่อได้ Edrophonium)\\n• Cholinergic crisis (ยาเกินขนาด): อ่อนแรง + SLUDGE (น้ำลาย/น้ำตาไหล ปัสสาวะ/อุจจาระราด หัวใจเต้นช้า รูม่านตาหด Miosis) -&gt; แก้ด้วย Atropine + หยุด AChEI ชั่วคราว",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -22858,7 +22846,7 @@ window.OFFLINE_CARDS = {
       "question": "สารสกัดกัญชาทางการแพทย์ (THC vs CBD): ปฏิกิริยาระหว่างยา (CYP450 Interactions) ที่สำคัญที่สุดตามคำแนะนำไทย 2567?",
       "questionImage": "",
       "answer": "• CBD ยับยั้ง CYP2C19 และ CYP3A4 อย่างแรง -&gt; ทำให้ระดับ Clobazam (และ Active metabolite N-desmethylclobazam) พุ่งสูงหลายเท่าจนง่วงซึมมาก, เพิ่มระดับ Warfarin (INR พุ่ง!), Tacrolimus, Valproate (ตับอักเสบเพิ่ม!)\\n• THC ยับยั้ง/ใช้ CYP2C9, CYP3A4 และควันกัญชาเหนี่ยวนำ CYP1A2 -&gt; ระวังคู่ Warfarin, Fluoroquinolones, Dihydropyridines, Opioids และ Benzodiazepines (เสริมฤทธิ์กดประสาท)",
-      "answerImage": "",
+      "answerImage": "images/comp_thc_cbd.png",
       "note": "Pharmacology / Cannabis 2567 (152)"
     },
     {
@@ -23352,7 +23340,7 @@ window.OFFLINE_CARDS = {
       "question": "Cytisine มีกลไกการออกฤทธิ์ (MOA) อย่างไร?",
       "questionImage": "",
       "answer": "เป็น α4β2 Nicotinic Acetylcholine Receptor Partial Agonist (โครงสร้างต้นแบบของ Varenicline) กระตุ้นหลั่ง Dopamine เล็กน้อยเพื่อบรรเทาอาการอยาก/ถอน (Agonist) พร้อมบล็อกไม่ให้นิโคตินมาจับ (Antagonist)",
-      "answerImage": "",
+      "answerImage": "images/struct_cytisine.png",
       "note": ""
     },
     {
@@ -24012,7 +24000,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกของ GABA-A receptor (Pentamer) และการออกฤทธิ์ที่ต่างกันระหว่าง Benzodiazepines vs Barbiturates vs Z-drugs?",
       "questionImage": "",
       "answer": "GABA-A เป็น $Cl^-$ ion channel (Hyperpolarization):\\n• Benzodiazepines: จับที่จุด Allosteric ($\\alpha-\\gamma$ subunit) เพิ่ม &#039;ความถี่&#039; (Frequency) การเปิดช่อง $Cl^-$ (ต้องมี GABA อยู่ด้วยจึงมี Ceiling effect ปลอดภัยกว่า)\\n• Barbiturates: เพิ่ม &#039;ระยะเวลา&#039; (Duration) การเปิดช่อง $Cl^-$ และเปิดได้เองเมื่อขนาดสูง -&gt; กดการหายใจถึงตาย!\\n• Z-drugs (Zolpidem, Zopiclone): จับจำเพาะ $\\alpha_1$ subunit เด่นเรื่องหลับ",
-      "answerImage": "",
+      "answerImage": "images/comp_bzd_lot.png",
       "note": "Psychiatric Physiology"
     },
     {
@@ -24120,7 +24108,7 @@ window.OFFLINE_CARDS = {
       "question": "TCAs (Amitriptyline, Nortriptyline) และ MAOIs: เหตุใด Nortriptyline จึงปลอดภัยกว่า Amitriptyline และกฎ Washout เมื่อเปลี่ยนยา MAOI?",
       "questionImage": "",
       "answer": "• Nortriptyline (Secondary amine) มีฤทธิ์ Anticholinergic ($\\alpha_1$/H1) และความดันตกน้อยกว่า Amitriptyline (Tertiary amine) จึงเหมาะกับผู้สูงอายุมากกว่า; พิษเกินขนาดของ TCA ทำให้ QRS กว้าง <b style=\"color:#dc2626;\">ชัก</b> หัวใจเต้นผิดจังหวะ -&gt; แก้ด้วย IV $\\text{NaHCO}_3$\\n• MAOIs: ห้ามกินอาหารที่มี Tyramine สูง (ชีส ไวน์แดง เนื้อหมัก) เสี่ยง Hypertensive crisis; และต้องเว้น Washout 14 วันเมื่อสลับกับ SSRI/SNRI (และต้องเว้น 5 สัปดาห์หลังหยุด Fluoxetine ก่อนเริ่ม MAOI!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tca_amitriptyline_nortriptyline.png",
       "note": "Pharmacology"
     },
     {
@@ -24228,7 +24216,7 @@ window.OFFLINE_CARDS = {
       "question": "Valproate (Divalproex), Carbamazepine และ Lamotrigine ใน Bipolar disorder: ข้อห้าม/ADR สำคัญที่สุดของแต่ละตัวคืออะไร?",
       "questionImage": "",
       "answer": "• Valproate: Teratogen รุนแรงที่สุด (Neural tube defect/IQ ต่ำ — ห้ามในหญิงวัยเจริญพันธุ์หากเลี่ยงได้!), Hepatotoxicity, Pancreatitis, Hyperammonemic encephalopathy (แก้ด้วย L-Carnitine), PCOS, <b style=\"color:#dc2626;\">Thrombocytopenia</b>\\n• Carbamazepine: ตรวจ HLA-B*15:02 (SJS/TEN), Autoinduction (CYP3A4 เร่งเผาผลาญตัวเองใน 3–5 สัปดาห์ + ลดระดับ OCP/Warfarin!), SIADH/Hyponatremia, <b style=\"color:#dc2626;\">Aplastic anemia</b>\\n• Lamotrigine: ต้องไต่ขนาดช้ามาก! (Starter kit; ลดขนาดลงครึ่งหนึ่งถ้ากินร่วมกับ Valproate เพราะ Valproate ยับยั้ง Glucuronidation ทำระดับพุ่ง 2 เท่า -&gt; เสี่ยง SJS/TEN)",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "Pharmacology / CANMAT (317)"
     },
     {
@@ -24240,7 +24228,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใด Benzodiazepines กลุ่ม &#039;LOT&#039; (Lorazepam, Oxazepam, Temazepam) จึงปลอดภัยกว่า Diazepam/Alprazolam ในผู้ป่วยโรคตับและผู้สูงอายุ?",
       "questionImage": "",
       "answer": "กลุ่ม LOT ถูกเมตาบอไลต์ผ่าน Phase II Glucuronidation (UGT) เท่านั้นและไม่มี Active metabolite จึงไม่คั่งในผู้ป่วยตับแข็ง (ไม่ต้องใช้ CYP450); ต่างจาก Diazepam / Chlordiazepoxide ที่มี Active metabolites ค่าครึ่งชีวิตยาวมาก (สะสมทำให้ง่วงล้มในสูงอายุ/ตับเสื่อม)",
-      "answerImage": "",
+      "answerImage": "images/comp_bzd_lot.png",
       "note": "Pharmacology"
     },
     {
@@ -24324,7 +24312,7 @@ window.OFFLINE_CARDS = {
       "question": "การแก้ฤทธิ์ Anticholinergic Toxicity (&#039;Hot as a hare, Blind as a bat, Dry as a bone, Red as a beet, Mad as a hatter&#039;) จากยา TCA/Antihistamines/Antipsychotics?",
       "questionImage": "",
       "answer": "ให้ Physostigmine IV (Cholinesterase inhibitor ที่ผ่าน BBB เข้าสมองได้ — แยกกับ Neostigmine ที่ไม่ผ่านสมอง!) แต่ต้องระวังหากเกิดจาก TCA เกินขนาดที่มี QRS กว้าง/Cardiac conduction defect <b style=\"color:#dc2626;\">ห้ามใช้</b> Physostigmine เพราะอาจเกิด Asystole/<b style=\"color:#dc2626;\">ชัก</b> -&gt; ใช้ $\\text{NaHCO}_3$ แทน!",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -24540,7 +24528,7 @@ window.OFFLINE_CARDS = {
       "question": "[Pregnancy &amp; Psychiatry] ยาจิตเวชตัวใดที่มี Teratogenic risk สูงที่สุดควรเลี่ยงในหญิงตั้งครรภ์ vs ตัวที่ปลอดภัยกว่า?",
       "questionImage": "",
       "answer": "• เสี่ยงสูง/ควรเลี่ยง: Valproate (ห้ามเด็ดขาด — NTD 1–2% + พัฒนาการสมองช้า), Paroxetine (ASD/VSD หัวใจทารก), Lithium ในไตรมาสแรก (Ebstein anomaly), Carbamazepine/Phenytoin\\n• ปลอดภัยกว่า: Sertraline, Fluoxetine, Lamotrigine (แต่ต้องติดตามระดับยาเพิ่มขนาดช่วงตั้งครรภ์เพราะ Clearance พุ่ง!), Haloperidol/Quetiapine/Olanzapine ในโรคจิตเภท",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "CANMAT / NICE Perinatal"
     },
     {
@@ -24674,7 +24662,7 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบคุณสมบัติทางเภสัชจลนศาสตร์ของ Budesonide, Fluticasone และ Ciclesonide?",
       "questionImage": "",
       "answer": "▶ 1. Budesonide:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>First-pass metabolism สูง (90%) มีความปลอดภัยและข้อมูลสะสมยาวนานที่สุดในหญิงตั้งครรภ์<br> <br> ▶ 2. Fluticasone propionate:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>มี Lipophilicity สูงมาก First-pass metabolism &gt; 99% ทำให้ยาที่ถูกกลืนมี Systemic Bioavailability ต่ำมาก (&lt; 1%)<br> <br> ▶ 3. Ciclesonide:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>เป็น Prodrug ถูกกระตุ้นเป็น Active metabolite โดยเอนไซม์ Esterase ในเนื้อเยื่อปอดเท่านั้น ช่วยลด Local ADR ในช่องปากได้ดีที่สุด",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -24710,7 +24698,7 @@ window.OFFLINE_CARDS = {
       "question": "เพราะเหตุใด Formoterol จึงถูกนำมาใช้เป็น Reliever ในแนวทาง GINA ได้ แต่ Salmeterol ห้ามใช้เป็น Reliever?",
       "questionImage": "",
       "answer": "▶ ข้อแตกต่างสำคัญของ Formoterol vs Salmeterol:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>1. Formoterol:<br>  ✦ Onset รวดเร็วมาก (1-3 นาที) เทียบเท่ากับ SABA (Salbutamol)<br>  ✦ Duration ยาวนาน 12 ชั่วโมง<br>  ✦ มีคุณสมบัติ Moderate Lipophilicity และเป็น Full/High-efficacy Partial Agonist จึงออกฤทธิ์ได้ทันทีเมื่อมีอาการเหนื่อยฉุกเฉิน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>2. Salmeterol:<br>  ✦ Onset ช้ามาก (15-30 นาที) เนื่องจากมีสายโซ่ยาวจับกับ Exosite<br>  ✦ ห้ามใช้เป็น Reliever บรรเทาอาการฉับพลันเด็ดขาด ใช้ได้เฉพาะ Maintenance เท่านั้น",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -24866,7 +24854,7 @@ window.OFFLINE_CARDS = {
       "question": "การจัดการโรคหืดในหญิงตั้งครรภ์ (Asthma in Pregnancy): หลักการและยาทางเลือกแรกคืออะไร?",
       "questionImage": "",
       "answer": "▶ หลักการและยาในหญิงตั้งครรภ์:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>กฎเหล็ก: &#039;การคุมหอบหืดให้สงบ มีความปลอดภัยต่อทารกมากกว่าความเสี่ยงจากยาพ่น&#039; ภาวะ Hypoxia ทำให้ทารกแท้ง คลอดก่อนกำหนด หรือพิการได้<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Inhaled Corticosteroid (ICS) ตัวเลือกแรก: Budesonide (มีข้อมูลความปลอดภัยสะสมยาวนานที่สุดในมนุษย์)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Short-Acting Beta-2 Agonist (Reliever): Salbutamol ปลอดภัยสำหรับบรรเทาอาการฉุกเฉิน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>LABA: Formoterol หรือ Salmeterol สามารถใช้ร่วมกับ ICS ได้อย่างปลอดภัยหากจำเป็น",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -24998,7 +24986,7 @@ window.OFFLINE_CARDS = {
       "question": "ICS",
       "questionImage": "",
       "answer": "Budesonide, Fluticasone propionate, Fluticasone furoate, Beclomethasone, Ciclesonide",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -25466,7 +25454,7 @@ window.OFFLINE_CARDS = {
       "question": "ความแตกต่างสำคัญระหว่าง LABA 2 ตัวหลัก: Formoterol vs Salmeterol (และ Ultra-LABA: Indacaterol, Olodaterol, Vilanterol) คืออะไร?",
       "questionImage": "",
       "answer": "• Formoterol: ออกฤทธิ์เร็ว (1–3 นาที) และนาน 12 ชม. -&gt; ใช้ได้ทั้ง Maintenance และ Reliever (AIR/MART) ร่วมกับ ICS!\\n• Salmeterol: ออกฤทธิ์ช้า (15–30 นาที) -&gt; ห้ามใช้บรรเทาอาการฉับพลัน\\n• Ultra-LABA: ออกฤทธิ์นาน 24 ชม. พ่นวันละครั้ง",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -25502,7 +25490,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการออกฤทธิ์ต้านการอักเสบของ Inhaled Corticosteroids (ICS: Budesonide, Fluticasone, Beclomethasone, Ciclesonide) คืออะไร?",
       "questionImage": "",
       "answer": "จับ Glucocorticoid receptor ในไซโตพลาซึมแล้วเข้าสู่นิวเคลียส ยับยั้งการถอดรหัสยีนสารอักเสบ (NF-$\\kappa$B, AP-1) และลด Eosinophils/Mast cells + เพิ่มจำนวน $\\beta_2$-receptors บนหลอดลม (ช่วยเสริมฤทธิ์ LABA)",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -25514,7 +25502,7 @@ window.OFFLINE_CARDS = {
       "question": "ADR เฉพาะที่ vs ทั่วร่างกายของ ICS คืออะไร และ Ciclesonide มีจุดเด่นลดเชื้อราในช่องปากอย่างไร?",
       "questionImage": "",
       "answer": "• เฉพาะที่: Oropharyngeal candidiasis (เชื้อราในช่องปาก -&gt; บ้วนปากด้วยน้ำสะอาดทันทีหลังพ่นและใช้ Spacer กับ pMDI) และเสียงแหบ (Dysphonia)\\n• ทั่วร่างกาย (ขนาดสูงนาน): กดการเจริญเติบโตเด็กชั่วคราว, ต้อกระจก/ต้อหิน, กระดูกพรุน, และ Pneumonia ใน COPD\\n• Ciclesonide: Prodrug ที่ถูก Esterase ในปอดกระตุ้น จึงเกิดเชื้อราในปากน้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -25526,7 +25514,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใด Fluticasone (เทียบกับ Budesonide) ในผู้ป่วย COPD จึงสัมพันธ์กับความเสี่ยง Pneumonia สูงกว่าเล็กน้อยและมี DI กับ Ritonavir?",
       "questionImage": "",
       "answer": "Fluticasone จับตัวรับแน่นกว่าและอยู่ในปอดนานกว่า (Lipophilic สูง) จึงกดภูมิเฉพาะที่มากขึ้นเล็กน้อย และถูกกำจัดผ่าน CYP3A4 เท่านั้น -&gt; หากใช้ร่วมกับ Ritonavir / Cobicistat (Strong CYP3A4i) ระดับ Fluticasone พุ่งเกิด Iatrogenic Cushing&#039;s syndrome (ควรเปลี่ยนเป็น Beclomethasone หรือลดขนาด Budesonide)",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -25960,7 +25948,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาคุมกำเนิดที่มีส่วนประกอบของโปรเจสติน Drospirenone มีข้อควรระวังเรื่องเกลือแร่ในเลือดอย่างไร?",
       "questionImage": "",
       "answer": "อาจทำให้ระดับโพแทสเซียมในเลือดสูง (Hyperkalemia) จากฤทธิ์ Antimineralocorticoid<br> ต้องระวังเป็นพิเศษในผู้ที่ใช้ร่วมกับยากลุ่ม ACEIs, ARBs หรือยาขับปัสสาวะ Spironolactone",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": ""
     },
     {
@@ -26008,7 +25996,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาคุมกำเนิดฉุกเฉินชนิด Ulipristal acetate (Ella 30 mg) มีจุดเด่นเหนือยา Levonorgestrel อย่างไร?",
       "questionImage": "",
       "answer": "สามารถรับประทานได้ภายใน 120 ชั่วโมง (5 วัน) หลังมีเพศสัมพันธ์โดยประสิทธิภาพไม่ลดลง<br> และยังคงมีประสิทธิผลดีในสตรีที่มีน้ำหนักตัวเกินหรือภาวะอ้วน",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": ""
     },
     {
@@ -26788,7 +26776,7 @@ window.OFFLINE_CARDS = {
       "question": "ส่วนประกอบและข้อแตกต่างของ Progestin รุ่นต่างๆ ในยาเม็ดคุมกำเนิดชนิดฮอร์โมนรวม (COCs: Levonorgestrel vs Desogestrel/Gestodene vs Drospirenone vs Cyproterone)?",
       "questionImage": "",
       "answer": "• Gen 2 (Levonorgestrel): มีฤทธิ์ Androgenic บ้าง แต่ความเสี่ยงลิ่มเลือด (VTE) &#039;ต่ำที่สุด&#039; -&gt; เหมาะเป็นตัวเลือกแรก\\n• Gen 3 (Desogestrel, Gestodene) &amp; Gen 4 (Drospirenone — มีฤทธิ์ Antimineralocorticoid/Anti-androgen ระวัง $\\text{K}^+$ สูง!) &amp; Cyproterone (Diane-35 ต้านสิว/ขนดกแรงสุด): เสี่ยง VTE สูงกว่า Gen 2 ~1.5–2 เท่า (ไม่ควรใช้ Diane-35 เพื่อคุมกำเนิดทั่วไปในผู้ไม่มีสิว/ขนดก)",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": "Pharmacology / RTCOG Contraception"
     },
     {
@@ -26824,7 +26812,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาคุมกำเนิดฉุกเฉิน (Emergency Contraception): Levonorgestrel 1.5 mg vs Ulipristal acetate 30 mg vs Copper IUD ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Levonorgestrel (1.5 mg ครั้งเดียว): กินเร็วสุดภายใน 72 ชม. (ประสิทธิผลลดลงในคนน้ำหนัก/BMI สูง $\\geq 25\\text{–}30$)\\n• Ulipristal acetate (30 mg PRM): ประสิทธิผลสูงกว่าและใช้ได้นานถึง 120 ชม. (5 วัน) ไม่ลดลงมากในคนอ้วน (แต่ต้องรอ 5 วันหลังกิน Ulipristal ก่อนเริ่ม COC/POP ต่อ!)\\n• Copper IUD: ใส่ได้ถึง 5 วันและประสิทธิผลสูงสุด (&gt;99%) ไม่ว่าน้ำหนักเท่าใด",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": "Pharmacology"
     },
     {
@@ -27606,7 +27594,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาหยอดตาลดความดันลูกตากลุ่ม Carbonic anhydrase inhibitors (เช่น Dorzolamide) มีข้อควรระวังเรื่องการแพ้ยาอย่างไร?",
       "questionImage": "",
       "answer": "มีโครงสร้างเป็นอนุพันธ์ของซัลฟา (Sulfonamide-derived drug)<br> ต้องระมัดระวังหรือหลีกเลี่ยงในผู้ป่วยที่มีประวัติแพ้ยากลุ่ม Sulfa รุนแรง",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": ""
     },
     {
@@ -27690,7 +27678,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาหยอดตา <b style=\"color:#16a34a;\">First-line</b> สำหรับต้อหินมุมเปิด (Open-angle glaucoma) คือกลุ่มใด และออกฤทธิ์อย่างไร?",
       "questionImage": "",
       "answer": "Prostaglandin analogs (เช่น Latanoprost, Travoprost, Bimatoprost) — เพิ่มการระบายน้ำตาทาง Uveoscleral outflow",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": ""
     },
     {
@@ -27702,7 +27690,7 @@ window.OFFLINE_CARDS = {
       "question": "ผลข้างเคียงเฉพาะตัวของยาหยอดตากลุ่ม Prostaglandin analogs (เช่น Latanoprost) ที่ต้องแจ้งผู้ป่วยคืออะไร?",
       "questionImage": "",
       "answer": "ขนตายาวและหนาขึ้น, สีม่านตาเข้มขึ้นถาวร (Iris pigmentation), และผิวหนังรอบตาคล้ำ",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": ""
     },
     {
@@ -27954,7 +27942,7 @@ window.OFFLINE_CARDS = {
       "question": "สรุปกลไกยาลดความดันลูกตา (Glaucoma) ทั้ง 6 กลุ่มหลัก: กลุ่มใดลดการ &#039;สร้าง&#039; น้ำตา vs เพิ่มการ &#039;ระบาย&#039; น้ำตา?",
       "questionImage": "",
       "answer": "• ลดการสร้าง (Decrease Aqueous Inflow): 1) Beta-blockers ($\\beta$-blocker: Timolol, Betaxolol) 2) Carbonic Anhydrase Inhibitors (Dorzolamide, Brinzolamide, Acetazolamide)\\n• เพิ่มการระบาย (Increase Outflow): 3) Prostaglandin analogs (Latanoprost, Bimatoprost — Uveoscleral) 4) Cholinergics/Miotics (Pilocarpine — Trabecular) 5) Rho-kinase inhibitors (Netarsudil — Trabecular + ลดสร้าง + ลดแรงต้านหลอดเลือดดำ)\\n• ออกฤทธิ์ทั้งสองทาง (ลดสร้าง + เพิ่ม Uveoscleral outflow): 6) $\\alpha_2$-agonists (Brimonidine, Apraclonidine)",
-      "answerImage": "",
+      "answerImage": "images/struct_pilocarpine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -27966,7 +27954,7 @@ window.OFFLINE_CARDS = {
       "question": "Prostaglandin Analogs (Latanoprost, Travoprost, Bimatoprost, Tafluprost): เหตุใดจึงเป็น 1st-line ใน POAG และ ADR เฉพาะตัวของตา?",
       "questionImage": "",
       "answer": "ลด IOP ได้แรงที่สุด (25–33%) หยอดวันละ 1 ครั้งก่อนนอน (เพิ่ม Uveoscleral outflow); ผลข้างเคียงเฉพาะทางตา:\\n1) สีม่านตาเข้มขึ้นถาวร (Iris hyperpigmentation — เด่นในตาสีน้ำตาลอ่อน/เขียว)\\n2) ขนตายาว หนา ดกดำ และผิวรอบดวงตาคล้ำ (Periorbital pigmentation)\\n3) ไขมันเบ้าตายุบ (Periorbital fat atrophy), ตาแดง (Conjunctival hyperemia), Cystoid macular edema (ในผู้ผ่าตัดต้อกระจก)\\n• Latanoprost ขวดที่ยังไม่เปิดต้องแช่เย็น ($2\\text{–}8^\\circ\\text{C}$); เปิดแล้วเก็บอุณหภูมิห้องได้ 4–6 สัปดาห์",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -27978,7 +27966,7 @@ window.OFFLINE_CARDS = {
       "question": "Ophthalmic Beta-blockers (Timolol, Betaxolol): ข้อห้ามทางระบบ (Systemic CIs) และวิธีหยอดตาเพื่อลดการดูดซึมเข้ากระแสเลือด?",
       "questionImage": "",
       "answer": "แม้เป็นยาหยอดตาแต่ดูดซึมผ่านท่อน้ำตา (Nasolacrimal duct) เข้ากระแสเลือดได้ (หลีกเลี่ยง First-pass metabolism!):\\n• Timolol (Non-selective $\\beta_1/\\beta_2$): ห้ามใช้ใน Asthma, Severe COPD, Bradycardia, 2nd/3rd-degree AV block, Decompensated HF! (Betaxolol เป็น $\\beta_1$-selective ปลอดภัยต่อปอดมากกว่าแต่ลด IOP น้อยกว่า)\\n• เทคนิคกันยาเข้าเลือด: กดหัวตา (Punctal occlusion / Nasolacrimal occlusion) + หลับตาเบาๆ นาน 1–2 นาทีหลังหยอด!",
-      "answerImage": "",
+      "answerImage": "images/struct_timolol.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -27990,7 +27978,7 @@ window.OFFLINE_CARDS = {
       "question": "Alpha-2 Agonists (Brimonidine, Apraclonidine): ข้อห้ามในเด็กเล็กและการแพ้ยาปฏิสัมพันธ์กับ MAOIs?",
       "questionImage": "",
       "answer": "• <b style=\"color:#dc2626;\">ห้ามใช้</b> Brimonidine ในเด็กอายุ $&lt; 2$ ปี (และระวังใน $&lt;6$ ปี) เพราะยาผ่าน Blood-Brain Barrier กด CNS อย่างรุนแรง (ง่วงซึม หยุดหายใจ หัวใจเต้นช้า ความดันตก!)\\n• ห้ามใช้ในผู้ที่กิน MAO inhibitors เสี่ยง Hypertensive crisis; ADR พบบ่อยคือ ตาแดงแพ้เรื้อรัง (Allergic follicular conjunctivitis) ปากแห้ง ง่วงซึม",
-      "answerImage": "",
+      "answerImage": "images/struct_brimonidine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -28002,7 +27990,7 @@ window.OFFLINE_CARDS = {
       "question": "Carbonic Anhydrase Inhibitors (CAIs): เทียบ Topical (Dorzolamide, Brinzolamide) vs Oral (Acetazolamide) ด้านจุดเด่นและข้อห้าม?",
       "questionImage": "",
       "answer": "• Topical: Dorzolamide (แสบตากว่า เพราะ pH ต่ำ) และ Brinzolamide (Suspension เขย่าขวดก่อนหยอด, อาจตาพร่าชั่วคราว); หยอด 2–3 ครั้ง/วัน\\n• Oral Acetazolamide: ลด IOP เร็วที่สุด (ใช้กู้วิกฤต Acute angle-closure glaucoma!) แต่เกิดชามือ-เท้า-รอบปาก (Paresthesia), Hypokalemia, Metabolic acidosis, นิ่วไต; ข้อห้าม/ระวังในผู้แพ้ Sulfonamide รุนแรง, ไต/<b style=\"color:#dc2626;\">ตับวาย</b>, และปิดมุมเรื้อรัง (ห้ามใช้ระยะยาวใน Angle-closure ที่ไม่ผ่าตัด!)",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -28014,7 +28002,7 @@ window.OFFLINE_CARDS = {
       "question": "Pilocarpine (Cholinergic/Miosis) และ Netarsudil (Rho-kinase inhibitor): กลไก ข้อบ่งชี้เฉพาะ และ ADR?",
       "questionImage": "",
       "answer": "• Pilocarpine (Direct muscarinic agonist): หดรูม่านตาและดึง Ciliary muscle เปิดมุมตา -&gt; ใช้ใน Acute angle-closure glaucoma เพื่อปลดล็อก Pupillary block (หยุดใช้เมื่อ IOP ลดลงมากพอไม่ได้ผลถ้า $&gt; 40\\text{–}50$ mmHg เพราะ Sphincter ขาดเลือด!); ADR: ปวดคิ้ว ตาพร่ามืดตอนกลางคืน สายตาสั้น (Accommodative spasm), เสี่ยง Retinal detachment\\n• Netarsudil (วันละครั้งก่อนนอน): ยับยั้ง Rho kinase เพิ่ม Trabecular outflow; ADR เด่นคือ ตาแดงมากและ Cornea verticillata (ลายวนที่กระจกตาไม่กระทบการมองเห็น)",
-      "answerImage": "",
+      "answerImage": "images/struct_pilocarpine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -28472,7 +28460,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาชนิดใดใช้เป็นสารป้องกันพิษต่อหัวใจจาก Doxorubicin?",
       "questionImage": "",
       "answer": "Dexrazoxane (Zinecard)<br> ทำหน้าที่เป็น Iron chelator ดักจับธาตุเหล็กเพื่อป้องกันการเกิดอนุมูลอิสระ",
-      "answerImage": "",
+      "answerImage": "images/struct_dexrazoxane.png",
       "note": ""
     },
     {
@@ -28592,7 +28580,7 @@ window.OFFLINE_CARDS = {
       "question": "สารเมแทบอไลต์ใดของ Cyclophosphamide และ Ifosfamide ที่ก่อพิษต่อกระเพาะปัสสาวะ?",
       "questionImage": "",
       "answer": "Acrolein<br> เป็นสารพิษที่ระคายเคืองและกัดเซาะเยื่อบุกระเพาะปัสสาวะโดยตรง",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -28616,7 +28604,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดการให้ยา Ifosfamide จึงจำเป็นต้องให้ยา Mesna ร่วมด้วยเสมอทุกครั้ง?",
       "questionImage": "",
       "answer": "Ifosfamide สร้างสาร Acrolein ปริมาณสูงกว่า Cyclophosphamide ถึง 3-4 เท่า<br> จึงบังคับให้ยา Mesna ในขนาด 60-100% ของขนาดยา Ifosfamide ทุกรอบการรักษา",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -29432,7 +29420,7 @@ window.OFFLINE_CARDS = {
       "question": "Capecitabine (Xeloda) เปลี่ยนเป็น 5-Fluorouracil ในร่างกายได้อย่างไร?",
       "questionImage": "",
       "answer": "เป็น Oral Prodrug ที่ถูกเอนไซม์ Thymidine Phosphorylase ในเซลล์มะเร็งเปลี่ยนเป็น 5-FU<br> รับประทานวันละ 2 ครั้งหลังอาหารเช้าและเย็น นาน 14 วัน เว้น 7 วันต่อรอบ",
-      "answerImage": "",
+      "answerImage": "images/struct_capecitabine.png",
       "note": ""
     },
     {
@@ -29732,7 +29720,7 @@ window.OFFLINE_CARDS = {
       "question": "Abiraterone Acetate (Zytiga) มีกลไกการยับยั้งมะเร็งต่อมลูกหมากอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ CYP17 (17alpha-hydroxylase และ C17,20-lyase) แบบถาวร<br> บล็อกการสังเคราะห์ฮอร์โมนแอนโดรเจนจากทั้งอัณฑะ ต่อมหมวกไต และจากตัวก้อนมะเร็งเอง",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": ""
     },
     {
@@ -29744,7 +29732,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดการให้ยา Abiraterone จึงต้องรับประทานคู่กับยา Prednisone เสมอ?",
       "questionImage": "",
       "answer": "การยับยั้ง CYP17 ทำให้ฮอร์โมน ACTH หลั่งสูงขึ้น ส่งผลให้เกิด Mineralocorticoid Excess<br> (ความดันโลหิตสูง, โพแทสเซียมต่ำ, บวมน้ำ) การให้ Prednisone ช่วยกดการหลั่ง ACTH",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": ""
     },
     {
@@ -30092,7 +30080,7 @@ window.OFFLINE_CARDS = {
       "question": "ยา Mesna ใช้ป้องกันพิษจากยาเคมีบำบัดตัวใด และออกฤทธิ์ด้วยกลไกใด?",
       "questionImage": "",
       "answer": "ป้องกัน Hemorrhagic cystitis จาก Cyclophosphamide และ Ifosfamide โดยจับกับ Acrolein ในกระเพาะปัสสาวะ",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -30248,7 +30236,7 @@ window.OFFLINE_CARDS = {
       "question": "จำแนก Dose-Limiting Toxicities (DLTs) และ Antidote/ป้องกันเฉพาะตัวของยาเคมีบำบัดคลาสสิก 6 ตัวหลัก?",
       "questionImage": "",
       "answer": "• Doxorubicin (Anthracycline): Cardiotoxicity (สะสมเกิน 450–550 mg/m² -&gt; ป้องกันด้วย Dexrazoxane หรือใช้ Liposomal form)\\n• Bleomycin / Busulfan: Pulmonary fibrosis (จำกัด Bleomycin สะสม $\\leq 400$ units; เลี่ยงออกซิเจนความเข้มข้นสูง!)\\n• Cisplatin: <b style=\"color:#dc2626;\">Nephrotoxicity</b> + <b style=\"color:#dc2626;\">Ototoxicity</b> + CINV แรงมาก (IV NSS Hydration + Amifostine/Mannitol)\\n• Carboplatin: <b style=\"color:#dc2626;\">Thrombocytopenia</b> เด่น (คำนวณขนาดด้วยสูตร Calvert: $\\text{Dose} = \\text{Target AUC} \\times (\\text{GFR} + 25)$!)\\n• Cyclophosphamide / Ifosfamide: Hemorrhagic cystitis (ป้องกันด้วย Mesna + Hydration; Ifosfamide ยังเกิด Encephalopathy รักษาด้วย Methylene blue!)\\n• Vincristine: <b style=\"color:#dc2626;\">Peripheral neuropathy</b> + Constipation (ห้ามฉีดเข้าไขสันหลัง Intrathecal เด็ดขาด -&gt; เสียชีวิต 100%!)",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": "Pharmacology / Chemo DLT"
     },
     {
@@ -30272,7 +30260,7 @@ window.OFFLINE_CARDS = {
       "question": "Antimetabolites: 5-Fluorouracil (5-FU) / Capecitabine กับ DPD deficiency และ Methotrexate (High-dose) กับ Leucovorin Rescue?",
       "questionImage": "",
       "answer": "• 5-FU / Capecitabine: ยับยั้ง Thymidylate synthase; ต้องระวังภาวะพร่องเอนไซม์ DPD (DPYD deficiency -&gt; พิษรุนแรงถึงตาย! แก้ด้วย Uridine triacetate), Hand-Foot Syndrome (เด่นใน Capecitabine) และ Coronary vasospasm; Leucovorin เสริมฤทธิ์ 5-FU! (ตรงข้ามกับ MTX!)\\n• High-dose MTX ($&gt;500\\text{ mg/m}^2$): ให้ &#039;Leucovorin (Folinic acid)&#039; เริ่มที่ 24 ชม. หลังให้ MTX เพื่อช่วยเซลล์ปกติ (Rescue!) + IV Hydration + Urine alkalinization ($\\text{NaHCO}_3$ ให้ pH ปัสสาวะ $&gt; 7.0$) + Glucarpidase ถ้าไตวาย MTX คั่ง! (และห้ามกิน PPI/NSAIDs คู่ HD-MTX เพราะชะลอการขับ MTX!)",
-      "answerImage": "",
+      "answerImage": "images/struct_5fu.png",
       "note": "Pharmacology / Chemo"
     },
     {
@@ -30332,7 +30320,7 @@ window.OFFLINE_CARDS = {
       "question": "Androgen Deprivation Therapy (ADT) ในมะเร็งต่อมลูกหมาก: GnRH agonists (Leuprolide) vs GnRH antagonists (Degarelix, Relugolix) vs Abiraterone/Enzalutamide?",
       "questionImage": "",
       "answer": "• Leuprolide / Goserelin (GnRH agonist): 2 สัปดาห์แรกกระตุ้น LH/Testosterone พุ่ง (&#039;Testosterone flare&#039; -&gt; กระดูกปวดรุนแรง/กดไขสันหลัง) จึงต้องให้ Bicalutamide คลุมก่อน 2–4 สัปดาห์!; Degarelix/Relugolix (GnRH antagonist) กด Testosterone ทันทีไม่มี Flare\\n• Abiraterone (ยับยั้ง CYP17 ลดสร้างฮอร์โมน): &#039;ต้องกินคู่ Prednisolone&#039; (5 mg OD/BID) เสมอเพื่อป้องกัน Mineralocorticoid excess (ความดันสูง บวมน้ำ K ต่ำ!)\\n• Enzalutamide / Apalutamide: ปิดกั้น Androgen receptor -&gt; ระวังชัก (Seizures) และหกล้ม",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": "Pharmacology / Prostate (352)"
     },
     {
@@ -31738,7 +31726,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาขับปัสสาวะกลุ่มใดช่วยป้องกันภาวะโพแทสเซียมต่ำจากการใช้ Loop/Thiazide Diuretics?",
       "questionImage": "",
       "answer": "Potassium-Sparing Diuretics เช่น Spironolactone, Eplerenone หรือ Amiloride<br> ยับยั้งการทำงานของ Aldosterone ที่ท่อไตส่วนปลาย ช่วยเก็บกักโพแทสเซียมไว้ในร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -32326,7 +32314,7 @@ window.OFFLINE_CARDS = {
       "question": "Acetazolamide (Carbonic anhydrase inhibitor) ออกฤทธิ์ที่ใด ใช้ทางคลินิกอะไรบ้าง และทำให้สมดุลกรด-ด่างเป็นอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้ง Carbonic anhydrase ที่ Proximal tubule (PCT) ขับ $\\text{NaHCO}_3$ ออกปัสสาวะ (ปัสสาวะเป็นด่าง) -&gt; เลือดเป็นกรดแบบ Normal Anion Gap Metabolic Acidosis + Hypokalemia; ใช้รักษา ต้อหิน (Glaucoma ลดน้ำในตา), ป้องกัน Acute Mountain Sickness และ Metabolic alkalosis",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": "Pharmacology"
     },
     {
@@ -32350,7 +32338,7 @@ window.OFFLINE_CARDS = {
       "question": "เปรียบเทียบยา Potassium-sparing diuretics 2 กลุ่มย่อย: ENaC blockers (Amiloride, Triamterene) vs MRAs (Spironolactone, Eplerenone)?",
       "questionImage": "",
       "answer": "• Amiloride / Triamterene: ปิด ENaC ที่ Collecting duct โดยไม่อาศัย Aldosterone (Amiloride ใช้แก้ Lithium-induced Nephrogenic DI ได้)\\n• Spironolactone / Eplerenone: ปิด Mineralocorticoid receptor (เพิ่มรอดชีวิตใน HFrEF และลด Ascites ใน Cirrhosis)\\n• ทั้งสองกลุ่มเสี่ยง Hyperkalemia (โดยเฉพาะเมื่อร่วม ACEi/ARB/CKD)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Pharmacology"
     },
     {
@@ -32470,7 +32458,7 @@ window.OFFLINE_CARDS = {
       "question": "HIF-PH Inhibitors (Roxadustat, Vadadustat, Daprodustat) ยากินรักษาโลหิตจางใน CKD ออกฤทธิ์อย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Prolyl hydroxylase (PHD) ทำให้ HIF-$\\alpha$ ไม่ถูกทำลาย -&gt; กระตุ้นยีนสร้าง Erythropoietin (EPO) ตามธรรมชาติ และลดระดับ Hepcidin ทำให้ดูดซึมและใช้ธาตุเหล็กได้ดีขึ้น (ไม่ต้องฉีด แต่ต้องระวังความเสี่ยง CV / Thrombosis / ความดันสูง)",
-      "answerImage": "",
+      "answerImage": "images/struct_roxadustat.png",
       "note": "Pharmacology / KDIGO 2026"
     },
     {
@@ -32809,7 +32797,7 @@ window.OFFLINE_CARDS = {
       "question": "Prodrug ในทางคลินิกคืออะไร พร้อมตัวอย่างยา Prodrug ที่พบบ่อย 3 ตัว?",
       "questionImage": "",
       "answer": "ยาที่อยู่ในรูปไม่ออกฤทธิ์ (Inactive) ต้องผ่าน Metabolism ในร่างกายก่อนจึงจะออกฤทธิ์ได้ เช่น Enalapril ($\\rightarrow$ Enalaprilat), Clopidogrel, Omeprazole, Oseltamivir",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": ""
     },
     {
@@ -32821,7 +32809,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดผู้ป่วยที่มียีน CYP2C19 Poor Metabolizer จึงตอบสนองต่อยา Clopidogrel น้อยลง?",
       "questionImage": "",
       "answer": "Clopidogrel เป็น Prodrug ที่ต้องอาศัยเอนไซม์ CYP2C19 เปลี่ยนเป็น Active metabolite (แนะนำเปลี่ยนเป็น Prasugrel หรือ Ticagrelor)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -32833,7 +32821,7 @@ window.OFFLINE_CARDS = {
       "question": "ยา Enalapril, Ramipril, Perindopril ต้องเติมหมู่ Ester เข้าไปเพื่อวัตถุประสงค์ใด (เทียบกับ Lisinopril/Captopril)?",
       "questionImage": "images/medchem_lisinopril.png",
       "answer": "เพื่อเพิ่มความละลายในไขมัน (Lipophilicity) ให้ดูดซึมทางเดินอาหารได้ดีขึ้น (จากนั้นถูก Esterase เปลี่ยนเป็นรูปกรดที่ออกฤทธิ์)",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": ""
     },
     {
@@ -32845,7 +32833,7 @@ window.OFFLINE_CARDS = {
       "question": "โครงสร้างหลัก (Pharmacophore) ของยาปฏิชีวนะกลุ่ม Beta-lactams ที่จำเป็นต่อการออกฤทธิ์คือส่วนใด?",
       "questionImage": "images/medchem_penicillin_g.png",
       "answer": "วง 4 เหลี่ยม $\\beta$-lactam ring (ถ้าถูกเอนไซม์ $\\beta$-lactamase เปิดวง ยาจะหมดฤทธิ์ทันที)",
-      "answerImage": "",
+      "answerImage": "images/medchem_betalactam_4classes.png",
       "note": ""
     },
     {
@@ -32857,7 +32845,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดยา <b style=\"color:#0284c7;\">Amoxicillin</b> จึงดูดซึมทางปากดีกว่า <b style=\"color:#0284c7;\">Ampicillin</b> และทนกรดกระเพาะดีกว่า <b style=\"color:#0284c7;\">Penicillin G</b>?",
       "questionImage": "images/medchem_amoxicillin.png",
       "answer": "หมู่ $-\\text{NH}_2$ (Electron-withdrawing group) ที่ $\\alpha$-carbon ช่วยลดความไวต่อกรดในกระเพาะ และหมู่ $-\\text{OH}$ บนวงเบนซีนของ <b style=\"color:#0284c7;\">Amoxicillin</b> ช่วยเพิ่มการดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": ""
     },
     {
@@ -32869,7 +32857,7 @@ window.OFFLINE_CARDS = {
       "question": "ความแตกต่างของ Isomer (Stereochemistry): ยา Esomeprazole กับ Omeprazole, และ <b style=\"color:#0284c7;\">Levothyroxine</b> กับ Dextrothyroxine?",
       "questionImage": "images/medchem_esomeprazole.png",
       "answer": "• Esomeprazole = S-isomer ของ Omeprazole (กำจัดช้ากว่า มี Bioavailability สูงกว่า)<br>• <b style=\"color:#0284c7;\">Levothyroxine</b> = L-isomer (รูปที่ออกฤทธิ์ทางชีวภาพของฮอร์โมนไทรอยด์)",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": ""
     },
     {
@@ -32881,7 +32869,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดยา Morphine จึงผ่าน Blood-Brain Barrier (BBB) ได้น้อยกว่า Heroin (Diacetylmorphine)?",
       "questionImage": "images/medchem_heroin.png",
       "answer": "Heroin มีหมู่ Acetyl 2 หมู่แทนที่หมู่ $-\\text{OH}$ ทำให้ละลายในไขมันสูงกว่า Morphine มาก จึงข้าม BBB ได้เร็วกว่า",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": ""
     },
     {
@@ -32905,7 +32893,7 @@ window.OFFLINE_CARDS = {
       "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
       "questionImage": "images/medchem_clavulanic_acid.png",
       "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": ""
     },
     {
@@ -32917,7 +32905,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
       "questionImage": "images/medchem_ciprofloxacin.png",
       "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": ""
     },
     {
@@ -32929,7 +32917,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
       "questionImage": "images/medchem_rosuvastatin.png",
       "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": ""
     },
     {
@@ -32965,7 +32953,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใดยาชาเฉพาะที่ (Local anesthetics, เบสอ่อน $pK_a$ 8.0–9.0) จึงออกฤทธิ์ลดลงในเนื้อเยื่อที่ติดเชื้ออักเสบ ($pH \\approx 6.4$)?",
       "questionImage": "",
       "answer": "เนื้อเยื่อติดเชื้อมี $pH$ ต่ำ ทำให้ยาเบสแตกตัวเป็นรูปมีประจุ ($\\text{BH}^+$) มากขึ้น รูปไม่แตกตัว ($\\text{B}$) ที่ผ่านเยื่อหุ้มเซลล์ประสาทจึงลดลง",
-      "answerImage": "",
+      "answerImage": "images/medchem_lidocaine.png",
       "note": "NotebookLM"
     },
     {
@@ -32977,7 +32965,7 @@ window.OFFLINE_CARDS = {
       "question": "ค่า $\\log P = 2$ (Octanol/Water) หมายความว่าอย่างไร และยาที่มี $\\log P &lt; 0$ (เช่น Nicotinic acid $-0.20$) มีคุณสมบัติใด?",
       "questionImage": "",
       "answer": "$\\log P = 2$ ละลายใน octanol ได้ดีกว่าน้ำ $10^2$ (100) เท่า; $\\log P &lt; 0$ ชอบน้ำมาก (hydrophilic)",
-      "answerImage": "",
+      "answerImage": "images/struct_nicotinic_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -32989,7 +32977,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Warfarin: Enantiomer ใดมีฤทธิ์ต้านการแข็งตัวของเลือดแรงกว่า และตำแหน่ง Chiral carbon อยู่จุดใด?",
       "questionImage": "images/medchem_warfarin.png",
       "answer": "S-Warfarin แรงกว่า R-Warfarin และขับออกเร็วกว่า ($t_{1/2} \\approx 30$ ชม. vs 45 ชม.); Chiral carbon คือคาร์บอนที่ต่อกับวง 4-hydroxycoumarin, phenyl และสาย $-\\text{CH}_2\\text{COCH}_3$",
-      "answerImage": "",
+      "answerImage": "images/comp_warfarin_enantiomers.png",
       "note": "NotebookLM"
     },
     {
@@ -33025,7 +33013,7 @@ window.OFFLINE_CARDS = {
       "question": "ยาใดเป็น Prodrug ที่ต้องถูกกระตุ้นผ่าน CYP2C19 และ CYP2D6 ตามลำดับ (พร้อมตัวยับยั้งที่ควรระวัง)?",
       "questionImage": "",
       "answer": "• CYP2C19: Clopidogrel, Proguanil (ห้ามใช้ร่วม Omeprazole/Esomeprazole)<br>• CYP2D6: Codeine, Tamoxifen (ระวัง Fluoxetine)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "NotebookLM"
     },
     {
@@ -33037,7 +33025,7 @@ window.OFFLINE_CARDS = {
       "question": "เหตุใด Paracetamol เกินขนาดจึงทำลายตับ และปฏิกิริยา Phase II ใดเป็นตัวทำลายพิษ NAPQI?",
       "questionImage": "",
       "answer": "Phase II (Glucuronidation/Sulfation) อิ่มตัว ยาถูกเปลี่ยนผ่าน CYP2E1/3A4 เป็น NAPQI และทำลายพิษด้วย Glutathione (GSH); หาก GSH หมด NAPQI จะจับโปรตีนตับ (แก้ด้วย NAC)",
-      "answerImage": "",
+      "answerImage": "images/comp_paracetamol_napqi.png",
       "note": "NotebookLM"
     },
     {
@@ -33049,7 +33037,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Enalapril: จุดสังเกตใดบอกว่ายาเป็น Prodrug และ ACE inhibitors ตัวใดที่เป็น Active form พร้อมออกฤทธิ์ทันที?",
       "questionImage": "images/medchem_enalapril.png",
       "answer": "Enalapril มีหมู่ ethyl ester ($-\\text{COOC}_2\\text{H}_5$) ปิดหมู่ $-\\text{COOH}$ ต้องถูก hepatic esterase เปลี่ยนเป็น Enalaprilat; Active form ทันที: Captopril (มีหมู่ $-\\text{SH}$ จับ $\\text{Zn}^{2+}$) และ Lisinopril (มี $-\\text{COOH}$ อิสระ 2 หมู่)",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": "NotebookLM"
     },
     {
@@ -33061,7 +33049,7 @@ window.OFFLINE_CARDS = {
       "question": "Antiviral prodrugs: Valacyclovir, Famciclovir และ Oseltamivir ถูกกระตุ้นในร่างกายด้วยกลไกใด?",
       "questionImage": "images/medchem_valacyclovir.png",
       "answer": "ถูก Esterase hydrolyze เป็น active form (โดย Acyclovir/Penciclovir ต้องถูก viral thymidine kinase เติมฟอสเฟตต่อเป็น triphosphate)",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": "NotebookLM"
     },
     {
@@ -33085,7 +33073,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง <b style=\"color:#0284c7;\">Penicillin</b> V: หมู่ฟังก์ชันใดทำให้ยาทนกรดและรับประทานได้ ต่างจาก <b style=\"color:#0284c7;\">Penicillin G</b>?",
       "questionImage": "images/medchem_penicillin_v.png",
       "answer": "หมู่ phenoxy ($-\\text{O}-$) ดึงอิเล็กตรอนแบบ inductive effect ทำให้วง $\\beta$-lactam เสถียรในกรดกระเพาะ",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "NotebookLM"
     },
     {
@@ -33097,7 +33085,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Methicillin (และกลุ่ม <b style=\"color:#0284c7;\">Oxacillin</b>/<b style=\"color:#0284c7;\">Cloxacillin</b>): จุดสังเกตใดทำให้ยาทนต่อเอนไซม์ $\\beta$-lactamase?",
       "questionImage": "images/medchem_methicillin.png",
       "answer": "มี bulky group ที่ตำแหน่ง ortho ของวงอะโรมาติก (เช่น 2,6-dimethoxy หรือ isoxazolyl) ช่วยบังแบบ steric ไม่ให้ $\\beta$-lactamase เข้าทำลาย",
-      "answerImage": "",
+      "answerImage": "images/comp_antistaph_oxacillin.png",
       "note": "NotebookLM"
     },
     {
@@ -33121,7 +33109,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Statin รูปวงปิด Lactone (Simvastatin): ยานี้จัดเป็น Prodrug เพราะเหตุใด?",
       "questionImage": "images/medchem_simvastatin.png",
       "answer": "เป็น HMG-CoA reductase inhibitor รูป Lactone (neutral) ต้องถูก hydrolyze เปิดวงในร่างกายเป็น 3,5-dihydroxyheptanoic acid จึงจะออกฤทธิ์ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -33133,7 +33121,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Statin กลุ่มสังเคราะห์ (Atorvastatin): จุดสังเกตสำคัญบนโครงสร้างที่จำเป็นต่อการออกฤทธิ์คือส่วนใด?",
       "questionImage": "images/medchem_atorvastatin.png",
       "answer": "มีส่วน 3,5-dihydroxyheptanoic acid (รูปกรดเปิด พร้อมออกฤทธิ์) + วง heterocyclic (pyrrole/pyrimidine) + หมู่ para-fluorophenyl ที่ต้องไม่ coplanar กับวงกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -33145,7 +33133,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Morphine (4,5-Epoxymorphinan): หากเปลี่ยน C3-OH เป็น $-\\text{OCH}_3$ หรือเปลี่ยน C3, C6-OH เป็น $-\\text{OAc}$ จะได้ยาใด?",
       "questionImage": "images/medchem_morphine.png",
       "answer": "• C3-$-\\text{OCH}_3$ = Codeine (prodrug ผ่าน CYP2D6)<br>• C3, C6-$-\\text{OAc}$ = Heroin (lipophilic สูง ผ่าน BBB เร็วที่สุด)<br>• แทนที่ N ด้วย bulky group (allyl/cyclopropylmethyl) = Opioid antagonist",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": "NotebookLM"
     },
     {
@@ -33169,7 +33157,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Antihistamine Gen 2 (Cetirizine): จุดสังเกตทางเคมีใดที่ทำให้ยาไม่ง่วงซึมต่างจาก Gen 1?",
       "questionImage": "images/medchem_cetirizine.png",
       "answer": "มีหมู่ $-\\text{COOH}$ เกิดเป็น Zwitterion ที่มีขั้วสูง (hydrophilic) และ/หรือเป็น substrate ของ P-gp ทำให้ผ่าน BBB เข้าสมองได้น้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "NotebookLM"
     },
     {
@@ -33193,7 +33181,7 @@ window.OFFLINE_CARDS = {
       "question": "จากโครงสร้าง Corticosteroid (Prednisolone): พันธะคู่ C1–C2 และหมู่ $9\\alpha$-F ส่งผลต่อฤทธิ์ Glucocorticoid vs Mineralocorticoid อย่างไร?",
       "questionImage": "images/medchem_prednisolone.png",
       "answer": "• พันธะคู่ C1–C2: เพิ่มฤทธิ์ต้านอักเสบ และลดฤทธิ์กักเกลือ<br>• เติม $9\\alpha$-F: เพิ่มทั้งฤทธิ์ต้านอักเสบและฤทธิ์กักเกลือ (ต้องเติม $16\\text{-CH}_3$/OH เพื่อลดฤทธิ์กักเกลือ เช่น <b style=\"color:#0284c7;\">Dexamethasone</b>)",
-      "answerImage": "",
+      "answerImage": "images/comp_steroid_prednisolone_dex.png",
       "note": "NotebookLM"
     },
     {
@@ -33205,7 +33193,7 @@ window.OFFLINE_CARDS = {
       "question": "Sympathomimetics: โครงสร้าง Catechol ring (3&#039;,4&#039;-di-OH เช่น Epinephrine) vs Non-catechol (Phenylephrine, Terbutaline) มีผลต่อ COMT และระยะเวลาออกฤทธิ์อย่างไร?",
       "questionImage": "images/medchem_epinephrine.png",
       "answer": "Catechol ring ถูกทำลายเร็วด้วย COMT จึงออกฤทธิ์สั้นและไม่เหมาะกิน; Non-catechol ทน COMT ออกฤทธิ์นานกว่า กินได้ และเติม bulky group ที่ N เพิ่มความจำเพาะต่อ $\\beta_2$-receptor",
-      "answerImage": "",
+      "answerImage": "images/comp_catechol_sympathomimetics.png",
       "note": "NotebookLM"
     },
     {
@@ -33737,7 +33725,7 @@ window.OFFLINE_CARDS = {
       "question": "ขิง (Zingiber officinale): สารสำคัญ ข้อบ่งใช้เด่นในหญิงตั้งครรภ์ และอันตรกิริยาสำคัญคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Gingerols/Shogaols; ลดคลื่นไส้อาเจียน (ปลอดภัยในหญิงตั้งครรภ์, เมารถ, หลังผ่าตัด) และขับลม; ระวังร่วมกับ Warfarin/Antiplatelets",
-      "answerImage": "",
+      "answerImage": "images/struct_gingerol.png",
       "note": "NotebookLM"
     },
     {
@@ -33749,7 +33737,7 @@ window.OFFLINE_CARDS = {
       "question": "มะขามแขก (Senna spp.): สารสำคัญ <b style=\"color:#dc2626;\">ข้อห้ามใช้</b> และระยะเวลาห้ามใช้ติดต่อกันคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Sennosides (Anthraquinones); ห้ามใช้ในลำไส้อุดตัน/อักเสบ; ห้ามใช้ติดต่อกันเกิน 1–2 สัปดาห์ (เสี่ยงลำไส้ไม่บีบตัวและ Hypokalemia)",
-      "answerImage": "",
+      "answerImage": "images/struct_sennoside_a.png",
       "note": "NotebookLM"
     },
     {
@@ -33761,7 +33749,7 @@ window.OFFLINE_CARDS = {
       "question": "บัวบก (Centella asiatica) และ ว่านหางจระเข้ (Aloe vera): สารสำคัญ ข้อบ่งใช้ และข้อควรระวังต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "บัวบก (Asiaticoside/Madecassoside): สมานแผลไฟไหม้/ลดไข้; ว่านหางจระเข้: วุ้นทาแผลไฟไหม้ (ระวังติดเชื้อจากวุ้นสด), ยางเคี่ยวเป็น &#039;ยาดำ&#039; (Anthraquinones) ใช้เป็นยาระบาย",
-      "answerImage": "",
+      "answerImage": "images/struct_asiaticoside.png",
       "note": "NotebookLM"
     },
     {
@@ -33809,7 +33797,7 @@ window.OFFLINE_CARDS = {
       "question": "กวาวเครือขาว (Pueraria candollei) และ มะระขี้นก (Momordica charantia): สารสำคัญ/ฤทธิ์ทางคลินิก และข้อควรระวังคืออะไร?",
       "questionImage": "",
       "answer": "กวาวเครือขาว: สาร Miroestrol/Deoxymiroestrol (Phytoestrogen) ลดอาการวัยทอง; มะระขี้นก: ลดน้ำตาลในเลือด (ระวังในผู้ป่วย G6PD deficiency และเสริมฤทธิ์ยาลดเบาหวาน)",
-      "answerImage": "",
+      "answerImage": "images/struct_puerarin.png",
       "note": "NotebookLM"
     },
     {
@@ -33845,7 +33833,7 @@ window.OFFLINE_CARDS = {
       "question": "St. John&#039;s wort (Hypericum perforatum) มีกลไก Herb–Drug Interaction สำคัญ 2 ข้อใด และห้ามใช้ร่วมกับยาใดบ้าง?",
       "questionImage": "",
       "answer": "1) Strong CYP3A4 &amp; P-gp inducer: ลดระดับยาต้าน HIV, Warfarin, Digoxin, Cyclosporine, ยากันชัก<br>2) เพิ่ม Serotonin: ห้ามร่วมกับ SSRIs, SNRIs, TCAs, MAOIs (เสี่ยง Serotonin syndrome)",
-      "answerImage": "",
+      "answerImage": "images/struct_hyperforin.png",
       "note": "NotebookLM"
     },
     {
@@ -34773,7 +34761,7 @@ window.OFFLINE_CARDS = {
       "question": "ชั่งผงยาเม็ด Aspirin ละเอียด 0.5000 g เติม 0.5000 N NaOH ปริมาตร 20.00 mL นำไปต้ม 10 นาทีเพื่อสลาย Ester จากนั้น Back-titrate เบสส่วนเกินด้วย 0.5000 N HCl ใช้ไป 8.95 mL (กำหนด MW Aspirin = 180.16 g/mol)<br> <br> จงคำนวณ % Purity ของ Aspirin?",
       "questionImage": "",
       "answer": "【ปฏิกิริยาเคมี &amp; Stoichiometry】<br> - ปฏิกิริยารวม: 1 mol Aspirin ≡ 2 mol NaOH<br>  (1) สะเทินกรด: R-COOH + OH⁻ → R-COO⁻ + H₂O (ใช้ 1 mol NaOH)<br>  (2) สลายเอสเทอร์: R-OCOCH₃ + OH⁻ → R-OH + CH₃COO⁻ (ใช้ 1 mol NaOH)<br> - การไทเทรตย้อนกลับ: NaOH(ส่วนเกิน) + HCl → NaCl + H₂O (Indicator: Phenolphthalein)<br> <br> 【หลักการ &amp; ทฤษฎี】<br> Aspirin มีหมู่ฟังก์ชัน 2 หมู่ (Carboxylic + Ester) เมื่อต้มกับเบสแก่ NaOH จะเกิด Saponification อย่างสมบูรณ์ ต้องใช้เบส 2 โมลต่อยา 1 โมล จึงใช้เทคนิค Back Titration เพื่อให้ปฏิกิริยาสมบูรณ์ 100%<br> <br> 【ขั้นตอนการคำนวณทีละขั้น】<br> - ขั้นที่ 1: mmol NaOH ทั้งหมดที่เติม = 20.00 mL × 0.5000 mmol/mL = 10.000 mmol<br> - ขั้นที่ 2: mmol HCl ที่ใช้สะเทิน NaOH ส่วนเกิน = 8.95 mL × 0.5000 mmol/mL = 4.475 mmol<br> - ขั้นที่ 3: mmol NaOH สุทธิที่ทำปฏิกิริยากับตัวยา = 10.000 - 4.475 = 5.525 mmol<br> - ขั้นที่ 4: mmol Aspirin ในตัวอย่าง = 5.525 mmol / 2 = 2.7625 mmol (ระวังตัวหาร 2 เสมอ)<br> - ขั้นที่ 5: น้ำหนัก Aspirin บริสุทธิ์ = 2.7625 mmol × 180.16 mg/mmol = 497.692 mg = 0.49769 g<br> - ขั้นที่ 6: % Purity = (0.49769 g / 0.5000 g) × 100 = 99.54% w/w<br> <br> 【สรุปคำตอบ &amp; เกณฑ์ตัดสินมาตรฐาน】<br> ▶ คำตอบสุดท้าย: 99.54% w/w<br> ▶ เกณฑ์เภสัชตำรับ USP: Aspirin Tablets ต้องมีตัวยา 90.0% - 110.0% of labeled claim → ผ่านเกณฑ์มาตรฐาน",
-      "answerImage": "",
+      "answerImage": "images/struct_aspirin.png",
       "note": "Back Titration\n Aspirin Tablets (USP)"
     },
     {
@@ -34881,7 +34869,7 @@ window.OFFLINE_CARDS = {
       "question": "ชั่ง Phenobarbital (MW = 232.24 g/mol) หนัก 0.2000 g ละลายใน Dimethylformamide (DMF) 30 mL ไทเทรตด้วย 0.1000 N Sodium Methoxide (CH₃ONa) ใช้ Thymol Blue เป็น Indicator ป้องกันแก๊ส CO₂ ใช้ Titrant ไป 8.55 mL<br> <br> จงหา % Purity ของ Phenobarbital?",
       "questionImage": "",
       "answer": "【ปฏิกิริยาเคมี &amp; Stoichiometry】<br> - ปฏิกิริยา Non-Aqueous Alkalimetry: HA(Phenobarbital) + CH₃O⁻ → A⁻ + CH₃OH<br> - Stoichiometry: 1 mol Phenobarbital ≡ 1 mol CH₃ONa (1:1)<br> - Solvent: Dimethylformamide (DMF) ช่วยดึงโปรตอนออกจากกรดอ่อนมาก<br> - Titrant: 0.1 N CH₃ONa in Methanol/Toluene | Indicator: Thymol Blue (เหลือง → น้ำเงิน)<br> <br> 【หลักการ &amp; ทฤษฎี】<br> Phenobarbital เป็นยากลุ่ม Barbiturate ซึ่งเป็นกรดอ่อนมาก (pKa ~ 7.4) ต้องใช้ตัวทำละลาย Aprotic/Basic เช่น DMF และเบสแก่มาก เช่น Sodium methoxide ในการไทเทรต โดยต้องป้องกันก๊าซ CO₂ จากอากาศไม่ให้ทำปฏิกิริยากับ Titrant<br> <br> 【ขั้นตอนการคำนวณทีละขั้น】<br> - ขั้นที่ 1: mmol CH₃ONa = 8.55 mL × 0.1000 mmol/mL = 0.855 mmol<br> - ขั้นที่ 2: mmol Phenobarbital = 0.855 mmol<br> - ขั้นที่ 3: น้ำหนัก Phenobarbital บริสุทธิ์ = 0.855 mmol × 232.24 mg/mmol = 198.565 mg = 0.19857 g<br> - ขั้นที่ 4: % Purity = (0.19857 g / 0.2000 g) × 100 = 99.28% w/w<br> <br> 【สรุปคำตอบ &amp; เกณฑ์ตัดสินมาตรฐาน】<br> ▶ คำตอบสุดท้าย: 99.28% w/w<br> ▶ เกณฑ์เภสัชตำรับ USP: Phenobarbital Raw Material ต้องมีความบริสุทธิ์ 98.0% - 101.0% w/w → ผ่านเกณฑ์",
-      "answerImage": "",
+      "answerImage": "images/struct_phenobarbital.png",
       "note": "Non-Aqueous Alkalimetry\n Phenobarbital Raw Material"
     },
     {
@@ -36361,7 +36349,7 @@ window.OFFLINE_CARDS = {
       "question": "เมื่อตรวจ IR ของ aspirin พบว่า peak ที่สัมพันธ์กับ ester carbonyl ลดลงอย่างชัดเจน ขณะที่ยังพบสัญญาณของ carboxylic acid อยู่ การเปลี่ยนแปลงนี้ควรสงสัยอะไร",
       "questionImage": "",
       "answer": "ควรสงสัยการ hydrolysis ของ aspirin ไปเป็น salicylic acid เพราะหมู่ ester ถูกตัดออก ทำให้สัญญาณของ ester carbonyl ลดลง",
-      "answerImage": "",
+      "answerImage": "images/struct_aspirin.png",
       "note": ""
     },
     {
@@ -37887,7 +37875,7 @@ window.OFFLINE_CARDS = {
       "question": "<b style=\"color:#dc2626;\">ข้อห้ามใช้</b> Dibasic Calcium Phosphate (DCP / Emcompress) ร่วมกับยาปฏิชีวนะกลุ่มใด?",
       "questionImage": "",
       "answer": "Tetracyclines และ Fluoroquinolones เพราะ $Ca^{2+}$ เกิด Chelation กับยาจนลดการดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": ""
     },
     {
@@ -41217,7 +41205,7 @@ window.OFFLINE_CARDS = {
       "question": "[วิเคราะห์สูตรตำรับที่ 8: Cetrimide Antiseptic Cream / Emulsifying Wax]<br> Rx<br>  Cetrimide 5 g<br>  Cetostearyl alcohol 50 g<br>  Liquid paraffin 500 g<br>  Purified water to 1000 g<br> <br> จงระบุ: 1. ชนิดของสารทำอิมัลชันและประจุไฟฟ้า 2. บทบาทหน้าที่ของ Cetostearyl alcohol 3. 🚨 ข้อห้ามใช้และสารที่เข้ากันไม่ได้เด็ดขาด (Incompatibility) ของตำรับนี้?",
       "questionImage": "",
       "answer": "▶ 1. ชนิดและประจุของสารทำอิมัลชัน:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Cetrimide (Cetrimonium bromide): สารลดแรงตึงผิวชนิดประจุบวก (Cationic surfactant)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ชนิดอิมัลชัน: O/W Emulsion (มีคุณสมบัติเป็นทั้ง O/W emulsifier และยาฆ่าเชื้อแบคทีเรีย Antiseptic ในตัว)<br> <br> ▶ 2. บทบาทของ Cetostearyl alcohol:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ทำหน้าที่เป็น Non-ionic emulsion stabilizer และ Thickening agent<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>เมื่อใช้ร่วมกับ Cetrimide จะเกิดเป็น Cetrimide Emulsifying Wax ก่อให้เกิด Complex viscoelastic film หุ้มหยดน้ำมัน ทำให้เนื้อครีมข้นเนียนและคงตัวสูง<br> <br> ▶ 3. 🚨 ข้อห้ามและสารที่เข้ากันไม่ได้เด็ดขาด (Fatal Incompatibilities):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>1. ห้ามผสมกับสารที่มีประจุลบ (Anionic substances) เด็ดขาด: เช่น สบู่โซเดียม/โพแทสเซียม, Sodium lauryl sulfate (SLS), กัมธรรมชาติที่มีประจุลบ (Acacia, Tragacanth, Sodium alginate, Carbomer)<br>  ✦ ผลกระทบ: ประจุบวกของ Cetrimide จะจับกับประจุลบ เกิดการตกตะกอน (Insoluble complex) ทำให้สูญเสียฤทธิ์ฆ่าเชื้อและอิมัลชันแตกตัวทันที<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>2. ข้อควรระวัง: ห้ามใช้กับดวงตาหรือเนื้อเยื่ออ่อนที่บอบบางเพราะสารประจุบวกระคายเคืองสูง",
-      "answerImage": "",
+      "answerImage": "images/struct_cetrimide.png",
       "note": ""
     },
     {
@@ -41253,7 +41241,7 @@ window.OFFLINE_CARDS = {
       "question": "[Quiz 3 - Slide 1 หน้า 63]<br> สารทำอิมัลชันในข้อใด &quot;ทนกรดได้น้อยที่สุด&quot; (สลายตัวง่ายที่สุดเมื่อเจอสภาวะกรด)?<br> A. Sodium stearate<br> B. Calcium stearate<br> C. Sorbitan monostearate<br> D. Triethanolamine stearate<br> E. Polyoxyethylene sorbitan monostearate",
       "questionImage": "",
       "answer": "▶ เฉลยคำตอบ: ข้อ A. Sodium stearate (สบู่อัลคาไลประจุเดี่ยว)<br> <br> ▶ เหตุผลและการวิเคราะห์ข้อสอบ:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Sodium stearate จัดเป็น Alkali metal soap (สบู่โลหะแอลคาไลประจุเดี่ยว) เมื่ออยู่ในสภาวะกรด (pH ต่ำ) ไอออน H+ ในกรดจะเข้าไปจับกับ Stearate ion ทันที ทำให้เปลี่ยนรูปกลับไปเป็น Free stearic acid (กรดไขมันอิสระที่ไม่ละลายน้ำและไม่มีฤทธิ์ลดแรงตึงผิว) ส่งผลให้อิมัลชันแตกตัวทันที จึงทนกรดได้ต่ำที่สุดในบรรดาตัวเลือกทั้งหมด!<br> <br> ▶ ลำดับความทนกรดของสารทำอิมัลชัน:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>กลุ่ม Non-ionic (ข้อ C: Span 60, ข้อ E: Tween 60) ➔ ทนกรดได้ดีที่สุด เพราะไม่มีประจุ ไม่แตกตัวเป็นไอออน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Amine soap (ข้อ D: Triethanolamine stearate) ➔ ทนกรดได้ปานกลาง (ทนกว่า Alkali soaps)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Metallic soap (ข้อ B: Calcium stearate) ➔ ทนกรดได้มากกว่าสบู่โซเดียม<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Alkali soap (ข้อ A: Sodium stearate) ➔ ไวต่อกรดมากที่สุด (ทนกรดน้อยที่สุด)",
-      "answerImage": "",
+      "answerImage": "images/struct_sodium_stearate.png",
       "note": ""
     },
     {
@@ -41265,7 +41253,7 @@ window.OFFLINE_CARDS = {
       "question": "[Quiz 4 - Slide 1 หน้า 64]<br> สารทำอิมัลชันในข้อใด &quot;เข้ากันไม่ได้กับสารที่มีประจุลบ&quot; (Incompatible with Anionic substances)?<br> A. Acacia<br> B. Cetrimide<br> C. Sodium stearate<br> D. Sorbitan monostearate<br> E. Polyoxyethylene sorbitan monostearate",
       "questionImage": "",
       "answer": "▶ เฉลยคำตอบ: ข้อ B. Cetrimide (เซทริไมด์)<br> <br> ▶ เหตุผลและการวิเคราะห์ข้อสอบ:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Cetrimide เป็นสารลดแรงตึงผิวกลุ่ม Cationic surfactant (Quaternary ammonium salt) ซึ่งแตกตัวให้ประจุบวก (+) ในสารละลาย<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>🚨 Fatal Incompatibility: เมื่อนำสารประจุบวกมาเจอกับสารประจุลบ (Anionic substances เช่น สบู่, SLS, กัม Acacia/Tragacanth, Sodium alginate, Carbomer) ประจุบวกและลบจะดึงดูดกันทันที เกิดเป็นสารประกอบเชิงซ้อนที่ไม่ละลายน้ำและตกตะกอน (Precipitation / Insoluble complex) ทำให้สูญเสียฤทธิ์ฆ่าเชื้อและอิมัลชันแตกตัวทันที<br> <br> ▶ วิเคราะห์ตัวเลือกอื่น:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ข้อ A (Acacia) &amp; ข้อ C (Sodium stearate): เป็นสารที่มีประจุลบ จึงเข้ากับสารประจุลบได้<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ข้อ D (Sorbitan monostearate / Span) &amp; ข้อ E (Polysorbate / Tween): เป็นสารไม่มีประจุ (Non-ionic) เข้ากันได้กับสารเกือบทุกประจุ",
-      "answerImage": "",
+      "answerImage": "images/struct_cetrimide.png",
       "note": ""
     },
     {
@@ -41421,7 +41409,7 @@ window.OFFLINE_CARDS = {
       "question": "Carbomer (Carbopol) ต้องปรับสภาวะใดจึงจะพองตัวเกิดความหนืดเป็นเจลใสได้เต็มที่ และข้อควรระวังคืออะไร?",
       "questionImage": "",
       "answer": "ต้อง ปรับค่า pH ด้วยด่าง (Neutralization) เช่น Triethanolamine (TEA) หรือ NaOH ให้ $pH \\approx 6 - 7$ (เพื่อให้หมู่ Carboxylic acid แตกตัวเป็นประจุลบแล้วผลักกันคลายเกลียว)<br>• ข้อควรระวัง: ไวต่อ Electrolyte/เกลือแร่สูง (ถ้ามีไอออนมากความหนืดจะตกทันที)",
-      "answerImage": "",
+      "answerImage": "images/struct_acrylic_acid.png",
       "note": ""
     },
     {
@@ -48293,18 +48281,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
-      "question": "เอนไซม์หลักที่ทำหน้าที่ย่อยสลายกระดูกอ่อนผิวข้อในโรคข้อเสื่อมคือกลุ่มใด?",
-      "questionImage": "",
-      "answer": "Matrix Metalloproteinases (โดยเฉพาะ MMP-13) และ Aggrecanases (ADAMTS-4, ADAMTS-5)<br> ออกฤทธิ์ตัดย่อย Type II Collagen และ Proteoglycans ในกระดูกอ่อน",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "1. Musculoskeleton::15",
-      "itemNo": "13",
-      "group": "1. Musculoskeleton",
-      "subTopic": "Osteoarthritis",
-      "track": "Clinic",
       "question": "ไซโตไคน์สำคัญ 2 ชนิดที่กระตุ้นการอักเสบและการทำลายข้อในโรคข้อเสื่อมคืออะไร?",
       "questionImage": "",
       "answer": "Interleukin-1 beta (IL-1 beta) และ Tumor Necrosis Factor-alpha (TNF-alpha)<br> กระตุ้น Chondrocytes ให้หลั่งเอนไซม์ MMPs และยับยั้งการสร้างคอลลาเจนใหม่",
@@ -48312,8 +48288,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::16",
-      "itemNo": "14",
+      "id": "1. Musculoskeleton::15",
+      "itemNo": "13",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48324,8 +48300,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::17",
-      "itemNo": "15",
+      "id": "1. Musculoskeleton::16",
+      "itemNo": "14",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48336,8 +48312,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::18",
-      "itemNo": "16",
+      "id": "1. Musculoskeleton::17",
+      "itemNo": "15",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48348,8 +48324,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::19",
-      "itemNo": "17",
+      "id": "1. Musculoskeleton::18",
+      "itemNo": "16",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48360,8 +48336,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::20",
-      "itemNo": "18",
+      "id": "1. Musculoskeleton::19",
+      "itemNo": "17",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48372,8 +48348,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::21",
-      "itemNo": "19",
+      "id": "1. Musculoskeleton::20",
+      "itemNo": "18",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48384,8 +48360,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::22",
-      "itemNo": "20",
+      "id": "1. Musculoskeleton::21",
+      "itemNo": "19",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48396,8 +48372,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::23",
-      "itemNo": "21",
+      "id": "1. Musculoskeleton::22",
+      "itemNo": "20",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48408,8 +48384,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::24",
-      "itemNo": "22",
+      "id": "1. Musculoskeleton::23",
+      "itemNo": "21",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48420,8 +48396,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::25",
-      "itemNo": "23",
+      "id": "1. Musculoskeleton::24",
+      "itemNo": "22",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48432,8 +48408,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::26",
-      "itemNo": "24",
+      "id": "1. Musculoskeleton::25",
+      "itemNo": "23",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48444,8 +48420,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::27",
-      "itemNo": "25",
+      "id": "1. Musculoskeleton::26",
+      "itemNo": "24",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48456,8 +48432,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::28",
-      "itemNo": "26",
+      "id": "1. Musculoskeleton::27",
+      "itemNo": "25",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48468,8 +48444,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::29",
-      "itemNo": "27",
+      "id": "1. Musculoskeleton::28",
+      "itemNo": "26",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48480,8 +48456,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::30",
-      "itemNo": "28",
+      "id": "1. Musculoskeleton::29",
+      "itemNo": "27",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48492,8 +48468,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::31",
-      "itemNo": "29",
+      "id": "1. Musculoskeleton::30",
+      "itemNo": "28",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48504,8 +48480,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::32",
-      "itemNo": "30",
+      "id": "1. Musculoskeleton::31",
+      "itemNo": "29",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48516,8 +48492,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::33",
-      "itemNo": "31",
+      "id": "1. Musculoskeleton::32",
+      "itemNo": "30",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48528,8 +48504,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::34",
-      "itemNo": "32",
+      "id": "1. Musculoskeleton::33",
+      "itemNo": "31",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48540,8 +48516,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::35",
-      "itemNo": "33",
+      "id": "1. Musculoskeleton::34",
+      "itemNo": "32",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48552,8 +48528,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::36",
-      "itemNo": "34",
+      "id": "1. Musculoskeleton::35",
+      "itemNo": "33",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48564,8 +48540,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::37",
-      "itemNo": "35",
+      "id": "1. Musculoskeleton::36",
+      "itemNo": "34",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48576,8 +48552,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::38",
-      "itemNo": "36",
+      "id": "1. Musculoskeleton::37",
+      "itemNo": "35",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48588,8 +48564,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::39",
-      "itemNo": "37",
+      "id": "1. Musculoskeleton::38",
+      "itemNo": "36",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48600,8 +48576,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::40",
-      "itemNo": "38",
+      "id": "1. Musculoskeleton::39",
+      "itemNo": "37",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48612,8 +48588,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::41",
-      "itemNo": "39",
+      "id": "1. Musculoskeleton::40",
+      "itemNo": "38",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48624,8 +48600,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::42",
-      "itemNo": "40",
+      "id": "1. Musculoskeleton::41",
+      "itemNo": "39",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48636,8 +48612,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::43",
-      "itemNo": "41",
+      "id": "1. Musculoskeleton::42",
+      "itemNo": "40",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48648,8 +48624,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::44",
-      "itemNo": "42",
+      "id": "1. Musculoskeleton::43",
+      "itemNo": "41",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -48660,8 +48636,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::45",
-      "itemNo": "43",
+      "id": "1. Musculoskeleton::44",
+      "itemNo": "42",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48672,8 +48648,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::46",
-      "itemNo": "44",
+      "id": "1. Musculoskeleton::45",
+      "itemNo": "43",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48684,8 +48660,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::47",
-      "itemNo": "45",
+      "id": "1. Musculoskeleton::46",
+      "itemNo": "44",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48696,8 +48672,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::48",
-      "itemNo": "46",
+      "id": "1. Musculoskeleton::47",
+      "itemNo": "45",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48708,8 +48684,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::49",
-      "itemNo": "47",
+      "id": "1. Musculoskeleton::48",
+      "itemNo": "46",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48720,8 +48696,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::50",
-      "itemNo": "48",
+      "id": "1. Musculoskeleton::49",
+      "itemNo": "47",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48732,8 +48708,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::51",
-      "itemNo": "49",
+      "id": "1. Musculoskeleton::50",
+      "itemNo": "48",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48744,8 +48720,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::52",
-      "itemNo": "50",
+      "id": "1. Musculoskeleton::51",
+      "itemNo": "49",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48756,20 +48732,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::53",
-      "itemNo": "51",
+      "id": "1. Musculoskeleton::52",
+      "itemNo": "50",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
       "question": "ยากลุ่ม PPIs เมื่อใช้ติดต่อกันเป็นเวลานานเพิ่มความเสี่ยงกระดูกพรุนผ่านกลไกใด?",
       "questionImage": "",
       "answer": "ลดความเป็นกรดในกระเพาะอาหาร ทำให้การละลายและการดูดซึม Calcium carbonate ลดลง<br> ควรแนะนำให้เปลี่ยนมาใช้ Calcium citrate ซึ่งดูดซึมได้โดยไม่ต้องพึ่งกรด",
-      "answerImage": "",
+      "answerImage": "images/struct_omeprazole.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::54",
-      "itemNo": "52",
+      "id": "1. Musculoskeleton::53",
+      "itemNo": "51",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48780,8 +48756,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::55",
-      "itemNo": "53",
+      "id": "1. Musculoskeleton::54",
+      "itemNo": "52",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48792,8 +48768,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::56",
-      "itemNo": "54",
+      "id": "1. Musculoskeleton::55",
+      "itemNo": "53",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48804,8 +48780,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::57",
-      "itemNo": "55",
+      "id": "1. Musculoskeleton::56",
+      "itemNo": "54",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48816,8 +48792,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::58",
-      "itemNo": "56",
+      "id": "1. Musculoskeleton::57",
+      "itemNo": "55",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48828,8 +48804,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::59",
-      "itemNo": "57",
+      "id": "1. Musculoskeleton::58",
+      "itemNo": "56",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48840,8 +48816,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::60",
-      "itemNo": "58",
+      "id": "1. Musculoskeleton::59",
+      "itemNo": "57",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48852,8 +48828,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::61",
-      "itemNo": "59",
+      "id": "1. Musculoskeleton::60",
+      "itemNo": "58",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48864,8 +48840,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::62",
-      "itemNo": "60",
+      "id": "1. Musculoskeleton::61",
+      "itemNo": "59",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48876,8 +48852,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::63",
-      "itemNo": "61",
+      "id": "1. Musculoskeleton::62",
+      "itemNo": "60",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48888,8 +48864,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::64",
-      "itemNo": "62",
+      "id": "1. Musculoskeleton::63",
+      "itemNo": "61",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48900,8 +48876,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::65",
-      "itemNo": "63",
+      "id": "1. Musculoskeleton::64",
+      "itemNo": "62",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48912,8 +48888,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::66",
-      "itemNo": "64",
+      "id": "1. Musculoskeleton::65",
+      "itemNo": "63",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48924,8 +48900,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::67",
-      "itemNo": "65",
+      "id": "1. Musculoskeleton::66",
+      "itemNo": "64",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48936,8 +48912,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::68",
-      "itemNo": "66",
+      "id": "1. Musculoskeleton::67",
+      "itemNo": "65",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48948,8 +48924,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::69",
-      "itemNo": "67",
+      "id": "1. Musculoskeleton::68",
+      "itemNo": "66",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48960,8 +48936,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::70",
-      "itemNo": "68",
+      "id": "1. Musculoskeleton::69",
+      "itemNo": "67",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48972,8 +48948,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::71",
-      "itemNo": "69",
+      "id": "1. Musculoskeleton::70",
+      "itemNo": "68",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48984,8 +48960,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::72",
-      "itemNo": "70",
+      "id": "1. Musculoskeleton::71",
+      "itemNo": "69",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -48996,8 +48972,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::73",
-      "itemNo": "71",
+      "id": "1. Musculoskeleton::72",
+      "itemNo": "70",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49008,8 +48984,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::74",
-      "itemNo": "72",
+      "id": "1. Musculoskeleton::73",
+      "itemNo": "71",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49020,8 +48996,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::75",
-      "itemNo": "73",
+      "id": "1. Musculoskeleton::74",
+      "itemNo": "72",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49032,8 +49008,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::76",
-      "itemNo": "74",
+      "id": "1. Musculoskeleton::75",
+      "itemNo": "73",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49044,8 +49020,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::77",
-      "itemNo": "75",
+      "id": "1. Musculoskeleton::76",
+      "itemNo": "74",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49056,8 +49032,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::78",
-      "itemNo": "76",
+      "id": "1. Musculoskeleton::77",
+      "itemNo": "75",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49068,8 +49044,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::79",
-      "itemNo": "77",
+      "id": "1. Musculoskeleton::78",
+      "itemNo": "76",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49080,8 +49056,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::80",
-      "itemNo": "78",
+      "id": "1. Musculoskeleton::79",
+      "itemNo": "77",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49092,8 +49068,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::81",
-      "itemNo": "79",
+      "id": "1. Musculoskeleton::80",
+      "itemNo": "78",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49104,8 +49080,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::82",
-      "itemNo": "80",
+      "id": "1. Musculoskeleton::81",
+      "itemNo": "79",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49116,8 +49092,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::83",
-      "itemNo": "81",
+      "id": "1. Musculoskeleton::82",
+      "itemNo": "80",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49128,8 +49104,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::84",
-      "itemNo": "82",
+      "id": "1. Musculoskeleton::83",
+      "itemNo": "81",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49140,8 +49116,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::85",
-      "itemNo": "83",
+      "id": "1. Musculoskeleton::84",
+      "itemNo": "82",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49152,8 +49128,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::86",
-      "itemNo": "84",
+      "id": "1. Musculoskeleton::85",
+      "itemNo": "83",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49164,8 +49140,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::87",
-      "itemNo": "85",
+      "id": "1. Musculoskeleton::86",
+      "itemNo": "84",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49176,8 +49152,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::88",
-      "itemNo": "86",
+      "id": "1. Musculoskeleton::87",
+      "itemNo": "85",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49188,8 +49164,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::89",
-      "itemNo": "87",
+      "id": "1. Musculoskeleton::88",
+      "itemNo": "86",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -49200,8 +49176,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::90",
-      "itemNo": "88",
+      "id": "1. Musculoskeleton::89",
+      "itemNo": "87",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49212,8 +49188,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::91",
-      "itemNo": "89",
+      "id": "1. Musculoskeleton::90",
+      "itemNo": "88",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49224,8 +49200,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::92",
-      "itemNo": "90",
+      "id": "1. Musculoskeleton::91",
+      "itemNo": "89",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49236,8 +49212,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::93",
-      "itemNo": "91",
+      "id": "1. Musculoskeleton::92",
+      "itemNo": "90",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49248,8 +49224,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::94",
-      "itemNo": "92",
+      "id": "1. Musculoskeleton::93",
+      "itemNo": "91",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49260,8 +49236,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::95",
-      "itemNo": "93",
+      "id": "1. Musculoskeleton::94",
+      "itemNo": "92",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49272,8 +49248,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::96",
-      "itemNo": "94",
+      "id": "1. Musculoskeleton::95",
+      "itemNo": "93",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49284,8 +49260,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::97",
-      "itemNo": "95",
+      "id": "1. Musculoskeleton::96",
+      "itemNo": "94",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49296,8 +49272,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::98",
-      "itemNo": "96",
+      "id": "1. Musculoskeleton::97",
+      "itemNo": "95",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49308,8 +49284,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::99",
-      "itemNo": "97",
+      "id": "1. Musculoskeleton::98",
+      "itemNo": "96",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49320,8 +49296,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::100",
-      "itemNo": "98",
+      "id": "1. Musculoskeleton::99",
+      "itemNo": "97",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49332,8 +49308,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::101",
-      "itemNo": "99",
+      "id": "1. Musculoskeleton::100",
+      "itemNo": "98",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49344,8 +49320,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::102",
-      "itemNo": "100",
+      "id": "1. Musculoskeleton::101",
+      "itemNo": "99",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49356,8 +49332,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::103",
-      "itemNo": "101",
+      "id": "1. Musculoskeleton::102",
+      "itemNo": "100",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49368,8 +49344,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::104",
-      "itemNo": "102",
+      "id": "1. Musculoskeleton::103",
+      "itemNo": "101",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49380,8 +49356,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::105",
-      "itemNo": "103",
+      "id": "1. Musculoskeleton::104",
+      "itemNo": "102",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49392,8 +49368,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::106",
-      "itemNo": "104",
+      "id": "1. Musculoskeleton::105",
+      "itemNo": "103",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49404,8 +49380,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::107",
-      "itemNo": "105",
+      "id": "1. Musculoskeleton::106",
+      "itemNo": "104",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49416,8 +49392,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::108",
-      "itemNo": "106",
+      "id": "1. Musculoskeleton::107",
+      "itemNo": "105",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49428,8 +49404,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::109",
-      "itemNo": "107",
+      "id": "1. Musculoskeleton::108",
+      "itemNo": "106",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49440,8 +49416,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::110",
-      "itemNo": "108",
+      "id": "1. Musculoskeleton::109",
+      "itemNo": "107",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49452,8 +49428,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::111",
-      "itemNo": "109",
+      "id": "1. Musculoskeleton::110",
+      "itemNo": "108",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49464,8 +49440,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::112",
-      "itemNo": "110",
+      "id": "1. Musculoskeleton::111",
+      "itemNo": "109",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49476,8 +49452,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::113",
-      "itemNo": "111",
+      "id": "1. Musculoskeleton::112",
+      "itemNo": "110",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49488,8 +49464,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::114",
-      "itemNo": "112",
+      "id": "1. Musculoskeleton::113",
+      "itemNo": "111",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49500,8 +49476,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::115",
-      "itemNo": "113",
+      "id": "1. Musculoskeleton::114",
+      "itemNo": "112",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49512,8 +49488,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::116",
-      "itemNo": "114",
+      "id": "1. Musculoskeleton::115",
+      "itemNo": "113",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49524,8 +49500,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::117",
-      "itemNo": "115",
+      "id": "1. Musculoskeleton::116",
+      "itemNo": "114",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49536,8 +49512,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::118",
-      "itemNo": "116",
+      "id": "1. Musculoskeleton::117",
+      "itemNo": "115",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49548,8 +49524,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::119",
-      "itemNo": "117",
+      "id": "1. Musculoskeleton::118",
+      "itemNo": "116",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49560,8 +49536,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::120",
-      "itemNo": "118",
+      "id": "1. Musculoskeleton::119",
+      "itemNo": "117",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49572,20 +49548,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::121",
-      "itemNo": "119",
+      "id": "1. Musculoskeleton::120",
+      "itemNo": "118",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
       "question": "กลไกการออกฤทธิ์และวิธีล้างยาอย่างเร่งด่วน (Washout) ของ Leflunomide คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Dihydroorotate dehydrogenase (DHODH) ขัดขวางการสร้าง Pyrimidine ของเม็ดเลือดขาว<br> ล้างยาเร่งด่วนด้วย Cholestyramine 8 g วันละ 3 ครั้ง นาน 11 วัน",
-      "answerImage": "",
+      "answerImage": "images/struct_methotrexate.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::122",
-      "itemNo": "120",
+      "id": "1. Musculoskeleton::121",
+      "itemNo": "119",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49596,8 +49572,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::123",
-      "itemNo": "121",
+      "id": "1. Musculoskeleton::122",
+      "itemNo": "120",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49608,8 +49584,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::124",
-      "itemNo": "122",
+      "id": "1. Musculoskeleton::123",
+      "itemNo": "121",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49620,8 +49596,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::125",
-      "itemNo": "123",
+      "id": "1. Musculoskeleton::124",
+      "itemNo": "122",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49632,8 +49608,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::126",
-      "itemNo": "124",
+      "id": "1. Musculoskeleton::125",
+      "itemNo": "123",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49644,8 +49620,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::127",
-      "itemNo": "125",
+      "id": "1. Musculoskeleton::126",
+      "itemNo": "124",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49656,8 +49632,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::128",
-      "itemNo": "126",
+      "id": "1. Musculoskeleton::127",
+      "itemNo": "125",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49668,8 +49644,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::129",
-      "itemNo": "127",
+      "id": "1. Musculoskeleton::128",
+      "itemNo": "126",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49680,8 +49656,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::130",
-      "itemNo": "128",
+      "id": "1. Musculoskeleton::129",
+      "itemNo": "127",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49692,8 +49668,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::131",
-      "itemNo": "129",
+      "id": "1. Musculoskeleton::130",
+      "itemNo": "128",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49704,8 +49680,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::132",
-      "itemNo": "130",
+      "id": "1. Musculoskeleton::131",
+      "itemNo": "129",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49716,8 +49692,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::133",
-      "itemNo": "131",
+      "id": "1. Musculoskeleton::132",
+      "itemNo": "130",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49728,8 +49704,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::134",
-      "itemNo": "132",
+      "id": "1. Musculoskeleton::133",
+      "itemNo": "131",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49740,8 +49716,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::135",
-      "itemNo": "133",
+      "id": "1. Musculoskeleton::134",
+      "itemNo": "132",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49752,8 +49728,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::136",
-      "itemNo": "134",
+      "id": "1. Musculoskeleton::135",
+      "itemNo": "133",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49764,8 +49740,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::137",
-      "itemNo": "135",
+      "id": "1. Musculoskeleton::136",
+      "itemNo": "134",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49776,8 +49752,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::138",
-      "itemNo": "136",
+      "id": "1. Musculoskeleton::137",
+      "itemNo": "135",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49788,8 +49764,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::139",
-      "itemNo": "137",
+      "id": "1. Musculoskeleton::138",
+      "itemNo": "136",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49800,8 +49776,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::140",
-      "itemNo": "138",
+      "id": "1. Musculoskeleton::139",
+      "itemNo": "137",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49812,8 +49788,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::141",
-      "itemNo": "139",
+      "id": "1. Musculoskeleton::140",
+      "itemNo": "138",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49824,8 +49800,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::142",
-      "itemNo": "140",
+      "id": "1. Musculoskeleton::141",
+      "itemNo": "139",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49836,8 +49812,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::143",
-      "itemNo": "141",
+      "id": "1. Musculoskeleton::142",
+      "itemNo": "140",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49848,8 +49824,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::144",
-      "itemNo": "142",
+      "id": "1. Musculoskeleton::143",
+      "itemNo": "141",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49860,8 +49836,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::145",
-      "itemNo": "143",
+      "id": "1. Musculoskeleton::144",
+      "itemNo": "142",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49872,8 +49848,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::146",
-      "itemNo": "144",
+      "id": "1. Musculoskeleton::145",
+      "itemNo": "143",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49884,8 +49860,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::147",
-      "itemNo": "145",
+      "id": "1. Musculoskeleton::146",
+      "itemNo": "144",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49896,8 +49872,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::148",
-      "itemNo": "146",
+      "id": "1. Musculoskeleton::147",
+      "itemNo": "145",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49908,8 +49884,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::149",
-      "itemNo": "147",
+      "id": "1. Musculoskeleton::148",
+      "itemNo": "146",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49920,8 +49896,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::150",
-      "itemNo": "148",
+      "id": "1. Musculoskeleton::149",
+      "itemNo": "147",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49932,8 +49908,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::151",
-      "itemNo": "149",
+      "id": "1. Musculoskeleton::150",
+      "itemNo": "148",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49944,8 +49920,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::152",
-      "itemNo": "150",
+      "id": "1. Musculoskeleton::151",
+      "itemNo": "149",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49956,8 +49932,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::153",
-      "itemNo": "151",
+      "id": "1. Musculoskeleton::152",
+      "itemNo": "150",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49968,8 +49944,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::154",
-      "itemNo": "152",
+      "id": "1. Musculoskeleton::153",
+      "itemNo": "151",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49980,8 +49956,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::155",
-      "itemNo": "153",
+      "id": "1. Musculoskeleton::154",
+      "itemNo": "152",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49992,8 +49968,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::156",
-      "itemNo": "154",
+      "id": "1. Musculoskeleton::155",
+      "itemNo": "153",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50004,8 +49980,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::157",
-      "itemNo": "155",
+      "id": "1. Musculoskeleton::156",
+      "itemNo": "154",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50016,8 +49992,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::158",
-      "itemNo": "156",
+      "id": "1. Musculoskeleton::157",
+      "itemNo": "155",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50028,8 +50004,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::159",
-      "itemNo": "157",
+      "id": "1. Musculoskeleton::158",
+      "itemNo": "156",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50040,8 +50016,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::160",
-      "itemNo": "158",
+      "id": "1. Musculoskeleton::159",
+      "itemNo": "157",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50052,8 +50028,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::161",
-      "itemNo": "159",
+      "id": "1. Musculoskeleton::160",
+      "itemNo": "158",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50064,8 +50040,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::162",
-      "itemNo": "160",
+      "id": "1. Musculoskeleton::161",
+      "itemNo": "159",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50076,8 +50052,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::163",
-      "itemNo": "161",
+      "id": "1. Musculoskeleton::162",
+      "itemNo": "160",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50088,8 +50064,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::164",
-      "itemNo": "162",
+      "id": "1. Musculoskeleton::163",
+      "itemNo": "161",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50100,20 +50076,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::165",
-      "itemNo": "163",
+      "id": "1. Musculoskeleton::164",
+      "itemNo": "162",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
       "question": "กลไกการออกฤทธิ์ของยา Allopurinol ในการลดระดับกรดยูริกคืออะไร?",
       "questionImage": "",
       "answer": "เป็น Purine analog ถูกเปลี่ยนเป็น Oxypurinol ออกฤทธิ์ยับยั้งเอนไซม์ Xanthine Oxidase<br> ลดการเปลี่ยน Hypoxanthine เป็น Xanthine และกรดยูริก",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::166",
-      "itemNo": "164",
+      "id": "1. Musculoskeleton::165",
+      "itemNo": "163",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50124,8 +50100,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::167",
-      "itemNo": "165",
+      "id": "1. Musculoskeleton::166",
+      "itemNo": "164",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50136,8 +50112,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::168",
-      "itemNo": "166",
+      "id": "1. Musculoskeleton::167",
+      "itemNo": "165",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50148,20 +50124,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::169",
-      "itemNo": "167",
+      "id": "1. Musculoskeleton::168",
+      "itemNo": "166",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
       "question": "กลไกและข้อได้เปรียบของ Febuxostat เมื่อเทียบกับ Allopurinol คืออะไร?",
       "questionImage": "",
       "answer": "เป็น Non-purine selective inhibitor ของ Xanthine Oxidase มีประสิทธิภาพลดกรดยูริกสูงกว่า<br> ขับออกทางตับเป็นหลัก จึงไม่ต้องปรับขนาดยาในผู้ป่วยไตเสื่อมระดับเล็กน้อยถึงปานกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::170",
-      "itemNo": "168",
+      "id": "1. Musculoskeleton::169",
+      "itemNo": "167",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50172,8 +50148,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::171",
-      "itemNo": "169",
+      "id": "1. Musculoskeleton::170",
+      "itemNo": "168",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50184,8 +50160,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::172",
-      "itemNo": "170",
+      "id": "1. Musculoskeleton::171",
+      "itemNo": "169",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50196,8 +50172,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::173",
-      "itemNo": "171",
+      "id": "1. Musculoskeleton::172",
+      "itemNo": "170",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50208,8 +50184,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::174",
-      "itemNo": "172",
+      "id": "1. Musculoskeleton::173",
+      "itemNo": "171",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50220,8 +50196,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::175",
-      "itemNo": "173",
+      "id": "1. Musculoskeleton::174",
+      "itemNo": "172",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50232,8 +50208,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::176",
-      "itemNo": "174",
+      "id": "1. Musculoskeleton::175",
+      "itemNo": "173",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50244,8 +50220,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::177",
-      "itemNo": "175",
+      "id": "1. Musculoskeleton::176",
+      "itemNo": "174",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50256,8 +50232,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::178",
-      "itemNo": "176",
+      "id": "1. Musculoskeleton::177",
+      "itemNo": "175",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50268,8 +50244,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::179",
-      "itemNo": "177",
+      "id": "1. Musculoskeleton::178",
+      "itemNo": "176",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50280,7 +50256,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::180",
+      "id": "1. Musculoskeleton::179",
       "itemNo": "178",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50288,11 +50264,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การตรวจยีน HLA-B*58:01 ตามแนวทางเภสัชกรรมคลินิกประเทศไทย มีความจำเป็นก่อนเริ่มยาใดและป้องกันการแพ้แบบใด?",
       "questionImage": "",
       "answer": "ต้องตรวจก่อนเริ่มยา Allopurinol (ความชุกอัลลีลในไทย ~16.33%) เพื่อป้องกัน Severe Cutaneous Adverse Reactions (SCARs) ได้แก่ SJS, TEN และ DRESS (อัตราเสียชีวิตราว 11.4%)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::181",
+      "id": "1. Musculoskeleton::180",
       "itemNo": "179",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50300,11 +50276,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "หากผลตรวจ HLA-B*58:01 เป็นบวก (Positive) และผู้ป่วยจำเป็นต้องใช้ยาลดกรดยูริก ควรเปลี่ยนไปใช้ยาใด?",
       "questionImage": "",
       "answer": "หลีกเลี่ยง Allopurinol โดยเด็ดขาด และพิจารณาเปลี่ยนเป็น Febuxostat (ไม่เกิด cross-reactivity กับ HLA-B*58:01) หรือยาขับยูริก (เช่น Benzbromarone / Probenecid หาก CrCl เพียงพอ)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::182",
+      "id": "1. Musculoskeleton::181",
       "itemNo": "180",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50316,7 +50292,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::183",
+      "id": "1. Musculoskeleton::182",
       "itemNo": "181",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50328,7 +50304,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Physiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::184",
+      "id": "1. Musculoskeleton::183",
       "itemNo": "182",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50340,7 +50316,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Joint Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::185",
+      "id": "1. Musculoskeleton::184",
       "itemNo": "183",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50352,7 +50328,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::186",
+      "id": "1. Musculoskeleton::185",
       "itemNo": "184",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50364,7 +50340,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::187",
+      "id": "1. Musculoskeleton::186",
       "itemNo": "185",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50376,7 +50352,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NSAIDs Physiology"
     },
     {
-      "id": "1. Musculoskeleton::188",
+      "id": "1. Musculoskeleton::187",
       "itemNo": "186",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50384,11 +50360,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เส้นทางการสังเคราะห์กรดยูริก (Purine -&gt; Hypoxanthine -&gt; Xanthine -&gt; Uric Acid) และการขับออกทางไต (URAT1 vs GLUT9)?",
       "questionImage": "",
       "answer": "• Purine ถูกเปลี่ยนโดย Xanthine oxidase (XO) เป็น Uric acid (เป็นเป้าหมายของ Allopurinol และ Febuxostat)\\n• ที่ท่อหน่วยไต PCT: กรดยูริก 90% ถูกดูดกลับผ่านตัวขนส่ง URAT1 และ GLUT9 (Probenecid/Benzbromarone ยับยั้ง URAT1; และ Losartan/Fenofibrate ยับยั้ง URAT1 อ่อนๆ ช่วยขับยูริกได้ด้วย! ส่วน <b style=\"color:#0284c7;\">Pyrazinamide</b>/Thiazide/Low-dose ASA เพิ่มการดูดกลับยูริกทำให้ Gout กำเริบ!)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Gout Physiology"
     },
     {
-      "id": "1. Musculoskeleton::189",
+      "id": "1. Musculoskeleton::188",
       "itemNo": "187",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50400,7 +50376,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Rheumatology Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::190",
+      "id": "1. Musculoskeleton::189",
       "itemNo": "188",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50412,7 +50388,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Pathophysiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::191",
+      "id": "1. Musculoskeleton::190",
       "itemNo": "189",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50424,7 +50400,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::192",
+      "id": "1. Musculoskeleton::191",
       "itemNo": "190",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50436,7 +50412,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::193",
+      "id": "1. Musculoskeleton::192",
       "itemNo": "191",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50448,7 +50424,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::194",
+      "id": "1. Musculoskeleton::193",
       "itemNo": "192",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50456,11 +50432,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การแยก NSAIDs ตามความจำเพาะต่อ COX-2 (Non-selective, Preferential COX-2, Selective COX-2) และยาใดที่ลดความเสี่ยง GI / CV ต่างกัน?",
       "questionImage": "",
       "answer": "• Non-selective: Ibuprofen, Naproxen (ปลอดภัยต่อหัวใจที่สุดในกลุ่มนี้ แต่อันตราย GI/ห้ามคู่กับ Low-dose Aspirin แบบทับเวลา!), Indomethacin, Ketorolac (แรงมาก ห้ามใช้นานเกิน 5 วัน!), Piroxicam (t1/2 ยาว GI bleeding สูงมาก!)\\n• Preferential COX-2: Meloxicam ($\\leq 7.5\\text{–}15$ mg), Nimesulide (พิษตับ!), Nabumetone\\n• Selective COX-2 (Coxibs): Celecoxib (เสี่ยง CV ต่ำสุดใน Coxib และปลอดภัยต่อ GI ดี, ห้ามแพ้ Sulfonamide รุนแรง), Etoricoxib (ความดันโลหิตสูง/บวมน้ำเด่น!), Parecoxib (IV/IM)",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::195",
+      "id": "1. Musculoskeleton::194",
       "itemNo": "193",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50468,11 +50444,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ปฏิกิริยาระหว่าง Ibuprofen (หรือ Naproxen) กับ Low-dose Aspirin (81 mg) และวิธีบริหารยาที่ถูกต้องหากต้องกินร่วมกัน?",
       "questionImage": "",
       "answer": "Ibuprofen/Naproxen แย่งจับที่ Active site ของ COX-1 บนเกล็ดเลือดแบบชั่วคราว ทำให้ Aspirin (ซึ่งจับแบบถาวร) เข้าไป Acetylate COX-1 ไม่ได้ -&gt; สูญเสียฤทธิ์ป้องกันหัวใจขาดเลือด! (ต่างจาก Celecoxib/Diclofenac ที่ไม่แย่งจับ);\\n• หากจำเป็นต้องกิน Ibuprofen คู่ Aspirin: กิน Aspirin ชนิด Immediate-release ก่อนอย่างน้อย 30–60 นาที (หรือกิน Ibuprofen หลัง Aspirin $\\geq 2$ ชม. / ก่อน Aspirin $\\geq 8$ ชม.)",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": "Pharmacology / DI"
     },
     {
-      "id": "1. Musculoskeleton::196",
+      "id": "1. Musculoskeleton::195",
       "itemNo": "194",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50484,7 +50460,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::197",
+      "id": "1. Musculoskeleton::196",
       "itemNo": "195",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50492,11 +50468,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาลดกรดยูริก (Urate-Lowering Therapy): Allopurinol vs Febuxostat vs Probenecid vs Benzbromarone ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Allopurinol (Purine XO inhibitor): 1st-line ราคาถูก ปลอดภัยต่อหัวใจ แต่เสี่ยง `HLA-B*58:01` SCARs -&gt; เริ่มขนาดต่ำ ($\\leq 100$ mg; $\\leq 50$ mg ถ้า $\\text{CrCl} &lt; 30$) และไต่ขึ้นทุก 2–5 สัปดาห์; ห้ามคู่ Azathioprine/6-MP!\\n• Febuxostat (Non-purine XO inhibitor): ขับทางตับ ไม่ต้องปรับขนาดถ้า $\\text{CrCl} \\geq 30$ และไม่เกิด SCAR จาก `HLA-B*58:01`, แต่มี FDA Boxed Warning เพิ่มอัตราตายจากโรคหัวใจ (CV death สูงกว่า Allopurinol ใน CARES trial -&gt; ใช้เมื่อทน/แพ้ Allopurinol)\\n• Probenecid / Benzbromarone (Uricosurics): ห้ามในผู้มีประวัตินิ่วไต; Benzbromarone ระวัง Hepatotoxicity รุนแรง; Probenecid ใช้ไม่ได้ผลเมื่อ $\\text{CrCl} &lt; 30\\text{–}50$",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Pharmacology / Gout (273)"
     },
     {
-      "id": "1. Musculoskeleton::198",
+      "id": "1. Musculoskeleton::197",
       "itemNo": "196",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50508,7 +50484,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::199",
+      "id": "1. Musculoskeleton::198",
       "itemNo": "197",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50520,7 +50496,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::200",
+      "id": "1. Musculoskeleton::199",
       "itemNo": "198",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50528,11 +50504,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบ csDMARDs อื่นๆ ใน RA: Leflunomide vs Sulfasalazine vs Hydroxychloroquine (จุดเด่น พิษจำเพาะ และการล้างพิษ)?",
       "questionImage": "",
       "answer": "• Leflunomide: ยับยั้ง DHODH (Pyrimidine synthesis); Teratogenic รุนแรง + ค่าครึ่งชีวิตยาวมาก (2 สัปดาห์ — Enterohepatic recirculation) -&gt; หากต้องการตั้งครรภ์หรือเกิดพิษตับ ต้องล้างพิษด้วย &#039;Cholestyramine 8 g TID x 11 วัน&#039; ให้ระดับยา $&lt; 0.02\\text{ mg/L}$!\\n• Sulfasalazine: แยกเป็น 5-ASA + Sulfapyridine -&gt; ใช้ได้ปลอดภัยในตั้งครรภ์! (เสริม Folic acid; ระวังแพ้ Sulfa, <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b>, สเปิร์มลดลงชั่วคราว, ปัสสาวะสีส้ม)\\n• Hydroxychloroquine: ปลอดภัยในตั้งครรภ์และไม่กดไขกระดูก, แต่ต้องตรวจตา &#039;Retinopathy&#039; (Bull&#039;s eye maculopathy; ใช้ขนาด $\\leq 5\\text{ mg/kg/วัน}$)",
-      "answerImage": "",
+      "answerImage": "images/struct_methotrexate.png",
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::201",
+      "id": "1. Musculoskeleton::200",
       "itemNo": "199",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50544,7 +50520,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::202",
+      "id": "1. Musculoskeleton::201",
       "itemNo": "200",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50556,7 +50532,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::203",
+      "id": "1. Musculoskeleton::202",
       "itemNo": "201",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50568,7 +50544,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::204",
+      "id": "1. Musculoskeleton::203",
       "itemNo": "202",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50580,7 +50556,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (386)"
     },
     {
-      "id": "1. Musculoskeleton::205",
+      "id": "1. Musculoskeleton::204",
       "itemNo": "203",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50592,7 +50568,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::206",
+      "id": "1. Musculoskeleton::205",
       "itemNo": "204",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50604,7 +50580,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (398)"
     },
     {
-      "id": "1. Musculoskeleton::207",
+      "id": "1. Musculoskeleton::206",
       "itemNo": "205",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50616,7 +50592,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::208",
+      "id": "1. Musculoskeleton::207",
       "itemNo": "206",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50628,7 +50604,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Bone"
     },
     {
-      "id": "1. Musculoskeleton::209",
+      "id": "1. Musculoskeleton::208",
       "itemNo": "207",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50640,7 +50616,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::210",
+      "id": "1. Musculoskeleton::209",
       "itemNo": "208",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50652,7 +50628,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::211",
+      "id": "1. Musculoskeleton::210",
       "itemNo": "209",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50664,7 +50640,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::212",
+      "id": "1. Musculoskeleton::211",
       "itemNo": "210",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50676,7 +50652,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::213",
+      "id": "1. Musculoskeleton::212",
       "itemNo": "211",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -50684,11 +50660,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Thai HLA-B*58:01 2564] ความชุกของยีน HLA-B*58:01 ในคนไทย อัตราเพิ่มความเสี่ยง SJS/TEN และข้อแนะนำก่อนสั่งจ่าย Allopurinol?",
       "questionImage": "",
       "answer": "• คนไทยมีความถี่อัลลีล HLA-B*58:01 สูงถึง 16.33%!\\n• ผู้มียีน HLA-B*58:01 เสี่ยงเกิดแพ้ยารุนแรง (SCARs) จาก Allopurinol สูงกว่าคนไม่มีอัลลีลนี้ถึง 579 เท่า (SJS/TEN), 430 เท่า (DRESS) และ 144 เท่า (MPE) โดยอัตราเสียชีวิตจาก SCAR เฉลี่ย 11.39%\\n• แนะนำตรวจคัดกรอง `HLA-B*58:01` ก่อนเริ่ม Allopurinol ในคนไทยทุกราย (เฉพาะอย่างยิ่งผู้ป่วย CKD!); หากผลบวกให้เลี่ยงไปใช้ Febuxostat หรือ Benzbromarone/Probenecid แทน!",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai HLA-B*58:01 2564 (273)"
     },
     {
-      "id": "1. Musculoskeleton::214",
+      "id": "1. Musculoskeleton::213",
       "itemNo": "212",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -50700,7 +50676,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Gout 2020"
     },
     {
-      "id": "1. Musculoskeleton::215",
+      "id": "1. Musculoskeleton::214",
       "itemNo": "213",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -50712,7 +50688,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR 2019 / NICE 2022 / Thai OA (241/386/398)"
     },
     {
-      "id": "1. Musculoskeleton::216",
+      "id": "1. Musculoskeleton::215",
       "itemNo": "214",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -50724,7 +50700,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NICE 2022 / ACR 2019 / Thai 2562"
     },
     {
-      "id": "1. Musculoskeleton::217",
+      "id": "1. Musculoskeleton::216",
       "itemNo": "215",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50736,7 +50712,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::218",
+      "id": "1. Musculoskeleton::217",
       "itemNo": "216",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50748,7 +50724,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::219",
+      "id": "1. Musculoskeleton::218",
       "itemNo": "217",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50760,7 +50736,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::220",
+      "id": "1. Musculoskeleton::219",
       "itemNo": "218",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50772,7 +50748,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASAS-EULAR"
     },
     {
-      "id": "1. Musculoskeleton::221",
+      "id": "1. Musculoskeleton::220",
       "itemNo": "219",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50784,7 +50760,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR GIOP / Thai 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::222",
+      "id": "1. Musculoskeleton::221",
       "itemNo": "220",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50796,7 +50772,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::223",
+      "id": "1. Musculoskeleton::222",
       "itemNo": "221",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50808,7 +50784,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Endocrine / Bone Lab"
     },
     {
-      "id": "1. Musculoskeleton::224",
+      "id": "1. Musculoskeleton::223",
       "itemNo": "222",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -50820,7 +50796,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "IDSA / Orthopedic Guide"
     },
     {
-      "id": "1. Musculoskeleton::225",
+      "id": "1. Musculoskeleton::224",
       "itemNo": "223",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -50832,7 +50808,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACP Low Back Pain"
     },
     {
-      "id": "1. Musculoskeleton::226",
+      "id": "1. Musculoskeleton::225",
       "itemNo": "224",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50844,7 +50820,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Reproductive 2020"
     },
     {
-      "id": "1. Musculoskeleton::227",
+      "id": "1. Musculoskeleton::226",
       "itemNo": "225",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -51308,7 +51284,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อแตกต่างระหว่างยาขับปัสสาวะ Spironolactone และ Eplerenone คืออะไร?",
       "questionImage": "",
       "answer": "Spironolactone ปิดกั้นตัวรับฮอร์โมนเพศด้วย จึงทำให้เต้านมโตเจ็บ (Gynecomastia) ในเพศชาย<br> Eplerenone มีความจำเพาะสูงต่อตัวรับ Mineralocorticoid จึงไม่ทำให้เต้านมโต",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -51716,7 +51692,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อแตกต่างทางเภสัชจลนศาสตร์ระหว่าง Hydrophilic และ Lipophilic Statins คืออะไร?",
       "questionImage": "",
       "answer": "Hydrophilic (Pravastatin, Rosuvastatin): ชอบน้ำ ขับออกทางไตสูง ไม่ผ่าน Blood-Brain Barrier ผลข้างเคียงปวดกล้ามเนื้อน้อยกว่า<br> Lipophilic (Simvastatin, Atorvastatin): ชอบไขมัน ผ่านตับ CYP3A4 สูง เกิดอันตรกิริยาระหว่างยาได้ง่ายกว่า",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": ""
     },
     {
@@ -51776,7 +51752,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดจึงห้ามสั่งใช้ Gemfibrozil ร่วมกับยาสแตติน แต่ Fenofibrate สามารถใช้ร่วมกันได้ปลอดภัย?",
       "questionImage": "",
       "answer": "Gemfibrozil ยับยั้งกระบวนการ Glucuronidation (UGT1A1/1A3) และ OATP1B1 ของสแตติน ทำให้ระดับสแตตินในเลือดพุ่งสูง เสี่ยงกล้ามเนื้อสลาย<br> ส่วน Fenofibrate ไม่รบกวนวิถีนี้ จึงปลอดภัยกว่า",
-      "answerImage": "",
+      "answerImage": "images/struct_gemfibrozil.png",
       "note": ""
     },
     {
@@ -51812,7 +51788,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของยา Bempedoic Acid คืออะไรและเหตุใดจึงไม่ปวดกล้ามเนื้อเหมือนสแตติน?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ ATP Citrate Lyase (ACL) ในวิถีสังเคราะห์คอเลสเตอรอลก่อนถึงขั้น HMG-CoA<br> เป็น Prodrug ที่ถูกเปลี่ยนเป็นรูปออกฤทธิ์เฉพาะในตับเท่านั้น ไม่ทำงานในกล้ามเนื้อ จึงไม่ก่อให้เกิดอาการปวดกล้ามเนื้อ",
-      "answerImage": "",
+      "answerImage": "images/struct_bempedoic_acid.png",
       "note": ""
     },
     {
@@ -52256,7 +52232,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบข้อแตกต่างระหว่าง P2Y12 Inhibitors: Clopidogrel, Prasugrel, และ Ticagrelor?",
       "questionImage": "",
       "answer": "Clopidogrel: Prodrug ต้องผ่าน CYP2C19 ออกฤทธิ์ช้า ประสิทธิภาพแปรปรวน<br> Prasugrel: Prodrug ออกฤทธิ์เร็วและแรงกว่า ห้ามใช้ในคนเคย Stroke<br> Ticagrelor: Direct-acting ไม่ต้องเปลี่ยนรูป ออกฤทธิ์เร็ว ย้อนกลับได้ ทานวันละ 2 ครั้ง",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -52424,7 +52400,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อันตรกิริยาระหว่าง Clopidogrel กับยาลดกรด PPIs ตัวใดที่ต้องหลีกเลี่ยง และตัวใดปลอดภัย?",
       "questionImage": "",
       "answer": "หลีกเลี่ยง: Omeprazole และ Esomeprazole เพราะยับยั้งเอนไซม์ CYP2C19 อย่างแรง ลดการเปลี่ยน Clopidogrel เป็นรูปออกฤทธิ์<br> ปลอดภัย: Pantoprazole เป็นตัวเลือกที่ปลอดภัยที่สุดเนื่องจากยับยั้ง CYP2C19 น้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -54032,7 +54008,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Beta-blocker ตัวใดที่มี Intrinsic Sympathomimetic Activity (ISA / Partial agonist) และตัวใดละลายไขมันสูงผ่าน BBB มากสุด?",
       "questionImage": "",
       "answer": "• ISA (ลด HR ขณะพักน้อยกว่า): Pindolol, Acebutolol (ห้ามใช้ใน MI/HFrEF)\\n• ผ่าน BBB สูง (ฝันร้าย/ซึมเศร้า แต่ช่วยรักษา Essential tremor / Migraine / Performance anxiety / Thyroid storm): Propranolol\\n• ละลายน้ำ (ขับทางไต ต้องปรับใน CKD): Atenolol, Nadolol, Sotalol",
-      "answerImage": "",
+      "answerImage": "images/struct_propranolol.png",
       "note": "Pharmacology"
     },
     {
@@ -54080,7 +54056,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยีน CYP2C19 ส่งผลต่อประสิทธิภาพและความปลอดภัยของยา Clopidogrel อย่างไร?",
       "questionImage": "",
       "answer": "Clopidogrel เป็น Prodrug ที่ต้องถูก CYP2C19 กระตุ้น; ผู้ที่เป็น CYP2C19 Poor/Intermediate Metabolizer (*2/*3 allele) จะสร้าง Active metabolite น้อยลง -&gt; เสี่ยงหลอดเลือดอุดตันซ้ำ (แนะนำเปลี่ยนเป็น Prasugrel หรือ Ticagrelor ใน ACS)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "CPIC / PGx"
     },
     {
@@ -54248,7 +54224,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างด้านเภสัชวิทยาระหว่าง Thiazide (HCTZ) vs Thiazide-like diuretics (Chlorthalidone, Indapamide) คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ยับยั้ง $\\text{Na}^+/\\text{Cl}^-$ cotransporter ที่ DCT (ลดการขับ $\\text{Ca}^{2+}$ จึงใช้ป้องกันนิ่วแคลเซียม; เพิ่มกรดยูริก/น้ำตาล/ไขมัน และเกิด Hypokalemia/Hyponatremia); Chlorthalidone และ Indapamide ออกฤทธิ์นานกว่า 24–72 ชม. และมีหลักฐานลด CV events ดีกว่า HCTZ (Indapamide ยังไม่กวนน้ำตาล/ไขมันมากและใช้ได้ที่ eGFR ต่ำกว่า)",
-      "answerImage": "",
+      "answerImage": "images/struct_hctz.png",
       "note": "Pharmacology"
     },
     {
@@ -54356,7 +54332,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Statin ตัวใดบ้างที่ละลายน้ำ (Hydrophilic — เกิดปวดกล้ามเนื้อและ DI น้อยกว่า) vs ผ่าน CYP3A4 เยอะ?",
       "questionImage": "",
       "answer": "• Hydrophilic: Rosuvastatin (CYP2C9 น้อย) และ Pravastatin (ไม่ผ่าน CYP -&gt; DI น้อยมาก เหมาะใน HIV/Transplant!)\\n• Lipophilic ผ่าน CYP3A4 สูง: Simvastatin, Lovastatin, Atorvastatin (Simvastatin/Lovastatin ห้ามร่วม Strong CYP3A4 inhibitors เช่น <b style=\"color:#0284c7;\">Clarithromycin</b>, Ritonavir, Itraconazole)",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -54380,7 +54356,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Icosapent ethyl (EPA บริสุทธิ์) vs Fibrate (Fenofibrate vs Gemfibrozil) มีบทบาทลด TG และความเสี่ยง CV ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Fenofibrate (ปลอดภัยกว่า Gemfibrozil เมื่อใช้คู่ Statin เพราะไม่ยับยั้ง Statin glucuronidation): ใช้ลด $\\text{TG} &gt; 500$ mg/dL ป้องกัน Pancreatitis (ระวังเพิ่ม sCr เทียมและห้ามใน $\\text{eGFR} &lt; 30$)\\n• Icosapent ethyl 4 g/วัน (REDUCE-IT): ลด CV events ในผู้มี ASCVD/DM + Statin ที่มี $\\text{TG } 135\\text{–}499$ mg/dL (ระวังเพิ่มเสี่ยง AF และเลือดออกเล็กน้อย)",
-      "answerImage": "",
+      "answerImage": "images/struct_gemfibrozil.png",
       "note": "Pharmacology / Thai DLP 2567"
     },
     {
@@ -54392,7 +54368,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antiplatelets: Aspirin, Clopidogrel, Prasugrel, Ticagrelor ออกฤทธิ์ต่างกันอย่างไร และตัวใด Reversible vs ห้ามใน Stroke?",
       "questionImage": "",
       "answer": "• Aspirin: ยับยั้ง COX-1 แบบ Irreversible ลด $\\text{TXA}_2$\\n• P2Y12 inhibitors: Clopidogrel &amp; Prasugrel เป็น Irreversible prodrugs (Prasugrel ห้ามในประวัติ Stroke/TIA!, เสี่ยงเลือดออกสูงในอายุ $\\geq 75$ / นน. $&lt;60$ kg); Ticagrelor เป็น Reversible direct-acting (ไม่พึ่ง CYP2C19, กินวันละ 2 ครั้ง, ห้ามให้คู่ Aspirin $&gt; 100$ mg/วัน, ระวัง Dyspnea &amp; Bradycardia)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "Pharmacology"
     },
     {
@@ -54428,7 +54404,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างของยา Spironolactone vs Eplerenone ในกลุ่ม Steroidal MRAs คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ปิดกั้น Aldosterone ที่ Collecting duct (ลดพังผืดหัวใจและลดตายใน HFrEF; ระวัง Hyperkalemia); Spironolactone ไม่จำเพาะจึงจับตัวรับ Androgen/Progesterone ด้วย เกิด Gynecomastia/ปวดคัดเต้านม (~10%) ส่วน Eplerenone จำเพาะต่อ MR จึงไม่เกิด Gynecomastia (แต่ห้ามร่วม Strong CYP3A4 inhibitors)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Pharmacology"
     },
     {
@@ -54584,7 +54560,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[ACS / CAD] สูตร Dual Antiplatelet Therapy (DAPT) และการเลือก P2Y12 inhibitor ในผู้ป่วย Acute Coronary Syndrome (ACS) ที่ทำ PCI คืออย่างไร?",
       "questionImage": "",
       "answer": "Aspirin 81–100 mg/วัน ร่วมกับ Potent P2Y12 inhibitor (Ticagrelor หรือ Prasugrel — ดีกว่า Clopidogrel เว้นเสี่ยงเลือดออกสูงหรือต้องกิน Oral anticoagulant ด้วย) เป็นระยะเวลา 12 เดือน (หากเสี่ยงเลือดออกสูง HBR อาจลดเหลือ 1–6 เดือน แล้วต่อด้วย P2Y12 หรือ Aspirin)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "ESC / ACC ACS Guideline"
     },
     {
@@ -54644,7 +54620,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[AF + ACS (Triple Therapy)] ผู้ป่วย AF ที่กิน DOAC อยู่แล้วเกิด ACS ต้องใส่ขดลวด (PCI) แนวทางจัดการ Antithrombotic ทำอย่างไร?",
       "questionImage": "",
       "answer": "ให้ Triple therapy (Aspirin + Clopidogrel + DOAC) ระยะสั้นมากที่สุด (ช่วงนอน รพ. หรือไม่เกิน 1 สัปดาห์ ถึง 1 เดือนถ้าเสี่ยงลิ่มเลือดสูงมาก) จากนั้นหยุด Aspirin เหลือ Dual therapy (Clopidogrel + DOAC) จนครบ 6–12 เดือน แล้วต่อด้วย DOAC ตัวเดียวตลอดชีวิต (เลือก Clopidogrel แทน Ticagrelor/Prasugrel และใส่ PPI ป้องกันเลือดออก GI เสมอ)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "ESC / ACC AF & ACS"
     },
     {
@@ -54968,7 +54944,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ห้ามใช้ยา Oral Isotretinoin ร่วมกับยาปฏิชีวนะกลุ่มใดเด็ดขาด และเพราะเหตุใด?",
       "questionImage": "",
       "answer": "ห้ามใช้ร่วมกับกลุ่ม Tetracyclines (เช่น <b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>) เด็ดขาด<br> เพราะจะเพิ่มความเสี่ยงเกิดความดันในกะโหลกศีรษะสูงชนิดไม่ทราบสาเหตุ (Pseudotumor cerebri)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": ""
     },
     {
@@ -54992,7 +54968,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Spironolactone มีบทบาทในการรักษาสิวอย่างไร และต้องตรวจติดตามค่าใด?",
       "questionImage": "",
       "answer": "ออกฤทธิ์ต้าน Androgen receptor และยับยั้ง 5-alpha-reductase ในผู้หญิง<br> ต้องระวังและตรวจติดตามระดับโพแทสเซียมในเลือด (Serum Potassium) และความดันโลหิต",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -55664,7 +55640,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Ciclopirox olamine ออกฤทธิ์ต้านเชื้อราด้วยกลไกใด?",
       "questionImage": "",
       "answer": "จับกับโลหะประจุบวกหลายประจุ (Chelation of polyvalent cations เช่น Fe3+, Al3+)<br> ยับยั้งการทำงานของเอนไซม์ในกระบวนการหายใจระดับเซลล์ของเชื้อรา",
-      "answerImage": "",
+      "answerImage": "images/struct_ciclopirox.png",
       "note": ""
     },
     {
@@ -55736,7 +55712,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Valacyclovir มีข้อได้เปรียบเหนือยา Acyclovir ในแง่เภสัชจลนศาสตร์อย่างไร?",
       "questionImage": "",
       "answer": "เป็น Prodrug ของ Acyclovir มีชีวประสิทธิผล (Oral bioavailability) สูงกว่า 3-5 เท่า<br> ทำให้กินยาวันละ 1-2 ครั้งได้ ช่วยเพิ่มความร่วมมือในการกินยาของผู้ป่วย",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": ""
     },
     {
@@ -56084,7 +56060,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใดจึงห้ามผสม Topical Salicylic acid ร่วมกับ Calcipotriol ในหลอดยาเดียวกัน?",
       "questionImage": "",
       "answer": "Salicylic acid มีฤทธิ์เป็นกรด จะทำให้โครงสร้างของ Calcipotriol สลายตัวหมดฤทธิ์<br> หากจำเป็นต้องใช้ ให้ทาห่างกันคนละเวลาระหว่างวัน",
-      "answerImage": "",
+      "answerImage": "images/struct_calcipotriol.png",
       "note": ""
     },
     {
@@ -56156,7 +56132,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Apremilast (Otezla) ออกฤทธิ์รักษาโรคสะเก็ดเงินด้วยกลไกใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Phosphodiesterase-4 (Oral PDE-4 inhibitor)<br> ช่วยเพิ่ม cAMP ในเซลล์และลดการสร้างไซโตไคน์อักเสบ",
-      "answerImage": "",
+      "answerImage": "images/struct_apremilast.png",
       "note": ""
     },
     {
@@ -56168,7 +56144,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์ที่พบบ่อยและข้อควรระวังทางจิตเวชของยา Apremilast คืออะไร?",
       "questionImage": "",
       "answer": "คลื่นไส้ ท้องเสีย น้ำหนักตัวลด และอาจเพิ่มความเสี่ยงต่อภาวะซึมเศร้าหรือความคิดฆ่าตัวตาย<br> ควรติดตามพฤติกรรมและอารมณ์ของผู้ป่วยอย่างใกล้ชิด",
-      "answerImage": "",
+      "answerImage": "images/struct_apremilast.png",
       "note": ""
     },
     {
@@ -56756,7 +56732,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาต้านฮิสตามีนกลุ่ม Second-generation ตัวใดที่ ขับออกทางไตเป็นหลัก โดยแทบไม่ผ่านการเปลี่ยนแปลงที่ตับ?",
       "questionImage": "",
       "answer": "Cetirizine, Levocetirizine, และ Fexofenadine<br> ปลอดภัยสำหรับผู้ป่วยที่มีภาวะตับบกพร่อง แต่ต้องปรับขนาดยาในผู้ป่วยโรคไต",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": ""
     },
     {
@@ -57140,7 +57116,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "พยาธิสรีรวิทยาของสิว (Acne Vulgaris) 4 ปัจจัยหลัก และจุดออกฤทธิ์ของยาแต่ละกลุ่ม?",
       "questionImage": "",
       "answer": "1) Follicular hyperkeratinization (รูขุมขนอุดตันเกิด Comedone -&gt; แก้ด้วย Retinoids, BPO, Salicylic acid)\\n2) Sebum overproduction (ฮอร์โมน Androgens กระตุ้นต่อมไขมัน -&gt; แก้ด้วย Oral Isotretinoin, COCs/Spironolactone)\\n3) Cutibacterium acnes (C. acnes เจริญในรูขุมขน -&gt; แก้ด้วย BPO, Topical/Oral Antibiotics)\\n4) Inflammation (สารสื่ออักเสบ -&gt; ตุ่มหนอง/ซีสต์)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Acne Pathophysiology (298)"
     },
     {
@@ -57308,7 +57284,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาปฏิชีวนะกินรักษาสิว (<b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>, Sarecycline) และยาปรับฮอร์โมน (COCs, Spironolactone) มีข้อควรระวังอะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Doxycycline</b> (100 mg OD–BID): ห้ามในตั้งครรภ์และเด็ก $&lt;8$ ปี (ฟันเหลือง/กระดูก), กินพร้อมน้ำเต็มแก้วและห้ามนอน 30 นาที (Esophagitis!), ไวต่อแสงแดด (Photosensitivity) และห้ามคู่ Isotretinoin! (จำกัดกินไม่เกิน 3–4 เดือนเพื่อกันเชื้อดื้อยา + ใช้คู่ BPO)\\n• <b style=\"color:#0284c7;\">Minocycline</b>: เสี่ยง Drug-induced lupus, เม็ดสีผิวคล้ำ, เวียนศีรษะ\\n• Spironolactone (50–100 mg/วัน — Anti-androgen): ใช้ในสิวฮอร์โมนผู้หญิง (ต้องคุมกำเนิดเพราะทำให้ทารกเพศชายเกิด Feminization!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology / Acne (298)"
     },
     {
@@ -57344,7 +57320,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไก ยาทาสะเก็ดเงิน: Calcipotriol (Vitamin D3 analog) vs Coal Tar vs Tazarotene vs Dithranol (Anthralin)?",
       "questionImage": "",
       "answer": "• Calcipotriol / Calcitriol: จับ Vitamin D receptor ลดการแบ่งตัว Keratinocyte (ระวัง Hypercalcemia หากทามากเกิน 100 g/สัปดาห์; มักผสมกับ Betamethasone — สูตร Enstilar/Daivobet ทำให้ได้ผลดีกว่าทาเดี่ยว แต่ห้ามใช้คู่ Salicylic acid เพราะกรดทำลาย Calcipotriol!)\\n• Coal tar / Anthralin: ลดการแบ่งตัวของ Keratinocytes (เหม็น/เปื้อนเสื้อผ้า ระคายเคือง); <b style=\"color:#dc2626;\">ห้ามใช้</b> Anthralin บนใบหน้า/ซอกพับ/Pustular psoriasis",
-      "answerImage": "",
+      "answerImage": "images/struct_calcipotriol.png",
       "note": "Pharmacology / Psoriasis (270)"
     },
     {
@@ -57452,7 +57428,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Thai Acne 2554] แนวทางการเลือกยารักษาสิวแบบ Stepwise ตามความรุนแรง (Comedonal vs Mild-Moderate Papulopustular vs Nodulocystic)?",
       "questionImage": "",
       "answer": "• Comedonal (สิวอุดตันไม่อักเสบ): Topical Retinoids (0.01%–0.1%) หรือ BPO (2.5%–5%) หรือ Azelaic acid\\n• Mild–Moderate Inflammatory: BPO + Topical Retinoid + Topical Antibiotic (<b style=\"color:#0284c7;\">Clindamycin</b> 1% / <b style=\"color:#0284c7;\">Erythromycin</b> — ห้ามใช้ยาฆ่าเชื้อทาร่วมกันโดยไม่มี BPO!)\\n• Moderate–Severe Inflammatory: Oral Antibiotic (<b style=\"color:#0284c7;\">Doxycycline</b>/<b style=\"color:#0284c7;\">Minocycline</b> นาน $\\leq 3\\text{–}4$ เดือน) + BPO + Topical Retinoid (หญิงพิจารณายาคุมหรือ Spironolactone)\\n• Severe Nodulocystic / Scarring / ดื้อยา: Oral Isotretinoin (0.5–1 mg/kg/วัน จนสะสม 120–150 mg/kg)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Thai Acne 2554 (298)"
     },
     {
@@ -57812,7 +57788,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Sulfonylureas (เช่น Glipizide, Glimepiride) ออกฤทธิ์ลดน้ำตาลด้วยกลไกใด?",
       "questionImage": "",
       "answer": "จับกับ SUR1 receptor บนเบต้าเซลล์ของตับอ่อน กระตุ้นการหลั่งอินซูลินออกมาในกระแสเลือด<br> เป็นยากระตุ้นการหลั่งอินซูลิน (Insulin secretagogues)",
-      "answerImage": "",
+      "answerImage": "images/struct_glipizide.png",
       "note": ""
     },
     {
@@ -58028,7 +58004,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ผู้ป่วยเบาหวานที่กินยา Acarbose แล้วเกิดภาวะน้ำตาลในเลือดต่ำ ต้องแก้ไขด้วยสิ่งใด?",
       "questionImage": "",
       "answer": "ต้องให้ กลูโคสบริสุทธิ์ (Pure D-glucose / Dextrose) ลูกอมกลูโคส หรือนม<br> ห้ามใช้น้ำตาลทราย (Sucrose) เนื่องจากยา Acarbose ขัดขวางการย่อยน้ำตาลโมเลกุลคู่",
-      "answerImage": "",
+      "answerImage": "images/struct_acarbose.png",
       "note": ""
     },
     {
@@ -58424,7 +58400,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาทางเลือกแรกมาตรฐานในการรักษาภาวะขาดฮอร์โมนไทรอยด์ (<b style=\"color:#dc2626;\">Hypothyroidism</b>) คือยาใด?",
       "questionImage": "",
       "answer": "<b style=\"color:#0284c7;\">Levothyroxine</b> (L-T4 ชนิดรับประทาน)<br> เป็นฮอร์โมนสังเคราะห์ T4 ที่มีความคงตัวสูงและเปลี่ยนเป็น T3 ตามความต้องการของร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": ""
     },
     {
@@ -58460,7 +58436,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาหรือแร่ธาตุใดบ้างที่ต้องเว้นระยะห่างในการรับประทานจาก <b style=\"color:#0284c7;\">Levothyroxine</b> อย่างน้อย 4 ชั่วโมง?",
       "questionImage": "",
       "answer": "แคลเซียมคาร์บอเนต (Calcium), ยาบำรุงธาตุเหล็ก (Ferrous), ยาลดกรดอลูมิเนียม/แมกนีเซียม, และ Cholestyramine<br> เพราะจะเกิดการจับตัวและขัดขวางการดูดซึมยา <b style=\"color:#0284c7;\">Levothyroxine</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": ""
     },
     {
@@ -59228,7 +59204,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Sulfonylureas (Glipizide, Gliclazide, Glimepiride, Glibenclamide) ออกฤทธิ์อย่างไร และตัวใดเสี่ยง Hypoglycemia มากสุด vs ปลอดภัยสุดในไต?",
       "questionImage": "",
       "answer": "จับ SUR1 subunit ปิด ATP-sensitive $\\text{K}^+$ channel ($K_{\\text{ATP}}$) บน $\\beta$-cell -&gt; Depolarization เปิด $\\text{Ca}^{2+}$ channel หลั่ง Insulin โดยไม่ขึ้นกับระดับน้ำตาล (เสี่ยง Hypoglycemia และน้ำหนักเพิ่ม!);\\n• Glibenclamide: สร้าง Active metabolite ขับทางไต ค่าครึ่งชีวิตยาว -&gt; เสี่ยงน้ำตาลต่ำรุนแรงสุด (ห้ามในผู้สูงอายุ/CKD!)\\n• Glipizide / Gliclazide MR: ปลอดภัยกว่าในผู้ป่วยไตเสื่อมปานกลาง",
-      "answerImage": "",
+      "answerImage": "images/struct_glipizide.png",
       "note": "Pharmacology"
     },
     {
@@ -59252,7 +59228,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Acarbose (Alpha-glucosidase inhibitor) ออกฤทธิ์อย่างไร และถ้าผู้ป่วยเกิด Hypoglycemia ต้องแก้ไขด้วยน้ำตาลชนิดใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ $\\alpha$-glucosidase ที่ Brush border ของลำไส้เล็ก ชะลอการย่อยแป้ง/ซูโครส (ลด Postprandial hyperglycemia) -&gt; กินพร้อมอาหารคำแรก; ADR: ท้องอืด ผายลมมาก;\\n• หากกินร่วมกับ Sulfonylurea/Insulin แล้วเกิดน้ำตาลต่ำ ต้องแก้ด้วย Glucose บริสุทธิ์ (Dextrose tablet/กลูโคสเหลว/น้ำผึ้ง) เท่านั้น ห้ามใช้น้ำตาลทราย (Sucrose) เพราะ Acarbose บล็อกการย่อย Sucrose!",
-      "answerImage": "",
+      "answerImage": "images/struct_acarbose.png",
       "note": "Pharmacology"
     },
     {
@@ -59336,7 +59312,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "คำแนะนำการรับประทานยา <b style=\"color:#0284c7;\">Levothyroxine</b> ($L\\text{-T}_4$) ที่ถูกต้องเพื่อไม่ให้ถูกรบกวนการดูดซึมคืออะไร?",
       "questionImage": "",
       "answer": "กินขณะท้องว่างตอนเช้าก่อนอาหาร 30–60 นาที (หรือก่อนนอนหลังอาหาร 3–4 ชม.) ด้วยน้ำเปล่า; ต้องกินห่างจาก ธาตุเหล็ก ($\\text{Fe}^{2+}$), แคลเซียม ($\\text{Ca}^{2+}$), ยาลดกรด ($\\text{Al/Mg}$), Sucralfate, Cholestyramine และ PPI อย่างน้อย 4 ชม. เพราะเกิด Chelation/ลดการดูดซึม (และตรวจ TSH ซ้ำหลังปรับขนาด 4–6 สัปดาห์)",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": "Pharmacology"
     },
     {
@@ -59396,7 +59372,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bexagliflozin หรือ Finerenone (Non-steroidal MRA) มีบทบาทต่อผู้ป่วย T2DM ที่มี Diabetic Kidney Disease (DKD) อย่างไร?",
       "questionImage": "",
       "answer": "Finerenone (Non-steroidal selective MRA) บล็อก Mineralocorticoid receptor ลดการอักเสบและพังผืดในไตและหัวใจ โดยเกิด Hyperkalemia และ Gynecomastia น้อยกว่า Spironolactone -&gt; แนะนำเพิ่มใน T2DM + CKD ($\\text{eGFR} \\geq 25$) ที่มี Albuminuria ($\\text{UACR} \\geq 30\\text{ mg/g}$) และ $\\text{K}^+ \\leq 4.8\\text{ mEq/L}$",
-      "answerImage": "",
+      "answerImage": "images/struct_finerenone.png",
       "note": "Pharmacology / KDIGO"
     },
     {
@@ -59756,7 +59732,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Misoprostol (Cytotec) ออกฤทธิ์ป้องกันแผลจาก NSAIDs ด้วยกลไกใด?",
       "questionImage": "",
       "answer": "เป็นสารสังเคราะห์เลียนแบบโพรสตาแกลนดิน (Prostaglandin E1 analogue)<br> ช่วยเพิ่มการหลั่งเมือกและไบคาร์บอเนต และลดการหลั่งกรดในกระเพาะอาหาร",
-      "answerImage": "",
+      "answerImage": "images/struct_misoprostol.png",
       "note": ""
     },
     {
@@ -60056,7 +60032,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใดจึงไม่ควรใช้ยาลดกรดชนิดเคี้ยวพร้อมกับยากลุ่ม PPIs ในเวลาเดียวกัน?",
       "questionImage": "",
       "answer": "ยาลดกรดจะไปปรับลดความเป็นกรดในกระเพาะอาหารอย่างรวดเร็ว<br> ทำให้เม็ดเคลือบของยา PPI แตกตัวก่อนเวลาและตัวยาถูกทำลายก่อนดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": ""
     },
     {
@@ -60296,7 +60272,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Loperamide (Imodium) ออกฤทธิ์หยุดถ่ายด้วยกลไกใด?",
       "questionImage": "",
       "answer": "กระตุ้นตัวรับ Mu-opioid receptor ที่ระบบประสาทในผนังลำไส้ (Myenteric plexus)<br> ลดการบีบตัวเคลื่อนไหวของลำไส้ และเพิ่มการดูดซึมน้ำกลับเข้าสู่ร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/struct_loperamide.png",
       "note": ""
     },
     {
@@ -60536,7 +60512,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์ทางระบบประสาทที่สำคัญที่สุดของยา Metoclopramide คืออะไร?",
       "questionImage": "",
       "answer": "กลุ่มอาการ Extrapyramidal Symptoms (EPS) เช่น คอบิด ตาค้าง กล้ามเนื้อเกร็งกระตุก (Acute dystonia)<br> เนื่องจากตัวยาสามารถผ่านเข้าสู่สมอง (BBB) ไปยับยั้งตัวรับโดปามีนในสมองส่วนกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -60548,7 +60524,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Domperidone (Motilium) มีข้อได้เปรียบเด่นเหนือยา Metoclopramide อย่างไร?",
       "questionImage": "",
       "answer": "ยาไม่สามารถผ่านเข้าสู่สมองส่วนกลาง (Poor BBB penetration)<br> จึงแทบไม่ทำให้เกิดผลข้างเคียงทางระบบประสาทกลุ่ม EPS หรืออาการง่วงซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -60692,7 +60668,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Sulfasalazine ประกอบด้วยโมเลกุลของสารใดเชื่อมกันด้วยพันธะไดอะโซ (Diazo bond)?",
       "questionImage": "",
       "answer": "5-Aminosalicylic acid (Mesalazine) เชื่อมกับ Sulfapyridine<br> โดยแบคทีเรียในลำไส้ใหญ่จะตัดพันธะปล่อย 5-ASA ออกฤทธิ์ต้านการอักเสบเฉพาะที่",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": ""
     },
     {
@@ -60716,7 +60692,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์สำคัญของยา Sulfasalazine ที่เกิดจากส่วนประกอบของ Sulfapyridine คืออะไร?",
       "questionImage": "",
       "answer": "คลื่นไส้ ปวดศีรษะ ผื่นแพ้ <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b> และภาวะจำนวนอสุจิลดลงชั่วคราวในเพศชาย (Reversible oligospermia)<br> สามารถเปลี่ยนไปใช้ยา Mesalazine เดี่ยวๆ เพื่อลดผลข้างเคียงนี้ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": ""
     },
     {
@@ -60776,7 +60752,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ก่อนเริ่มยา Azathioprine (AZA) หรือ 6-Mercaptopurine ควรตรวจพันธุกรรมของเอนไซม์ใดในคนไทย?",
       "questionImage": "",
       "answer": "เอนไซม์ NUDT15 และเอนไซม์ TPMT (Thiopurine S-methyltransferase)<br> หากพบการกลายพันธุ์จะเกิดการคั่งของ 6-TGN ทำให้เกิดภาวะไขกระดูกฝ่อขั้นรุนแรงถึงแก่ชีวิต",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": ""
     },
     {
@@ -60848,7 +60824,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาต้านไวรัสตับอักเสบบีชนิดรับประทานที่เป็นทางเลือกแรก (<b style=\"color:#16a34a;\">First-line</b>) มีตัวใดบ้าง?",
       "questionImage": "",
       "answer": "Entecavir (ETV), Tenofovir Disoproxil Fumarate (TDF), และ Tenofovir Alafenamide (TAF)<br> เนื่องจากมีแนวกั้นต่อการดื้อยาสูงมาก (High genetic barrier to resistance)",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": ""
     },
     {
@@ -60872,7 +60848,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Tenofovir Alafenamide (TAF) มีข้อได้เปรียบเด่นเหนือยา TDF ในด้านใด?",
       "questionImage": "",
       "answer": "มีระดับยาในกระแสเลือดต่ำกว่าถึง 90% แต่เข้าสู่เซลล์ตับได้เข้มข้นกว่า<br> ส่งผลให้เกิดพิษต่อไตและกระดูกน้อยกว่า TDF อย่างชัดเจน เหมาะกับผู้สูงอายุและผู้ป่วยโรคไต",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": ""
     },
     {
@@ -61148,7 +61124,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกของ Proton Pump Inhibitors (PPIs) และเหตุใดจึงต้องกินก่อนอาหารมื้อแรก 30–60 นาที?",
       "questionImage": "",
       "answer": "PPI เป็น Prodrug ที่เข้าสู่ Canaliculi ของ Parietal cell แล้วถูกกรดเปลี่ยนเป็น Sulfenamide จับแบบ Irreversible กับ $\\text{H}^+/\\text{K}^+$-ATPase; ยาต้องดูดซึมไปรอในเลือดช่วงที่อาหารกระตุ้นให้ Proton pump ออกมาทำงานมากที่สุด (เช้าก่อนอาหาร 30–60 นาที)",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": "Pharmacology"
     },
     {
@@ -61232,7 +61208,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Prokinetics: เปรียบเทียบ Metoclopramide กับ Domperidone ในแง่การผ่าน BBB และพิษเด่น?",
       "questionImage": "",
       "answer": "ทั้งคู่บล็อก $D_2$ receptor (เร่ง Gastric emptying และกันอาเจียน):\\n• Metoclopramide (5-HT4 agonist ด้วย): ผ่าน BBB ได้ -&gt; เกิด EPS (Dystonia/Akathisia) และ Tardive dyskinesia ถาวรหากใช้นานเกิน 12 สัปดาห์!\\n• Domperidone: แทบไม่ผ่าน BBB (EPS น้อยมาก) แต่เสี่ยง QTc prolongation / Sudden cardiac death (ห้ามร่วม Strong CYP3A4i และจำกัดขนาด $\\leq 30$ mg/วัน ไม่เกิน 1 สัปดาห์)",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": "Pharmacology"
     },
     {
@@ -61268,7 +61244,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antidiarrheals: Loperamide vs Diphenoxylate/Atropine vs Racecadotril vs Bismuth ออกฤทธิ์ต่างกันอย่างไร และห้ามใช้ Loperamide เมื่อใด?",
       "questionImage": "",
       "answer": "• Loperamide ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ -&gt; ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / C. difficile) เพราะกักเชื้อ/สารพิษ\\n• Racecadotril: Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)",
-      "answerImage": "",
+      "answerImage": "images/struct_loperamide.png",
       "note": "Pharmacology"
     },
     {
@@ -61328,7 +61304,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "5-Aminosalicylates (Sulfasalazine vs Mesalamine) ในโรค IBD: ความแตกต่างและคำแนะนำเมื่อแพ้ยากลุ่ม Sulfa คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ออกฤทธิ์ต้านอักเสบเฉพาะที่เยื่อบุลำไส้ (5-ASA — ยาหลักใน Mild-to-Moderate Ulcerative Colitis):\\n• Sulfasalazine = 5-ASA เชื่อมกับ Sulfapyridine -&gt; มีพิษจาก Sulfa (แพ้ยา Sulfa <b style=\"color:#dc2626;\">ห้ามใช้</b>!, ไขกระดูก, ปวดหัว, ลดจำนวนอสุจิชั่วคราว, ปัสสาวะสีส้มเหลือง, กินคู่ Folic acid)\\n• Mesalamine (5-ASA บริสุทธิ์): ไม่มีหมู่ Sulfa ปลอดภัยกว่าในคนแพ้ Sulfa",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": "Pharmacology"
     },
     {
@@ -61496,7 +61472,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Thai HBV 2567] ลำดับการเลือกยาต้านไวรัส HBV 3 ตัวหลัก (TAF, TDF, Entecavir) ตามแนวทางไทยปี 2567 เมื่อไตเสื่อมหรือดื้อ Lamivudine?",
       "questionImage": "",
       "answer": "1) Tenofovir alafenamide (TAF) 25 mg OD: ปลอดภัยต่อไต/กระดูก ใช้ได้ถึง $\\text{eGFR} \\geq 15$ (รวมฟอกไต) และใช้ได้แม้เคยดื้อ Lamivudine\\n2) Tenofovir disoproxil fumarate (TDF) 300 mg OD: ห้าม/เลี่ยงในไตเสื่อม/กระดูกพรุน (ใช้ในหญิงตั้งครรภ์ $\\text{HBV DNA} &gt; 200,000$)\\n3) Entecavir (ETV) 0.5 mg OD (ท้องว่าง): เลี่ยงในผู้ที่เคยดื้อ Lamivudine (จะดื้อข้ามกัน!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
@@ -61580,7 +61556,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Acetaminophen Hepatotoxicity] เกณฑ์การส่งต่อและ Antidote เมื่อผู้ป่วยโรคตับแข็งต้องการยาแก้ปวดลดไข้ใช้ Paracetamol ได้หรือไม่?",
       "questionImage": "",
       "answer": "ใช้ Paracetamol ได้อย่างปลอดภัยกว่า NSAIDs ในผู้ป่วยตับแข็ง (NSAIDs ห้ามใช้เพราะทำให้ไตวาย HRS และเลือดออก GI!) โดยลดขนาดสูงสุดของ Paracetamol เหลือไม่เกิน 2,000 mg/วัน (2 g/วัน) และงดดื่มแอลกอฮอล์",
-      "answerImage": "",
+      "answerImage": "images/comp_paracetamol_napqi.png",
       "note": "AASLD / Clinical Guidance"
     },
     {
@@ -62540,7 +62516,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบยาขับเหล็ก (Iron Chelators) 3 ตัวหลัก: Deferoxamine, Deferasirox และ Deferiprone ในแง่วิธีบริหารและพิษสำคัญ?",
       "questionImage": "",
       "answer": "• Deferoxamine (DFO): ฉีด SC/IV ช้าๆ 8–12 ชม. -&gt; พิษตา/หู (Optic/<b style=\"color:#dc2626;\">Ototoxicity</b>), น้ำปัสสาวะสีส้มแดง (Vin rose), เสี่ยงติดเชื้อ Yersinia/Mucor\\n• Deferasirox (DFX): กินวันละครั้ง (ละลายน้ำ/เม็ดเคลือบ) -&gt; พิษไต (เพิ่ม sCr), ตับอักเสบ, แผล GI\\n• Deferiprone (DFP): กินวันละ 3 ครั้ง (ขับเหล็กจากหัวใจดีที่สุด!) -&gt; พิษรุนแรงคือ Agranulocytosis/Neutropenia ($\\text{ANC} &lt; 500\\text{–}1,000$), ปวดข้อ (ต้องตรวจ CBC สม่ำเสมอ!)",
-      "answerImage": "",
+      "answerImage": "images/struct_deferasirox.png",
       "note": "Pharmacology / Thai Thal 2568"
     },
     {
@@ -62564,7 +62540,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Warfarin ออกฤทธิ์ยับยั้งเอนไซม์ใด, Enantiomer ใดแรงกว่า, และยา/อาหารใดเพิ่ม-ลด INR ที่ออกสอบบ่อยที่สุด?",
       "questionImage": "",
       "answer": "ยับยั้ง VKORC1 ป้องกัน Vitamin K epoxide รีไซเคิล ($\\text{S-warfarin}$ แรงกว่า R-warfarin 2–5 เท่า ผ่าน CYP2C9):\\n• เพิ่ม INR (เลือดออก): Amiodarone, <b style=\"color:#0284c7;\">Metronidazole</b>, TMP-SMX, Fluconazole/Voriconazole, <b style=\"color:#0284c7;\">Ciprofloxacin</b>, Paracetamol ขนาดสูง, แปะก๊วย/กระเทียม/ขิง\\n• ลด INR (ลิ่มเลือด): <b style=\"color:#0284c7;\">Rifampicin</b>, Carbamazepine, Phenobarbital, St. John&#039;s wort, อาหาร Vit K สูงมากไม่สม่ำเสมอ (ผักใบเขียวเข้ม, ชาเขียว, ไข่แดง/ตับ)",
-      "answerImage": "",
+      "answerImage": "images/comp_warfarin_enantiomers.png",
       "note": "Pharmacology"
     },
     {
@@ -62588,7 +62564,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "DOACs 4 ตัว (Dabigatran, Rivaroxaban, Apixaban, Edoxaban): เปรียบเทียบเป้าหมาย, Food requirement, Renal clearance และ Antidote?",
       "questionImage": "",
       "answer": "• Dabigatran (Direct Thrombin IIa inhibitor): Prodrug, ขับทางไต 80%, ห้ามแกะแคปซูล (ดูดซึมพุ่ง 75%!), Antidote = Idarucizumab\\n• Rivaroxaban (Xa): ขนาด 15 และ 20 mg ต้องกิน &#039;พร้อมอาหาร&#039;, ขับทางไต 35%, Antidote = Andexanet alfa\\n• Apixaban (Xa): ขับทางไตน้อยสุด ~27%, Antidote = Andexanet alfa\\n• Edoxaban (Xa): ขับทางไต 50%, ห้ามใช้ใน NVAF ที่ $\\text{CrCl} &gt; 95\\text{ mL/min}$ (ประสิทธิภาพลดลง!)",
-      "answerImage": "",
+      "answerImage": "images/struct_dabigatran.png",
       "note": "Pharmacology"
     },
     {
@@ -63716,7 +63692,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Mycophenolate Mofetil (MMF) ออกฤทธิ์อย่างไร และ ADR เด่น 2 อย่างที่ต้องแจ้งผู้ป่วยคืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้ง IMPDH (ยับยั้งการสร้าง Purine ของ T และ B cell) — ADR เด่น: คลื่นไส้อาเจียน/ท้องเสีย และ <b style=\"color:#dc2626;\">กดไขกระดูก</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_mycophenolate.png",
       "note": ""
     },
     {
@@ -63812,7 +63788,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การตรวจยีน TPMT และ NUDT15 มีความสำคัญก่อนเริ่มยากลุ่มใด (โดยเฉพาะ NUDT15 ในคนเอเชีย)?",
       "questionImage": "",
       "answer": "สำคัญก่อนเริ่ม Thiopurines (Azathioprine, 6-Mercaptopurine); หากขาดเอนไซม์ TPMT หรือมี NUDT15 deficiency (พบบ่อยในคนไทย/เอเชีย!) ยาจะสะสมทำให้เกิด <b style=\"color:#dc2626;\">Myelosuppression</b> / เม็ดเลือดขาวต่ำรุนแรง ต้องลดขนาดยาลงอย่างมากหรือเลี่ยง",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": "CPIC / PGx"
     },
     {
@@ -63956,7 +63932,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบยาต้านฮีสตามีน H1-antihistamines รุ่นที่ 1 (Chlorpheniramine, Hydroxyzine, Diphenhydramine) vs รุ่นที่ 2 (Cetirizine, Loratadine, Fexofenadine, Bilastine)?",
       "questionImage": "",
       "answer": "• รุ่นที่ 1: ผ่าน Blood-Brain Barrier สูง -&gt; ง่วงซึมมาก, Anticholinergic เด่น (ปากแห้ง ปัสสาวะคั่ง สับสนในผู้สูงอายุ)\\n• รุ่นที่ 2 (Inverse agonists ที่จำเพาะ $H_1$ ส่วนปลาย): ง่วงน้อยมาก/ไม่ง่วงเลย (Fexofenadine &amp; Bilastine แทบไม่ผ่าน BBB), ออกฤทธิ์นานวันละครั้ง (Cetirizine อาจง่วงเล็กน้อย ~10% และปรับลดในไต; Bilastine ต้องกินขณะท้องว่าง!)",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "Pharmacology"
     },
     {
@@ -63968,7 +63944,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดการกิน Bilastine หรือ Fexofenadine พร้อมน้ำผลไม้ (ส้ม, แอปเปิล, เกรปฟรุต) จึงทำให้ยาลดประสิทธิภาพลงมาก?",
       "questionImage": "",
       "answer": "น้ำผลไม้ยับยั้ง OATP1A2 transporter ที่ผนังลำไส้เล็ก ทำให้การดูดซึม Fexofenadine และ Bilastine ลดลงถึง 30–70%! จึงแนะนำกิน Bilastine ก่อนอาหาร 1 ชม. หรือหลังอาหาร 2 ชม. ด้วยน้ำเปล่าเท่านั้น",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "Pharmacology / PK"
     },
     {
@@ -64028,7 +64004,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Mycophenolate mofetil (MMF) vs Enteric-coated Mycophenolate sodium (EC-MPS): กลไกการออกฤทธิ์และ ADR/ข้อควรระวัง?",
       "questionImage": "",
       "answer": "เปลี่ยนเป็น MPA ยับยั้งเอนไซม์ IMPDH แบบผันกลับได้ ยับยั้ง De novo purine synthesis (จำเพาะ T/B lymphocytes);\\n• ADR: ท้องเสีย/ปวดท้อง (เปลี่ยนเป็น EC-MPS ช่วยลดได้), <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b> (Leukopenia), โอกาสติดเชื้อ CMV/BKV\\n• ห้ามใช้ในหญิงตั้งครรภ์ (REMS/Teratogen รุนแรง) และระวัง Antacid/PPI/Cyclosporine ลดการดูดซึม/Enterohepatic recirculation",
-      "answerImage": "",
+      "answerImage": "images/struct_mycophenolate.png",
       "note": "Pharmacology / Transplant (102)"
     },
     {
@@ -64040,7 +64016,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ก่อนให้ Azathioprine (หรือ 6-MP) ต้องระวังเอนไซม์พันธุกรรมใดและห้ามใช้ร่วมกับยาลดยูริกตัวใดเด็ดขาด?",
       "questionImage": "",
       "answer": "1) ตรวจยีน TPMT และ NUDT15 หากพร่องเอนไซม์จะเกิด Severe <b style=\"color:#dc2626;\">myelosuppression</b> กดไขกระดูกรุนแรง\\n2) ห้ามใช้ร่วมกับ Allopurinol (หรือ Febuxostat) เพราะยับยั้ง Xanthine oxidase ทำให้ 6-MP สะสม 3–4 เท่า -&gt; กดไขกระดูกเสียชีวิตได้ (หากจำเป็นต้องลดขนาด Azathioprine ลงเหลือ 25–33%)",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": "Pharmacology / PGx"
     },
     {
@@ -64076,7 +64052,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบฤทธิ์ Glucocorticoid potency, Mineralocorticoid activity และ Equivalent dose: Hydrocortisone, Prednisolone, Methylprednisolone, <b style=\"color:#0284c7;\">Dexamethasone</b>?",
       "questionImage": "",
       "answer": "• Hydrocortisone 20 mg: Potency 1, Salt-retaining สูง (ใช้ใน Adrenal crisis)\\n• Prednisolone 5 mg: Potency 4, Salt-retaining ปานกลาง\\n• Methylprednisolone 4 mg: Potency 5, Salt-retaining ต่ำ\\n• <b style=\"color:#0284c7;\">Dexamethasone</b> 0.75 mg: Potency 25–30, ออกฤทธิ์ยาว (~36–72 ชม.) ไม่มีฤทธิ์ Mineralocorticoid เลย",
-      "answerImage": "",
+      "answerImage": "images/comp_steroid_prednisolone_dex.png",
       "note": "Pharmacology"
     },
     {
@@ -64112,7 +64088,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cyclophosphamide (Alkylating agent) มีพิษจำเพาะใดที่ต้องป้องกันด้วย Mesna และ IV hydration (โดยเฉพาะ Pulse IV)?",
       "questionImage": "",
       "answer": "สารเมตาโบไลต์ Acrolein ตกค้างในกระเพาะปัสสาวะทำให้เกิด Hemorrhagic cystitis (ปัสสาวะเป็นเลือด) และเพิ่มความเสี่ยงมะเร็งกระเพาะปัสสาวะ -&gt; ป้องกันด้วย Aggressive IV hydration + Mesna (จับ Acrolein) รวมถึงระวัง <b style=\"color:#dc2626;\">Myelosuppression</b> และ Infertility/Gonadal toxicity",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": "Pharmacology / KDIGO (088/089)"
     },
     {
@@ -65540,7 +65516,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Azoles ทุกตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) มีผลต่อตับและหัวใจอย่างไร?",
       "questionImage": "",
       "answer": "เพิ่ม LFTs (Hepatotoxicity), ยับยั้ง CYP3A4 สูง, และทำให้ QTc prolongation",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": ""
     },
     {
@@ -66356,7 +66332,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการดื้อยา <b style=\"color:#0284c7;\">Vancomycin</b> ของเชื้อ <b style=\"color:#7c3aed;\">VRE</b> (<b style=\"color:#0284c7;\">Vancomycin</b>-resistant Enterococci) เกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "เชื้อเปลี่ยนปลายสาย D-Ala-D-Ala ของ Peptidoglycan เป็น D-Ala-D-Lac (ยีน <b style=\"color:#7c3aed;\">vanA</b>/<b style=\"color:#7c3aed;\">vanB</b>) ทำให้ <b style=\"color:#0284c7;\">Vancomycin</b> เกิดพันธะไฮโดรเจนจับไม่ได้",
-      "answerImage": "",
+      "answerImage": "images/struct_vancomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -66392,7 +66368,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการดื้อยากลุ่ม Fluoroquinolones ของแบคทีเรียเกิดจากอะไร?",
       "questionImage": "",
       "answer": "เกิด Mutation ที่ยีน <b style=\"color:#7c3aed;\">gyrA</b> (<b style=\"color:#7c3aed;\">DNA gyrase</b>) และ parC (<b style=\"color:#7c3aed;\">Topoisomerase IV</b>), ลด Porin channels หรือเพิ่ม <b style=\"color:#7c3aed;\">Efflux pump</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -66440,7 +66416,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ (MOA) ของยากลุ่ม Beta-lactams ทุกตัวคืออะไร?",
       "questionImage": "",
       "answer": "จับกับ <b style=\"color:#0284c7;\">Penicillin</b>-Binding Proteins (PBPs / Transpeptidase) แบบโควาเลนต์ ยับยั้งขั้นตอน Cross-linking ของสาย Peptidoglycan ทำให้ผนังเซลล์แตกสลาย (Bactericidal)",
-      "answerImage": "",
+      "answerImage": "images/medchem_betalactam_4classes.png",
       "note": "Pharmacology"
     },
     {
@@ -66452,7 +66428,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Penicillin G</b> เทียบกับ <b style=\"color:#0284c7;\">Penicillin</b> V ต่างกันอย่างไรในด้านการบริหารยาและ Spectrum?",
       "questionImage": "",
       "answer": "ทั้งคู่คลุม Gram+ (Streptococci, <b style=\"color:#7c3aed;\">MSSA</b> ไม่สร้าง $\\beta$-lactamase), Treponema pallidum (Syphilis); Pen G ไม่ทนกรดจึงใช้ฉีด IV/IM ส่วน Pen V ทนกรดกินได้",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "Pharmacology"
     },
     {
@@ -66464,7 +66440,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Anti-staphylococcal Penicillins (<b style=\"color:#0284c7;\">Cloxacillin</b>, <b style=\"color:#0284c7;\">Dicloxacillin</b>, <b style=\"color:#0284c7;\">Nafcillin</b>, <b style=\"color:#0284c7;\">Oxacillin</b>) มีจุดเด่นและข้อจำกัดใด?",
       "questionImage": "",
       "answer": "มี bulky group ทน Staphylococcal penicillinase จึงเป็น <b style=\"color:#16a34a;\">Drug of Choice</b> สำหรับ <b style=\"color:#7c3aed;\">MSSA</b> แต่ไม่คลุม <b style=\"color:#7c3aed;\">MRSA</b>, Enterococci หรือ Gram- ส่วนใหญ่",
-      "answerImage": "",
+      "answerImage": "images/comp_antistaph_oxacillin.png",
       "note": "Pharmacology"
     },
     {
@@ -66476,7 +66452,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Aminopenicillins (<b style=\"color:#0284c7;\">Ampicillin</b>, <b style=\"color:#0284c7;\">Amoxicillin</b>) ขยาย Spectrum เพิ่มจาก <b style=\"color:#0284c7;\">Penicillin G</b> อย่างไร และเมื่อรวมกับ Beta-lactamase inhibitor ได้ผลอย่างไร?",
       "questionImage": "",
       "answer": "เพิ่มฤทธิ์ต่อ Enterococci, Listeria และ Gram- บางตัว (<b style=\"color:#7c3aed;\"><i>E. coli</i></b>, <b style=\"color:#7c3aed;\"><i>H. influenzae</i></b> ที่ไม่สร้าง $\\beta$-lactamase); เมื่อรวม <b style=\"color:#0284c7;\">Clavulanate</b>/<b style=\"color:#0284c7;\">Sulbactam</b> จะคลุม <b style=\"color:#7c3aed;\">MSSA</b> และ Anaerobes (เช่น Bacteroides) เพิ่ม",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "Pharmacology"
     },
     {
@@ -66488,7 +66464,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Piperacillin</b>-<b style=\"color:#0284c7;\">Tazobactam</b> มีจุดเด่นทางคลินิกอย่างไร และต้องระวังผลข้างเคียงอะไรเมื่อใช้ร่วมกับ <b style=\"color:#0284c7;\">Vancomycin</b>?",
       "questionImage": "",
       "answer": "เป็น Antipseudomonal <b style=\"color:#0284c7;\">penicillin</b> ที่คลุมกว้างทั้ง Gram+ (<b style=\"color:#7c3aed;\">MSSA</b>, Enterococci), Gram- (รวม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>) และ Anaerobes; การใช้ร่วมกับ <b style=\"color:#0284c7;\">Vancomycin</b> เพิ่มความเสี่ยง Acute Kidney Injury (AKI)",
-      "answerImage": "",
+      "answerImage": "images/struct_piperacillin.png",
       "note": "Pharmacology"
     },
     {
@@ -66524,7 +66500,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cephalosporins Gen 2 แบ่งเป็นกลุ่มย่อยใดบ้าง (Cefuroxime vs Cefoxitin/Cefotetan) และ Spectrum ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Cefuroxime: คลุม <b style=\"color:#7c3aed;\"><i>H. influenzae</i></b>, M. catarrhalis, <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> เพิ่ม (URTI/CAP)\\n• Cephamycins (Cefoxitin, Cefotetan): คลุม Anaerobes (Bacteroides fragilis) สำหรับผ่าตัดช่องท้อง/อุ้งเชิงกราน",
-      "answerImage": "",
+      "answerImage": "images/medchem_cefuroxime.png",
       "note": "Pharmacology"
     },
     {
@@ -66536,7 +66512,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างระหว่าง <b style=\"color:#0284c7;\">Ceftriaxone</b> กับ <b style=\"color:#0284c7;\">Ceftazidime</b> (Gen 3 Cephalosporins) ในทางคลินิกคืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ceftriaxone</b>: คลุม Gram+ (<b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b>) และ Gram- ทั่วไปดี ขับทางน้ำดี (ไม่ต้องปรับในไตวาย) แต่ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และห้ามผสมสารละลายที่มี $\\text{Ca}^{2+}$ ในทารก\\n• <b style=\"color:#0284c7;\">Ceftazidime</b>: เด่นคลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ Burkholderia pseudomallei (Melioidosis) แต่คลุม Gram+ อ่อน",
-      "answerImage": "",
+      "answerImage": "images/struct_ceftriaxone.png",
       "note": "Pharmacology"
     },
     {
@@ -66572,7 +66548,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลุ่ม Beta-lactamase inhibitors ใหม่ (<b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam และ Ceftolozane-<b style=\"color:#0284c7;\">Tazobactam</b>) ใช้รักษาเชื้อดื้อยาใด?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam: คลุม <b style=\"color:#7c3aed;\">CRE</b> (KPC และ OXA-48) และ MDR <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> (ไม่คลุม MBL/NDM)\\n• Ceftolozane-<b style=\"color:#0284c7;\">Tazobactam</b>: เด่นมากต่อ MDR/XDR <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": "Pharmacology"
     },
     {
@@ -66584,7 +66560,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbapenems (<b style=\"color:#0284c7;\">Imipenem</b>, <b style=\"color:#0284c7;\">Meropenem</b>, <b style=\"color:#0284c7;\">Ertapenem</b>, <b style=\"color:#0284c7;\">Doripenem</b>) คลุมเชื้อใดได้และตัวใดไม่คลุม Pseudomonas?",
       "questionImage": "",
       "answer": "คลุมกว้างที่สุด (Gram+, Gram-, <b style=\"color:#7c3aed;\">ESBL</b>, Anaerobes แต่ไม่คลุม <b style=\"color:#7c3aed;\">MRSA</b>/<b style=\"color:#7c3aed;\"><i>E. faecium</i></b>/Atypicals); <b style=\"color:#0284c7;\">Ertapenem</b> วันละ 1 ครั้ง ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ Acinetobacter",
-      "answerImage": "",
+      "answerImage": "images/medchem_meropenem.png",
       "note": "Pharmacology"
     },
     {
@@ -66596,7 +66572,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด <b style=\"color:#0284c7;\">Imipenem</b> ต้องผสม Cilastatin เสมอ และ Carbapenem ตัวใดเสี่ยงชักมากที่สุด?",
       "questionImage": "",
       "answer": "Cilastatin ยับยั้งเอนไซม์ Renal dehydropeptidase-1 (DHP-1) ไม่ให้ทำลาย <b style=\"color:#0284c7;\">Imipenem</b> ที่ไตเป็นสารพิษ; <b style=\"color:#0284c7;\">Imipenem</b> มีความเสี่ยงชัก (<b style=\"color:#dc2626;\">Seizure</b>) สูงที่สุดในกลุ่ม โดยเฉพาะผู้ป่วยไตวายหรือโรค CNS",
-      "answerImage": "",
+      "answerImage": "images/struct_imipenem.png",
       "note": "Pharmacology"
     },
     {
@@ -66620,7 +66596,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Aztreonam (Monobactam) มี Spectrum แคบอย่างไร และมีบทบาทสำคัญในผู้ป่วยกลุ่มใด?",
       "questionImage": "",
       "answer": "คลุมเฉพาะ Gram-negative aerobes (รวม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>) เท่านั้น ไม่คลุม Gram+ หรือ Anaerobes เลย; ไม่มี Cross-allergenicity กับ Penicillins/Cephalosporins จึงปลอดภัยในผู้แพ้ <b style=\"color:#0284c7;\">Penicillin</b> ชนิดรุนแรง",
-      "answerImage": "",
+      "answerImage": "images/medchem_aztreonam.png",
       "note": "Pharmacology"
     },
     {
@@ -66632,7 +66608,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Vancomycin</b> ออกฤทธิ์อย่างไร ต่างจาก Beta-lactams ตรงไหน และคลุมเชื้อกลุ่มใด?",
       "questionImage": "",
       "answer": "จับที่ปลาย D-Ala-D-Ala ของสาย Pentapeptide ป้องกัน Transglycosylation และ Transpeptidation (ไม่ใช่ <b style=\"color:#7c3aed;\">PBP</b>); คลุมเฉพาะ Gram+ เท่านั้น (<b style=\"color:#7c3aed;\">MRSA</b>, Enterococci, C. difficile แบบกิน)",
-      "answerImage": "",
+      "answerImage": "images/struct_vancomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -66680,7 +66656,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Fosfomycin</b> ออกฤทธิ์ยับยั้งการสร้างผนังเซลล์ที่ขั้นตอนใด และมีจุดเด่นทางคลินิกอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ MurA (Enolpyruvyl transferase) ซึ่งเป็นขั้นตอนแรกสุดในไซโตพลาซึมของการสังเคราะห์ Peptidoglycan; ความเข้มข้นสูงในปัสสาวะจึงกินครั้งเดียว 3 g รักษา Acute cystitis",
-      "answerImage": "",
+      "answerImage": "images/struct_fosfomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -66776,7 +66752,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ Tetracyclines (<b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>, Tetracycline) ที่หน่วยย่อย 30S คืออะไร?",
       "questionImage": "",
       "answer": "จับกับ 30S ribosome แบบ Reversible ป้องกันไม่ให้ Aminoacyl-tRNA เข้าจับที่ A-site จึงหยุดการยืดสายเปปไทด์ (Bacteriostatic)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -66788,7 +66764,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Doxycycline</b> มีจุดเด่นทางเภสัชจลนศาสตร์และ Spectrum เหนือกว่า Tetracycline อย่างไร?",
       "questionImage": "",
       "answer": "ดูดซึมดีแม้มีอาหาร (ยกเว้นนม/ประจุบวก), ค่าครึ่งชีวิตยาว (วันละ 2 ครั้ง), ขับออกทางอุจจาระ/น้ำดี จึงไม่ต้องปรับขนาดในไตวาย; คลุม Atypicals, Rickettsia/Scrub typhus, Leptospirosis, Chlamydia, CA-<b style=\"color:#7c3aed;\">MRSA</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -66800,7 +66776,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์และข้อห้ามใช้สำคัญของ Tetracyclines (และคำแนะนำการกิน <b style=\"color:#0284c7;\">Doxycycline</b>) คืออะไร?",
       "questionImage": "",
       "answer": "• จับ $\\text{Ca}^{2+}$ ทำให้ฟันเหลืองถาวรและยับยั้งการเจริญของกระดูก -&gt; ห้ามใช้ในหญิงตั้งครรภ์และเด็กอายุ $&lt; 8$ ปี\\n• Photosensitivity และ Esophageal ulceration -&gt; กินพร้อมน้ำมากๆ และนั่งตัวตรง 30 นาที (<b style=\"color:#0284c7;\">Minocycline</b> ระวัง Vertigo/Vestibular)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -66824,7 +66800,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ Macrolides (<b style=\"color:#0284c7;\">Erythromycin</b>, <b style=\"color:#0284c7;\">Clarithromycin</b>, <b style=\"color:#0284c7;\">Azithromycin</b>) ที่หน่วยย่อย 50S คืออะไร?",
       "questionImage": "",
       "answer": "จับกับ <b style=\"color:#7c3aed;\">23S rRNA</b> ของหน่วยย่อย 50S ยับยั้งขั้นตอน Translocation (การเลื่อนจาก A-site ไป P-site) (Bacteriostatic)",
-      "answerImage": "",
+      "answerImage": "images/comp_macrolides_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -66836,7 +66812,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างด้าน Drug Interaction และ GI tolerance ระหว่าง <b style=\"color:#0284c7;\">Erythromycin</b>, <b style=\"color:#0284c7;\">Clarithromycin</b> และ <b style=\"color:#0284c7;\">Azithromycin</b> คืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Erythromycin</b> &amp; <b style=\"color:#0284c7;\">Clarithromycin</b>: ยับยั้ง CYP3A4 รุนแรง (เพิ่มระดับ Statins, Warfarin, Digoxin, CCBs) และกระตุ้น Motilin ทำให้ปวดท้อง\\n• <b style=\"color:#0284c7;\">Azithromycin</b>: ไม่ยับยั้ง CYP3A4, t1/2 ยาว (วันละครั้ง 3–5 วัน), ระคายเคืองกระเพาะน้อยกว่า แต่ทั้งกลุ่มยืด QTc interval",
-      "answerImage": "",
+      "answerImage": "images/comp_macrolides_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -66872,7 +66848,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Linezolid</b> (Oxazolidinone) มีกลไกต่างจากยา 50S ตัวอื่นอย่างไร และไม่เกิด Cross-resistance เพราะเหตุใด?",
       "questionImage": "",
       "answer": "จับที่ <b style=\"color:#7c3aed;\">23S rRNA</b> ของ 50S ป้องกันการรวมตัวเป็น 70S initiation complex (จับคนละตำแหน่งจึงไม่ดื้อข้ามกับ Clinda/Macrolides); คลุม <b style=\"color:#7c3aed;\">MRSA</b> และ <b style=\"color:#7c3aed;\">VRE</b> ได้ 100% แบบกิน/ฉีด (Bioavailability 100%)",
-      "answerImage": "",
+      "answerImage": "images/struct_linezolid.png",
       "note": "Pharmacology"
     },
     {
@@ -66896,7 +66872,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Chloramphenicol ออกฤทธิ์อย่างไร และเหตุใดจึงถูกจำกัดการใช้ในปัจจุบัน?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Peptidyl transferase ที่หน่วยย่อย 50S; เกิดพิษร้ายแรงคือ Gray baby syndrome ในทารกแรกเกิด (ขาดเอนไซม์ Glucuronidation) และ Idiosyncratic irreversible <b style=\"color:#dc2626;\">Aplastic anemia</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_chloramphenicol.png",
       "note": "Pharmacology"
     },
     {
@@ -66968,7 +66944,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของยากลุ่ม Fluoroquinolones คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ <b style=\"color:#7c3aed;\">DNA gyrase</b> (Topoisomerase II — เด่นใน Gram-) และ <b style=\"color:#7c3aed;\">Topoisomerase IV</b> (เด่นใน Gram+) ทำให้ DNA ขาดเป็นท่อนและเซลล์ตาย (Bactericidal)",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -66980,7 +66956,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างของ Spectrum ระหว่าง <b style=\"color:#0284c7;\">Ciprofloxacin</b>, <b style=\"color:#0284c7;\">Levofloxacin</b> และ <b style=\"color:#0284c7;\">Moxifloxacin</b> คืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ciprofloxacin</b>: เด่นสุดต่อ Gram- (<b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>), ไม่คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b>\\n• <b style=\"color:#0284c7;\">Levofloxacin</b> (Respiratory FQ): คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> + Atypicals + <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>\\n• <b style=\"color:#0284c7;\">Moxifloxacin</b>: คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> + Anaerobes (เช่น B. fragilis), ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และไม่เข้าปัสสาวะ (ห้ามใช้รักษา UTI)",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -67004,7 +66980,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ Sulfamethoxazole + Trimethoprim (TMP-SMX / Co-trimoxazole) เป็นแบบ Synergism อย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งการสังเคราะห์กรดโฟลิกของแบคทีเรีย 2 ขั้นตอนต่อเนื่อง (Sequential blockade): Sulfamethoxazole ยับยั้ง DHPS และ Trimethoprim ยับยั้ง DHFR ทำให้ได้ฤทธิ์ Bactericidal",
-      "answerImage": "",
+      "answerImage": "images/struct_sulfamethoxazole.png",
       "note": "Pharmacology"
     },
     {
@@ -67040,7 +67016,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ <b style=\"color:#0284c7;\">Metronidazole</b> คืออะไร และเหตุใดจึงจำเพาะต่อ Anaerobes และ Protozoa เท่านั้น?",
       "questionImage": "",
       "answer": "ต้องอาศัยเอนไซม์ Pyruvate-ferredoxin oxidoreductase (มีเฉพาะในเชื้อไม่ใช้ออกซิเจน/Protozoa) รีดิวซ์หมู่ Nitro ให้เป็น Free radicals ไปทำลายสาย DNA",
-      "answerImage": "",
+      "answerImage": "images/struct_metronidazole.png",
       "note": "Pharmacology"
     },
     {
@@ -67064,7 +67040,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nitrofurantoin ออกฤทธิ์อย่างไร ใช้ได้เฉพาะโรคใด และห้ามใช้เมื่อใด?",
       "questionImage": "",
       "answer": "ถูกรีดิวซ์โดยเอนไซม์แบคทีเรียเป็นสารทำลาย Ribosome/DNA ในปัสสาวะเท่านั้น (ระดับในเลือดต่ำ จึงห้ามใช้ใน Pyelonephritis); ห้ามใช้เมื่อ $\\text{CrCl} &lt; 30$ mL/min, ตั้งครรภ์ไตรมาส 3 (ครบกำหนด), หรือขาด G6PD; ใช้นานเสี่ยง Pulmonary fibrosis",
-      "answerImage": "",
+      "answerImage": "images/struct_nitrofurantoin.png",
       "note": "Pharmacology"
     },
     {
@@ -67100,7 +67076,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Rifampicin</b> (<b style=\"color:#0284c7;\">Rifampin</b>) ออกฤทธิ์อย่างไร และเหตุใดห้ามใช้เดี่ยว (Monotherapy) ในการรักษาการติดเชื้อ?",
       "questionImage": "",
       "answer": "ยับยั้ง DNA-dependent <b style=\"color:#7c3aed;\">RNA polymerase</b> ($\\beta$-subunit) ของแบคทีเรีย (Bactericidal); ห้ามใช้เดี่ยวเพราะเชื้อเกิด Mutation ดื้อยาเร็วมากภายใน 1 step; เป็น Strong CYP3A4/2C9/P-gp inducer และเปลี่ยนสารคัดหลั่งเป็นสีส้มแดง",
-      "answerImage": "",
+      "answerImage": "images/struct_rifampicin.png",
       "note": "Pharmacology"
     },
     {
@@ -67136,7 +67112,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาฆ่าเชื้อกลุ่มใดที่มีฤทธิ์ &#039;Antipseudomonal&#039; สามารถฆ่าเชื้อ <b style=\"color:#7c3aed;\"><i>Pseudomonas aeruginosa</i></b> ได้?",
       "questionImage": "",
       "answer": "Pip-Tazo, <b style=\"color:#0284c7;\">Ceftazidime</b>, <b style=\"color:#0284c7;\">Cefepime</b>, Ceftolozane-Tazo, <b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam, <b style=\"color:#0284c7;\">Meropenem</b>/<b style=\"color:#0284c7;\">Imipenem</b> (ไม่ใช่ <b style=\"color:#0284c7;\">Ertapenem</b>!), Aztreonam, <b style=\"color:#0284c7;\">Ciprofloxacin</b>/<b style=\"color:#0284c7;\">Levofloxacin</b>, <b style=\"color:#0284c7;\">Tobramycin</b>/<b style=\"color:#0284c7;\">Amikacin</b>/<b style=\"color:#0284c7;\">Gentamicin</b>, <b style=\"color:#0284c7;\">Colistin</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": "Pharmacology"
     },
     {
@@ -67184,7 +67160,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของยากลุ่ม Azoles (Fluconazole, Itraconazole, Voriconazole, Posaconazole) คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Lanosterol $14\\alpha$-demethylase (CYP51) ทำให้สร้าง Ergosterol ไม่ได้และสะสมสารพิษ Sterol แทน (ทุกตัวยับยั้ง CYP450, เสี่ยงพิษตับ และยืด QTc ยกเว้น Isavuconazole ทำให้ QTc สั้นลง)",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": "Pharmacology"
     },
     {
@@ -67196,7 +67172,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การแยก Spectrum และข้อบ่งใช้เด่นของ Azoles แต่ละตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) คืออะไร?",
       "questionImage": "",
       "answer": "• Fluconazole: Candida (ยกเว้น C. krusei/บางส่วน C. glabrata), Cryptococcus (เข้า CSF ดีมาก, ไม่คลุม Aspergillus)\\n• Itraconazole: Histoplasmosis, Talaromyces marneffei, Onychomycosis (รูปแบบแคปซูลต้องกินพร้อมอาหาร/น้ำกรด; สารละลายกินท้องว่าง)\\n• Voriconazole: <b style=\"color:#16a34a;\">Drug of choice</b> สำหรับ Invasive Aspergillosis (ระวัง Visual disturbance, Hepatotox, CYP2C19/3A4 DI)\\n• Posaconazole/Isavuconazole: คลุม Mucorales (Mucormycosis) ด้วย",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": "Pharmacology"
     },
     {
@@ -67232,7 +67208,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Acyclovir และ Valacyclovir ออกฤทธิ์ยับยั้งไวรัส Herpes (HSV, VZV) ด้วยกลไก 2 ขั้นตอนใด?",
       "questionImage": "",
       "answer": "ต้องถูก Viral thymidine kinase เปลี่ยนเป็น monophosphate ก่อน จากนั้นเอนไซม์เซลล์เจ้าบ้านเติมฟอสเฟตเป็น Triphosphate เพื่อยับยั้ง Viral DNA polymerase และเกิด Chain termination",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": "Pharmacology"
     },
     {
@@ -67256,7 +67232,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Oseltamivir ออกฤทธิ์ต้านไวรัสไข้หวัดใหญ่ (Influenza A &amp; B) อย่างไร และควรเริ่มยาภายในกี่ชั่วโมง?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Neuraminidase ทำให้ไวรัสที่แบ่งตัวใหม่ไม่สามารถหลุดออกจากเซลล์เจ้าบ้านไปติดเซลล์อื่นได้ ควรเริ่มภายใน 48 ชม. แรกหลังมีอาการ",
-      "answerImage": "",
+      "answerImage": "images/struct_oseltamivir.png",
       "note": "Pharmacology"
     },
     {
@@ -67304,7 +67280,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อแตกต่างทางคลินิกและ ADR ระหว่าง TDF, TAF, AZT และ Abacavir (ABC) คืออะไร?",
       "questionImage": "",
       "answer": "• TDF: <b style=\"color:#dc2626;\">พิษต่อไต</b> (Fanconi syndrome) และกระดูกพรุน (BMD ลด); ใช้ร่วมรักษา HBV\\n• TAF: พิษไต/กระดูกน้อยกว่า TDF แต่อาจเพิ่มน้ำหนักและไขมัน\\n• AZT: <b style=\"color:#dc2626;\">กดไขกระดูก</b> (Anemia/Neutropenia)\\n• ABC: Fatal hypersensitivity -&gt; ต้องตรวจ HLA-B*57:01 ก่อนเริ่ม",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": "Pharmacology"
     },
     {
@@ -67328,7 +67304,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Integrase Strand Transfer Inhibitors (INSTIs: Dolutegravir, Bictegravir, Raltegravir) ออกฤทธิ์อย่างไร และมีปฏิกิริยาสำคัญใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Integrase ป้องกันการแทรกตัวของ Proviral DNA เข้า DNA ของเซลล์เจ้าบ้าน โดยจับ $\\text{Mg}^{2+}$ ที่ active site -&gt; จึงเกิด Chelation กับประจุบวก $\\text{Ca}^{2+}, \\text{Mg}^{2+}, \\text{Al}^{3+}, \\text{Fe}^{2+}$ (ต้องเว้นห่างยาลดกรด/แร่ธาตุ)",
-      "answerImage": "",
+      "answerImage": "images/struct_dolutegravir.png",
       "note": "Pharmacology"
     },
     {
@@ -67364,7 +67340,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Isoniazid</b> (INH) มีกลไกออกฤทธิ์ต้านวัณโรคอย่างไร และพิษหลัก 2 ข้อคืออะไร?",
       "questionImage": "",
       "answer": "Prodrug ที่ถูกกระตุ้นด้วยเอนไซม์ <b style=\"color:#7c3aed;\">KatG</b> ของเชื้อ เพื่อยับยั้งเอนไซม์ <b style=\"color:#7c3aed;\">InhA</b> ป้องกันการสังเคราะห์ Mycolic acid ที่ผนังเซลล์; พิษหลัก: <b style=\"color:#dc2626;\">Peripheral neuropathy</b> (ป้องกันด้วย <b style=\"color:#0284c7;\">Vitamin B6</b> 10–50 mg/วัน) และ Hepatotoxicity",
-      "answerImage": "",
+      "answerImage": "images/struct_isoniazid.png",
       "note": "Pharmacology"
     },
     {
@@ -67376,7 +67352,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Pyrazinamide</b> (PZA) ออกฤทธิ์ต้านวัณโรคในสภาวะใด และมีอาการไม่พึงประสงค์เด่น 2 ข้อใด?",
       "questionImage": "",
       "answer": "ถูก Pyrazinamidase ของเชื้อเปลี่ยนเป็น Pyrazinoic acid ออกฤทธิ์ดีในสภาวะกรดภายใน Macrophage; พิษเด่นคือ Hepatotoxicity รุนแรงสุดในกลุ่ม 1st-line และ Hyperuricemia/ปวดข้อ (แย่งขับกรดยูริกที่ท่อไต)",
-      "answerImage": "",
+      "answerImage": "images/struct_pyrazinamide.png",
       "note": "Pharmacology"
     },
     {
@@ -67388,7 +67364,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Ethambutol</b> (EMB) ออกฤทธิ์อย่างไร และ ADR ที่ต้องติดตามเป็นพิเศษคืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Arabinosyl transferase ป้องกันการสร้าง Arabinogalactan ที่ผนังเซลล์เชื้อวัณโรค (Bacteriostatic); เสี่ยง Optic neuritis (<b style=\"color:#dc2626;\">ตาบอดสีแดง-เขียว</b>, ลานสายตาแคบลง) ซึ่งเสี่ยงสูงขึ้นในผู้ป่วยไตวาย (ไม่มีพิษตับ)",
-      "answerImage": "",
+      "answerImage": "images/medchem_ethambutol.png",
       "note": "Pharmacology"
     },
     {
@@ -67844,7 +67820,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เกิดปฏิสัมพันธ์ระหว่างยา (Drug Interaction) อย่างไรเมื่อรับประทาน Ibuprofen ร่วมกับ Low-dose Aspirin และมีแนวทางแก้ไขอย่างไร?",
       "questionImage": "",
       "answer": "Ibuprofen จะไปแย่งจับแบบแข่งขัน (Competitive inhibition) ที่ตำแหน่ง Acetylation site บนเอนไซม์ COX-1 ของเกล็ดเลือด ขัดขวางฤทธิ์ต้านเกล็ดเลือดของ Aspirin แก้ไขโดยให้รับประทาน Low-dose Aspirin ก่อน Ibuprofen อย่างน้อย 30 นาที",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": ""
     },
     {
@@ -68084,7 +68060,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใดจึงไม่สามารถใช้โดปามีน (Dopamine) โดยตรงในการรักษาโรคพาร์กินสันได้?",
       "questionImage": "",
       "answer": "เพราะโดปามีนไม่สามารถผ่าน Blood-Brain Barrier: BBB ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -68120,7 +68096,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbidopa มีกลไกสำคัญอย่างไรในการเสริมฤทธิ์ Levodopa?",
       "questionImage": "",
       "answer": "ยับยั้งการเปลี่ยน Levodopa เป็น Dopamine ในเนื้อเยื่อส่วนปลาย ทำให้ Levodopa เข้าสู่สมองได้มากขึ้น",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -68132,7 +68108,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การให้ Carbidopa ร่วมกับ Levodopa ลดผลข้างเคียงของ Levodopa อย่างไร",
       "questionImage": "",
       "answer": "ลดการสร้างโดปามีนนอกสมอง",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -68324,7 +68300,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Entacapone ต้องรับประทานสัมพันธ์กับยา Levodopa อย่างไร?",
       "questionImage": "",
       "answer": "ต้องรับประทานพร้อมกับยา Levodopa ในทุกๆ มื้อ",
-      "answerImage": "",
+      "answerImage": "images/struct_entacapone.png",
       "note": ""
     },
     {
@@ -68624,7 +68600,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาเพิ่มการเคลื่อนไหวของทางเดินอาหารชนิดใดที่ห้ามใช้ในผู้ป่วยพาร์กินสันเพราะทำให้เกิด Drug-induced parkinsonism",
       "questionImage": "",
       "answer": "Metoclopramide",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -68636,7 +68612,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาแก้คลื่นไส้ตัวใดที่ผ่าน BBB ได้น้อยมาก จึงสามารถใช้ลดอาการคลื่นไส้และช่วยเพิ่มความดันโลหิตได้",
       "questionImage": "",
       "answer": "Domperidone",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -69572,7 +69548,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ปฏิกิริยาระหว่างยาของ Sodium Valproate เมื่อใช้ร่วมกับ Lamotrigine คืออะไรและต้องปรับยาอย่างไร?",
       "questionImage": "",
       "answer": "Valproate ยับยั้งกระบวนการ Glucuronidation ของ Lamotrigine ทำให้ระดับยา Lamotrigine สูงขึ้น 2 เท่า<br> ต้อง ลดขนาดยาเริ่มต้นของ Lamotrigine ลง 50% และปรับขึ้นช้าๆ เพื่อป้องกันการเกิดผื่นแพ้ SJS",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": ""
     },
     {
@@ -70076,7 +70052,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Reversible AChE inhibitors: Physostigmine, Neostigmine, Pyridostigmine และ Donepezil ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Physostigmine (Tertiary amine): ผ่าน BBB ได้ -&gt; แก้ Anticholinergic toxicity ใน CNS\\n• Neostigmine / Pyridostigmine (Quaternary): ไม่ผ่าน BBB -&gt; รักษา Myasthenia gravis, Ileus, แก้ฤทธิ์ Non-depolarizing NMB\\n• Donepezil / Rivastigmine / Galantamine: ผ่าน BBB -&gt; รักษา Alzheimer&#039;s disease",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -70088,7 +70064,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Edrophonium ใช้แยกภาวะ Myasthenic crisis ออกจาก Cholinergic crisis ในผู้ป่วย MG อย่างไร?",
       "questionImage": "",
       "answer": "ออกฤทธิ์สั้นมาก (5–15 นาที): เมื่อฉีดแล้วกล้ามเนื้อมีแรงขึ้น = Myasthenic crisis (ยาไม่พอ -&gt; เพิ่ม Pyridostigmine); หากอ่อนแรงลง/น้ำลายฟูมปาก = Cholinergic crisis (ยาเกิน -&gt; ให้ Atropine)",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -70148,7 +70124,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยีน CYP2D6 มีผลตรงกันข้ามระหว่างยา Prodrug (Codeine, Tramadol, Tamoxifen) กับยา Active form (TCAs, Metoprolol) อย่างไร?",
       "questionImage": "",
       "answer": "• Prodrug (Codeine -&gt; Morphine, Tamoxifen -&gt; Endoxifen): คนเป็น Poor metabolizer (PM) ยาไม่ได้ผล (Codeine ต้องระวัง Ultrarapid metabolizer ด้วย เพราะผลิต Morphine พุ่งจนกดการหายใจในเด็ก -&gt; ห้ามเด็ก $&lt;12$ ปี)\\n• Active form (Amitriptyline, Nortriptyline): คนเป็น PM ระดับยาสะสมเกิดพิษ",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": "CPIC / PGx"
     },
     {
@@ -70232,7 +70208,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกของระบบ Endocannabinoid ($CB_1$ vs $CB_2$ receptors) ในสมองและผลของ THC vs CBD?",
       "questionImage": "",
       "answer": "• $CB_1$ receptor (หนาแน่นใน CNS): ยับยั้งการหลั่งสารสื่อประสาทแบบ Retrograde; THC เป็น Partial agonist ที่ $CB_1$ ทำให้เมาเคลิ้ม (Psychoactive) ลดปวด ลดอาเจียน เพิ่มความอยากอาหาร\\n• $CB_2$ receptor (เซลล์ภูมิคุ้มกัน): ลดการอักเสบ; CBD จับ $CB_1/CB_2$ น้อยมาก (ไม่เมา) แต่ออกฤทธิ์ปรับ $5\\text{-HT}_{1A}$, TRPV1 และลดการสลาย Anandamide ช่วยต้านชักและลดวิตกกังวล",
-      "answerImage": "",
+      "answerImage": "images/comp_thc_cbd.png",
       "note": "Pharmacology / Cannabis 2567 (152)"
     },
     {
@@ -70256,7 +70232,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จำแนกกลไกหลักของ Antiseizure Medications (ASMs) ทุกกลุ่ม (Na+ blocker, T-type Ca2+, SV2A, GABAergic, Broad-spectrum)?",
       "questionImage": "",
       "answer": "• $Na^+$ channel blockers (Fast inactivation): Phenytoin, Carbamazepine, Oxcarbazepine, Lamotrigine; (Slow inactivation): Lacosamide\\n• T-type $Ca^{2+}$ blocker: Ethosuximide (ใช้เฉพาะ Absence <b style=\"color:#dc2626;\">seizure</b>!)\\n• $\\alpha_2\\delta$ $Ca^{2+}$ subunit: Gabapentin, Pregabalin\\n• SV2A modulator: Levetiracetam, Brivaracetam\\n• GABA enhancers: Phenobarbital, Benzodiazepines, Vigabatrin (GABA-T inhibitor), Tiagabine\\n• Multimodal / Broad-spectrum: Valproate, Topiramate, Zonisamide, Perampanel (AMPA antagonist)",
-      "answerImage": "",
+      "answerImage": "images/struct_phenytoin.png",
       "note": "Pharmacology / Epilepsy"
     },
     {
@@ -70292,7 +70268,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบ Carbamazepine vs Oxcarbazepine (ความต่างเรื่อง CYP450, Autoinduction, Hyponatremia และ HLA-B*15:02)?",
       "questionImage": "",
       "answer": "• Carbamazepine: Strong CYP3A4/UGT inducer และเกิด Autoinduction (กระตุ้นการสลายตัวเองใน 3–5 สัปดาห์ ทำให้ต้องปรับเพิ่มขนาด!), มีพิษต่อตับ/ไขกระดูก (<b style=\"color:#dc2626;\">Aplastic anemia</b>), SIADH, ต้องตรวจ HLA-B*15:02\\n• Oxcarbazepine (Prodrug -&gt; Licarbazepine): ไม่ค่อยเกิด Autoinduction และรบกวน CYP น้อยกว่ามาก (แต่ยังลดระดับ OCP ได้!), เกิด Hyponatremia (SIADH) บ่อยกว่า Carbamazepine!, และยังเสี่ยง HLA-B*15:02 (Cross-reactivity 25–30%)",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "Pharmacology / Epilepsy (227)"
     },
     {
@@ -70316,7 +70292,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Non-ergot Dopamine Agonists (Pramipexole, Ropinirole, Rotigotine) เทียบกับ Levodopa/Carbidopa ในโรคพาร์กินสัน?",
       "questionImage": "",
       "answer": "• Levodopa/Carbidopa: ประสิทธิภาพสูงสุดในการแก้ Bradykinesia; Carbidopa ยับยั้ง Peripheral AADC ลดคลื่นไส้; กินนาน 5 ปีเกิด &#039;Wearing-off&#039; และ &#039;Dyskinesia&#039; (เลี่ยงกินพร้อมมื้อโปรตีนสูงเพราะแย่งตัวพา LAT1 ดูดซึมในลำไส้และสมอง!)\\n• Dopamine Agonists (Pramipexole/Ropinirole/Rotigotine patch): ชะลอการเกิด Dyskinesia ในคนอายุน้อย แต่เสี่ยงมากเรื่อง Impulse Control Disorders (ติดพนัน ซื้อของ เซ็กส์), Sleep attacks (หลับในกระทันหัน!), ประสาทหลอน และความดันตก",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": "Pharmacology / Parkinson"
     },
     {
@@ -70448,7 +70424,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาที่ใช้รักษา Myasthenia Gravis (Pyridostigmine) และวิธีแยก Cholinergic Crisis vs Myasthenic Crisis (Edrophonium / อาการ)?",
       "questionImage": "",
       "answer": "• Pyridostigmine: Reversible AChE inhibitor (ไม่ผ่าน BBB) เพิ่ม ACh ที่ Neuromuscular junction\\n• Myasthenic crisis (ยาไม่พอ/ติดเชื้อกระตุ้น): อ่อนแรงหายใจล้มเหลว รูม่านตาขยาย ท้องผูก (ดีขึ้นเมื่อได้ Edrophonium)\\n• Cholinergic crisis (ยาเกินขนาด): อ่อนแรง + SLUDGE (น้ำลาย/น้ำตาไหล ปัสสาวะ/อุจจาระราด หัวใจเต้นช้า รูม่านตาหด Miosis) -&gt; แก้ด้วย Atropine + หยุด AChEI ชั่วคราว",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -70472,7 +70448,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สารสกัดกัญชาทางการแพทย์ (THC vs CBD): ปฏิกิริยาระหว่างยา (CYP450 Interactions) ที่สำคัญที่สุดตามคำแนะนำไทย 2567?",
       "questionImage": "",
       "answer": "• CBD ยับยั้ง CYP2C19 และ CYP3A4 อย่างแรง -&gt; ทำให้ระดับ Clobazam (และ Active metabolite N-desmethylclobazam) พุ่งสูงหลายเท่าจนง่วงซึมมาก, เพิ่มระดับ Warfarin (INR พุ่ง!), Tacrolimus, Valproate (ตับอักเสบเพิ่ม!)\\n• THC ยับยั้ง/ใช้ CYP2C9, CYP3A4 และควันกัญชาเหนี่ยวนำ CYP1A2 -&gt; ระวังคู่ Warfarin, Fluoroquinolones, Dihydropyridines, Opioids และ Benzodiazepines (เสริมฤทธิ์กดประสาท)",
-      "answerImage": "",
+      "answerImage": "images/comp_thc_cbd.png",
       "note": "Pharmacology / Cannabis 2567 (152)"
     },
     {
@@ -70964,7 +70940,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกลไกการออกฤทธิ์ (MOA) อย่างไร?",
       "questionImage": "",
       "answer": "เป็น α4β2 Nicotinic Acetylcholine Receptor Partial Agonist (โครงสร้างต้นแบบของ Varenicline) กระตุ้นหลั่ง Dopamine เล็กน้อยเพื่อบรรเทาอาการอยาก/ถอน (Agonist) พร้อมบล็อกไม่ให้นิโคตินมาจับ (Antagonist)",
-      "answerImage": "",
+      "answerImage": "images/struct_cytisine.png",
       "note": ""
     },
     {
@@ -71624,7 +71600,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกของ GABA-A receptor (Pentamer) และการออกฤทธิ์ที่ต่างกันระหว่าง Benzodiazepines vs Barbiturates vs Z-drugs?",
       "questionImage": "",
       "answer": "GABA-A เป็น $Cl^-$ ion channel (Hyperpolarization):\\n• Benzodiazepines: จับที่จุด Allosteric ($\\alpha-\\gamma$ subunit) เพิ่ม &#039;ความถี่&#039; (Frequency) การเปิดช่อง $Cl^-$ (ต้องมี GABA อยู่ด้วยจึงมี Ceiling effect ปลอดภัยกว่า)\\n• Barbiturates: เพิ่ม &#039;ระยะเวลา&#039; (Duration) การเปิดช่อง $Cl^-$ และเปิดได้เองเมื่อขนาดสูง -&gt; กดการหายใจถึงตาย!\\n• Z-drugs (Zolpidem, Zopiclone): จับจำเพาะ $\\alpha_1$ subunit เด่นเรื่องหลับ",
-      "answerImage": "",
+      "answerImage": "images/comp_bzd_lot.png",
       "note": "Psychiatric Physiology"
     },
     {
@@ -71732,7 +71708,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "TCAs (Amitriptyline, Nortriptyline) และ MAOIs: เหตุใด Nortriptyline จึงปลอดภัยกว่า Amitriptyline และกฎ Washout เมื่อเปลี่ยนยา MAOI?",
       "questionImage": "",
       "answer": "• Nortriptyline (Secondary amine) มีฤทธิ์ Anticholinergic ($\\alpha_1$/H1) และความดันตกน้อยกว่า Amitriptyline (Tertiary amine) จึงเหมาะกับผู้สูงอายุมากกว่า; พิษเกินขนาดของ TCA ทำให้ QRS กว้าง <b style=\"color:#dc2626;\">ชัก</b> หัวใจเต้นผิดจังหวะ -&gt; แก้ด้วย IV $\\text{NaHCO}_3$\\n• MAOIs: ห้ามกินอาหารที่มี Tyramine สูง (ชีส ไวน์แดง เนื้อหมัก) เสี่ยง Hypertensive crisis; และต้องเว้น Washout 14 วันเมื่อสลับกับ SSRI/SNRI (และต้องเว้น 5 สัปดาห์หลังหยุด Fluoxetine ก่อนเริ่ม MAOI!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tca_amitriptyline_nortriptyline.png",
       "note": "Pharmacology"
     },
     {
@@ -71840,7 +71816,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Valproate (Divalproex), Carbamazepine และ Lamotrigine ใน Bipolar disorder: ข้อห้าม/ADR สำคัญที่สุดของแต่ละตัวคืออะไร?",
       "questionImage": "",
       "answer": "• Valproate: Teratogen รุนแรงที่สุด (Neural tube defect/IQ ต่ำ — ห้ามในหญิงวัยเจริญพันธุ์หากเลี่ยงได้!), Hepatotoxicity, Pancreatitis, Hyperammonemic encephalopathy (แก้ด้วย L-Carnitine), PCOS, <b style=\"color:#dc2626;\">Thrombocytopenia</b>\\n• Carbamazepine: ตรวจ HLA-B*15:02 (SJS/TEN), Autoinduction (CYP3A4 เร่งเผาผลาญตัวเองใน 3–5 สัปดาห์ + ลดระดับ OCP/Warfarin!), SIADH/Hyponatremia, <b style=\"color:#dc2626;\">Aplastic anemia</b>\\n• Lamotrigine: ต้องไต่ขนาดช้ามาก! (Starter kit; ลดขนาดลงครึ่งหนึ่งถ้ากินร่วมกับ Valproate เพราะ Valproate ยับยั้ง Glucuronidation ทำระดับพุ่ง 2 เท่า -&gt; เสี่ยง SJS/TEN)",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "Pharmacology / CANMAT (317)"
     },
     {
@@ -71852,7 +71828,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด Benzodiazepines กลุ่ม &#039;LOT&#039; (Lorazepam, Oxazepam, Temazepam) จึงปลอดภัยกว่า Diazepam/Alprazolam ในผู้ป่วยโรคตับและผู้สูงอายุ?",
       "questionImage": "",
       "answer": "กลุ่ม LOT ถูกเมตาบอไลต์ผ่าน Phase II Glucuronidation (UGT) เท่านั้นและไม่มี Active metabolite จึงไม่คั่งในผู้ป่วยตับแข็ง (ไม่ต้องใช้ CYP450); ต่างจาก Diazepam / Chlordiazepoxide ที่มี Active metabolites ค่าครึ่งชีวิตยาวมาก (สะสมทำให้ง่วงล้มในสูงอายุ/ตับเสื่อม)",
-      "answerImage": "",
+      "answerImage": "images/comp_bzd_lot.png",
       "note": "Pharmacology"
     },
     {
@@ -71936,7 +71912,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การแก้ฤทธิ์ Anticholinergic Toxicity (&#039;Hot as a hare, Blind as a bat, Dry as a bone, Red as a beet, Mad as a hatter&#039;) จากยา TCA/Antihistamines/Antipsychotics?",
       "questionImage": "",
       "answer": "ให้ Physostigmine IV (Cholinesterase inhibitor ที่ผ่าน BBB เข้าสมองได้ — แยกกับ Neostigmine ที่ไม่ผ่านสมอง!) แต่ต้องระวังหากเกิดจาก TCA เกินขนาดที่มี QRS กว้าง/Cardiac conduction defect <b style=\"color:#dc2626;\">ห้ามใช้</b> Physostigmine เพราะอาจเกิด Asystole/<b style=\"color:#dc2626;\">ชัก</b> -&gt; ใช้ $\\text{NaHCO}_3$ แทน!",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -72152,7 +72128,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Pregnancy &amp; Psychiatry] ยาจิตเวชตัวใดที่มี Teratogenic risk สูงที่สุดควรเลี่ยงในหญิงตั้งครรภ์ vs ตัวที่ปลอดภัยกว่า?",
       "questionImage": "",
       "answer": "• เสี่ยงสูง/ควรเลี่ยง: Valproate (ห้ามเด็ดขาด — NTD 1–2% + พัฒนาการสมองช้า), Paroxetine (ASD/VSD หัวใจทารก), Lithium ในไตรมาสแรก (Ebstein anomaly), Carbamazepine/Phenytoin\\n• ปลอดภัยกว่า: Sertraline, Fluoxetine, Lamotrigine (แต่ต้องติดตามระดับยาเพิ่มขนาดช่วงตั้งครรภ์เพราะ Clearance พุ่ง!), Haloperidol/Quetiapine/Olanzapine ในโรคจิตเภท",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "CANMAT / NICE Perinatal"
     },
     {
@@ -72284,7 +72260,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบคุณสมบัติทางเภสัชจลนศาสตร์ของ Budesonide, Fluticasone และ Ciclesonide?",
       "questionImage": "",
       "answer": "▶ 1. Budesonide:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>First-pass metabolism สูง (90%) มีความปลอดภัยและข้อมูลสะสมยาวนานที่สุดในหญิงตั้งครรภ์<br> <br> ▶ 2. Fluticasone propionate:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>มี Lipophilicity สูงมาก First-pass metabolism &gt; 99% ทำให้ยาที่ถูกกลืนมี Systemic Bioavailability ต่ำมาก (&lt; 1%)<br> <br> ▶ 3. Ciclesonide:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>เป็น Prodrug ถูกกระตุ้นเป็น Active metabolite โดยเอนไซม์ Esterase ในเนื้อเยื่อปอดเท่านั้น ช่วยลด Local ADR ในช่องปากได้ดีที่สุด",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -72320,7 +72296,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใด Formoterol จึงถูกนำมาใช้เป็น Reliever ในแนวทาง GINA ได้ แต่ Salmeterol ห้ามใช้เป็น Reliever?",
       "questionImage": "",
       "answer": "▶ ข้อแตกต่างสำคัญของ Formoterol vs Salmeterol:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>1. Formoterol:<br>  ✦ Onset รวดเร็วมาก (1-3 นาที) เทียบเท่ากับ SABA (Salbutamol)<br>  ✦ Duration ยาวนาน 12 ชั่วโมง<br>  ✦ มีคุณสมบัติ Moderate Lipophilicity และเป็น Full/High-efficacy Partial Agonist จึงออกฤทธิ์ได้ทันทีเมื่อมีอาการเหนื่อยฉุกเฉิน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>2. Salmeterol:<br>  ✦ Onset ช้ามาก (15-30 นาที) เนื่องจากมีสายโซ่ยาวจับกับ Exosite<br>  ✦ ห้ามใช้เป็น Reliever บรรเทาอาการฉับพลันเด็ดขาด ใช้ได้เฉพาะ Maintenance เท่านั้น",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -72476,7 +72452,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การจัดการโรคหืดในหญิงตั้งครรภ์ (Asthma in Pregnancy): หลักการและยาทางเลือกแรกคืออะไร?",
       "questionImage": "",
       "answer": "▶ หลักการและยาในหญิงตั้งครรภ์:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>กฎเหล็ก: &#039;การคุมหอบหืดให้สงบ มีความปลอดภัยต่อทารกมากกว่าความเสี่ยงจากยาพ่น&#039; ภาวะ Hypoxia ทำให้ทารกแท้ง คลอดก่อนกำหนด หรือพิการได้<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Inhaled Corticosteroid (ICS) ตัวเลือกแรก: Budesonide (มีข้อมูลความปลอดภัยสะสมยาวนานที่สุดในมนุษย์)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Short-Acting Beta-2 Agonist (Reliever): Salbutamol ปลอดภัยสำหรับบรรเทาอาการฉุกเฉิน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>LABA: Formoterol หรือ Salmeterol สามารถใช้ร่วมกับ ICS ได้อย่างปลอดภัยหากจำเป็น",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -72608,7 +72584,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ICS",
       "questionImage": "",
       "answer": "Budesonide, Fluticasone propionate, Fluticasone furoate, Beclomethasone, Ciclesonide",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -73076,7 +73052,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างสำคัญระหว่าง LABA 2 ตัวหลัก: Formoterol vs Salmeterol (และ Ultra-LABA: Indacaterol, Olodaterol, Vilanterol) คืออะไร?",
       "questionImage": "",
       "answer": "• Formoterol: ออกฤทธิ์เร็ว (1–3 นาที) และนาน 12 ชม. -&gt; ใช้ได้ทั้ง Maintenance และ Reliever (AIR/MART) ร่วมกับ ICS!\\n• Salmeterol: ออกฤทธิ์ช้า (15–30 นาที) -&gt; ห้ามใช้บรรเทาอาการฉับพลัน\\n• Ultra-LABA: ออกฤทธิ์นาน 24 ชม. พ่นวันละครั้ง",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -73112,7 +73088,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ต้านการอักเสบของ Inhaled Corticosteroids (ICS: Budesonide, Fluticasone, Beclomethasone, Ciclesonide) คืออะไร?",
       "questionImage": "",
       "answer": "จับ Glucocorticoid receptor ในไซโตพลาซึมแล้วเข้าสู่นิวเคลียส ยับยั้งการถอดรหัสยีนสารอักเสบ (NF-$\\kappa$B, AP-1) และลด Eosinophils/Mast cells + เพิ่มจำนวน $\\beta_2$-receptors บนหลอดลม (ช่วยเสริมฤทธิ์ LABA)",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -73124,7 +73100,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ADR เฉพาะที่ vs ทั่วร่างกายของ ICS คืออะไร และ Ciclesonide มีจุดเด่นลดเชื้อราในช่องปากอย่างไร?",
       "questionImage": "",
       "answer": "• เฉพาะที่: Oropharyngeal candidiasis (เชื้อราในช่องปาก -&gt; บ้วนปากด้วยน้ำสะอาดทันทีหลังพ่นและใช้ Spacer กับ pMDI) และเสียงแหบ (Dysphonia)\\n• ทั่วร่างกาย (ขนาดสูงนาน): กดการเจริญเติบโตเด็กชั่วคราว, ต้อกระจก/ต้อหิน, กระดูกพรุน, และ Pneumonia ใน COPD\\n• Ciclesonide: Prodrug ที่ถูก Esterase ในปอดกระตุ้น จึงเกิดเชื้อราในปากน้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -73136,7 +73112,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด Fluticasone (เทียบกับ Budesonide) ในผู้ป่วย COPD จึงสัมพันธ์กับความเสี่ยง Pneumonia สูงกว่าเล็กน้อยและมี DI กับ Ritonavir?",
       "questionImage": "",
       "answer": "Fluticasone จับตัวรับแน่นกว่าและอยู่ในปอดนานกว่า (Lipophilic สูง) จึงกดภูมิเฉพาะที่มากขึ้นเล็กน้อย และถูกกำจัดผ่าน CYP3A4 เท่านั้น -&gt; หากใช้ร่วมกับ Ritonavir / Cobicistat (Strong CYP3A4i) ระดับ Fluticasone พุ่งเกิด Iatrogenic Cushing&#039;s syndrome (ควรเปลี่ยนเป็น Beclomethasone หรือลดขนาด Budesonide)",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -73568,7 +73544,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาคุมกำเนิดที่มีส่วนประกอบของโปรเจสติน Drospirenone มีข้อควรระวังเรื่องเกลือแร่ในเลือดอย่างไร?",
       "questionImage": "",
       "answer": "อาจทำให้ระดับโพแทสเซียมในเลือดสูง (Hyperkalemia) จากฤทธิ์ Antimineralocorticoid<br> ต้องระวังเป็นพิเศษในผู้ที่ใช้ร่วมกับยากลุ่ม ACEIs, ARBs หรือยาขับปัสสาวะ Spironolactone",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": ""
     },
     {
@@ -73616,7 +73592,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาคุมกำเนิดฉุกเฉินชนิด Ulipristal acetate (Ella 30 mg) มีจุดเด่นเหนือยา Levonorgestrel อย่างไร?",
       "questionImage": "",
       "answer": "สามารถรับประทานได้ภายใน 120 ชั่วโมง (5 วัน) หลังมีเพศสัมพันธ์โดยประสิทธิภาพไม่ลดลง<br> และยังคงมีประสิทธิผลดีในสตรีที่มีน้ำหนักตัวเกินหรือภาวะอ้วน",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": ""
     },
     {
@@ -74396,7 +74372,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ส่วนประกอบและข้อแตกต่างของ Progestin รุ่นต่างๆ ในยาเม็ดคุมกำเนิดชนิดฮอร์โมนรวม (COCs: Levonorgestrel vs Desogestrel/Gestodene vs Drospirenone vs Cyproterone)?",
       "questionImage": "",
       "answer": "• Gen 2 (Levonorgestrel): มีฤทธิ์ Androgenic บ้าง แต่ความเสี่ยงลิ่มเลือด (VTE) &#039;ต่ำที่สุด&#039; -&gt; เหมาะเป็นตัวเลือกแรก\\n• Gen 3 (Desogestrel, Gestodene) &amp; Gen 4 (Drospirenone — มีฤทธิ์ Antimineralocorticoid/Anti-androgen ระวัง $\\text{K}^+$ สูง!) &amp; Cyproterone (Diane-35 ต้านสิว/ขนดกแรงสุด): เสี่ยง VTE สูงกว่า Gen 2 ~1.5–2 เท่า (ไม่ควรใช้ Diane-35 เพื่อคุมกำเนิดทั่วไปในผู้ไม่มีสิว/ขนดก)",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": "Pharmacology / RTCOG Contraception"
     },
     {
@@ -74432,7 +74408,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาคุมกำเนิดฉุกเฉิน (Emergency Contraception): Levonorgestrel 1.5 mg vs Ulipristal acetate 30 mg vs Copper IUD ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Levonorgestrel (1.5 mg ครั้งเดียว): กินเร็วสุดภายใน 72 ชม. (ประสิทธิผลลดลงในคนน้ำหนัก/BMI สูง $\\geq 25\\text{–}30$)\\n• Ulipristal acetate (30 mg PRM): ประสิทธิผลสูงกว่าและใช้ได้นานถึง 120 ชม. (5 วัน) ไม่ลดลงมากในคนอ้วน (แต่ต้องรอ 5 วันหลังกิน Ulipristal ก่อนเริ่ม COC/POP ต่อ!)\\n• Copper IUD: ใส่ได้ถึง 5 วันและประสิทธิผลสูงสุด (&gt;99%) ไม่ว่าน้ำหนักเท่าใด",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": "Pharmacology"
     },
     {
@@ -75212,7 +75188,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาหยอดตาลดความดันลูกตากลุ่ม Carbonic anhydrase inhibitors (เช่น Dorzolamide) มีข้อควรระวังเรื่องการแพ้ยาอย่างไร?",
       "questionImage": "",
       "answer": "มีโครงสร้างเป็นอนุพันธ์ของซัลฟา (Sulfonamide-derived drug)<br> ต้องระมัดระวังหรือหลีกเลี่ยงในผู้ป่วยที่มีประวัติแพ้ยากลุ่ม Sulfa รุนแรง",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": ""
     },
     {
@@ -75296,7 +75272,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาหยอดตา <b style=\"color:#16a34a;\">First-line</b> สำหรับต้อหินมุมเปิด (Open-angle glaucoma) คือกลุ่มใด และออกฤทธิ์อย่างไร?",
       "questionImage": "",
       "answer": "Prostaglandin analogs (เช่น Latanoprost, Travoprost, Bimatoprost) — เพิ่มการระบายน้ำตาทาง Uveoscleral outflow",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": ""
     },
     {
@@ -75308,7 +75284,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ผลข้างเคียงเฉพาะตัวของยาหยอดตากลุ่ม Prostaglandin analogs (เช่น Latanoprost) ที่ต้องแจ้งผู้ป่วยคืออะไร?",
       "questionImage": "",
       "answer": "ขนตายาวและหนาขึ้น, สีม่านตาเข้มขึ้นถาวร (Iris pigmentation), และผิวหนังรอบตาคล้ำ",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": ""
     },
     {
@@ -75560,7 +75536,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สรุปกลไกยาลดความดันลูกตา (Glaucoma) ทั้ง 6 กลุ่มหลัก: กลุ่มใดลดการ &#039;สร้าง&#039; น้ำตา vs เพิ่มการ &#039;ระบาย&#039; น้ำตา?",
       "questionImage": "",
       "answer": "• ลดการสร้าง (Decrease Aqueous Inflow): 1) Beta-blockers ($\\beta$-blocker: Timolol, Betaxolol) 2) Carbonic Anhydrase Inhibitors (Dorzolamide, Brinzolamide, Acetazolamide)\\n• เพิ่มการระบาย (Increase Outflow): 3) Prostaglandin analogs (Latanoprost, Bimatoprost — Uveoscleral) 4) Cholinergics/Miotics (Pilocarpine — Trabecular) 5) Rho-kinase inhibitors (Netarsudil — Trabecular + ลดสร้าง + ลดแรงต้านหลอดเลือดดำ)\\n• ออกฤทธิ์ทั้งสองทาง (ลดสร้าง + เพิ่ม Uveoscleral outflow): 6) $\\alpha_2$-agonists (Brimonidine, Apraclonidine)",
-      "answerImage": "",
+      "answerImage": "images/struct_pilocarpine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -75572,7 +75548,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Prostaglandin Analogs (Latanoprost, Travoprost, Bimatoprost, Tafluprost): เหตุใดจึงเป็น 1st-line ใน POAG และ ADR เฉพาะตัวของตา?",
       "questionImage": "",
       "answer": "ลด IOP ได้แรงที่สุด (25–33%) หยอดวันละ 1 ครั้งก่อนนอน (เพิ่ม Uveoscleral outflow); ผลข้างเคียงเฉพาะทางตา:\\n1) สีม่านตาเข้มขึ้นถาวร (Iris hyperpigmentation — เด่นในตาสีน้ำตาลอ่อน/เขียว)\\n2) ขนตายาว หนา ดกดำ และผิวรอบดวงตาคล้ำ (Periorbital pigmentation)\\n3) ไขมันเบ้าตายุบ (Periorbital fat atrophy), ตาแดง (Conjunctival hyperemia), Cystoid macular edema (ในผู้ผ่าตัดต้อกระจก)\\n• Latanoprost ขวดที่ยังไม่เปิดต้องแช่เย็น ($2\\text{–}8^\\circ\\text{C}$); เปิดแล้วเก็บอุณหภูมิห้องได้ 4–6 สัปดาห์",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -75584,7 +75560,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Ophthalmic Beta-blockers (Timolol, Betaxolol): ข้อห้ามทางระบบ (Systemic CIs) และวิธีหยอดตาเพื่อลดการดูดซึมเข้ากระแสเลือด?",
       "questionImage": "",
       "answer": "แม้เป็นยาหยอดตาแต่ดูดซึมผ่านท่อน้ำตา (Nasolacrimal duct) เข้ากระแสเลือดได้ (หลีกเลี่ยง First-pass metabolism!):\\n• Timolol (Non-selective $\\beta_1/\\beta_2$): ห้ามใช้ใน Asthma, Severe COPD, Bradycardia, 2nd/3rd-degree AV block, Decompensated HF! (Betaxolol เป็น $\\beta_1$-selective ปลอดภัยต่อปอดมากกว่าแต่ลด IOP น้อยกว่า)\\n• เทคนิคกันยาเข้าเลือด: กดหัวตา (Punctal occlusion / Nasolacrimal occlusion) + หลับตาเบาๆ นาน 1–2 นาทีหลังหยอด!",
-      "answerImage": "",
+      "answerImage": "images/struct_timolol.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -75596,7 +75572,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Alpha-2 Agonists (Brimonidine, Apraclonidine): ข้อห้ามในเด็กเล็กและการแพ้ยาปฏิสัมพันธ์กับ MAOIs?",
       "questionImage": "",
       "answer": "• <b style=\"color:#dc2626;\">ห้ามใช้</b> Brimonidine ในเด็กอายุ $&lt; 2$ ปี (และระวังใน $&lt;6$ ปี) เพราะยาผ่าน Blood-Brain Barrier กด CNS อย่างรุนแรง (ง่วงซึม หยุดหายใจ หัวใจเต้นช้า ความดันตก!)\\n• ห้ามใช้ในผู้ที่กิน MAO inhibitors เสี่ยง Hypertensive crisis; ADR พบบ่อยคือ ตาแดงแพ้เรื้อรัง (Allergic follicular conjunctivitis) ปากแห้ง ง่วงซึม",
-      "answerImage": "",
+      "answerImage": "images/struct_brimonidine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -75608,7 +75584,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbonic Anhydrase Inhibitors (CAIs): เทียบ Topical (Dorzolamide, Brinzolamide) vs Oral (Acetazolamide) ด้านจุดเด่นและข้อห้าม?",
       "questionImage": "",
       "answer": "• Topical: Dorzolamide (แสบตากว่า เพราะ pH ต่ำ) และ Brinzolamide (Suspension เขย่าขวดก่อนหยอด, อาจตาพร่าชั่วคราว); หยอด 2–3 ครั้ง/วัน\\n• Oral Acetazolamide: ลด IOP เร็วที่สุด (ใช้กู้วิกฤต Acute angle-closure glaucoma!) แต่เกิดชามือ-เท้า-รอบปาก (Paresthesia), Hypokalemia, Metabolic acidosis, นิ่วไต; ข้อห้าม/ระวังในผู้แพ้ Sulfonamide รุนแรง, ไต/<b style=\"color:#dc2626;\">ตับวาย</b>, และปิดมุมเรื้อรัง (ห้ามใช้ระยะยาวใน Angle-closure ที่ไม่ผ่าตัด!)",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -75620,7 +75596,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Pilocarpine (Cholinergic/Miosis) และ Netarsudil (Rho-kinase inhibitor): กลไก ข้อบ่งชี้เฉพาะ และ ADR?",
       "questionImage": "",
       "answer": "• Pilocarpine (Direct muscarinic agonist): หดรูม่านตาและดึง Ciliary muscle เปิดมุมตา -&gt; ใช้ใน Acute angle-closure glaucoma เพื่อปลดล็อก Pupillary block (หยุดใช้เมื่อ IOP ลดลงมากพอไม่ได้ผลถ้า $&gt; 40\\text{–}50$ mmHg เพราะ Sphincter ขาดเลือด!); ADR: ปวดคิ้ว ตาพร่ามืดตอนกลางคืน สายตาสั้น (Accommodative spasm), เสี่ยง Retinal detachment\\n• Netarsudil (วันละครั้งก่อนนอน): ยับยั้ง Rho kinase เพิ่ม Trabecular outflow; ADR เด่นคือ ตาแดงมากและ Cornea verticillata (ลายวนที่กระจกตาไม่กระทบการมองเห็น)",
-      "answerImage": "",
+      "answerImage": "images/struct_pilocarpine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -76076,7 +76052,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาชนิดใดใช้เป็นสารป้องกันพิษต่อหัวใจจาก Doxorubicin?",
       "questionImage": "",
       "answer": "Dexrazoxane (Zinecard)<br> ทำหน้าที่เป็น Iron chelator ดักจับธาตุเหล็กเพื่อป้องกันการเกิดอนุมูลอิสระ",
-      "answerImage": "",
+      "answerImage": "images/struct_dexrazoxane.png",
       "note": ""
     },
     {
@@ -76196,7 +76172,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สารเมแทบอไลต์ใดของ Cyclophosphamide และ Ifosfamide ที่ก่อพิษต่อกระเพาะปัสสาวะ?",
       "questionImage": "",
       "answer": "Acrolein<br> เป็นสารพิษที่ระคายเคืองและกัดเซาะเยื่อบุกระเพาะปัสสาวะโดยตรง",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -76220,7 +76196,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดการให้ยา Ifosfamide จึงจำเป็นต้องให้ยา Mesna ร่วมด้วยเสมอทุกครั้ง?",
       "questionImage": "",
       "answer": "Ifosfamide สร้างสาร Acrolein ปริมาณสูงกว่า Cyclophosphamide ถึง 3-4 เท่า<br> จึงบังคับให้ยา Mesna ในขนาด 60-100% ของขนาดยา Ifosfamide ทุกรอบการรักษา",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -77036,7 +77012,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Capecitabine (Xeloda) เปลี่ยนเป็น 5-Fluorouracil ในร่างกายได้อย่างไร?",
       "questionImage": "",
       "answer": "เป็น Oral Prodrug ที่ถูกเอนไซม์ Thymidine Phosphorylase ในเซลล์มะเร็งเปลี่ยนเป็น 5-FU<br> รับประทานวันละ 2 ครั้งหลังอาหารเช้าและเย็น นาน 14 วัน เว้น 7 วันต่อรอบ",
-      "answerImage": "",
+      "answerImage": "images/struct_capecitabine.png",
       "note": ""
     },
     {
@@ -77336,7 +77312,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Abiraterone Acetate (Zytiga) มีกลไกการยับยั้งมะเร็งต่อมลูกหมากอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ CYP17 (17alpha-hydroxylase และ C17,20-lyase) แบบถาวร<br> บล็อกการสังเคราะห์ฮอร์โมนแอนโดรเจนจากทั้งอัณฑะ ต่อมหมวกไต และจากตัวก้อนมะเร็งเอง",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": ""
     },
     {
@@ -77348,7 +77324,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดการให้ยา Abiraterone จึงต้องรับประทานคู่กับยา Prednisone เสมอ?",
       "questionImage": "",
       "answer": "การยับยั้ง CYP17 ทำให้ฮอร์โมน ACTH หลั่งสูงขึ้น ส่งผลให้เกิด Mineralocorticoid Excess<br> (ความดันโลหิตสูง, โพแทสเซียมต่ำ, บวมน้ำ) การให้ Prednisone ช่วยกดการหลั่ง ACTH",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": ""
     },
     {
@@ -77696,7 +77672,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Mesna ใช้ป้องกันพิษจากยาเคมีบำบัดตัวใด และออกฤทธิ์ด้วยกลไกใด?",
       "questionImage": "",
       "answer": "ป้องกัน Hemorrhagic cystitis จาก Cyclophosphamide และ Ifosfamide โดยจับกับ Acrolein ในกระเพาะปัสสาวะ",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -77852,7 +77828,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จำแนก Dose-Limiting Toxicities (DLTs) และ Antidote/ป้องกันเฉพาะตัวของยาเคมีบำบัดคลาสสิก 6 ตัวหลัก?",
       "questionImage": "",
       "answer": "• Doxorubicin (Anthracycline): Cardiotoxicity (สะสมเกิน 450–550 mg/m² -&gt; ป้องกันด้วย Dexrazoxane หรือใช้ Liposomal form)\\n• Bleomycin / Busulfan: Pulmonary fibrosis (จำกัด Bleomycin สะสม $\\leq 400$ units; เลี่ยงออกซิเจนความเข้มข้นสูง!)\\n• Cisplatin: <b style=\"color:#dc2626;\">Nephrotoxicity</b> + <b style=\"color:#dc2626;\">Ototoxicity</b> + CINV แรงมาก (IV NSS Hydration + Amifostine/Mannitol)\\n• Carboplatin: <b style=\"color:#dc2626;\">Thrombocytopenia</b> เด่น (คำนวณขนาดด้วยสูตร Calvert: $\\text{Dose} = \\text{Target AUC} \\times (\\text{GFR} + 25)$!)\\n• Cyclophosphamide / Ifosfamide: Hemorrhagic cystitis (ป้องกันด้วย Mesna + Hydration; Ifosfamide ยังเกิด Encephalopathy รักษาด้วย Methylene blue!)\\n• Vincristine: <b style=\"color:#dc2626;\">Peripheral neuropathy</b> + Constipation (ห้ามฉีดเข้าไขสันหลัง Intrathecal เด็ดขาด -&gt; เสียชีวิต 100%!)",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": "Pharmacology / Chemo DLT"
     },
     {
@@ -77876,7 +77852,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antimetabolites: 5-Fluorouracil (5-FU) / Capecitabine กับ DPD deficiency และ Methotrexate (High-dose) กับ Leucovorin Rescue?",
       "questionImage": "",
       "answer": "• 5-FU / Capecitabine: ยับยั้ง Thymidylate synthase; ต้องระวังภาวะพร่องเอนไซม์ DPD (DPYD deficiency -&gt; พิษรุนแรงถึงตาย! แก้ด้วย Uridine triacetate), Hand-Foot Syndrome (เด่นใน Capecitabine) และ Coronary vasospasm; Leucovorin เสริมฤทธิ์ 5-FU! (ตรงข้ามกับ MTX!)\\n• High-dose MTX ($&gt;500\\text{ mg/m}^2$): ให้ &#039;Leucovorin (Folinic acid)&#039; เริ่มที่ 24 ชม. หลังให้ MTX เพื่อช่วยเซลล์ปกติ (Rescue!) + IV Hydration + Urine alkalinization ($\\text{NaHCO}_3$ ให้ pH ปัสสาวะ $&gt; 7.0$) + Glucarpidase ถ้าไตวาย MTX คั่ง! (และห้ามกิน PPI/NSAIDs คู่ HD-MTX เพราะชะลอการขับ MTX!)",
-      "answerImage": "",
+      "answerImage": "images/struct_5fu.png",
       "note": "Pharmacology / Chemo"
     },
     {
@@ -77936,7 +77912,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Androgen Deprivation Therapy (ADT) ในมะเร็งต่อมลูกหมาก: GnRH agonists (Leuprolide) vs GnRH antagonists (Degarelix, Relugolix) vs Abiraterone/Enzalutamide?",
       "questionImage": "",
       "answer": "• Leuprolide / Goserelin (GnRH agonist): 2 สัปดาห์แรกกระตุ้น LH/Testosterone พุ่ง (&#039;Testosterone flare&#039; -&gt; กระดูกปวดรุนแรง/กดไขสันหลัง) จึงต้องให้ Bicalutamide คลุมก่อน 2–4 สัปดาห์!; Degarelix/Relugolix (GnRH antagonist) กด Testosterone ทันทีไม่มี Flare\\n• Abiraterone (ยับยั้ง CYP17 ลดสร้างฮอร์โมน): &#039;ต้องกินคู่ Prednisolone&#039; (5 mg OD/BID) เสมอเพื่อป้องกัน Mineralocorticoid excess (ความดันสูง บวมน้ำ K ต่ำ!)\\n• Enzalutamide / Apalutamide: ปิดกั้น Androgen receptor -&gt; ระวังชัก (Seizures) และหกล้ม",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": "Pharmacology / Prostate (352)"
     },
     {
@@ -79340,7 +79316,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาขับปัสสาวะกลุ่มใดช่วยป้องกันภาวะโพแทสเซียมต่ำจากการใช้ Loop/Thiazide Diuretics?",
       "questionImage": "",
       "answer": "Potassium-Sparing Diuretics เช่น Spironolactone, Eplerenone หรือ Amiloride<br> ยับยั้งการทำงานของ Aldosterone ที่ท่อไตส่วนปลาย ช่วยเก็บกักโพแทสเซียมไว้ในร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -79928,7 +79904,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Acetazolamide (Carbonic anhydrase inhibitor) ออกฤทธิ์ที่ใด ใช้ทางคลินิกอะไรบ้าง และทำให้สมดุลกรด-ด่างเป็นอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้ง Carbonic anhydrase ที่ Proximal tubule (PCT) ขับ $\\text{NaHCO}_3$ ออกปัสสาวะ (ปัสสาวะเป็นด่าง) -&gt; เลือดเป็นกรดแบบ Normal Anion Gap Metabolic Acidosis + Hypokalemia; ใช้รักษา ต้อหิน (Glaucoma ลดน้ำในตา), ป้องกัน Acute Mountain Sickness และ Metabolic alkalosis",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": "Pharmacology"
     },
     {
@@ -79952,7 +79928,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบยา Potassium-sparing diuretics 2 กลุ่มย่อย: ENaC blockers (Amiloride, Triamterene) vs MRAs (Spironolactone, Eplerenone)?",
       "questionImage": "",
       "answer": "• Amiloride / Triamterene: ปิด ENaC ที่ Collecting duct โดยไม่อาศัย Aldosterone (Amiloride ใช้แก้ Lithium-induced Nephrogenic DI ได้)\\n• Spironolactone / Eplerenone: ปิด Mineralocorticoid receptor (เพิ่มรอดชีวิตใน HFrEF และลด Ascites ใน Cirrhosis)\\n• ทั้งสองกลุ่มเสี่ยง Hyperkalemia (โดยเฉพาะเมื่อร่วม ACEi/ARB/CKD)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Pharmacology"
     },
     {
@@ -80072,7 +80048,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "HIF-PH Inhibitors (Roxadustat, Vadadustat, Daprodustat) ยากินรักษาโลหิตจางใน CKD ออกฤทธิ์อย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Prolyl hydroxylase (PHD) ทำให้ HIF-$\\alpha$ ไม่ถูกทำลาย -&gt; กระตุ้นยีนสร้าง Erythropoietin (EPO) ตามธรรมชาติ และลดระดับ Hepcidin ทำให้ดูดซึมและใช้ธาตุเหล็กได้ดีขึ้น (ไม่ต้องฉีด แต่ต้องระวังความเสี่ยง CV / Thrombosis / ความดันสูง)",
-      "answerImage": "",
+      "answerImage": "images/struct_roxadustat.png",
       "note": "Pharmacology / KDIGO 2026"
     },
     {
@@ -80408,7 +80384,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Prodrug ในทางคลินิกคืออะไร พร้อมตัวอย่างยา Prodrug ที่พบบ่อย 3 ตัว?",
       "questionImage": "",
       "answer": "ยาที่อยู่ในรูปไม่ออกฤทธิ์ (Inactive) ต้องผ่าน Metabolism ในร่างกายก่อนจึงจะออกฤทธิ์ได้ เช่น Enalapril ($\\rightarrow$ Enalaprilat), Clopidogrel, Omeprazole, Oseltamivir",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": ""
     },
     {
@@ -80420,7 +80396,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดผู้ป่วยที่มียีน CYP2C19 Poor Metabolizer จึงตอบสนองต่อยา Clopidogrel น้อยลง?",
       "questionImage": "",
       "answer": "Clopidogrel เป็น Prodrug ที่ต้องอาศัยเอนไซม์ CYP2C19 เปลี่ยนเป็น Active metabolite (แนะนำเปลี่ยนเป็น Prasugrel หรือ Ticagrelor)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -80432,7 +80408,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Enalapril, Ramipril, Perindopril ต้องเติมหมู่ Ester เข้าไปเพื่อวัตถุประสงค์ใด (เทียบกับ Lisinopril/Captopril)?",
       "questionImage": "images/medchem_lisinopril.png",
       "answer": "เพื่อเพิ่มความละลายในไขมัน (Lipophilicity) ให้ดูดซึมทางเดินอาหารได้ดีขึ้น (จากนั้นถูก Esterase เปลี่ยนเป็นรูปกรดที่ออกฤทธิ์)",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": ""
     },
     {
@@ -80444,7 +80420,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "โครงสร้างหลัก (Pharmacophore) ของยาปฏิชีวนะกลุ่ม Beta-lactams ที่จำเป็นต่อการออกฤทธิ์คือส่วนใด?",
       "questionImage": "images/medchem_penicillin_g.png",
       "answer": "วง 4 เหลี่ยม $\\beta$-lactam ring (ถ้าถูกเอนไซม์ $\\beta$-lactamase เปิดวง ยาจะหมดฤทธิ์ทันที)",
-      "answerImage": "",
+      "answerImage": "images/medchem_betalactam_4classes.png",
       "note": ""
     },
     {
@@ -80456,7 +80432,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยา <b style=\"color:#0284c7;\">Amoxicillin</b> จึงดูดซึมทางปากดีกว่า <b style=\"color:#0284c7;\">Ampicillin</b> และทนกรดกระเพาะดีกว่า <b style=\"color:#0284c7;\">Penicillin G</b>?",
       "questionImage": "images/medchem_amoxicillin.png",
       "answer": "หมู่ $-\\text{NH}_2$ (Electron-withdrawing group) ที่ $\\alpha$-carbon ช่วยลดความไวต่อกรดในกระเพาะ และหมู่ $-\\text{OH}$ บนวงเบนซีนของ <b style=\"color:#0284c7;\">Amoxicillin</b> ช่วยเพิ่มการดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": ""
     },
     {
@@ -80468,7 +80444,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างของ Isomer (Stereochemistry): ยา Esomeprazole กับ Omeprazole, และ <b style=\"color:#0284c7;\">Levothyroxine</b> กับ Dextrothyroxine?",
       "questionImage": "images/medchem_esomeprazole.png",
       "answer": "• Esomeprazole = S-isomer ของ Omeprazole (กำจัดช้ากว่า มี Bioavailability สูงกว่า)<br>• <b style=\"color:#0284c7;\">Levothyroxine</b> = L-isomer (รูปที่ออกฤทธิ์ทางชีวภาพของฮอร์โมนไทรอยด์)",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": ""
     },
     {
@@ -80480,7 +80456,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยา Morphine จึงผ่าน Blood-Brain Barrier (BBB) ได้น้อยกว่า Heroin (Diacetylmorphine)?",
       "questionImage": "images/medchem_heroin.png",
       "answer": "Heroin มีหมู่ Acetyl 2 หมู่แทนที่หมู่ $-\\text{OH}$ ทำให้ละลายในไขมันสูงกว่า Morphine มาก จึงข้าม BBB ได้เร็วกว่า",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": ""
     },
     {
@@ -80504,7 +80480,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
       "questionImage": "images/medchem_clavulanic_acid.png",
       "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": ""
     },
     {
@@ -80516,7 +80492,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
       "questionImage": "images/medchem_ciprofloxacin.png",
       "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": ""
     },
     {
@@ -80528,7 +80504,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
       "questionImage": "images/medchem_rosuvastatin.png",
       "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": ""
     },
     {
@@ -80564,7 +80540,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยาชาเฉพาะที่ (Local anesthetics, เบสอ่อน $pK_a$ 8.0–9.0) จึงออกฤทธิ์ลดลงในเนื้อเยื่อที่ติดเชื้ออักเสบ ($pH \\approx 6.4$)?",
       "questionImage": "",
       "answer": "เนื้อเยื่อติดเชื้อมี $pH$ ต่ำ ทำให้ยาเบสแตกตัวเป็นรูปมีประจุ ($\\text{BH}^+$) มากขึ้น รูปไม่แตกตัว ($\\text{B}$) ที่ผ่านเยื่อหุ้มเซลล์ประสาทจึงลดลง",
-      "answerImage": "",
+      "answerImage": "images/medchem_lidocaine.png",
       "note": "NotebookLM"
     },
     {
@@ -80576,7 +80552,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ค่า $\\log P = 2$ (Octanol/Water) หมายความว่าอย่างไร และยาที่มี $\\log P &lt; 0$ (เช่น Nicotinic acid $-0.20$) มีคุณสมบัติใด?",
       "questionImage": "",
       "answer": "$\\log P = 2$ ละลายใน octanol ได้ดีกว่าน้ำ $10^2$ (100) เท่า; $\\log P &lt; 0$ ชอบน้ำมาก (hydrophilic)",
-      "answerImage": "",
+      "answerImage": "images/struct_nicotinic_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -80588,7 +80564,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Warfarin: Enantiomer ใดมีฤทธิ์ต้านการแข็งตัวของเลือดแรงกว่า และตำแหน่ง Chiral carbon อยู่จุดใด?",
       "questionImage": "images/medchem_warfarin.png",
       "answer": "S-Warfarin แรงกว่า R-Warfarin และขับออกเร็วกว่า ($t_{1/2} \\approx 30$ ชม. vs 45 ชม.); Chiral carbon คือคาร์บอนที่ต่อกับวง 4-hydroxycoumarin, phenyl และสาย $-\\text{CH}_2\\text{COCH}_3$",
-      "answerImage": "",
+      "answerImage": "images/comp_warfarin_enantiomers.png",
       "note": "NotebookLM"
     },
     {
@@ -80624,7 +80600,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาใดเป็น Prodrug ที่ต้องถูกกระตุ้นผ่าน CYP2C19 และ CYP2D6 ตามลำดับ (พร้อมตัวยับยั้งที่ควรระวัง)?",
       "questionImage": "",
       "answer": "• CYP2C19: Clopidogrel, Proguanil (ห้ามใช้ร่วม Omeprazole/Esomeprazole)<br>• CYP2D6: Codeine, Tamoxifen (ระวัง Fluoxetine)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "NotebookLM"
     },
     {
@@ -80636,7 +80612,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด Paracetamol เกินขนาดจึงทำลายตับ และปฏิกิริยา Phase II ใดเป็นตัวทำลายพิษ NAPQI?",
       "questionImage": "",
       "answer": "Phase II (Glucuronidation/Sulfation) อิ่มตัว ยาถูกเปลี่ยนผ่าน CYP2E1/3A4 เป็น NAPQI และทำลายพิษด้วย Glutathione (GSH); หาก GSH หมด NAPQI จะจับโปรตีนตับ (แก้ด้วย NAC)",
-      "answerImage": "",
+      "answerImage": "images/comp_paracetamol_napqi.png",
       "note": "NotebookLM"
     },
     {
@@ -80648,7 +80624,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Enalapril: จุดสังเกตใดบอกว่ายาเป็น Prodrug และ ACE inhibitors ตัวใดที่เป็น Active form พร้อมออกฤทธิ์ทันที?",
       "questionImage": "images/medchem_enalapril.png",
       "answer": "Enalapril มีหมู่ ethyl ester ($-\\text{COOC}_2\\text{H}_5$) ปิดหมู่ $-\\text{COOH}$ ต้องถูก hepatic esterase เปลี่ยนเป็น Enalaprilat; Active form ทันที: Captopril (มีหมู่ $-\\text{SH}$ จับ $\\text{Zn}^{2+}$) และ Lisinopril (มี $-\\text{COOH}$ อิสระ 2 หมู่)",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": "NotebookLM"
     },
     {
@@ -80660,7 +80636,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antiviral prodrugs: Valacyclovir, Famciclovir และ Oseltamivir ถูกกระตุ้นในร่างกายด้วยกลไกใด?",
       "questionImage": "images/medchem_valacyclovir.png",
       "answer": "ถูก Esterase hydrolyze เป็น active form (โดย Acyclovir/Penciclovir ต้องถูก viral thymidine kinase เติมฟอสเฟตต่อเป็น triphosphate)",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": "NotebookLM"
     },
     {
@@ -80684,7 +80660,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง <b style=\"color:#0284c7;\">Penicillin</b> V: หมู่ฟังก์ชันใดทำให้ยาทนกรดและรับประทานได้ ต่างจาก <b style=\"color:#0284c7;\">Penicillin G</b>?",
       "questionImage": "images/medchem_penicillin_v.png",
       "answer": "หมู่ phenoxy ($-\\text{O}-$) ดึงอิเล็กตรอนแบบ inductive effect ทำให้วง $\\beta$-lactam เสถียรในกรดกระเพาะ",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "NotebookLM"
     },
     {
@@ -80696,7 +80672,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Methicillin (และกลุ่ม <b style=\"color:#0284c7;\">Oxacillin</b>/<b style=\"color:#0284c7;\">Cloxacillin</b>): จุดสังเกตใดทำให้ยาทนต่อเอนไซม์ $\\beta$-lactamase?",
       "questionImage": "images/medchem_methicillin.png",
       "answer": "มี bulky group ที่ตำแหน่ง ortho ของวงอะโรมาติก (เช่น 2,6-dimethoxy หรือ isoxazolyl) ช่วยบังแบบ steric ไม่ให้ $\\beta$-lactamase เข้าทำลาย",
-      "answerImage": "",
+      "answerImage": "images/comp_antistaph_oxacillin.png",
       "note": "NotebookLM"
     },
     {
@@ -80720,7 +80696,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Statin รูปวงปิด Lactone (Simvastatin): ยานี้จัดเป็น Prodrug เพราะเหตุใด?",
       "questionImage": "images/medchem_simvastatin.png",
       "answer": "เป็น HMG-CoA reductase inhibitor รูป Lactone (neutral) ต้องถูก hydrolyze เปิดวงในร่างกายเป็น 3,5-dihydroxyheptanoic acid จึงจะออกฤทธิ์ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -80732,7 +80708,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Statin กลุ่มสังเคราะห์ (Atorvastatin): จุดสังเกตสำคัญบนโครงสร้างที่จำเป็นต่อการออกฤทธิ์คือส่วนใด?",
       "questionImage": "images/medchem_atorvastatin.png",
       "answer": "มีส่วน 3,5-dihydroxyheptanoic acid (รูปกรดเปิด พร้อมออกฤทธิ์) + วง heterocyclic (pyrrole/pyrimidine) + หมู่ para-fluorophenyl ที่ต้องไม่ coplanar กับวงกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -80744,7 +80720,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Morphine (4,5-Epoxymorphinan): หากเปลี่ยน C3-OH เป็น $-\\text{OCH}_3$ หรือเปลี่ยน C3, C6-OH เป็น $-\\text{OAc}$ จะได้ยาใด?",
       "questionImage": "images/medchem_morphine.png",
       "answer": "• C3-$-\\text{OCH}_3$ = Codeine (prodrug ผ่าน CYP2D6)<br>• C3, C6-$-\\text{OAc}$ = Heroin (lipophilic สูง ผ่าน BBB เร็วที่สุด)<br>• แทนที่ N ด้วย bulky group (allyl/cyclopropylmethyl) = Opioid antagonist",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": "NotebookLM"
     },
     {
@@ -80768,7 +80744,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Antihistamine Gen 2 (Cetirizine): จุดสังเกตทางเคมีใดที่ทำให้ยาไม่ง่วงซึมต่างจาก Gen 1?",
       "questionImage": "images/medchem_cetirizine.png",
       "answer": "มีหมู่ $-\\text{COOH}$ เกิดเป็น Zwitterion ที่มีขั้วสูง (hydrophilic) และ/หรือเป็น substrate ของ P-gp ทำให้ผ่าน BBB เข้าสมองได้น้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "NotebookLM"
     },
     {
@@ -80792,7 +80768,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Corticosteroid (Prednisolone): พันธะคู่ C1–C2 และหมู่ $9\\alpha$-F ส่งผลต่อฤทธิ์ Glucocorticoid vs Mineralocorticoid อย่างไร?",
       "questionImage": "images/medchem_prednisolone.png",
       "answer": "• พันธะคู่ C1–C2: เพิ่มฤทธิ์ต้านอักเสบ และลดฤทธิ์กักเกลือ<br>• เติม $9\\alpha$-F: เพิ่มทั้งฤทธิ์ต้านอักเสบและฤทธิ์กักเกลือ (ต้องเติม $16\\text{-CH}_3$/OH เพื่อลดฤทธิ์กักเกลือ เช่น <b style=\"color:#0284c7;\">Dexamethasone</b>)",
-      "answerImage": "",
+      "answerImage": "images/comp_steroid_prednisolone_dex.png",
       "note": "NotebookLM"
     },
     {
@@ -80804,7 +80780,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Sympathomimetics: โครงสร้าง Catechol ring (3&#039;,4&#039;-di-OH เช่น Epinephrine) vs Non-catechol (Phenylephrine, Terbutaline) มีผลต่อ COMT และระยะเวลาออกฤทธิ์อย่างไร?",
       "questionImage": "images/medchem_epinephrine.png",
       "answer": "Catechol ring ถูกทำลายเร็วด้วย COMT จึงออกฤทธิ์สั้นและไม่เหมาะกิน; Non-catechol ทน COMT ออกฤทธิ์นานกว่า กินได้ และเติม bulky group ที่ N เพิ่มความจำเพาะต่อ $\\beta_2$-receptor",
-      "answerImage": "",
+      "answerImage": "images/comp_catechol_sympathomimetics.png",
       "note": "NotebookLM"
     },
     {
@@ -81332,7 +81308,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ขิง (Zingiber officinale): สารสำคัญ ข้อบ่งใช้เด่นในหญิงตั้งครรภ์ และอันตรกิริยาสำคัญคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Gingerols/Shogaols; ลดคลื่นไส้อาเจียน (ปลอดภัยในหญิงตั้งครรภ์, เมารถ, หลังผ่าตัด) และขับลม; ระวังร่วมกับ Warfarin/Antiplatelets",
-      "answerImage": "",
+      "answerImage": "images/struct_gingerol.png",
       "note": "NotebookLM"
     },
     {
@@ -81344,7 +81320,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "มะขามแขก (Senna spp.): สารสำคัญ <b style=\"color:#dc2626;\">ข้อห้ามใช้</b> และระยะเวลาห้ามใช้ติดต่อกันคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Sennosides (Anthraquinones); ห้ามใช้ในลำไส้อุดตัน/อักเสบ; ห้ามใช้ติดต่อกันเกิน 1–2 สัปดาห์ (เสี่ยงลำไส้ไม่บีบตัวและ Hypokalemia)",
-      "answerImage": "",
+      "answerImage": "images/struct_sennoside_a.png",
       "note": "NotebookLM"
     },
     {
@@ -81356,7 +81332,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "บัวบก (Centella asiatica) และ ว่านหางจระเข้ (Aloe vera): สารสำคัญ ข้อบ่งใช้ และข้อควรระวังต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "บัวบก (Asiaticoside/Madecassoside): สมานแผลไฟไหม้/ลดไข้; ว่านหางจระเข้: วุ้นทาแผลไฟไหม้ (ระวังติดเชื้อจากวุ้นสด), ยางเคี่ยวเป็น &#039;ยาดำ&#039; (Anthraquinones) ใช้เป็นยาระบาย",
-      "answerImage": "",
+      "answerImage": "images/struct_asiaticoside.png",
       "note": "NotebookLM"
     },
     {
@@ -81404,7 +81380,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กวาวเครือขาว (Pueraria candollei) และ มะระขี้นก (Momordica charantia): สารสำคัญ/ฤทธิ์ทางคลินิก และข้อควรระวังคืออะไร?",
       "questionImage": "",
       "answer": "กวาวเครือขาว: สาร Miroestrol/Deoxymiroestrol (Phytoestrogen) ลดอาการวัยทอง; มะระขี้นก: ลดน้ำตาลในเลือด (ระวังในผู้ป่วย G6PD deficiency และเสริมฤทธิ์ยาลดเบาหวาน)",
-      "answerImage": "",
+      "answerImage": "images/struct_puerarin.png",
       "note": "NotebookLM"
     },
     {
@@ -81440,7 +81416,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "St. John&#039;s wort (Hypericum perforatum) มีกลไก Herb–Drug Interaction สำคัญ 2 ข้อใด และห้ามใช้ร่วมกับยาใดบ้าง?",
       "questionImage": "",
       "answer": "1) Strong CYP3A4 &amp; P-gp inducer: ลดระดับยาต้าน HIV, Warfarin, Digoxin, Cyclosporine, ยากันชัก<br>2) เพิ่ม Serotonin: ห้ามร่วมกับ SSRIs, SNRIs, TCAs, MAOIs (เสี่ยง Serotonin syndrome)",
-      "answerImage": "",
+      "answerImage": "images/struct_hyperforin.png",
       "note": "NotebookLM"
     },
     {
@@ -82366,7 +82342,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ชั่งผงยาเม็ด Aspirin ละเอียด 0.5000 g เติม 0.5000 N NaOH ปริมาตร 20.00 mL นำไปต้ม 10 นาทีเพื่อสลาย Ester จากนั้น Back-titrate เบสส่วนเกินด้วย 0.5000 N HCl ใช้ไป 8.95 mL (กำหนด MW Aspirin = 180.16 g/mol)<br> <br> จงคำนวณ % Purity ของ Aspirin?",
       "questionImage": "",
       "answer": "【ปฏิกิริยาเคมี &amp; Stoichiometry】<br> - ปฏิกิริยารวม: 1 mol Aspirin ≡ 2 mol NaOH<br>  (1) สะเทินกรด: R-COOH + OH⁻ → R-COO⁻ + H₂O (ใช้ 1 mol NaOH)<br>  (2) สลายเอสเทอร์: R-OCOCH₃ + OH⁻ → R-OH + CH₃COO⁻ (ใช้ 1 mol NaOH)<br> - การไทเทรตย้อนกลับ: NaOH(ส่วนเกิน) + HCl → NaCl + H₂O (Indicator: Phenolphthalein)<br> <br> 【หลักการ &amp; ทฤษฎี】<br> Aspirin มีหมู่ฟังก์ชัน 2 หมู่ (Carboxylic + Ester) เมื่อต้มกับเบสแก่ NaOH จะเกิด Saponification อย่างสมบูรณ์ ต้องใช้เบส 2 โมลต่อยา 1 โมล จึงใช้เทคนิค Back Titration เพื่อให้ปฏิกิริยาสมบูรณ์ 100%<br> <br> 【ขั้นตอนการคำนวณทีละขั้น】<br> - ขั้นที่ 1: mmol NaOH ทั้งหมดที่เติม = 20.00 mL × 0.5000 mmol/mL = 10.000 mmol<br> - ขั้นที่ 2: mmol HCl ที่ใช้สะเทิน NaOH ส่วนเกิน = 8.95 mL × 0.5000 mmol/mL = 4.475 mmol<br> - ขั้นที่ 3: mmol NaOH สุทธิที่ทำปฏิกิริยากับตัวยา = 10.000 - 4.475 = 5.525 mmol<br> - ขั้นที่ 4: mmol Aspirin ในตัวอย่าง = 5.525 mmol / 2 = 2.7625 mmol (ระวังตัวหาร 2 เสมอ)<br> - ขั้นที่ 5: น้ำหนัก Aspirin บริสุทธิ์ = 2.7625 mmol × 180.16 mg/mmol = 497.692 mg = 0.49769 g<br> - ขั้นที่ 6: % Purity = (0.49769 g / 0.5000 g) × 100 = 99.54% w/w<br> <br> 【สรุปคำตอบ &amp; เกณฑ์ตัดสินมาตรฐาน】<br> ▶ คำตอบสุดท้าย: 99.54% w/w<br> ▶ เกณฑ์เภสัชตำรับ USP: Aspirin Tablets ต้องมีตัวยา 90.0% - 110.0% of labeled claim → ผ่านเกณฑ์มาตรฐาน",
-      "answerImage": "",
+      "answerImage": "images/struct_aspirin.png",
       "note": "Back Titration\n Aspirin Tablets (USP)"
     },
     {
@@ -82474,7 +82450,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ชั่ง Phenobarbital (MW = 232.24 g/mol) หนัก 0.2000 g ละลายใน Dimethylformamide (DMF) 30 mL ไทเทรตด้วย 0.1000 N Sodium Methoxide (CH₃ONa) ใช้ Thymol Blue เป็น Indicator ป้องกันแก๊ส CO₂ ใช้ Titrant ไป 8.55 mL<br> <br> จงหา % Purity ของ Phenobarbital?",
       "questionImage": "",
       "answer": "【ปฏิกิริยาเคมี &amp; Stoichiometry】<br> - ปฏิกิริยา Non-Aqueous Alkalimetry: HA(Phenobarbital) + CH₃O⁻ → A⁻ + CH₃OH<br> - Stoichiometry: 1 mol Phenobarbital ≡ 1 mol CH₃ONa (1:1)<br> - Solvent: Dimethylformamide (DMF) ช่วยดึงโปรตอนออกจากกรดอ่อนมาก<br> - Titrant: 0.1 N CH₃ONa in Methanol/Toluene | Indicator: Thymol Blue (เหลือง → น้ำเงิน)<br> <br> 【หลักการ &amp; ทฤษฎี】<br> Phenobarbital เป็นยากลุ่ม Barbiturate ซึ่งเป็นกรดอ่อนมาก (pKa ~ 7.4) ต้องใช้ตัวทำละลาย Aprotic/Basic เช่น DMF และเบสแก่มาก เช่น Sodium methoxide ในการไทเทรต โดยต้องป้องกันก๊าซ CO₂ จากอากาศไม่ให้ทำปฏิกิริยากับ Titrant<br> <br> 【ขั้นตอนการคำนวณทีละขั้น】<br> - ขั้นที่ 1: mmol CH₃ONa = 8.55 mL × 0.1000 mmol/mL = 0.855 mmol<br> - ขั้นที่ 2: mmol Phenobarbital = 0.855 mmol<br> - ขั้นที่ 3: น้ำหนัก Phenobarbital บริสุทธิ์ = 0.855 mmol × 232.24 mg/mmol = 198.565 mg = 0.19857 g<br> - ขั้นที่ 4: % Purity = (0.19857 g / 0.2000 g) × 100 = 99.28% w/w<br> <br> 【สรุปคำตอบ &amp; เกณฑ์ตัดสินมาตรฐาน】<br> ▶ คำตอบสุดท้าย: 99.28% w/w<br> ▶ เกณฑ์เภสัชตำรับ USP: Phenobarbital Raw Material ต้องมีความบริสุทธิ์ 98.0% - 101.0% w/w → ผ่านเกณฑ์",
-      "answerImage": "",
+      "answerImage": "images/struct_phenobarbital.png",
       "note": "Non-Aqueous Alkalimetry\n Phenobarbital Raw Material"
     },
     {
@@ -83950,7 +83926,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เมื่อตรวจ IR ของ aspirin พบว่า peak ที่สัมพันธ์กับ ester carbonyl ลดลงอย่างชัดเจน ขณะที่ยังพบสัญญาณของ carboxylic acid อยู่ การเปลี่ยนแปลงนี้ควรสงสัยอะไร",
       "questionImage": "",
       "answer": "ควรสงสัยการ hydrolysis ของ aspirin ไปเป็น salicylic acid เพราะหมู่ ester ถูกตัดออก ทำให้สัญญาณของ ester carbonyl ลดลง",
-      "answerImage": "",
+      "answerImage": "images/struct_aspirin.png",
       "note": ""
     },
     {
@@ -85474,7 +85450,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#dc2626;\">ข้อห้ามใช้</b> Dibasic Calcium Phosphate (DCP / Emcompress) ร่วมกับยาปฏิชีวนะกลุ่มใด?",
       "questionImage": "",
       "answer": "Tetracyclines และ Fluoroquinolones เพราะ $Ca^{2+}$ เกิด Chelation กับยาจนลดการดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": ""
     },
     {
@@ -88798,7 +88774,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[วิเคราะห์สูตรตำรับที่ 8: Cetrimide Antiseptic Cream / Emulsifying Wax]<br> Rx<br>  Cetrimide 5 g<br>  Cetostearyl alcohol 50 g<br>  Liquid paraffin 500 g<br>  Purified water to 1000 g<br> <br> จงระบุ: 1. ชนิดของสารทำอิมัลชันและประจุไฟฟ้า 2. บทบาทหน้าที่ของ Cetostearyl alcohol 3. 🚨 ข้อห้ามใช้และสารที่เข้ากันไม่ได้เด็ดขาด (Incompatibility) ของตำรับนี้?",
       "questionImage": "",
       "answer": "▶ 1. ชนิดและประจุของสารทำอิมัลชัน:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Cetrimide (Cetrimonium bromide): สารลดแรงตึงผิวชนิดประจุบวก (Cationic surfactant)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ชนิดอิมัลชัน: O/W Emulsion (มีคุณสมบัติเป็นทั้ง O/W emulsifier และยาฆ่าเชื้อแบคทีเรีย Antiseptic ในตัว)<br> <br> ▶ 2. บทบาทของ Cetostearyl alcohol:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ทำหน้าที่เป็น Non-ionic emulsion stabilizer และ Thickening agent<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>เมื่อใช้ร่วมกับ Cetrimide จะเกิดเป็น Cetrimide Emulsifying Wax ก่อให้เกิด Complex viscoelastic film หุ้มหยดน้ำมัน ทำให้เนื้อครีมข้นเนียนและคงตัวสูง<br> <br> ▶ 3. 🚨 ข้อห้ามและสารที่เข้ากันไม่ได้เด็ดขาด (Fatal Incompatibilities):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>1. ห้ามผสมกับสารที่มีประจุลบ (Anionic substances) เด็ดขาด: เช่น สบู่โซเดียม/โพแทสเซียม, Sodium lauryl sulfate (SLS), กัมธรรมชาติที่มีประจุลบ (Acacia, Tragacanth, Sodium alginate, Carbomer)<br>  ✦ ผลกระทบ: ประจุบวกของ Cetrimide จะจับกับประจุลบ เกิดการตกตะกอน (Insoluble complex) ทำให้สูญเสียฤทธิ์ฆ่าเชื้อและอิมัลชันแตกตัวทันที<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>2. ข้อควรระวัง: ห้ามใช้กับดวงตาหรือเนื้อเยื่ออ่อนที่บอบบางเพราะสารประจุบวกระคายเคืองสูง",
-      "answerImage": "",
+      "answerImage": "images/struct_cetrimide.png",
       "note": ""
     },
     {
@@ -88834,7 +88810,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Quiz 3 - Slide 1 หน้า 63]<br> สารทำอิมัลชันในข้อใด &quot;ทนกรดได้น้อยที่สุด&quot; (สลายตัวง่ายที่สุดเมื่อเจอสภาวะกรด)?<br> A. Sodium stearate<br> B. Calcium stearate<br> C. Sorbitan monostearate<br> D. Triethanolamine stearate<br> E. Polyoxyethylene sorbitan monostearate",
       "questionImage": "",
       "answer": "▶ เฉลยคำตอบ: ข้อ A. Sodium stearate (สบู่อัลคาไลประจุเดี่ยว)<br> <br> ▶ เหตุผลและการวิเคราะห์ข้อสอบ:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Sodium stearate จัดเป็น Alkali metal soap (สบู่โลหะแอลคาไลประจุเดี่ยว) เมื่ออยู่ในสภาวะกรด (pH ต่ำ) ไอออน H+ ในกรดจะเข้าไปจับกับ Stearate ion ทันที ทำให้เปลี่ยนรูปกลับไปเป็น Free stearic acid (กรดไขมันอิสระที่ไม่ละลายน้ำและไม่มีฤทธิ์ลดแรงตึงผิว) ส่งผลให้อิมัลชันแตกตัวทันที จึงทนกรดได้ต่ำที่สุดในบรรดาตัวเลือกทั้งหมด!<br> <br> ▶ ลำดับความทนกรดของสารทำอิมัลชัน:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>กลุ่ม Non-ionic (ข้อ C: Span 60, ข้อ E: Tween 60) ➔ ทนกรดได้ดีที่สุด เพราะไม่มีประจุ ไม่แตกตัวเป็นไอออน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Amine soap (ข้อ D: Triethanolamine stearate) ➔ ทนกรดได้ปานกลาง (ทนกว่า Alkali soaps)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Metallic soap (ข้อ B: Calcium stearate) ➔ ทนกรดได้มากกว่าสบู่โซเดียม<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Alkali soap (ข้อ A: Sodium stearate) ➔ ไวต่อกรดมากที่สุด (ทนกรดน้อยที่สุด)",
-      "answerImage": "",
+      "answerImage": "images/struct_sodium_stearate.png",
       "note": ""
     },
     {
@@ -88846,7 +88822,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Quiz 4 - Slide 1 หน้า 64]<br> สารทำอิมัลชันในข้อใด &quot;เข้ากันไม่ได้กับสารที่มีประจุลบ&quot; (Incompatible with Anionic substances)?<br> A. Acacia<br> B. Cetrimide<br> C. Sodium stearate<br> D. Sorbitan monostearate<br> E. Polyoxyethylene sorbitan monostearate",
       "questionImage": "",
       "answer": "▶ เฉลยคำตอบ: ข้อ B. Cetrimide (เซทริไมด์)<br> <br> ▶ เหตุผลและการวิเคราะห์ข้อสอบ:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Cetrimide เป็นสารลดแรงตึงผิวกลุ่ม Cationic surfactant (Quaternary ammonium salt) ซึ่งแตกตัวให้ประจุบวก (+) ในสารละลาย<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>🚨 Fatal Incompatibility: เมื่อนำสารประจุบวกมาเจอกับสารประจุลบ (Anionic substances เช่น สบู่, SLS, กัม Acacia/Tragacanth, Sodium alginate, Carbomer) ประจุบวกและลบจะดึงดูดกันทันที เกิดเป็นสารประกอบเชิงซ้อนที่ไม่ละลายน้ำและตกตะกอน (Precipitation / Insoluble complex) ทำให้สูญเสียฤทธิ์ฆ่าเชื้อและอิมัลชันแตกตัวทันที<br> <br> ▶ วิเคราะห์ตัวเลือกอื่น:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ข้อ A (Acacia) &amp; ข้อ C (Sodium stearate): เป็นสารที่มีประจุลบ จึงเข้ากับสารประจุลบได้<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ข้อ D (Sorbitan monostearate / Span) &amp; ข้อ E (Polysorbate / Tween): เป็นสารไม่มีประจุ (Non-ionic) เข้ากันได้กับสารเกือบทุกประจุ",
-      "answerImage": "",
+      "answerImage": "images/struct_cetrimide.png",
       "note": ""
     },
     {
@@ -89002,7 +88978,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbomer (Carbopol) ต้องปรับสภาวะใดจึงจะพองตัวเกิดความหนืดเป็นเจลใสได้เต็มที่ และข้อควรระวังคืออะไร?",
       "questionImage": "",
       "answer": "ต้อง ปรับค่า pH ด้วยด่าง (Neutralization) เช่น Triethanolamine (TEA) หรือ NaOH ให้ $pH \\approx 6 - 7$ (เพื่อให้หมู่ Carboxylic acid แตกตัวเป็นประจุลบแล้วผลักกันคลายเกลียว)<br>• ข้อควรระวัง: ไวต่อ Electrolyte/เกลือแร่สูง (ถ้ามีไอออนมากความหนืดจะตกทันที)",
-      "answerImage": "",
+      "answerImage": "images/struct_acrylic_acid.png",
       "note": ""
     },
     {
@@ -95855,18 +95831,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
-      "question": "เอนไซม์หลักที่ทำหน้าที่ย่อยสลายกระดูกอ่อนผิวข้อในโรคข้อเสื่อมคือกลุ่มใด?",
-      "questionImage": "",
-      "answer": "Matrix Metalloproteinases (โดยเฉพาะ MMP-13) และ Aggrecanases (ADAMTS-4, ADAMTS-5)<br> ออกฤทธิ์ตัดย่อย Type II Collagen และ Proteoglycans ในกระดูกอ่อน",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "1. Musculoskeleton::15",
-      "itemNo": "13",
-      "group": "1. Musculoskeleton",
-      "subTopic": "Osteoarthritis",
-      "track": "Clinic",
       "question": "ไซโตไคน์สำคัญ 2 ชนิดที่กระตุ้นการอักเสบและการทำลายข้อในโรคข้อเสื่อมคืออะไร?",
       "questionImage": "",
       "answer": "Interleukin-1 beta (IL-1 beta) และ Tumor Necrosis Factor-alpha (TNF-alpha)<br> กระตุ้น Chondrocytes ให้หลั่งเอนไซม์ MMPs และยับยั้งการสร้างคอลลาเจนใหม่",
@@ -95874,8 +95838,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::16",
-      "itemNo": "14",
+      "id": "1. Musculoskeleton::15",
+      "itemNo": "13",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95886,8 +95850,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::17",
-      "itemNo": "15",
+      "id": "1. Musculoskeleton::16",
+      "itemNo": "14",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95898,8 +95862,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::18",
-      "itemNo": "16",
+      "id": "1. Musculoskeleton::17",
+      "itemNo": "15",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95910,8 +95874,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::19",
-      "itemNo": "17",
+      "id": "1. Musculoskeleton::18",
+      "itemNo": "16",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95922,8 +95886,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::20",
-      "itemNo": "18",
+      "id": "1. Musculoskeleton::19",
+      "itemNo": "17",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95934,8 +95898,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::21",
-      "itemNo": "19",
+      "id": "1. Musculoskeleton::20",
+      "itemNo": "18",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95946,8 +95910,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::22",
-      "itemNo": "20",
+      "id": "1. Musculoskeleton::21",
+      "itemNo": "19",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95958,8 +95922,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::23",
-      "itemNo": "21",
+      "id": "1. Musculoskeleton::22",
+      "itemNo": "20",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95970,8 +95934,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::24",
-      "itemNo": "22",
+      "id": "1. Musculoskeleton::23",
+      "itemNo": "21",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95982,8 +95946,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::25",
-      "itemNo": "23",
+      "id": "1. Musculoskeleton::24",
+      "itemNo": "22",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -95994,8 +95958,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::26",
-      "itemNo": "24",
+      "id": "1. Musculoskeleton::25",
+      "itemNo": "23",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96006,8 +95970,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::27",
-      "itemNo": "25",
+      "id": "1. Musculoskeleton::26",
+      "itemNo": "24",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96018,8 +95982,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::28",
-      "itemNo": "26",
+      "id": "1. Musculoskeleton::27",
+      "itemNo": "25",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96030,8 +95994,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::29",
-      "itemNo": "27",
+      "id": "1. Musculoskeleton::28",
+      "itemNo": "26",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96042,8 +96006,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::30",
-      "itemNo": "28",
+      "id": "1. Musculoskeleton::29",
+      "itemNo": "27",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96054,8 +96018,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::31",
-      "itemNo": "29",
+      "id": "1. Musculoskeleton::30",
+      "itemNo": "28",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96066,8 +96030,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::32",
-      "itemNo": "30",
+      "id": "1. Musculoskeleton::31",
+      "itemNo": "29",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96078,8 +96042,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::33",
-      "itemNo": "31",
+      "id": "1. Musculoskeleton::32",
+      "itemNo": "30",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96090,8 +96054,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::34",
-      "itemNo": "32",
+      "id": "1. Musculoskeleton::33",
+      "itemNo": "31",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96102,8 +96066,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::35",
-      "itemNo": "33",
+      "id": "1. Musculoskeleton::34",
+      "itemNo": "32",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96114,8 +96078,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::36",
-      "itemNo": "34",
+      "id": "1. Musculoskeleton::35",
+      "itemNo": "33",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96126,8 +96090,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::37",
-      "itemNo": "35",
+      "id": "1. Musculoskeleton::36",
+      "itemNo": "34",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96138,8 +96102,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::38",
-      "itemNo": "36",
+      "id": "1. Musculoskeleton::37",
+      "itemNo": "35",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96150,8 +96114,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::39",
-      "itemNo": "37",
+      "id": "1. Musculoskeleton::38",
+      "itemNo": "36",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96162,8 +96126,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::40",
-      "itemNo": "38",
+      "id": "1. Musculoskeleton::39",
+      "itemNo": "37",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96174,8 +96138,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::41",
-      "itemNo": "39",
+      "id": "1. Musculoskeleton::40",
+      "itemNo": "38",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96186,8 +96150,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::42",
-      "itemNo": "40",
+      "id": "1. Musculoskeleton::41",
+      "itemNo": "39",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96198,8 +96162,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::43",
-      "itemNo": "41",
+      "id": "1. Musculoskeleton::42",
+      "itemNo": "40",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96210,8 +96174,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::44",
-      "itemNo": "42",
+      "id": "1. Musculoskeleton::43",
+      "itemNo": "41",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoarthritis",
       "track": "Clinic",
@@ -96222,8 +96186,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::45",
-      "itemNo": "43",
+      "id": "1. Musculoskeleton::44",
+      "itemNo": "42",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96234,8 +96198,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::46",
-      "itemNo": "44",
+      "id": "1. Musculoskeleton::45",
+      "itemNo": "43",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96246,8 +96210,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::47",
-      "itemNo": "45",
+      "id": "1. Musculoskeleton::46",
+      "itemNo": "44",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96258,8 +96222,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::48",
-      "itemNo": "46",
+      "id": "1. Musculoskeleton::47",
+      "itemNo": "45",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96270,8 +96234,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::49",
-      "itemNo": "47",
+      "id": "1. Musculoskeleton::48",
+      "itemNo": "46",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96282,8 +96246,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::50",
-      "itemNo": "48",
+      "id": "1. Musculoskeleton::49",
+      "itemNo": "47",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96294,8 +96258,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::51",
-      "itemNo": "49",
+      "id": "1. Musculoskeleton::50",
+      "itemNo": "48",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96306,8 +96270,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::52",
-      "itemNo": "50",
+      "id": "1. Musculoskeleton::51",
+      "itemNo": "49",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96318,20 +96282,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::53",
-      "itemNo": "51",
+      "id": "1. Musculoskeleton::52",
+      "itemNo": "50",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
       "question": "ยากลุ่ม PPIs เมื่อใช้ติดต่อกันเป็นเวลานานเพิ่มความเสี่ยงกระดูกพรุนผ่านกลไกใด?",
       "questionImage": "",
       "answer": "ลดความเป็นกรดในกระเพาะอาหาร ทำให้การละลายและการดูดซึม Calcium carbonate ลดลง<br> ควรแนะนำให้เปลี่ยนมาใช้ Calcium citrate ซึ่งดูดซึมได้โดยไม่ต้องพึ่งกรด",
-      "answerImage": "",
+      "answerImage": "images/struct_omeprazole.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::54",
-      "itemNo": "52",
+      "id": "1. Musculoskeleton::53",
+      "itemNo": "51",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96342,8 +96306,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::55",
-      "itemNo": "53",
+      "id": "1. Musculoskeleton::54",
+      "itemNo": "52",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96354,8 +96318,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::56",
-      "itemNo": "54",
+      "id": "1. Musculoskeleton::55",
+      "itemNo": "53",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96366,8 +96330,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::57",
-      "itemNo": "55",
+      "id": "1. Musculoskeleton::56",
+      "itemNo": "54",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96378,8 +96342,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::58",
-      "itemNo": "56",
+      "id": "1. Musculoskeleton::57",
+      "itemNo": "55",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96390,8 +96354,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::59",
-      "itemNo": "57",
+      "id": "1. Musculoskeleton::58",
+      "itemNo": "56",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96402,8 +96366,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::60",
-      "itemNo": "58",
+      "id": "1. Musculoskeleton::59",
+      "itemNo": "57",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96414,8 +96378,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::61",
-      "itemNo": "59",
+      "id": "1. Musculoskeleton::60",
+      "itemNo": "58",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96426,8 +96390,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::62",
-      "itemNo": "60",
+      "id": "1. Musculoskeleton::61",
+      "itemNo": "59",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96438,8 +96402,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::63",
-      "itemNo": "61",
+      "id": "1. Musculoskeleton::62",
+      "itemNo": "60",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96450,8 +96414,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::64",
-      "itemNo": "62",
+      "id": "1. Musculoskeleton::63",
+      "itemNo": "61",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96462,8 +96426,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::65",
-      "itemNo": "63",
+      "id": "1. Musculoskeleton::64",
+      "itemNo": "62",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96474,8 +96438,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::66",
-      "itemNo": "64",
+      "id": "1. Musculoskeleton::65",
+      "itemNo": "63",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96486,8 +96450,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::67",
-      "itemNo": "65",
+      "id": "1. Musculoskeleton::66",
+      "itemNo": "64",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96498,8 +96462,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::68",
-      "itemNo": "66",
+      "id": "1. Musculoskeleton::67",
+      "itemNo": "65",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96510,8 +96474,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::69",
-      "itemNo": "67",
+      "id": "1. Musculoskeleton::68",
+      "itemNo": "66",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96522,8 +96486,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::70",
-      "itemNo": "68",
+      "id": "1. Musculoskeleton::69",
+      "itemNo": "67",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96534,8 +96498,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::71",
-      "itemNo": "69",
+      "id": "1. Musculoskeleton::70",
+      "itemNo": "68",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96546,8 +96510,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::72",
-      "itemNo": "70",
+      "id": "1. Musculoskeleton::71",
+      "itemNo": "69",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96558,8 +96522,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::73",
-      "itemNo": "71",
+      "id": "1. Musculoskeleton::72",
+      "itemNo": "70",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96570,8 +96534,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::74",
-      "itemNo": "72",
+      "id": "1. Musculoskeleton::73",
+      "itemNo": "71",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96582,8 +96546,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::75",
-      "itemNo": "73",
+      "id": "1. Musculoskeleton::74",
+      "itemNo": "72",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96594,8 +96558,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::76",
-      "itemNo": "74",
+      "id": "1. Musculoskeleton::75",
+      "itemNo": "73",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96606,8 +96570,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::77",
-      "itemNo": "75",
+      "id": "1. Musculoskeleton::76",
+      "itemNo": "74",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96618,8 +96582,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::78",
-      "itemNo": "76",
+      "id": "1. Musculoskeleton::77",
+      "itemNo": "75",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96630,8 +96594,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::79",
-      "itemNo": "77",
+      "id": "1. Musculoskeleton::78",
+      "itemNo": "76",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96642,8 +96606,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::80",
-      "itemNo": "78",
+      "id": "1. Musculoskeleton::79",
+      "itemNo": "77",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96654,8 +96618,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::81",
-      "itemNo": "79",
+      "id": "1. Musculoskeleton::80",
+      "itemNo": "78",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96666,8 +96630,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::82",
-      "itemNo": "80",
+      "id": "1. Musculoskeleton::81",
+      "itemNo": "79",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96678,8 +96642,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::83",
-      "itemNo": "81",
+      "id": "1. Musculoskeleton::82",
+      "itemNo": "80",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96690,8 +96654,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::84",
-      "itemNo": "82",
+      "id": "1. Musculoskeleton::83",
+      "itemNo": "81",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96702,8 +96666,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::85",
-      "itemNo": "83",
+      "id": "1. Musculoskeleton::84",
+      "itemNo": "82",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96714,8 +96678,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::86",
-      "itemNo": "84",
+      "id": "1. Musculoskeleton::85",
+      "itemNo": "83",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96726,8 +96690,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::87",
-      "itemNo": "85",
+      "id": "1. Musculoskeleton::86",
+      "itemNo": "84",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96738,8 +96702,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::88",
-      "itemNo": "86",
+      "id": "1. Musculoskeleton::87",
+      "itemNo": "85",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96750,8 +96714,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::89",
-      "itemNo": "87",
+      "id": "1. Musculoskeleton::88",
+      "itemNo": "86",
       "group": "1. Musculoskeleton",
       "subTopic": "Osteoporosis",
       "track": "Clinic",
@@ -96762,8 +96726,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::90",
-      "itemNo": "88",
+      "id": "1. Musculoskeleton::89",
+      "itemNo": "87",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96774,8 +96738,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::91",
-      "itemNo": "89",
+      "id": "1. Musculoskeleton::90",
+      "itemNo": "88",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96786,8 +96750,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::92",
-      "itemNo": "90",
+      "id": "1. Musculoskeleton::91",
+      "itemNo": "89",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96798,8 +96762,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::93",
-      "itemNo": "91",
+      "id": "1. Musculoskeleton::92",
+      "itemNo": "90",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96810,8 +96774,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::94",
-      "itemNo": "92",
+      "id": "1. Musculoskeleton::93",
+      "itemNo": "91",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96822,8 +96786,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::95",
-      "itemNo": "93",
+      "id": "1. Musculoskeleton::94",
+      "itemNo": "92",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96834,8 +96798,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::96",
-      "itemNo": "94",
+      "id": "1. Musculoskeleton::95",
+      "itemNo": "93",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96846,8 +96810,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::97",
-      "itemNo": "95",
+      "id": "1. Musculoskeleton::96",
+      "itemNo": "94",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96858,8 +96822,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::98",
-      "itemNo": "96",
+      "id": "1. Musculoskeleton::97",
+      "itemNo": "95",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96870,8 +96834,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::99",
-      "itemNo": "97",
+      "id": "1. Musculoskeleton::98",
+      "itemNo": "96",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96882,8 +96846,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::100",
-      "itemNo": "98",
+      "id": "1. Musculoskeleton::99",
+      "itemNo": "97",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96894,8 +96858,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::101",
-      "itemNo": "99",
+      "id": "1. Musculoskeleton::100",
+      "itemNo": "98",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96906,8 +96870,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::102",
-      "itemNo": "100",
+      "id": "1. Musculoskeleton::101",
+      "itemNo": "99",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96918,8 +96882,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::103",
-      "itemNo": "101",
+      "id": "1. Musculoskeleton::102",
+      "itemNo": "100",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96930,8 +96894,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::104",
-      "itemNo": "102",
+      "id": "1. Musculoskeleton::103",
+      "itemNo": "101",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96942,8 +96906,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::105",
-      "itemNo": "103",
+      "id": "1. Musculoskeleton::104",
+      "itemNo": "102",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96954,8 +96918,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::106",
-      "itemNo": "104",
+      "id": "1. Musculoskeleton::105",
+      "itemNo": "103",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96966,8 +96930,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::107",
-      "itemNo": "105",
+      "id": "1. Musculoskeleton::106",
+      "itemNo": "104",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96978,8 +96942,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::108",
-      "itemNo": "106",
+      "id": "1. Musculoskeleton::107",
+      "itemNo": "105",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96990,8 +96954,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::109",
-      "itemNo": "107",
+      "id": "1. Musculoskeleton::108",
+      "itemNo": "106",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97002,8 +96966,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::110",
-      "itemNo": "108",
+      "id": "1. Musculoskeleton::109",
+      "itemNo": "107",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97014,8 +96978,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::111",
-      "itemNo": "109",
+      "id": "1. Musculoskeleton::110",
+      "itemNo": "108",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97026,8 +96990,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::112",
-      "itemNo": "110",
+      "id": "1. Musculoskeleton::111",
+      "itemNo": "109",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97038,8 +97002,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::113",
-      "itemNo": "111",
+      "id": "1. Musculoskeleton::112",
+      "itemNo": "110",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97050,8 +97014,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::114",
-      "itemNo": "112",
+      "id": "1. Musculoskeleton::113",
+      "itemNo": "111",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97062,8 +97026,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::115",
-      "itemNo": "113",
+      "id": "1. Musculoskeleton::114",
+      "itemNo": "112",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97074,8 +97038,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::116",
-      "itemNo": "114",
+      "id": "1. Musculoskeleton::115",
+      "itemNo": "113",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97086,8 +97050,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::117",
-      "itemNo": "115",
+      "id": "1. Musculoskeleton::116",
+      "itemNo": "114",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97098,8 +97062,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::118",
-      "itemNo": "116",
+      "id": "1. Musculoskeleton::117",
+      "itemNo": "115",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97110,8 +97074,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::119",
-      "itemNo": "117",
+      "id": "1. Musculoskeleton::118",
+      "itemNo": "116",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97122,8 +97086,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::120",
-      "itemNo": "118",
+      "id": "1. Musculoskeleton::119",
+      "itemNo": "117",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97134,20 +97098,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::121",
-      "itemNo": "119",
+      "id": "1. Musculoskeleton::120",
+      "itemNo": "118",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
       "question": "กลไกการออกฤทธิ์และวิธีล้างยาอย่างเร่งด่วน (Washout) ของ Leflunomide คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Dihydroorotate dehydrogenase (DHODH) ขัดขวางการสร้าง Pyrimidine ของเม็ดเลือดขาว<br> ล้างยาเร่งด่วนด้วย Cholestyramine 8 g วันละ 3 ครั้ง นาน 11 วัน",
-      "answerImage": "",
+      "answerImage": "images/struct_methotrexate.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::122",
-      "itemNo": "120",
+      "id": "1. Musculoskeleton::121",
+      "itemNo": "119",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97158,8 +97122,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::123",
-      "itemNo": "121",
+      "id": "1. Musculoskeleton::122",
+      "itemNo": "120",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97170,8 +97134,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::124",
-      "itemNo": "122",
+      "id": "1. Musculoskeleton::123",
+      "itemNo": "121",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97182,8 +97146,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::125",
-      "itemNo": "123",
+      "id": "1. Musculoskeleton::124",
+      "itemNo": "122",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97194,8 +97158,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::126",
-      "itemNo": "124",
+      "id": "1. Musculoskeleton::125",
+      "itemNo": "123",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97206,8 +97170,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::127",
-      "itemNo": "125",
+      "id": "1. Musculoskeleton::126",
+      "itemNo": "124",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97218,8 +97182,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::128",
-      "itemNo": "126",
+      "id": "1. Musculoskeleton::127",
+      "itemNo": "125",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97230,8 +97194,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::129",
-      "itemNo": "127",
+      "id": "1. Musculoskeleton::128",
+      "itemNo": "126",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97242,8 +97206,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::130",
-      "itemNo": "128",
+      "id": "1. Musculoskeleton::129",
+      "itemNo": "127",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97254,8 +97218,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::131",
-      "itemNo": "129",
+      "id": "1. Musculoskeleton::130",
+      "itemNo": "128",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97266,8 +97230,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::132",
-      "itemNo": "130",
+      "id": "1. Musculoskeleton::131",
+      "itemNo": "129",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97278,8 +97242,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::133",
-      "itemNo": "131",
+      "id": "1. Musculoskeleton::132",
+      "itemNo": "130",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97290,8 +97254,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::134",
-      "itemNo": "132",
+      "id": "1. Musculoskeleton::133",
+      "itemNo": "131",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97302,8 +97266,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::135",
-      "itemNo": "133",
+      "id": "1. Musculoskeleton::134",
+      "itemNo": "132",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97314,8 +97278,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::136",
-      "itemNo": "134",
+      "id": "1. Musculoskeleton::135",
+      "itemNo": "133",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97326,8 +97290,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::137",
-      "itemNo": "135",
+      "id": "1. Musculoskeleton::136",
+      "itemNo": "134",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97338,8 +97302,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::138",
-      "itemNo": "136",
+      "id": "1. Musculoskeleton::137",
+      "itemNo": "135",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97350,8 +97314,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::139",
-      "itemNo": "137",
+      "id": "1. Musculoskeleton::138",
+      "itemNo": "136",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97362,8 +97326,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::140",
-      "itemNo": "138",
+      "id": "1. Musculoskeleton::139",
+      "itemNo": "137",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97374,8 +97338,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::141",
-      "itemNo": "139",
+      "id": "1. Musculoskeleton::140",
+      "itemNo": "138",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97386,8 +97350,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::142",
-      "itemNo": "140",
+      "id": "1. Musculoskeleton::141",
+      "itemNo": "139",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97398,8 +97362,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::143",
-      "itemNo": "141",
+      "id": "1. Musculoskeleton::142",
+      "itemNo": "140",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97410,8 +97374,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::144",
-      "itemNo": "142",
+      "id": "1. Musculoskeleton::143",
+      "itemNo": "141",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97422,8 +97386,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::145",
-      "itemNo": "143",
+      "id": "1. Musculoskeleton::144",
+      "itemNo": "142",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97434,8 +97398,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::146",
-      "itemNo": "144",
+      "id": "1. Musculoskeleton::145",
+      "itemNo": "143",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97446,8 +97410,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::147",
-      "itemNo": "145",
+      "id": "1. Musculoskeleton::146",
+      "itemNo": "144",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97458,8 +97422,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::148",
-      "itemNo": "146",
+      "id": "1. Musculoskeleton::147",
+      "itemNo": "145",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97470,8 +97434,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::149",
-      "itemNo": "147",
+      "id": "1. Musculoskeleton::148",
+      "itemNo": "146",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97482,8 +97446,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::150",
-      "itemNo": "148",
+      "id": "1. Musculoskeleton::149",
+      "itemNo": "147",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97494,8 +97458,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::151",
-      "itemNo": "149",
+      "id": "1. Musculoskeleton::150",
+      "itemNo": "148",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97506,8 +97470,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::152",
-      "itemNo": "150",
+      "id": "1. Musculoskeleton::151",
+      "itemNo": "149",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97518,8 +97482,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::153",
-      "itemNo": "151",
+      "id": "1. Musculoskeleton::152",
+      "itemNo": "150",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97530,8 +97494,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::154",
-      "itemNo": "152",
+      "id": "1. Musculoskeleton::153",
+      "itemNo": "151",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97542,8 +97506,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::155",
-      "itemNo": "153",
+      "id": "1. Musculoskeleton::154",
+      "itemNo": "152",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97554,8 +97518,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::156",
-      "itemNo": "154",
+      "id": "1. Musculoskeleton::155",
+      "itemNo": "153",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97566,8 +97530,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::157",
-      "itemNo": "155",
+      "id": "1. Musculoskeleton::156",
+      "itemNo": "154",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97578,8 +97542,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::158",
-      "itemNo": "156",
+      "id": "1. Musculoskeleton::157",
+      "itemNo": "155",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97590,8 +97554,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::159",
-      "itemNo": "157",
+      "id": "1. Musculoskeleton::158",
+      "itemNo": "156",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97602,8 +97566,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::160",
-      "itemNo": "158",
+      "id": "1. Musculoskeleton::159",
+      "itemNo": "157",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97614,8 +97578,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::161",
-      "itemNo": "159",
+      "id": "1. Musculoskeleton::160",
+      "itemNo": "158",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97626,8 +97590,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::162",
-      "itemNo": "160",
+      "id": "1. Musculoskeleton::161",
+      "itemNo": "159",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97638,8 +97602,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::163",
-      "itemNo": "161",
+      "id": "1. Musculoskeleton::162",
+      "itemNo": "160",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97650,8 +97614,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::164",
-      "itemNo": "162",
+      "id": "1. Musculoskeleton::163",
+      "itemNo": "161",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97662,20 +97626,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::165",
-      "itemNo": "163",
+      "id": "1. Musculoskeleton::164",
+      "itemNo": "162",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
       "question": "กลไกการออกฤทธิ์ของยา Allopurinol ในการลดระดับกรดยูริกคืออะไร?",
       "questionImage": "",
       "answer": "เป็น Purine analog ถูกเปลี่ยนเป็น Oxypurinol ออกฤทธิ์ยับยั้งเอนไซม์ Xanthine Oxidase<br> ลดการเปลี่ยน Hypoxanthine เป็น Xanthine และกรดยูริก",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::166",
-      "itemNo": "164",
+      "id": "1. Musculoskeleton::165",
+      "itemNo": "163",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97686,8 +97650,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::167",
-      "itemNo": "165",
+      "id": "1. Musculoskeleton::166",
+      "itemNo": "164",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97698,8 +97662,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::168",
-      "itemNo": "166",
+      "id": "1. Musculoskeleton::167",
+      "itemNo": "165",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97710,20 +97674,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::169",
-      "itemNo": "167",
+      "id": "1. Musculoskeleton::168",
+      "itemNo": "166",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
       "question": "กลไกและข้อได้เปรียบของ Febuxostat เมื่อเทียบกับ Allopurinol คืออะไร?",
       "questionImage": "",
       "answer": "เป็น Non-purine selective inhibitor ของ Xanthine Oxidase มีประสิทธิภาพลดกรดยูริกสูงกว่า<br> ขับออกทางตับเป็นหลัก จึงไม่ต้องปรับขนาดยาในผู้ป่วยไตเสื่อมระดับเล็กน้อยถึงปานกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::170",
-      "itemNo": "168",
+      "id": "1. Musculoskeleton::169",
+      "itemNo": "167",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97734,8 +97698,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::171",
-      "itemNo": "169",
+      "id": "1. Musculoskeleton::170",
+      "itemNo": "168",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97746,8 +97710,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::172",
-      "itemNo": "170",
+      "id": "1. Musculoskeleton::171",
+      "itemNo": "169",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97758,8 +97722,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::173",
-      "itemNo": "171",
+      "id": "1. Musculoskeleton::172",
+      "itemNo": "170",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97770,8 +97734,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::174",
-      "itemNo": "172",
+      "id": "1. Musculoskeleton::173",
+      "itemNo": "171",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97782,8 +97746,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::175",
-      "itemNo": "173",
+      "id": "1. Musculoskeleton::174",
+      "itemNo": "172",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97794,8 +97758,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::176",
-      "itemNo": "174",
+      "id": "1. Musculoskeleton::175",
+      "itemNo": "173",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97806,8 +97770,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::177",
-      "itemNo": "175",
+      "id": "1. Musculoskeleton::176",
+      "itemNo": "174",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97818,8 +97782,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::178",
-      "itemNo": "176",
+      "id": "1. Musculoskeleton::177",
+      "itemNo": "175",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97830,8 +97794,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::179",
-      "itemNo": "177",
+      "id": "1. Musculoskeleton::178",
+      "itemNo": "176",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97842,7 +97806,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::180",
+      "id": "1. Musculoskeleton::179",
       "itemNo": "178",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97850,11 +97814,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การตรวจยีน HLA-B*58:01 ตามแนวทางเภสัชกรรมคลินิกประเทศไทย มีความจำเป็นก่อนเริ่มยาใดและป้องกันการแพ้แบบใด?",
       "questionImage": "",
       "answer": "ต้องตรวจก่อนเริ่มยา Allopurinol (ความชุกอัลลีลในไทย ~16.33%) เพื่อป้องกัน Severe Cutaneous Adverse Reactions (SCARs) ได้แก่ SJS, TEN และ DRESS (อัตราเสียชีวิตราว 11.4%)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::181",
+      "id": "1. Musculoskeleton::180",
       "itemNo": "179",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97862,11 +97826,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "หากผลตรวจ HLA-B*58:01 เป็นบวก (Positive) และผู้ป่วยจำเป็นต้องใช้ยาลดกรดยูริก ควรเปลี่ยนไปใช้ยาใด?",
       "questionImage": "",
       "answer": "หลีกเลี่ยง Allopurinol โดยเด็ดขาด และพิจารณาเปลี่ยนเป็น Febuxostat (ไม่เกิด cross-reactivity กับ HLA-B*58:01) หรือยาขับยูริก (เช่น Benzbromarone / Probenecid หาก CrCl เพียงพอ)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::182",
+      "id": "1. Musculoskeleton::181",
       "itemNo": "180",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97878,7 +97842,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::183",
+      "id": "1. Musculoskeleton::182",
       "itemNo": "181",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97890,7 +97854,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Physiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::184",
+      "id": "1. Musculoskeleton::183",
       "itemNo": "182",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97902,7 +97866,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Joint Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::185",
+      "id": "1. Musculoskeleton::184",
       "itemNo": "183",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97914,7 +97878,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::186",
+      "id": "1. Musculoskeleton::185",
       "itemNo": "184",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97926,7 +97890,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::187",
+      "id": "1. Musculoskeleton::186",
       "itemNo": "185",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97938,7 +97902,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NSAIDs Physiology"
     },
     {
-      "id": "1. Musculoskeleton::188",
+      "id": "1. Musculoskeleton::187",
       "itemNo": "186",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97946,11 +97910,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เส้นทางการสังเคราะห์กรดยูริก (Purine -&gt; Hypoxanthine -&gt; Xanthine -&gt; Uric Acid) และการขับออกทางไต (URAT1 vs GLUT9)?",
       "questionImage": "",
       "answer": "• Purine ถูกเปลี่ยนโดย Xanthine oxidase (XO) เป็น Uric acid (เป็นเป้าหมายของ Allopurinol และ Febuxostat)\\n• ที่ท่อหน่วยไต PCT: กรดยูริก 90% ถูกดูดกลับผ่านตัวขนส่ง URAT1 และ GLUT9 (Probenecid/Benzbromarone ยับยั้ง URAT1; และ Losartan/Fenofibrate ยับยั้ง URAT1 อ่อนๆ ช่วยขับยูริกได้ด้วย! ส่วน <b style=\"color:#0284c7;\">Pyrazinamide</b>/Thiazide/Low-dose ASA เพิ่มการดูดกลับยูริกทำให้ Gout กำเริบ!)",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Gout Physiology"
     },
     {
-      "id": "1. Musculoskeleton::189",
+      "id": "1. Musculoskeleton::188",
       "itemNo": "187",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97962,7 +97926,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Rheumatology Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::190",
+      "id": "1. Musculoskeleton::189",
       "itemNo": "188",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97974,7 +97938,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Pathophysiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::191",
+      "id": "1. Musculoskeleton::190",
       "itemNo": "189",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97986,7 +97950,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::192",
+      "id": "1. Musculoskeleton::191",
       "itemNo": "190",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97998,7 +97962,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::193",
+      "id": "1. Musculoskeleton::192",
       "itemNo": "191",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98010,7 +97974,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::194",
+      "id": "1. Musculoskeleton::193",
       "itemNo": "192",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98018,11 +97982,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การแยก NSAIDs ตามความจำเพาะต่อ COX-2 (Non-selective, Preferential COX-2, Selective COX-2) และยาใดที่ลดความเสี่ยง GI / CV ต่างกัน?",
       "questionImage": "",
       "answer": "• Non-selective: Ibuprofen, Naproxen (ปลอดภัยต่อหัวใจที่สุดในกลุ่มนี้ แต่อันตราย GI/ห้ามคู่กับ Low-dose Aspirin แบบทับเวลา!), Indomethacin, Ketorolac (แรงมาก ห้ามใช้นานเกิน 5 วัน!), Piroxicam (t1/2 ยาว GI bleeding สูงมาก!)\\n• Preferential COX-2: Meloxicam ($\\leq 7.5\\text{–}15$ mg), Nimesulide (พิษตับ!), Nabumetone\\n• Selective COX-2 (Coxibs): Celecoxib (เสี่ยง CV ต่ำสุดใน Coxib และปลอดภัยต่อ GI ดี, ห้ามแพ้ Sulfonamide รุนแรง), Etoricoxib (ความดันโลหิตสูง/บวมน้ำเด่น!), Parecoxib (IV/IM)",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::195",
+      "id": "1. Musculoskeleton::194",
       "itemNo": "193",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98030,11 +97994,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ปฏิกิริยาระหว่าง Ibuprofen (หรือ Naproxen) กับ Low-dose Aspirin (81 mg) และวิธีบริหารยาที่ถูกต้องหากต้องกินร่วมกัน?",
       "questionImage": "",
       "answer": "Ibuprofen/Naproxen แย่งจับที่ Active site ของ COX-1 บนเกล็ดเลือดแบบชั่วคราว ทำให้ Aspirin (ซึ่งจับแบบถาวร) เข้าไป Acetylate COX-1 ไม่ได้ -&gt; สูญเสียฤทธิ์ป้องกันหัวใจขาดเลือด! (ต่างจาก Celecoxib/Diclofenac ที่ไม่แย่งจับ);\\n• หากจำเป็นต้องกิน Ibuprofen คู่ Aspirin: กิน Aspirin ชนิด Immediate-release ก่อนอย่างน้อย 30–60 นาที (หรือกิน Ibuprofen หลัง Aspirin $\\geq 2$ ชม. / ก่อน Aspirin $\\geq 8$ ชม.)",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": "Pharmacology / DI"
     },
     {
-      "id": "1. Musculoskeleton::196",
+      "id": "1. Musculoskeleton::195",
       "itemNo": "194",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98046,7 +98010,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::197",
+      "id": "1. Musculoskeleton::196",
       "itemNo": "195",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98054,11 +98018,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาลดกรดยูริก (Urate-Lowering Therapy): Allopurinol vs Febuxostat vs Probenecid vs Benzbromarone ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Allopurinol (Purine XO inhibitor): 1st-line ราคาถูก ปลอดภัยต่อหัวใจ แต่เสี่ยง `HLA-B*58:01` SCARs -&gt; เริ่มขนาดต่ำ ($\\leq 100$ mg; $\\leq 50$ mg ถ้า $\\text{CrCl} &lt; 30$) และไต่ขึ้นทุก 2–5 สัปดาห์; ห้ามคู่ Azathioprine/6-MP!\\n• Febuxostat (Non-purine XO inhibitor): ขับทางตับ ไม่ต้องปรับขนาดถ้า $\\text{CrCl} \\geq 30$ และไม่เกิด SCAR จาก `HLA-B*58:01`, แต่มี FDA Boxed Warning เพิ่มอัตราตายจากโรคหัวใจ (CV death สูงกว่า Allopurinol ใน CARES trial -&gt; ใช้เมื่อทน/แพ้ Allopurinol)\\n• Probenecid / Benzbromarone (Uricosurics): ห้ามในผู้มีประวัตินิ่วไต; Benzbromarone ระวัง Hepatotoxicity รุนแรง; Probenecid ใช้ไม่ได้ผลเมื่อ $\\text{CrCl} &lt; 30\\text{–}50$",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Pharmacology / Gout (273)"
     },
     {
-      "id": "1. Musculoskeleton::198",
+      "id": "1. Musculoskeleton::197",
       "itemNo": "196",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98070,7 +98034,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::199",
+      "id": "1. Musculoskeleton::198",
       "itemNo": "197",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98082,7 +98046,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::200",
+      "id": "1. Musculoskeleton::199",
       "itemNo": "198",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98090,11 +98054,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบ csDMARDs อื่นๆ ใน RA: Leflunomide vs Sulfasalazine vs Hydroxychloroquine (จุดเด่น พิษจำเพาะ และการล้างพิษ)?",
       "questionImage": "",
       "answer": "• Leflunomide: ยับยั้ง DHODH (Pyrimidine synthesis); Teratogenic รุนแรง + ค่าครึ่งชีวิตยาวมาก (2 สัปดาห์ — Enterohepatic recirculation) -&gt; หากต้องการตั้งครรภ์หรือเกิดพิษตับ ต้องล้างพิษด้วย &#039;Cholestyramine 8 g TID x 11 วัน&#039; ให้ระดับยา $&lt; 0.02\\text{ mg/L}$!\\n• Sulfasalazine: แยกเป็น 5-ASA + Sulfapyridine -&gt; ใช้ได้ปลอดภัยในตั้งครรภ์! (เสริม Folic acid; ระวังแพ้ Sulfa, <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b>, สเปิร์มลดลงชั่วคราว, ปัสสาวะสีส้ม)\\n• Hydroxychloroquine: ปลอดภัยในตั้งครรภ์และไม่กดไขกระดูก, แต่ต้องตรวจตา &#039;Retinopathy&#039; (Bull&#039;s eye maculopathy; ใช้ขนาด $\\leq 5\\text{ mg/kg/วัน}$)",
-      "answerImage": "",
+      "answerImage": "images/struct_methotrexate.png",
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::201",
+      "id": "1. Musculoskeleton::200",
       "itemNo": "199",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98106,7 +98070,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::202",
+      "id": "1. Musculoskeleton::201",
       "itemNo": "200",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98118,7 +98082,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::203",
+      "id": "1. Musculoskeleton::202",
       "itemNo": "201",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98130,7 +98094,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::204",
+      "id": "1. Musculoskeleton::203",
       "itemNo": "202",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98142,7 +98106,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (386)"
     },
     {
-      "id": "1. Musculoskeleton::205",
+      "id": "1. Musculoskeleton::204",
       "itemNo": "203",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98154,7 +98118,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::206",
+      "id": "1. Musculoskeleton::205",
       "itemNo": "204",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98166,7 +98130,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (398)"
     },
     {
-      "id": "1. Musculoskeleton::207",
+      "id": "1. Musculoskeleton::206",
       "itemNo": "205",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98178,7 +98142,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::208",
+      "id": "1. Musculoskeleton::207",
       "itemNo": "206",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98190,7 +98154,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Bone"
     },
     {
-      "id": "1. Musculoskeleton::209",
+      "id": "1. Musculoskeleton::208",
       "itemNo": "207",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98202,7 +98166,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::210",
+      "id": "1. Musculoskeleton::209",
       "itemNo": "208",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98214,7 +98178,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::211",
+      "id": "1. Musculoskeleton::210",
       "itemNo": "209",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98226,7 +98190,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::212",
+      "id": "1. Musculoskeleton::211",
       "itemNo": "210",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98238,7 +98202,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::213",
+      "id": "1. Musculoskeleton::212",
       "itemNo": "211",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -98246,11 +98210,11 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Thai HLA-B*58:01 2564] ความชุกของยีน HLA-B*58:01 ในคนไทย อัตราเพิ่มความเสี่ยง SJS/TEN และข้อแนะนำก่อนสั่งจ่าย Allopurinol?",
       "questionImage": "",
       "answer": "• คนไทยมีความถี่อัลลีล HLA-B*58:01 สูงถึง 16.33%!\\n• ผู้มียีน HLA-B*58:01 เสี่ยงเกิดแพ้ยารุนแรง (SCARs) จาก Allopurinol สูงกว่าคนไม่มีอัลลีลนี้ถึง 579 เท่า (SJS/TEN), 430 เท่า (DRESS) และ 144 เท่า (MPE) โดยอัตราเสียชีวิตจาก SCAR เฉลี่ย 11.39%\\n• แนะนำตรวจคัดกรอง `HLA-B*58:01` ก่อนเริ่ม Allopurinol ในคนไทยทุกราย (เฉพาะอย่างยิ่งผู้ป่วย CKD!); หากผลบวกให้เลี่ยงไปใช้ Febuxostat หรือ Benzbromarone/Probenecid แทน!",
-      "answerImage": "",
+      "answerImage": "images/comp_allopurinol_febuxostat.png",
       "note": "Thai HLA-B*58:01 2564 (273)"
     },
     {
-      "id": "1. Musculoskeleton::214",
+      "id": "1. Musculoskeleton::213",
       "itemNo": "212",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -98262,7 +98226,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Gout 2020"
     },
     {
-      "id": "1. Musculoskeleton::215",
+      "id": "1. Musculoskeleton::214",
       "itemNo": "213",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -98274,7 +98238,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR 2019 / NICE 2022 / Thai OA (241/386/398)"
     },
     {
-      "id": "1. Musculoskeleton::216",
+      "id": "1. Musculoskeleton::215",
       "itemNo": "214",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -98286,7 +98250,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NICE 2022 / ACR 2019 / Thai 2562"
     },
     {
-      "id": "1. Musculoskeleton::217",
+      "id": "1. Musculoskeleton::216",
       "itemNo": "215",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98298,7 +98262,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::218",
+      "id": "1. Musculoskeleton::217",
       "itemNo": "216",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98310,7 +98274,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::219",
+      "id": "1. Musculoskeleton::218",
       "itemNo": "217",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98322,7 +98286,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::220",
+      "id": "1. Musculoskeleton::219",
       "itemNo": "218",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98334,7 +98298,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASAS-EULAR"
     },
     {
-      "id": "1. Musculoskeleton::221",
+      "id": "1. Musculoskeleton::220",
       "itemNo": "219",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98346,7 +98310,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR GIOP / Thai 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::222",
+      "id": "1. Musculoskeleton::221",
       "itemNo": "220",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98358,7 +98322,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::223",
+      "id": "1. Musculoskeleton::222",
       "itemNo": "221",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98370,7 +98334,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Endocrine / Bone Lab"
     },
     {
-      "id": "1. Musculoskeleton::224",
+      "id": "1. Musculoskeleton::223",
       "itemNo": "222",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -98382,7 +98346,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "IDSA / Orthopedic Guide"
     },
     {
-      "id": "1. Musculoskeleton::225",
+      "id": "1. Musculoskeleton::224",
       "itemNo": "223",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -98394,7 +98358,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACP Low Back Pain"
     },
     {
-      "id": "1. Musculoskeleton::226",
+      "id": "1. Musculoskeleton::225",
       "itemNo": "224",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98406,7 +98370,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Reproductive 2020"
     },
     {
-      "id": "1. Musculoskeleton::227",
+      "id": "1. Musculoskeleton::226",
       "itemNo": "225",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -98870,7 +98834,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อแตกต่างระหว่างยาขับปัสสาวะ Spironolactone และ Eplerenone คืออะไร?",
       "questionImage": "",
       "answer": "Spironolactone ปิดกั้นตัวรับฮอร์โมนเพศด้วย จึงทำให้เต้านมโตเจ็บ (Gynecomastia) ในเพศชาย<br> Eplerenone มีความจำเพาะสูงต่อตัวรับ Mineralocorticoid จึงไม่ทำให้เต้านมโต",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -99278,7 +99242,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อแตกต่างทางเภสัชจลนศาสตร์ระหว่าง Hydrophilic และ Lipophilic Statins คืออะไร?",
       "questionImage": "",
       "answer": "Hydrophilic (Pravastatin, Rosuvastatin): ชอบน้ำ ขับออกทางไตสูง ไม่ผ่าน Blood-Brain Barrier ผลข้างเคียงปวดกล้ามเนื้อน้อยกว่า<br> Lipophilic (Simvastatin, Atorvastatin): ชอบไขมัน ผ่านตับ CYP3A4 สูง เกิดอันตรกิริยาระหว่างยาได้ง่ายกว่า",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": ""
     },
     {
@@ -99338,7 +99302,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดจึงห้ามสั่งใช้ Gemfibrozil ร่วมกับยาสแตติน แต่ Fenofibrate สามารถใช้ร่วมกันได้ปลอดภัย?",
       "questionImage": "",
       "answer": "Gemfibrozil ยับยั้งกระบวนการ Glucuronidation (UGT1A1/1A3) และ OATP1B1 ของสแตติน ทำให้ระดับสแตตินในเลือดพุ่งสูง เสี่ยงกล้ามเนื้อสลาย<br> ส่วน Fenofibrate ไม่รบกวนวิถีนี้ จึงปลอดภัยกว่า",
-      "answerImage": "",
+      "answerImage": "images/struct_gemfibrozil.png",
       "note": ""
     },
     {
@@ -99374,7 +99338,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของยา Bempedoic Acid คืออะไรและเหตุใดจึงไม่ปวดกล้ามเนื้อเหมือนสแตติน?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ ATP Citrate Lyase (ACL) ในวิถีสังเคราะห์คอเลสเตอรอลก่อนถึงขั้น HMG-CoA<br> เป็น Prodrug ที่ถูกเปลี่ยนเป็นรูปออกฤทธิ์เฉพาะในตับเท่านั้น ไม่ทำงานในกล้ามเนื้อ จึงไม่ก่อให้เกิดอาการปวดกล้ามเนื้อ",
-      "answerImage": "",
+      "answerImage": "images/struct_bempedoic_acid.png",
       "note": ""
     },
     {
@@ -99818,7 +99782,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบข้อแตกต่างระหว่าง P2Y12 Inhibitors: Clopidogrel, Prasugrel, และ Ticagrelor?",
       "questionImage": "",
       "answer": "Clopidogrel: Prodrug ต้องผ่าน CYP2C19 ออกฤทธิ์ช้า ประสิทธิภาพแปรปรวน<br> Prasugrel: Prodrug ออกฤทธิ์เร็วและแรงกว่า ห้ามใช้ในคนเคย Stroke<br> Ticagrelor: Direct-acting ไม่ต้องเปลี่ยนรูป ออกฤทธิ์เร็ว ย้อนกลับได้ ทานวันละ 2 ครั้ง",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -99986,7 +99950,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อันตรกิริยาระหว่าง Clopidogrel กับยาลดกรด PPIs ตัวใดที่ต้องหลีกเลี่ยง และตัวใดปลอดภัย?",
       "questionImage": "",
       "answer": "หลีกเลี่ยง: Omeprazole และ Esomeprazole เพราะยับยั้งเอนไซม์ CYP2C19 อย่างแรง ลดการเปลี่ยน Clopidogrel เป็นรูปออกฤทธิ์<br> ปลอดภัย: Pantoprazole เป็นตัวเลือกที่ปลอดภัยที่สุดเนื่องจากยับยั้ง CYP2C19 น้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -101594,7 +101558,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Beta-blocker ตัวใดที่มี Intrinsic Sympathomimetic Activity (ISA / Partial agonist) และตัวใดละลายไขมันสูงผ่าน BBB มากสุด?",
       "questionImage": "",
       "answer": "• ISA (ลด HR ขณะพักน้อยกว่า): Pindolol, Acebutolol (ห้ามใช้ใน MI/HFrEF)\\n• ผ่าน BBB สูง (ฝันร้าย/ซึมเศร้า แต่ช่วยรักษา Essential tremor / Migraine / Performance anxiety / Thyroid storm): Propranolol\\n• ละลายน้ำ (ขับทางไต ต้องปรับใน CKD): Atenolol, Nadolol, Sotalol",
-      "answerImage": "",
+      "answerImage": "images/struct_propranolol.png",
       "note": "Pharmacology"
     },
     {
@@ -101642,7 +101606,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยีน CYP2C19 ส่งผลต่อประสิทธิภาพและความปลอดภัยของยา Clopidogrel อย่างไร?",
       "questionImage": "",
       "answer": "Clopidogrel เป็น Prodrug ที่ต้องถูก CYP2C19 กระตุ้น; ผู้ที่เป็น CYP2C19 Poor/Intermediate Metabolizer (*2/*3 allele) จะสร้าง Active metabolite น้อยลง -&gt; เสี่ยงหลอดเลือดอุดตันซ้ำ (แนะนำเปลี่ยนเป็น Prasugrel หรือ Ticagrelor ใน ACS)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "CPIC / PGx"
     },
     {
@@ -101810,7 +101774,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างด้านเภสัชวิทยาระหว่าง Thiazide (HCTZ) vs Thiazide-like diuretics (Chlorthalidone, Indapamide) คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ยับยั้ง $\\text{Na}^+/\\text{Cl}^-$ cotransporter ที่ DCT (ลดการขับ $\\text{Ca}^{2+}$ จึงใช้ป้องกันนิ่วแคลเซียม; เพิ่มกรดยูริก/น้ำตาล/ไขมัน และเกิด Hypokalemia/Hyponatremia); Chlorthalidone และ Indapamide ออกฤทธิ์นานกว่า 24–72 ชม. และมีหลักฐานลด CV events ดีกว่า HCTZ (Indapamide ยังไม่กวนน้ำตาล/ไขมันมากและใช้ได้ที่ eGFR ต่ำกว่า)",
-      "answerImage": "",
+      "answerImage": "images/struct_hctz.png",
       "note": "Pharmacology"
     },
     {
@@ -101918,7 +101882,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Statin ตัวใดบ้างที่ละลายน้ำ (Hydrophilic — เกิดปวดกล้ามเนื้อและ DI น้อยกว่า) vs ผ่าน CYP3A4 เยอะ?",
       "questionImage": "",
       "answer": "• Hydrophilic: Rosuvastatin (CYP2C9 น้อย) และ Pravastatin (ไม่ผ่าน CYP -&gt; DI น้อยมาก เหมาะใน HIV/Transplant!)\\n• Lipophilic ผ่าน CYP3A4 สูง: Simvastatin, Lovastatin, Atorvastatin (Simvastatin/Lovastatin ห้ามร่วม Strong CYP3A4 inhibitors เช่น <b style=\"color:#0284c7;\">Clarithromycin</b>, Ritonavir, Itraconazole)",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -101942,7 +101906,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Icosapent ethyl (EPA บริสุทธิ์) vs Fibrate (Fenofibrate vs Gemfibrozil) มีบทบาทลด TG และความเสี่ยง CV ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Fenofibrate (ปลอดภัยกว่า Gemfibrozil เมื่อใช้คู่ Statin เพราะไม่ยับยั้ง Statin glucuronidation): ใช้ลด $\\text{TG} &gt; 500$ mg/dL ป้องกัน Pancreatitis (ระวังเพิ่ม sCr เทียมและห้ามใน $\\text{eGFR} &lt; 30$)\\n• Icosapent ethyl 4 g/วัน (REDUCE-IT): ลด CV events ในผู้มี ASCVD/DM + Statin ที่มี $\\text{TG } 135\\text{–}499$ mg/dL (ระวังเพิ่มเสี่ยง AF และเลือดออกเล็กน้อย)",
-      "answerImage": "",
+      "answerImage": "images/struct_gemfibrozil.png",
       "note": "Pharmacology / Thai DLP 2567"
     },
     {
@@ -101954,7 +101918,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antiplatelets: Aspirin, Clopidogrel, Prasugrel, Ticagrelor ออกฤทธิ์ต่างกันอย่างไร และตัวใด Reversible vs ห้ามใน Stroke?",
       "questionImage": "",
       "answer": "• Aspirin: ยับยั้ง COX-1 แบบ Irreversible ลด $\\text{TXA}_2$\\n• P2Y12 inhibitors: Clopidogrel &amp; Prasugrel เป็น Irreversible prodrugs (Prasugrel ห้ามในประวัติ Stroke/TIA!, เสี่ยงเลือดออกสูงในอายุ $\\geq 75$ / นน. $&lt;60$ kg); Ticagrelor เป็น Reversible direct-acting (ไม่พึ่ง CYP2C19, กินวันละ 2 ครั้ง, ห้ามให้คู่ Aspirin $&gt; 100$ mg/วัน, ระวัง Dyspnea &amp; Bradycardia)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "Pharmacology"
     },
     {
@@ -101990,7 +101954,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างของยา Spironolactone vs Eplerenone ในกลุ่ม Steroidal MRAs คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ปิดกั้น Aldosterone ที่ Collecting duct (ลดพังผืดหัวใจและลดตายใน HFrEF; ระวัง Hyperkalemia); Spironolactone ไม่จำเพาะจึงจับตัวรับ Androgen/Progesterone ด้วย เกิด Gynecomastia/ปวดคัดเต้านม (~10%) ส่วน Eplerenone จำเพาะต่อ MR จึงไม่เกิด Gynecomastia (แต่ห้ามร่วม Strong CYP3A4 inhibitors)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Pharmacology"
     },
     {
@@ -102146,7 +102110,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[ACS / CAD] สูตร Dual Antiplatelet Therapy (DAPT) และการเลือก P2Y12 inhibitor ในผู้ป่วย Acute Coronary Syndrome (ACS) ที่ทำ PCI คืออย่างไร?",
       "questionImage": "",
       "answer": "Aspirin 81–100 mg/วัน ร่วมกับ Potent P2Y12 inhibitor (Ticagrelor หรือ Prasugrel — ดีกว่า Clopidogrel เว้นเสี่ยงเลือดออกสูงหรือต้องกิน Oral anticoagulant ด้วย) เป็นระยะเวลา 12 เดือน (หากเสี่ยงเลือดออกสูง HBR อาจลดเหลือ 1–6 เดือน แล้วต่อด้วย P2Y12 หรือ Aspirin)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "ESC / ACC ACS Guideline"
     },
     {
@@ -102206,7 +102170,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[AF + ACS (Triple Therapy)] ผู้ป่วย AF ที่กิน DOAC อยู่แล้วเกิด ACS ต้องใส่ขดลวด (PCI) แนวทางจัดการ Antithrombotic ทำอย่างไร?",
       "questionImage": "",
       "answer": "ให้ Triple therapy (Aspirin + Clopidogrel + DOAC) ระยะสั้นมากที่สุด (ช่วงนอน รพ. หรือไม่เกิน 1 สัปดาห์ ถึง 1 เดือนถ้าเสี่ยงลิ่มเลือดสูงมาก) จากนั้นหยุด Aspirin เหลือ Dual therapy (Clopidogrel + DOAC) จนครบ 6–12 เดือน แล้วต่อด้วย DOAC ตัวเดียวตลอดชีวิต (เลือก Clopidogrel แทน Ticagrelor/Prasugrel และใส่ PPI ป้องกันเลือดออก GI เสมอ)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "ESC / ACC AF & ACS"
     },
     {
@@ -102530,7 +102494,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ห้ามใช้ยา Oral Isotretinoin ร่วมกับยาปฏิชีวนะกลุ่มใดเด็ดขาด และเพราะเหตุใด?",
       "questionImage": "",
       "answer": "ห้ามใช้ร่วมกับกลุ่ม Tetracyclines (เช่น <b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>) เด็ดขาด<br> เพราะจะเพิ่มความเสี่ยงเกิดความดันในกะโหลกศีรษะสูงชนิดไม่ทราบสาเหตุ (Pseudotumor cerebri)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": ""
     },
     {
@@ -102554,7 +102518,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Spironolactone มีบทบาทในการรักษาสิวอย่างไร และต้องตรวจติดตามค่าใด?",
       "questionImage": "",
       "answer": "ออกฤทธิ์ต้าน Androgen receptor และยับยั้ง 5-alpha-reductase ในผู้หญิง<br> ต้องระวังและตรวจติดตามระดับโพแทสเซียมในเลือด (Serum Potassium) และความดันโลหิต",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -103226,7 +103190,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Ciclopirox olamine ออกฤทธิ์ต้านเชื้อราด้วยกลไกใด?",
       "questionImage": "",
       "answer": "จับกับโลหะประจุบวกหลายประจุ (Chelation of polyvalent cations เช่น Fe3+, Al3+)<br> ยับยั้งการทำงานของเอนไซม์ในกระบวนการหายใจระดับเซลล์ของเชื้อรา",
-      "answerImage": "",
+      "answerImage": "images/struct_ciclopirox.png",
       "note": ""
     },
     {
@@ -103298,7 +103262,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Valacyclovir มีข้อได้เปรียบเหนือยา Acyclovir ในแง่เภสัชจลนศาสตร์อย่างไร?",
       "questionImage": "",
       "answer": "เป็น Prodrug ของ Acyclovir มีชีวประสิทธิผล (Oral bioavailability) สูงกว่า 3-5 เท่า<br> ทำให้กินยาวันละ 1-2 ครั้งได้ ช่วยเพิ่มความร่วมมือในการกินยาของผู้ป่วย",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": ""
     },
     {
@@ -103646,7 +103610,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใดจึงห้ามผสม Topical Salicylic acid ร่วมกับ Calcipotriol ในหลอดยาเดียวกัน?",
       "questionImage": "",
       "answer": "Salicylic acid มีฤทธิ์เป็นกรด จะทำให้โครงสร้างของ Calcipotriol สลายตัวหมดฤทธิ์<br> หากจำเป็นต้องใช้ ให้ทาห่างกันคนละเวลาระหว่างวัน",
-      "answerImage": "",
+      "answerImage": "images/struct_calcipotriol.png",
       "note": ""
     },
     {
@@ -103718,7 +103682,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Apremilast (Otezla) ออกฤทธิ์รักษาโรคสะเก็ดเงินด้วยกลไกใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Phosphodiesterase-4 (Oral PDE-4 inhibitor)<br> ช่วยเพิ่ม cAMP ในเซลล์และลดการสร้างไซโตไคน์อักเสบ",
-      "answerImage": "",
+      "answerImage": "images/struct_apremilast.png",
       "note": ""
     },
     {
@@ -103730,7 +103694,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์ที่พบบ่อยและข้อควรระวังทางจิตเวชของยา Apremilast คืออะไร?",
       "questionImage": "",
       "answer": "คลื่นไส้ ท้องเสีย น้ำหนักตัวลด และอาจเพิ่มความเสี่ยงต่อภาวะซึมเศร้าหรือความคิดฆ่าตัวตาย<br> ควรติดตามพฤติกรรมและอารมณ์ของผู้ป่วยอย่างใกล้ชิด",
-      "answerImage": "",
+      "answerImage": "images/struct_apremilast.png",
       "note": ""
     },
     {
@@ -104318,7 +104282,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาต้านฮิสตามีนกลุ่ม Second-generation ตัวใดที่ ขับออกทางไตเป็นหลัก โดยแทบไม่ผ่านการเปลี่ยนแปลงที่ตับ?",
       "questionImage": "",
       "answer": "Cetirizine, Levocetirizine, และ Fexofenadine<br> ปลอดภัยสำหรับผู้ป่วยที่มีภาวะตับบกพร่อง แต่ต้องปรับขนาดยาในผู้ป่วยโรคไต",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": ""
     },
     {
@@ -104702,7 +104666,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "พยาธิสรีรวิทยาของสิว (Acne Vulgaris) 4 ปัจจัยหลัก และจุดออกฤทธิ์ของยาแต่ละกลุ่ม?",
       "questionImage": "",
       "answer": "1) Follicular hyperkeratinization (รูขุมขนอุดตันเกิด Comedone -&gt; แก้ด้วย Retinoids, BPO, Salicylic acid)\\n2) Sebum overproduction (ฮอร์โมน Androgens กระตุ้นต่อมไขมัน -&gt; แก้ด้วย Oral Isotretinoin, COCs/Spironolactone)\\n3) Cutibacterium acnes (C. acnes เจริญในรูขุมขน -&gt; แก้ด้วย BPO, Topical/Oral Antibiotics)\\n4) Inflammation (สารสื่ออักเสบ -&gt; ตุ่มหนอง/ซีสต์)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Acne Pathophysiology (298)"
     },
     {
@@ -104870,7 +104834,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาปฏิชีวนะกินรักษาสิว (<b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>, Sarecycline) และยาปรับฮอร์โมน (COCs, Spironolactone) มีข้อควรระวังอะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Doxycycline</b> (100 mg OD–BID): ห้ามในตั้งครรภ์และเด็ก $&lt;8$ ปี (ฟันเหลือง/กระดูก), กินพร้อมน้ำเต็มแก้วและห้ามนอน 30 นาที (Esophagitis!), ไวต่อแสงแดด (Photosensitivity) และห้ามคู่ Isotretinoin! (จำกัดกินไม่เกิน 3–4 เดือนเพื่อกันเชื้อดื้อยา + ใช้คู่ BPO)\\n• <b style=\"color:#0284c7;\">Minocycline</b>: เสี่ยง Drug-induced lupus, เม็ดสีผิวคล้ำ, เวียนศีรษะ\\n• Spironolactone (50–100 mg/วัน — Anti-androgen): ใช้ในสิวฮอร์โมนผู้หญิง (ต้องคุมกำเนิดเพราะทำให้ทารกเพศชายเกิด Feminization!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology / Acne (298)"
     },
     {
@@ -104906,7 +104870,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไก ยาทาสะเก็ดเงิน: Calcipotriol (Vitamin D3 analog) vs Coal Tar vs Tazarotene vs Dithranol (Anthralin)?",
       "questionImage": "",
       "answer": "• Calcipotriol / Calcitriol: จับ Vitamin D receptor ลดการแบ่งตัว Keratinocyte (ระวัง Hypercalcemia หากทามากเกิน 100 g/สัปดาห์; มักผสมกับ Betamethasone — สูตร Enstilar/Daivobet ทำให้ได้ผลดีกว่าทาเดี่ยว แต่ห้ามใช้คู่ Salicylic acid เพราะกรดทำลาย Calcipotriol!)\\n• Coal tar / Anthralin: ลดการแบ่งตัวของ Keratinocytes (เหม็น/เปื้อนเสื้อผ้า ระคายเคือง); <b style=\"color:#dc2626;\">ห้ามใช้</b> Anthralin บนใบหน้า/ซอกพับ/Pustular psoriasis",
-      "answerImage": "",
+      "answerImage": "images/struct_calcipotriol.png",
       "note": "Pharmacology / Psoriasis (270)"
     },
     {
@@ -105014,7 +104978,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Thai Acne 2554] แนวทางการเลือกยารักษาสิวแบบ Stepwise ตามความรุนแรง (Comedonal vs Mild-Moderate Papulopustular vs Nodulocystic)?",
       "questionImage": "",
       "answer": "• Comedonal (สิวอุดตันไม่อักเสบ): Topical Retinoids (0.01%–0.1%) หรือ BPO (2.5%–5%) หรือ Azelaic acid\\n• Mild–Moderate Inflammatory: BPO + Topical Retinoid + Topical Antibiotic (<b style=\"color:#0284c7;\">Clindamycin</b> 1% / <b style=\"color:#0284c7;\">Erythromycin</b> — ห้ามใช้ยาฆ่าเชื้อทาร่วมกันโดยไม่มี BPO!)\\n• Moderate–Severe Inflammatory: Oral Antibiotic (<b style=\"color:#0284c7;\">Doxycycline</b>/<b style=\"color:#0284c7;\">Minocycline</b> นาน $\\leq 3\\text{–}4$ เดือน) + BPO + Topical Retinoid (หญิงพิจารณายาคุมหรือ Spironolactone)\\n• Severe Nodulocystic / Scarring / ดื้อยา: Oral Isotretinoin (0.5–1 mg/kg/วัน จนสะสม 120–150 mg/kg)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Thai Acne 2554 (298)"
     },
     {
@@ -105374,7 +105338,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Sulfonylureas (เช่น Glipizide, Glimepiride) ออกฤทธิ์ลดน้ำตาลด้วยกลไกใด?",
       "questionImage": "",
       "answer": "จับกับ SUR1 receptor บนเบต้าเซลล์ของตับอ่อน กระตุ้นการหลั่งอินซูลินออกมาในกระแสเลือด<br> เป็นยากระตุ้นการหลั่งอินซูลิน (Insulin secretagogues)",
-      "answerImage": "",
+      "answerImage": "images/struct_glipizide.png",
       "note": ""
     },
     {
@@ -105590,7 +105554,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ผู้ป่วยเบาหวานที่กินยา Acarbose แล้วเกิดภาวะน้ำตาลในเลือดต่ำ ต้องแก้ไขด้วยสิ่งใด?",
       "questionImage": "",
       "answer": "ต้องให้ กลูโคสบริสุทธิ์ (Pure D-glucose / Dextrose) ลูกอมกลูโคส หรือนม<br> ห้ามใช้น้ำตาลทราย (Sucrose) เนื่องจากยา Acarbose ขัดขวางการย่อยน้ำตาลโมเลกุลคู่",
-      "answerImage": "",
+      "answerImage": "images/struct_acarbose.png",
       "note": ""
     },
     {
@@ -105986,7 +105950,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาทางเลือกแรกมาตรฐานในการรักษาภาวะขาดฮอร์โมนไทรอยด์ (<b style=\"color:#dc2626;\">Hypothyroidism</b>) คือยาใด?",
       "questionImage": "",
       "answer": "<b style=\"color:#0284c7;\">Levothyroxine</b> (L-T4 ชนิดรับประทาน)<br> เป็นฮอร์โมนสังเคราะห์ T4 ที่มีความคงตัวสูงและเปลี่ยนเป็น T3 ตามความต้องการของร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": ""
     },
     {
@@ -106022,7 +105986,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาหรือแร่ธาตุใดบ้างที่ต้องเว้นระยะห่างในการรับประทานจาก <b style=\"color:#0284c7;\">Levothyroxine</b> อย่างน้อย 4 ชั่วโมง?",
       "questionImage": "",
       "answer": "แคลเซียมคาร์บอเนต (Calcium), ยาบำรุงธาตุเหล็ก (Ferrous), ยาลดกรดอลูมิเนียม/แมกนีเซียม, และ Cholestyramine<br> เพราะจะเกิดการจับตัวและขัดขวางการดูดซึมยา <b style=\"color:#0284c7;\">Levothyroxine</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": ""
     },
     {
@@ -106790,7 +106754,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Sulfonylureas (Glipizide, Gliclazide, Glimepiride, Glibenclamide) ออกฤทธิ์อย่างไร และตัวใดเสี่ยง Hypoglycemia มากสุด vs ปลอดภัยสุดในไต?",
       "questionImage": "",
       "answer": "จับ SUR1 subunit ปิด ATP-sensitive $\\text{K}^+$ channel ($K_{\\text{ATP}}$) บน $\\beta$-cell -&gt; Depolarization เปิด $\\text{Ca}^{2+}$ channel หลั่ง Insulin โดยไม่ขึ้นกับระดับน้ำตาล (เสี่ยง Hypoglycemia และน้ำหนักเพิ่ม!);\\n• Glibenclamide: สร้าง Active metabolite ขับทางไต ค่าครึ่งชีวิตยาว -&gt; เสี่ยงน้ำตาลต่ำรุนแรงสุด (ห้ามในผู้สูงอายุ/CKD!)\\n• Glipizide / Gliclazide MR: ปลอดภัยกว่าในผู้ป่วยไตเสื่อมปานกลาง",
-      "answerImage": "",
+      "answerImage": "images/struct_glipizide.png",
       "note": "Pharmacology"
     },
     {
@@ -106814,7 +106778,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Acarbose (Alpha-glucosidase inhibitor) ออกฤทธิ์อย่างไร และถ้าผู้ป่วยเกิด Hypoglycemia ต้องแก้ไขด้วยน้ำตาลชนิดใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ $\\alpha$-glucosidase ที่ Brush border ของลำไส้เล็ก ชะลอการย่อยแป้ง/ซูโครส (ลด Postprandial hyperglycemia) -&gt; กินพร้อมอาหารคำแรก; ADR: ท้องอืด ผายลมมาก;\\n• หากกินร่วมกับ Sulfonylurea/Insulin แล้วเกิดน้ำตาลต่ำ ต้องแก้ด้วย Glucose บริสุทธิ์ (Dextrose tablet/กลูโคสเหลว/น้ำผึ้ง) เท่านั้น ห้ามใช้น้ำตาลทราย (Sucrose) เพราะ Acarbose บล็อกการย่อย Sucrose!",
-      "answerImage": "",
+      "answerImage": "images/struct_acarbose.png",
       "note": "Pharmacology"
     },
     {
@@ -106898,7 +106862,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "คำแนะนำการรับประทานยา <b style=\"color:#0284c7;\">Levothyroxine</b> ($L\\text{-T}_4$) ที่ถูกต้องเพื่อไม่ให้ถูกรบกวนการดูดซึมคืออะไร?",
       "questionImage": "",
       "answer": "กินขณะท้องว่างตอนเช้าก่อนอาหาร 30–60 นาที (หรือก่อนนอนหลังอาหาร 3–4 ชม.) ด้วยน้ำเปล่า; ต้องกินห่างจาก ธาตุเหล็ก ($\\text{Fe}^{2+}$), แคลเซียม ($\\text{Ca}^{2+}$), ยาลดกรด ($\\text{Al/Mg}$), Sucralfate, Cholestyramine และ PPI อย่างน้อย 4 ชม. เพราะเกิด Chelation/ลดการดูดซึม (และตรวจ TSH ซ้ำหลังปรับขนาด 4–6 สัปดาห์)",
-      "answerImage": "",
+      "answerImage": "images/struct_levothyroxine.png",
       "note": "Pharmacology"
     },
     {
@@ -106958,7 +106922,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bexagliflozin หรือ Finerenone (Non-steroidal MRA) มีบทบาทต่อผู้ป่วย T2DM ที่มี Diabetic Kidney Disease (DKD) อย่างไร?",
       "questionImage": "",
       "answer": "Finerenone (Non-steroidal selective MRA) บล็อก Mineralocorticoid receptor ลดการอักเสบและพังผืดในไตและหัวใจ โดยเกิด Hyperkalemia และ Gynecomastia น้อยกว่า Spironolactone -&gt; แนะนำเพิ่มใน T2DM + CKD ($\\text{eGFR} \\geq 25$) ที่มี Albuminuria ($\\text{UACR} \\geq 30\\text{ mg/g}$) และ $\\text{K}^+ \\leq 4.8\\text{ mEq/L}$",
-      "answerImage": "",
+      "answerImage": "images/struct_finerenone.png",
       "note": "Pharmacology / KDIGO"
     },
     {
@@ -107318,7 +107282,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Misoprostol (Cytotec) ออกฤทธิ์ป้องกันแผลจาก NSAIDs ด้วยกลไกใด?",
       "questionImage": "",
       "answer": "เป็นสารสังเคราะห์เลียนแบบโพรสตาแกลนดิน (Prostaglandin E1 analogue)<br> ช่วยเพิ่มการหลั่งเมือกและไบคาร์บอเนต และลดการหลั่งกรดในกระเพาะอาหาร",
-      "answerImage": "",
+      "answerImage": "images/struct_misoprostol.png",
       "note": ""
     },
     {
@@ -107618,7 +107582,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใดจึงไม่ควรใช้ยาลดกรดชนิดเคี้ยวพร้อมกับยากลุ่ม PPIs ในเวลาเดียวกัน?",
       "questionImage": "",
       "answer": "ยาลดกรดจะไปปรับลดความเป็นกรดในกระเพาะอาหารอย่างรวดเร็ว<br> ทำให้เม็ดเคลือบของยา PPI แตกตัวก่อนเวลาและตัวยาถูกทำลายก่อนดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": ""
     },
     {
@@ -107858,7 +107822,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Loperamide (Imodium) ออกฤทธิ์หยุดถ่ายด้วยกลไกใด?",
       "questionImage": "",
       "answer": "กระตุ้นตัวรับ Mu-opioid receptor ที่ระบบประสาทในผนังลำไส้ (Myenteric plexus)<br> ลดการบีบตัวเคลื่อนไหวของลำไส้ และเพิ่มการดูดซึมน้ำกลับเข้าสู่ร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/struct_loperamide.png",
       "note": ""
     },
     {
@@ -108098,7 +108062,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์ทางระบบประสาทที่สำคัญที่สุดของยา Metoclopramide คืออะไร?",
       "questionImage": "",
       "answer": "กลุ่มอาการ Extrapyramidal Symptoms (EPS) เช่น คอบิด ตาค้าง กล้ามเนื้อเกร็งกระตุก (Acute dystonia)<br> เนื่องจากตัวยาสามารถผ่านเข้าสู่สมอง (BBB) ไปยับยั้งตัวรับโดปามีนในสมองส่วนกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -108110,7 +108074,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Domperidone (Motilium) มีข้อได้เปรียบเด่นเหนือยา Metoclopramide อย่างไร?",
       "questionImage": "",
       "answer": "ยาไม่สามารถผ่านเข้าสู่สมองส่วนกลาง (Poor BBB penetration)<br> จึงแทบไม่ทำให้เกิดผลข้างเคียงทางระบบประสาทกลุ่ม EPS หรืออาการง่วงซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -108254,7 +108218,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Sulfasalazine ประกอบด้วยโมเลกุลของสารใดเชื่อมกันด้วยพันธะไดอะโซ (Diazo bond)?",
       "questionImage": "",
       "answer": "5-Aminosalicylic acid (Mesalazine) เชื่อมกับ Sulfapyridine<br> โดยแบคทีเรียในลำไส้ใหญ่จะตัดพันธะปล่อย 5-ASA ออกฤทธิ์ต้านการอักเสบเฉพาะที่",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": ""
     },
     {
@@ -108278,7 +108242,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์สำคัญของยา Sulfasalazine ที่เกิดจากส่วนประกอบของ Sulfapyridine คืออะไร?",
       "questionImage": "",
       "answer": "คลื่นไส้ ปวดศีรษะ ผื่นแพ้ <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b> และภาวะจำนวนอสุจิลดลงชั่วคราวในเพศชาย (Reversible oligospermia)<br> สามารถเปลี่ยนไปใช้ยา Mesalazine เดี่ยวๆ เพื่อลดผลข้างเคียงนี้ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": ""
     },
     {
@@ -108338,7 +108302,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ก่อนเริ่มยา Azathioprine (AZA) หรือ 6-Mercaptopurine ควรตรวจพันธุกรรมของเอนไซม์ใดในคนไทย?",
       "questionImage": "",
       "answer": "เอนไซม์ NUDT15 และเอนไซม์ TPMT (Thiopurine S-methyltransferase)<br> หากพบการกลายพันธุ์จะเกิดการคั่งของ 6-TGN ทำให้เกิดภาวะไขกระดูกฝ่อขั้นรุนแรงถึงแก่ชีวิต",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": ""
     },
     {
@@ -108410,7 +108374,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาต้านไวรัสตับอักเสบบีชนิดรับประทานที่เป็นทางเลือกแรก (<b style=\"color:#16a34a;\">First-line</b>) มีตัวใดบ้าง?",
       "questionImage": "",
       "answer": "Entecavir (ETV), Tenofovir Disoproxil Fumarate (TDF), และ Tenofovir Alafenamide (TAF)<br> เนื่องจากมีแนวกั้นต่อการดื้อยาสูงมาก (High genetic barrier to resistance)",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": ""
     },
     {
@@ -108434,7 +108398,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Tenofovir Alafenamide (TAF) มีข้อได้เปรียบเด่นเหนือยา TDF ในด้านใด?",
       "questionImage": "",
       "answer": "มีระดับยาในกระแสเลือดต่ำกว่าถึง 90% แต่เข้าสู่เซลล์ตับได้เข้มข้นกว่า<br> ส่งผลให้เกิดพิษต่อไตและกระดูกน้อยกว่า TDF อย่างชัดเจน เหมาะกับผู้สูงอายุและผู้ป่วยโรคไต",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": ""
     },
     {
@@ -108710,7 +108674,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกของ Proton Pump Inhibitors (PPIs) และเหตุใดจึงต้องกินก่อนอาหารมื้อแรก 30–60 นาที?",
       "questionImage": "",
       "answer": "PPI เป็น Prodrug ที่เข้าสู่ Canaliculi ของ Parietal cell แล้วถูกกรดเปลี่ยนเป็น Sulfenamide จับแบบ Irreversible กับ $\\text{H}^+/\\text{K}^+$-ATPase; ยาต้องดูดซึมไปรอในเลือดช่วงที่อาหารกระตุ้นให้ Proton pump ออกมาทำงานมากที่สุด (เช้าก่อนอาหาร 30–60 นาที)",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": "Pharmacology"
     },
     {
@@ -108794,7 +108758,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Prokinetics: เปรียบเทียบ Metoclopramide กับ Domperidone ในแง่การผ่าน BBB และพิษเด่น?",
       "questionImage": "",
       "answer": "ทั้งคู่บล็อก $D_2$ receptor (เร่ง Gastric emptying และกันอาเจียน):\\n• Metoclopramide (5-HT4 agonist ด้วย): ผ่าน BBB ได้ -&gt; เกิด EPS (Dystonia/Akathisia) และ Tardive dyskinesia ถาวรหากใช้นานเกิน 12 สัปดาห์!\\n• Domperidone: แทบไม่ผ่าน BBB (EPS น้อยมาก) แต่เสี่ยง QTc prolongation / Sudden cardiac death (ห้ามร่วม Strong CYP3A4i และจำกัดขนาด $\\leq 30$ mg/วัน ไม่เกิน 1 สัปดาห์)",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": "Pharmacology"
     },
     {
@@ -108830,7 +108794,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antidiarrheals: Loperamide vs Diphenoxylate/Atropine vs Racecadotril vs Bismuth ออกฤทธิ์ต่างกันอย่างไร และห้ามใช้ Loperamide เมื่อใด?",
       "questionImage": "",
       "answer": "• Loperamide ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ -&gt; ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / C. difficile) เพราะกักเชื้อ/สารพิษ\\n• Racecadotril: Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)",
-      "answerImage": "",
+      "answerImage": "images/struct_loperamide.png",
       "note": "Pharmacology"
     },
     {
@@ -108890,7 +108854,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "5-Aminosalicylates (Sulfasalazine vs Mesalamine) ในโรค IBD: ความแตกต่างและคำแนะนำเมื่อแพ้ยากลุ่ม Sulfa คืออะไร?",
       "questionImage": "",
       "answer": "ทั้งคู่ออกฤทธิ์ต้านอักเสบเฉพาะที่เยื่อบุลำไส้ (5-ASA — ยาหลักใน Mild-to-Moderate Ulcerative Colitis):\\n• Sulfasalazine = 5-ASA เชื่อมกับ Sulfapyridine -&gt; มีพิษจาก Sulfa (แพ้ยา Sulfa <b style=\"color:#dc2626;\">ห้ามใช้</b>!, ไขกระดูก, ปวดหัว, ลดจำนวนอสุจิชั่วคราว, ปัสสาวะสีส้มเหลือง, กินคู่ Folic acid)\\n• Mesalamine (5-ASA บริสุทธิ์): ไม่มีหมู่ Sulfa ปลอดภัยกว่าในคนแพ้ Sulfa",
-      "answerImage": "",
+      "answerImage": "images/comp_5asa_sulfasalazine.png",
       "note": "Pharmacology"
     },
     {
@@ -109058,7 +109022,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Thai HBV 2567] ลำดับการเลือกยาต้านไวรัส HBV 3 ตัวหลัก (TAF, TDF, Entecavir) ตามแนวทางไทยปี 2567 เมื่อไตเสื่อมหรือดื้อ Lamivudine?",
       "questionImage": "",
       "answer": "1) Tenofovir alafenamide (TAF) 25 mg OD: ปลอดภัยต่อไต/กระดูก ใช้ได้ถึง $\\text{eGFR} \\geq 15$ (รวมฟอกไต) และใช้ได้แม้เคยดื้อ Lamivudine\\n2) Tenofovir disoproxil fumarate (TDF) 300 mg OD: ห้าม/เลี่ยงในไตเสื่อม/กระดูกพรุน (ใช้ในหญิงตั้งครรภ์ $\\text{HBV DNA} &gt; 200,000$)\\n3) Entecavir (ETV) 0.5 mg OD (ท้องว่าง): เลี่ยงในผู้ที่เคยดื้อ Lamivudine (จะดื้อข้ามกัน!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
@@ -109142,7 +109106,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Acetaminophen Hepatotoxicity] เกณฑ์การส่งต่อและ Antidote เมื่อผู้ป่วยโรคตับแข็งต้องการยาแก้ปวดลดไข้ใช้ Paracetamol ได้หรือไม่?",
       "questionImage": "",
       "answer": "ใช้ Paracetamol ได้อย่างปลอดภัยกว่า NSAIDs ในผู้ป่วยตับแข็ง (NSAIDs ห้ามใช้เพราะทำให้ไตวาย HRS และเลือดออก GI!) โดยลดขนาดสูงสุดของ Paracetamol เหลือไม่เกิน 2,000 mg/วัน (2 g/วัน) และงดดื่มแอลกอฮอล์",
-      "answerImage": "",
+      "answerImage": "images/comp_paracetamol_napqi.png",
       "note": "AASLD / Clinical Guidance"
     },
     {
@@ -110102,7 +110066,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบยาขับเหล็ก (Iron Chelators) 3 ตัวหลัก: Deferoxamine, Deferasirox และ Deferiprone ในแง่วิธีบริหารและพิษสำคัญ?",
       "questionImage": "",
       "answer": "• Deferoxamine (DFO): ฉีด SC/IV ช้าๆ 8–12 ชม. -&gt; พิษตา/หู (Optic/<b style=\"color:#dc2626;\">Ototoxicity</b>), น้ำปัสสาวะสีส้มแดง (Vin rose), เสี่ยงติดเชื้อ Yersinia/Mucor\\n• Deferasirox (DFX): กินวันละครั้ง (ละลายน้ำ/เม็ดเคลือบ) -&gt; พิษไต (เพิ่ม sCr), ตับอักเสบ, แผล GI\\n• Deferiprone (DFP): กินวันละ 3 ครั้ง (ขับเหล็กจากหัวใจดีที่สุด!) -&gt; พิษรุนแรงคือ Agranulocytosis/Neutropenia ($\\text{ANC} &lt; 500\\text{–}1,000$), ปวดข้อ (ต้องตรวจ CBC สม่ำเสมอ!)",
-      "answerImage": "",
+      "answerImage": "images/struct_deferasirox.png",
       "note": "Pharmacology / Thai Thal 2568"
     },
     {
@@ -110126,7 +110090,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Warfarin ออกฤทธิ์ยับยั้งเอนไซม์ใด, Enantiomer ใดแรงกว่า, และยา/อาหารใดเพิ่ม-ลด INR ที่ออกสอบบ่อยที่สุด?",
       "questionImage": "",
       "answer": "ยับยั้ง VKORC1 ป้องกัน Vitamin K epoxide รีไซเคิล ($\\text{S-warfarin}$ แรงกว่า R-warfarin 2–5 เท่า ผ่าน CYP2C9):\\n• เพิ่ม INR (เลือดออก): Amiodarone, <b style=\"color:#0284c7;\">Metronidazole</b>, TMP-SMX, Fluconazole/Voriconazole, <b style=\"color:#0284c7;\">Ciprofloxacin</b>, Paracetamol ขนาดสูง, แปะก๊วย/กระเทียม/ขิง\\n• ลด INR (ลิ่มเลือด): <b style=\"color:#0284c7;\">Rifampicin</b>, Carbamazepine, Phenobarbital, St. John&#039;s wort, อาหาร Vit K สูงมากไม่สม่ำเสมอ (ผักใบเขียวเข้ม, ชาเขียว, ไข่แดง/ตับ)",
-      "answerImage": "",
+      "answerImage": "images/comp_warfarin_enantiomers.png",
       "note": "Pharmacology"
     },
     {
@@ -110150,7 +110114,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "DOACs 4 ตัว (Dabigatran, Rivaroxaban, Apixaban, Edoxaban): เปรียบเทียบเป้าหมาย, Food requirement, Renal clearance และ Antidote?",
       "questionImage": "",
       "answer": "• Dabigatran (Direct Thrombin IIa inhibitor): Prodrug, ขับทางไต 80%, ห้ามแกะแคปซูล (ดูดซึมพุ่ง 75%!), Antidote = Idarucizumab\\n• Rivaroxaban (Xa): ขนาด 15 และ 20 mg ต้องกิน &#039;พร้อมอาหาร&#039;, ขับทางไต 35%, Antidote = Andexanet alfa\\n• Apixaban (Xa): ขับทางไตน้อยสุด ~27%, Antidote = Andexanet alfa\\n• Edoxaban (Xa): ขับทางไต 50%, ห้ามใช้ใน NVAF ที่ $\\text{CrCl} &gt; 95\\text{ mL/min}$ (ประสิทธิภาพลดลง!)",
-      "answerImage": "",
+      "answerImage": "images/struct_dabigatran.png",
       "note": "Pharmacology"
     },
     {
@@ -111278,7 +111242,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Mycophenolate Mofetil (MMF) ออกฤทธิ์อย่างไร และ ADR เด่น 2 อย่างที่ต้องแจ้งผู้ป่วยคืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้ง IMPDH (ยับยั้งการสร้าง Purine ของ T และ B cell) — ADR เด่น: คลื่นไส้อาเจียน/ท้องเสีย และ <b style=\"color:#dc2626;\">กดไขกระดูก</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_mycophenolate.png",
       "note": ""
     },
     {
@@ -111374,7 +111338,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การตรวจยีน TPMT และ NUDT15 มีความสำคัญก่อนเริ่มยากลุ่มใด (โดยเฉพาะ NUDT15 ในคนเอเชีย)?",
       "questionImage": "",
       "answer": "สำคัญก่อนเริ่ม Thiopurines (Azathioprine, 6-Mercaptopurine); หากขาดเอนไซม์ TPMT หรือมี NUDT15 deficiency (พบบ่อยในคนไทย/เอเชีย!) ยาจะสะสมทำให้เกิด <b style=\"color:#dc2626;\">Myelosuppression</b> / เม็ดเลือดขาวต่ำรุนแรง ต้องลดขนาดยาลงอย่างมากหรือเลี่ยง",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": "CPIC / PGx"
     },
     {
@@ -111518,7 +111482,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบยาต้านฮีสตามีน H1-antihistamines รุ่นที่ 1 (Chlorpheniramine, Hydroxyzine, Diphenhydramine) vs รุ่นที่ 2 (Cetirizine, Loratadine, Fexofenadine, Bilastine)?",
       "questionImage": "",
       "answer": "• รุ่นที่ 1: ผ่าน Blood-Brain Barrier สูง -&gt; ง่วงซึมมาก, Anticholinergic เด่น (ปากแห้ง ปัสสาวะคั่ง สับสนในผู้สูงอายุ)\\n• รุ่นที่ 2 (Inverse agonists ที่จำเพาะ $H_1$ ส่วนปลาย): ง่วงน้อยมาก/ไม่ง่วงเลย (Fexofenadine &amp; Bilastine แทบไม่ผ่าน BBB), ออกฤทธิ์นานวันละครั้ง (Cetirizine อาจง่วงเล็กน้อย ~10% และปรับลดในไต; Bilastine ต้องกินขณะท้องว่าง!)",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "Pharmacology"
     },
     {
@@ -111530,7 +111494,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดการกิน Bilastine หรือ Fexofenadine พร้อมน้ำผลไม้ (ส้ม, แอปเปิล, เกรปฟรุต) จึงทำให้ยาลดประสิทธิภาพลงมาก?",
       "questionImage": "",
       "answer": "น้ำผลไม้ยับยั้ง OATP1A2 transporter ที่ผนังลำไส้เล็ก ทำให้การดูดซึม Fexofenadine และ Bilastine ลดลงถึง 30–70%! จึงแนะนำกิน Bilastine ก่อนอาหาร 1 ชม. หรือหลังอาหาร 2 ชม. ด้วยน้ำเปล่าเท่านั้น",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "Pharmacology / PK"
     },
     {
@@ -111590,7 +111554,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Mycophenolate mofetil (MMF) vs Enteric-coated Mycophenolate sodium (EC-MPS): กลไกการออกฤทธิ์และ ADR/ข้อควรระวัง?",
       "questionImage": "",
       "answer": "เปลี่ยนเป็น MPA ยับยั้งเอนไซม์ IMPDH แบบผันกลับได้ ยับยั้ง De novo purine synthesis (จำเพาะ T/B lymphocytes);\\n• ADR: ท้องเสีย/ปวดท้อง (เปลี่ยนเป็น EC-MPS ช่วยลดได้), <b style=\"color:#dc2626;\">เม็ดเลือดขาวต่ำ</b> (Leukopenia), โอกาสติดเชื้อ CMV/BKV\\n• ห้ามใช้ในหญิงตั้งครรภ์ (REMS/Teratogen รุนแรง) และระวัง Antacid/PPI/Cyclosporine ลดการดูดซึม/Enterohepatic recirculation",
-      "answerImage": "",
+      "answerImage": "images/struct_mycophenolate.png",
       "note": "Pharmacology / Transplant (102)"
     },
     {
@@ -111602,7 +111566,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ก่อนให้ Azathioprine (หรือ 6-MP) ต้องระวังเอนไซม์พันธุกรรมใดและห้ามใช้ร่วมกับยาลดยูริกตัวใดเด็ดขาด?",
       "questionImage": "",
       "answer": "1) ตรวจยีน TPMT และ NUDT15 หากพร่องเอนไซม์จะเกิด Severe <b style=\"color:#dc2626;\">myelosuppression</b> กดไขกระดูกรุนแรง\\n2) ห้ามใช้ร่วมกับ Allopurinol (หรือ Febuxostat) เพราะยับยั้ง Xanthine oxidase ทำให้ 6-MP สะสม 3–4 เท่า -&gt; กดไขกระดูกเสียชีวิตได้ (หากจำเป็นต้องลดขนาด Azathioprine ลงเหลือ 25–33%)",
-      "answerImage": "",
+      "answerImage": "images/struct_azathioprine.png",
       "note": "Pharmacology / PGx"
     },
     {
@@ -111638,7 +111602,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบฤทธิ์ Glucocorticoid potency, Mineralocorticoid activity และ Equivalent dose: Hydrocortisone, Prednisolone, Methylprednisolone, <b style=\"color:#0284c7;\">Dexamethasone</b>?",
       "questionImage": "",
       "answer": "• Hydrocortisone 20 mg: Potency 1, Salt-retaining สูง (ใช้ใน Adrenal crisis)\\n• Prednisolone 5 mg: Potency 4, Salt-retaining ปานกลาง\\n• Methylprednisolone 4 mg: Potency 5, Salt-retaining ต่ำ\\n• <b style=\"color:#0284c7;\">Dexamethasone</b> 0.75 mg: Potency 25–30, ออกฤทธิ์ยาว (~36–72 ชม.) ไม่มีฤทธิ์ Mineralocorticoid เลย",
-      "answerImage": "",
+      "answerImage": "images/comp_steroid_prednisolone_dex.png",
       "note": "Pharmacology"
     },
     {
@@ -111674,7 +111638,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cyclophosphamide (Alkylating agent) มีพิษจำเพาะใดที่ต้องป้องกันด้วย Mesna และ IV hydration (โดยเฉพาะ Pulse IV)?",
       "questionImage": "",
       "answer": "สารเมตาโบไลต์ Acrolein ตกค้างในกระเพาะปัสสาวะทำให้เกิด Hemorrhagic cystitis (ปัสสาวะเป็นเลือด) และเพิ่มความเสี่ยงมะเร็งกระเพาะปัสสาวะ -&gt; ป้องกันด้วย Aggressive IV hydration + Mesna (จับ Acrolein) รวมถึงระวัง <b style=\"color:#dc2626;\">Myelosuppression</b> และ Infertility/Gonadal toxicity",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": "Pharmacology / KDIGO (088/089)"
     },
     {
@@ -113102,7 +113066,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Azoles ทุกตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) มีผลต่อตับและหัวใจอย่างไร?",
       "questionImage": "",
       "answer": "เพิ่ม LFTs (Hepatotoxicity), ยับยั้ง CYP3A4 สูง, และทำให้ QTc prolongation",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": ""
     },
     {
@@ -113918,7 +113882,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการดื้อยา <b style=\"color:#0284c7;\">Vancomycin</b> ของเชื้อ <b style=\"color:#7c3aed;\">VRE</b> (<b style=\"color:#0284c7;\">Vancomycin</b>-resistant Enterococci) เกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "เชื้อเปลี่ยนปลายสาย D-Ala-D-Ala ของ Peptidoglycan เป็น D-Ala-D-Lac (ยีน <b style=\"color:#7c3aed;\">vanA</b>/<b style=\"color:#7c3aed;\">vanB</b>) ทำให้ <b style=\"color:#0284c7;\">Vancomycin</b> เกิดพันธะไฮโดรเจนจับไม่ได้",
-      "answerImage": "",
+      "answerImage": "images/struct_vancomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -113954,7 +113918,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการดื้อยากลุ่ม Fluoroquinolones ของแบคทีเรียเกิดจากอะไร?",
       "questionImage": "",
       "answer": "เกิด Mutation ที่ยีน <b style=\"color:#7c3aed;\">gyrA</b> (<b style=\"color:#7c3aed;\">DNA gyrase</b>) และ parC (<b style=\"color:#7c3aed;\">Topoisomerase IV</b>), ลด Porin channels หรือเพิ่ม <b style=\"color:#7c3aed;\">Efflux pump</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -114002,7 +113966,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ (MOA) ของยากลุ่ม Beta-lactams ทุกตัวคืออะไร?",
       "questionImage": "",
       "answer": "จับกับ <b style=\"color:#0284c7;\">Penicillin</b>-Binding Proteins (PBPs / Transpeptidase) แบบโควาเลนต์ ยับยั้งขั้นตอน Cross-linking ของสาย Peptidoglycan ทำให้ผนังเซลล์แตกสลาย (Bactericidal)",
-      "answerImage": "",
+      "answerImage": "images/medchem_betalactam_4classes.png",
       "note": "Pharmacology"
     },
     {
@@ -114014,7 +113978,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Penicillin G</b> เทียบกับ <b style=\"color:#0284c7;\">Penicillin</b> V ต่างกันอย่างไรในด้านการบริหารยาและ Spectrum?",
       "questionImage": "",
       "answer": "ทั้งคู่คลุม Gram+ (Streptococci, <b style=\"color:#7c3aed;\">MSSA</b> ไม่สร้าง $\\beta$-lactamase), Treponema pallidum (Syphilis); Pen G ไม่ทนกรดจึงใช้ฉีด IV/IM ส่วน Pen V ทนกรดกินได้",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "Pharmacology"
     },
     {
@@ -114026,7 +113990,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Anti-staphylococcal Penicillins (<b style=\"color:#0284c7;\">Cloxacillin</b>, <b style=\"color:#0284c7;\">Dicloxacillin</b>, <b style=\"color:#0284c7;\">Nafcillin</b>, <b style=\"color:#0284c7;\">Oxacillin</b>) มีจุดเด่นและข้อจำกัดใด?",
       "questionImage": "",
       "answer": "มี bulky group ทน Staphylococcal penicillinase จึงเป็น <b style=\"color:#16a34a;\">Drug of Choice</b> สำหรับ <b style=\"color:#7c3aed;\">MSSA</b> แต่ไม่คลุม <b style=\"color:#7c3aed;\">MRSA</b>, Enterococci หรือ Gram- ส่วนใหญ่",
-      "answerImage": "",
+      "answerImage": "images/comp_antistaph_oxacillin.png",
       "note": "Pharmacology"
     },
     {
@@ -114038,7 +114002,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Aminopenicillins (<b style=\"color:#0284c7;\">Ampicillin</b>, <b style=\"color:#0284c7;\">Amoxicillin</b>) ขยาย Spectrum เพิ่มจาก <b style=\"color:#0284c7;\">Penicillin G</b> อย่างไร และเมื่อรวมกับ Beta-lactamase inhibitor ได้ผลอย่างไร?",
       "questionImage": "",
       "answer": "เพิ่มฤทธิ์ต่อ Enterococci, Listeria และ Gram- บางตัว (<b style=\"color:#7c3aed;\"><i>E. coli</i></b>, <b style=\"color:#7c3aed;\"><i>H. influenzae</i></b> ที่ไม่สร้าง $\\beta$-lactamase); เมื่อรวม <b style=\"color:#0284c7;\">Clavulanate</b>/<b style=\"color:#0284c7;\">Sulbactam</b> จะคลุม <b style=\"color:#7c3aed;\">MSSA</b> และ Anaerobes (เช่น Bacteroides) เพิ่ม",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "Pharmacology"
     },
     {
@@ -114050,7 +114014,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Piperacillin</b>-<b style=\"color:#0284c7;\">Tazobactam</b> มีจุดเด่นทางคลินิกอย่างไร และต้องระวังผลข้างเคียงอะไรเมื่อใช้ร่วมกับ <b style=\"color:#0284c7;\">Vancomycin</b>?",
       "questionImage": "",
       "answer": "เป็น Antipseudomonal <b style=\"color:#0284c7;\">penicillin</b> ที่คลุมกว้างทั้ง Gram+ (<b style=\"color:#7c3aed;\">MSSA</b>, Enterococci), Gram- (รวม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>) และ Anaerobes; การใช้ร่วมกับ <b style=\"color:#0284c7;\">Vancomycin</b> เพิ่มความเสี่ยง Acute Kidney Injury (AKI)",
-      "answerImage": "",
+      "answerImage": "images/struct_piperacillin.png",
       "note": "Pharmacology"
     },
     {
@@ -114086,7 +114050,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cephalosporins Gen 2 แบ่งเป็นกลุ่มย่อยใดบ้าง (Cefuroxime vs Cefoxitin/Cefotetan) และ Spectrum ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Cefuroxime: คลุม <b style=\"color:#7c3aed;\"><i>H. influenzae</i></b>, M. catarrhalis, <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> เพิ่ม (URTI/CAP)\\n• Cephamycins (Cefoxitin, Cefotetan): คลุม Anaerobes (Bacteroides fragilis) สำหรับผ่าตัดช่องท้อง/อุ้งเชิงกราน",
-      "answerImage": "",
+      "answerImage": "images/medchem_cefuroxime.png",
       "note": "Pharmacology"
     },
     {
@@ -114098,7 +114062,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างระหว่าง <b style=\"color:#0284c7;\">Ceftriaxone</b> กับ <b style=\"color:#0284c7;\">Ceftazidime</b> (Gen 3 Cephalosporins) ในทางคลินิกคืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ceftriaxone</b>: คลุม Gram+ (<b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b>) และ Gram- ทั่วไปดี ขับทางน้ำดี (ไม่ต้องปรับในไตวาย) แต่ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และห้ามผสมสารละลายที่มี $\\text{Ca}^{2+}$ ในทารก\\n• <b style=\"color:#0284c7;\">Ceftazidime</b>: เด่นคลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ Burkholderia pseudomallei (Melioidosis) แต่คลุม Gram+ อ่อน",
-      "answerImage": "",
+      "answerImage": "images/struct_ceftriaxone.png",
       "note": "Pharmacology"
     },
     {
@@ -114134,7 +114098,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลุ่ม Beta-lactamase inhibitors ใหม่ (<b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam และ Ceftolozane-<b style=\"color:#0284c7;\">Tazobactam</b>) ใช้รักษาเชื้อดื้อยาใด?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam: คลุม <b style=\"color:#7c3aed;\">CRE</b> (KPC และ OXA-48) และ MDR <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> (ไม่คลุม MBL/NDM)\\n• Ceftolozane-<b style=\"color:#0284c7;\">Tazobactam</b>: เด่นมากต่อ MDR/XDR <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": "Pharmacology"
     },
     {
@@ -114146,7 +114110,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbapenems (<b style=\"color:#0284c7;\">Imipenem</b>, <b style=\"color:#0284c7;\">Meropenem</b>, <b style=\"color:#0284c7;\">Ertapenem</b>, <b style=\"color:#0284c7;\">Doripenem</b>) คลุมเชื้อใดได้และตัวใดไม่คลุม Pseudomonas?",
       "questionImage": "",
       "answer": "คลุมกว้างที่สุด (Gram+, Gram-, <b style=\"color:#7c3aed;\">ESBL</b>, Anaerobes แต่ไม่คลุม <b style=\"color:#7c3aed;\">MRSA</b>/<b style=\"color:#7c3aed;\"><i>E. faecium</i></b>/Atypicals); <b style=\"color:#0284c7;\">Ertapenem</b> วันละ 1 ครั้ง ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ Acinetobacter",
-      "answerImage": "",
+      "answerImage": "images/medchem_meropenem.png",
       "note": "Pharmacology"
     },
     {
@@ -114158,7 +114122,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด <b style=\"color:#0284c7;\">Imipenem</b> ต้องผสม Cilastatin เสมอ และ Carbapenem ตัวใดเสี่ยงชักมากที่สุด?",
       "questionImage": "",
       "answer": "Cilastatin ยับยั้งเอนไซม์ Renal dehydropeptidase-1 (DHP-1) ไม่ให้ทำลาย <b style=\"color:#0284c7;\">Imipenem</b> ที่ไตเป็นสารพิษ; <b style=\"color:#0284c7;\">Imipenem</b> มีความเสี่ยงชัก (<b style=\"color:#dc2626;\">Seizure</b>) สูงที่สุดในกลุ่ม โดยเฉพาะผู้ป่วยไตวายหรือโรค CNS",
-      "answerImage": "",
+      "answerImage": "images/struct_imipenem.png",
       "note": "Pharmacology"
     },
     {
@@ -114182,7 +114146,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Aztreonam (Monobactam) มี Spectrum แคบอย่างไร และมีบทบาทสำคัญในผู้ป่วยกลุ่มใด?",
       "questionImage": "",
       "answer": "คลุมเฉพาะ Gram-negative aerobes (รวม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>) เท่านั้น ไม่คลุม Gram+ หรือ Anaerobes เลย; ไม่มี Cross-allergenicity กับ Penicillins/Cephalosporins จึงปลอดภัยในผู้แพ้ <b style=\"color:#0284c7;\">Penicillin</b> ชนิดรุนแรง",
-      "answerImage": "",
+      "answerImage": "images/medchem_aztreonam.png",
       "note": "Pharmacology"
     },
     {
@@ -114194,7 +114158,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Vancomycin</b> ออกฤทธิ์อย่างไร ต่างจาก Beta-lactams ตรงไหน และคลุมเชื้อกลุ่มใด?",
       "questionImage": "",
       "answer": "จับที่ปลาย D-Ala-D-Ala ของสาย Pentapeptide ป้องกัน Transglycosylation และ Transpeptidation (ไม่ใช่ <b style=\"color:#7c3aed;\">PBP</b>); คลุมเฉพาะ Gram+ เท่านั้น (<b style=\"color:#7c3aed;\">MRSA</b>, Enterococci, C. difficile แบบกิน)",
-      "answerImage": "",
+      "answerImage": "images/struct_vancomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -114242,7 +114206,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Fosfomycin</b> ออกฤทธิ์ยับยั้งการสร้างผนังเซลล์ที่ขั้นตอนใด และมีจุดเด่นทางคลินิกอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ MurA (Enolpyruvyl transferase) ซึ่งเป็นขั้นตอนแรกสุดในไซโตพลาซึมของการสังเคราะห์ Peptidoglycan; ความเข้มข้นสูงในปัสสาวะจึงกินครั้งเดียว 3 g รักษา Acute cystitis",
-      "answerImage": "",
+      "answerImage": "images/struct_fosfomycin.png",
       "note": "Pharmacology"
     },
     {
@@ -114338,7 +114302,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ Tetracyclines (<b style=\"color:#0284c7;\">Doxycycline</b>, <b style=\"color:#0284c7;\">Minocycline</b>, Tetracycline) ที่หน่วยย่อย 30S คืออะไร?",
       "questionImage": "",
       "answer": "จับกับ 30S ribosome แบบ Reversible ป้องกันไม่ให้ Aminoacyl-tRNA เข้าจับที่ A-site จึงหยุดการยืดสายเปปไทด์ (Bacteriostatic)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -114350,7 +114314,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Doxycycline</b> มีจุดเด่นทางเภสัชจลนศาสตร์และ Spectrum เหนือกว่า Tetracycline อย่างไร?",
       "questionImage": "",
       "answer": "ดูดซึมดีแม้มีอาหาร (ยกเว้นนม/ประจุบวก), ค่าครึ่งชีวิตยาว (วันละ 2 ครั้ง), ขับออกทางอุจจาระ/น้ำดี จึงไม่ต้องปรับขนาดในไตวาย; คลุม Atypicals, Rickettsia/Scrub typhus, Leptospirosis, Chlamydia, CA-<b style=\"color:#7c3aed;\">MRSA</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -114362,7 +114326,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "อาการไม่พึงประสงค์และข้อห้ามใช้สำคัญของ Tetracyclines (และคำแนะนำการกิน <b style=\"color:#0284c7;\">Doxycycline</b>) คืออะไร?",
       "questionImage": "",
       "answer": "• จับ $\\text{Ca}^{2+}$ ทำให้ฟันเหลืองถาวรและยับยั้งการเจริญของกระดูก -&gt; ห้ามใช้ในหญิงตั้งครรภ์และเด็กอายุ $&lt; 8$ ปี\\n• Photosensitivity และ Esophageal ulceration -&gt; กินพร้อมน้ำมากๆ และนั่งตัวตรง 30 นาที (<b style=\"color:#0284c7;\">Minocycline</b> ระวัง Vertigo/Vestibular)",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -114386,7 +114350,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ Macrolides (<b style=\"color:#0284c7;\">Erythromycin</b>, <b style=\"color:#0284c7;\">Clarithromycin</b>, <b style=\"color:#0284c7;\">Azithromycin</b>) ที่หน่วยย่อย 50S คืออะไร?",
       "questionImage": "",
       "answer": "จับกับ <b style=\"color:#7c3aed;\">23S rRNA</b> ของหน่วยย่อย 50S ยับยั้งขั้นตอน Translocation (การเลื่อนจาก A-site ไป P-site) (Bacteriostatic)",
-      "answerImage": "",
+      "answerImage": "images/comp_macrolides_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -114398,7 +114362,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างด้าน Drug Interaction และ GI tolerance ระหว่าง <b style=\"color:#0284c7;\">Erythromycin</b>, <b style=\"color:#0284c7;\">Clarithromycin</b> และ <b style=\"color:#0284c7;\">Azithromycin</b> คืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Erythromycin</b> &amp; <b style=\"color:#0284c7;\">Clarithromycin</b>: ยับยั้ง CYP3A4 รุนแรง (เพิ่มระดับ Statins, Warfarin, Digoxin, CCBs) และกระตุ้น Motilin ทำให้ปวดท้อง\\n• <b style=\"color:#0284c7;\">Azithromycin</b>: ไม่ยับยั้ง CYP3A4, t1/2 ยาว (วันละครั้ง 3–5 วัน), ระคายเคืองกระเพาะน้อยกว่า แต่ทั้งกลุ่มยืด QTc interval",
-      "answerImage": "",
+      "answerImage": "images/comp_macrolides_acid.png",
       "note": "Pharmacology"
     },
     {
@@ -114434,7 +114398,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Linezolid</b> (Oxazolidinone) มีกลไกต่างจากยา 50S ตัวอื่นอย่างไร และไม่เกิด Cross-resistance เพราะเหตุใด?",
       "questionImage": "",
       "answer": "จับที่ <b style=\"color:#7c3aed;\">23S rRNA</b> ของ 50S ป้องกันการรวมตัวเป็น 70S initiation complex (จับคนละตำแหน่งจึงไม่ดื้อข้ามกับ Clinda/Macrolides); คลุม <b style=\"color:#7c3aed;\">MRSA</b> และ <b style=\"color:#7c3aed;\">VRE</b> ได้ 100% แบบกิน/ฉีด (Bioavailability 100%)",
-      "answerImage": "",
+      "answerImage": "images/struct_linezolid.png",
       "note": "Pharmacology"
     },
     {
@@ -114458,7 +114422,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Chloramphenicol ออกฤทธิ์อย่างไร และเหตุใดจึงถูกจำกัดการใช้ในปัจจุบัน?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Peptidyl transferase ที่หน่วยย่อย 50S; เกิดพิษร้ายแรงคือ Gray baby syndrome ในทารกแรกเกิด (ขาดเอนไซม์ Glucuronidation) และ Idiosyncratic irreversible <b style=\"color:#dc2626;\">Aplastic anemia</b>",
-      "answerImage": "",
+      "answerImage": "images/struct_chloramphenicol.png",
       "note": "Pharmacology"
     },
     {
@@ -114530,7 +114494,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของยากลุ่ม Fluoroquinolones คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ <b style=\"color:#7c3aed;\">DNA gyrase</b> (Topoisomerase II — เด่นใน Gram-) และ <b style=\"color:#7c3aed;\">Topoisomerase IV</b> (เด่นใน Gram+) ทำให้ DNA ขาดเป็นท่อนและเซลล์ตาย (Bactericidal)",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -114542,7 +114506,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างของ Spectrum ระหว่าง <b style=\"color:#0284c7;\">Ciprofloxacin</b>, <b style=\"color:#0284c7;\">Levofloxacin</b> และ <b style=\"color:#0284c7;\">Moxifloxacin</b> คืออะไร?",
       "questionImage": "",
       "answer": "• <b style=\"color:#0284c7;\">Ciprofloxacin</b>: เด่นสุดต่อ Gram- (<b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>), ไม่คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b>\\n• <b style=\"color:#0284c7;\">Levofloxacin</b> (Respiratory FQ): คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> + Atypicals + <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b>\\n• <b style=\"color:#0284c7;\">Moxifloxacin</b>: คลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> + Anaerobes (เช่น B. fragilis), ไม่คลุม <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และไม่เข้าปัสสาวะ (ห้ามใช้รักษา UTI)",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": "Pharmacology"
     },
     {
@@ -114566,7 +114530,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ Sulfamethoxazole + Trimethoprim (TMP-SMX / Co-trimoxazole) เป็นแบบ Synergism อย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งการสังเคราะห์กรดโฟลิกของแบคทีเรีย 2 ขั้นตอนต่อเนื่อง (Sequential blockade): Sulfamethoxazole ยับยั้ง DHPS และ Trimethoprim ยับยั้ง DHFR ทำให้ได้ฤทธิ์ Bactericidal",
-      "answerImage": "",
+      "answerImage": "images/struct_sulfamethoxazole.png",
       "note": "Pharmacology"
     },
     {
@@ -114602,7 +114566,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของ <b style=\"color:#0284c7;\">Metronidazole</b> คืออะไร และเหตุใดจึงจำเพาะต่อ Anaerobes และ Protozoa เท่านั้น?",
       "questionImage": "",
       "answer": "ต้องอาศัยเอนไซม์ Pyruvate-ferredoxin oxidoreductase (มีเฉพาะในเชื้อไม่ใช้ออกซิเจน/Protozoa) รีดิวซ์หมู่ Nitro ให้เป็น Free radicals ไปทำลายสาย DNA",
-      "answerImage": "",
+      "answerImage": "images/struct_metronidazole.png",
       "note": "Pharmacology"
     },
     {
@@ -114626,7 +114590,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nitrofurantoin ออกฤทธิ์อย่างไร ใช้ได้เฉพาะโรคใด และห้ามใช้เมื่อใด?",
       "questionImage": "",
       "answer": "ถูกรีดิวซ์โดยเอนไซม์แบคทีเรียเป็นสารทำลาย Ribosome/DNA ในปัสสาวะเท่านั้น (ระดับในเลือดต่ำ จึงห้ามใช้ใน Pyelonephritis); ห้ามใช้เมื่อ $\\text{CrCl} &lt; 30$ mL/min, ตั้งครรภ์ไตรมาส 3 (ครบกำหนด), หรือขาด G6PD; ใช้นานเสี่ยง Pulmonary fibrosis",
-      "answerImage": "",
+      "answerImage": "images/struct_nitrofurantoin.png",
       "note": "Pharmacology"
     },
     {
@@ -114662,7 +114626,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Rifampicin</b> (<b style=\"color:#0284c7;\">Rifampin</b>) ออกฤทธิ์อย่างไร และเหตุใดห้ามใช้เดี่ยว (Monotherapy) ในการรักษาการติดเชื้อ?",
       "questionImage": "",
       "answer": "ยับยั้ง DNA-dependent <b style=\"color:#7c3aed;\">RNA polymerase</b> ($\\beta$-subunit) ของแบคทีเรีย (Bactericidal); ห้ามใช้เดี่ยวเพราะเชื้อเกิด Mutation ดื้อยาเร็วมากภายใน 1 step; เป็น Strong CYP3A4/2C9/P-gp inducer และเปลี่ยนสารคัดหลั่งเป็นสีส้มแดง",
-      "answerImage": "",
+      "answerImage": "images/struct_rifampicin.png",
       "note": "Pharmacology"
     },
     {
@@ -114698,7 +114662,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาฆ่าเชื้อกลุ่มใดที่มีฤทธิ์ &#039;Antipseudomonal&#039; สามารถฆ่าเชื้อ <b style=\"color:#7c3aed;\"><i>Pseudomonas aeruginosa</i></b> ได้?",
       "questionImage": "",
       "answer": "Pip-Tazo, <b style=\"color:#0284c7;\">Ceftazidime</b>, <b style=\"color:#0284c7;\">Cefepime</b>, Ceftolozane-Tazo, <b style=\"color:#0284c7;\">Ceftazidime</b>-Avibactam, <b style=\"color:#0284c7;\">Meropenem</b>/<b style=\"color:#0284c7;\">Imipenem</b> (ไม่ใช่ <b style=\"color:#0284c7;\">Ertapenem</b>!), Aztreonam, <b style=\"color:#0284c7;\">Ciprofloxacin</b>/<b style=\"color:#0284c7;\">Levofloxacin</b>, <b style=\"color:#0284c7;\">Tobramycin</b>/<b style=\"color:#0284c7;\">Amikacin</b>/<b style=\"color:#0284c7;\">Gentamicin</b>, <b style=\"color:#0284c7;\">Colistin</b>",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": "Pharmacology"
     },
     {
@@ -114746,7 +114710,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ของยากลุ่ม Azoles (Fluconazole, Itraconazole, Voriconazole, Posaconazole) คืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Lanosterol $14\\alpha$-demethylase (CYP51) ทำให้สร้าง Ergosterol ไม่ได้และสะสมสารพิษ Sterol แทน (ทุกตัวยับยั้ง CYP450, เสี่ยงพิษตับ และยืด QTc ยกเว้น Isavuconazole ทำให้ QTc สั้นลง)",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": "Pharmacology"
     },
     {
@@ -114758,7 +114722,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การแยก Spectrum และข้อบ่งใช้เด่นของ Azoles แต่ละตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) คืออะไร?",
       "questionImage": "",
       "answer": "• Fluconazole: Candida (ยกเว้น C. krusei/บางส่วน C. glabrata), Cryptococcus (เข้า CSF ดีมาก, ไม่คลุม Aspergillus)\\n• Itraconazole: Histoplasmosis, Talaromyces marneffei, Onychomycosis (รูปแบบแคปซูลต้องกินพร้อมอาหาร/น้ำกรด; สารละลายกินท้องว่าง)\\n• Voriconazole: <b style=\"color:#16a34a;\">Drug of choice</b> สำหรับ Invasive Aspergillosis (ระวัง Visual disturbance, Hepatotox, CYP2C19/3A4 DI)\\n• Posaconazole/Isavuconazole: คลุม Mucorales (Mucormycosis) ด้วย",
-      "answerImage": "",
+      "answerImage": "images/comp_azoles_imi_tri.png",
       "note": "Pharmacology"
     },
     {
@@ -114794,7 +114758,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Acyclovir และ Valacyclovir ออกฤทธิ์ยับยั้งไวรัส Herpes (HSV, VZV) ด้วยกลไก 2 ขั้นตอนใด?",
       "questionImage": "",
       "answer": "ต้องถูก Viral thymidine kinase เปลี่ยนเป็น monophosphate ก่อน จากนั้นเอนไซม์เซลล์เจ้าบ้านเติมฟอสเฟตเป็น Triphosphate เพื่อยับยั้ง Viral DNA polymerase และเกิด Chain termination",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": "Pharmacology"
     },
     {
@@ -114818,7 +114782,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Oseltamivir ออกฤทธิ์ต้านไวรัสไข้หวัดใหญ่ (Influenza A &amp; B) อย่างไร และควรเริ่มยาภายในกี่ชั่วโมง?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Neuraminidase ทำให้ไวรัสที่แบ่งตัวใหม่ไม่สามารถหลุดออกจากเซลล์เจ้าบ้านไปติดเซลล์อื่นได้ ควรเริ่มภายใน 48 ชม. แรกหลังมีอาการ",
-      "answerImage": "",
+      "answerImage": "images/struct_oseltamivir.png",
       "note": "Pharmacology"
     },
     {
@@ -114866,7 +114830,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อแตกต่างทางคลินิกและ ADR ระหว่าง TDF, TAF, AZT และ Abacavir (ABC) คืออะไร?",
       "questionImage": "",
       "answer": "• TDF: <b style=\"color:#dc2626;\">พิษต่อไต</b> (Fanconi syndrome) และกระดูกพรุน (BMD ลด); ใช้ร่วมรักษา HBV\\n• TAF: พิษไต/กระดูกน้อยกว่า TDF แต่อาจเพิ่มน้ำหนักและไขมัน\\n• AZT: <b style=\"color:#dc2626;\">กดไขกระดูก</b> (Anemia/Neutropenia)\\n• ABC: Fatal hypersensitivity -&gt; ต้องตรวจ HLA-B*57:01 ก่อนเริ่ม",
-      "answerImage": "",
+      "answerImage": "images/comp_tdf_taf.png",
       "note": "Pharmacology"
     },
     {
@@ -114890,7 +114854,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Integrase Strand Transfer Inhibitors (INSTIs: Dolutegravir, Bictegravir, Raltegravir) ออกฤทธิ์อย่างไร และมีปฏิกิริยาสำคัญใด?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Integrase ป้องกันการแทรกตัวของ Proviral DNA เข้า DNA ของเซลล์เจ้าบ้าน โดยจับ $\\text{Mg}^{2+}$ ที่ active site -&gt; จึงเกิด Chelation กับประจุบวก $\\text{Ca}^{2+}, \\text{Mg}^{2+}, \\text{Al}^{3+}, \\text{Fe}^{2+}$ (ต้องเว้นห่างยาลดกรด/แร่ธาตุ)",
-      "answerImage": "",
+      "answerImage": "images/struct_dolutegravir.png",
       "note": "Pharmacology"
     },
     {
@@ -114926,7 +114890,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Isoniazid</b> (INH) มีกลไกออกฤทธิ์ต้านวัณโรคอย่างไร และพิษหลัก 2 ข้อคืออะไร?",
       "questionImage": "",
       "answer": "Prodrug ที่ถูกกระตุ้นด้วยเอนไซม์ <b style=\"color:#7c3aed;\">KatG</b> ของเชื้อ เพื่อยับยั้งเอนไซม์ <b style=\"color:#7c3aed;\">InhA</b> ป้องกันการสังเคราะห์ Mycolic acid ที่ผนังเซลล์; พิษหลัก: <b style=\"color:#dc2626;\">Peripheral neuropathy</b> (ป้องกันด้วย <b style=\"color:#0284c7;\">Vitamin B6</b> 10–50 mg/วัน) และ Hepatotoxicity",
-      "answerImage": "",
+      "answerImage": "images/struct_isoniazid.png",
       "note": "Pharmacology"
     },
     {
@@ -114938,7 +114902,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Pyrazinamide</b> (PZA) ออกฤทธิ์ต้านวัณโรคในสภาวะใด และมีอาการไม่พึงประสงค์เด่น 2 ข้อใด?",
       "questionImage": "",
       "answer": "ถูก Pyrazinamidase ของเชื้อเปลี่ยนเป็น Pyrazinoic acid ออกฤทธิ์ดีในสภาวะกรดภายใน Macrophage; พิษเด่นคือ Hepatotoxicity รุนแรงสุดในกลุ่ม 1st-line และ Hyperuricemia/ปวดข้อ (แย่งขับกรดยูริกที่ท่อไต)",
-      "answerImage": "",
+      "answerImage": "images/struct_pyrazinamide.png",
       "note": "Pharmacology"
     },
     {
@@ -114950,7 +114914,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#0284c7;\">Ethambutol</b> (EMB) ออกฤทธิ์อย่างไร และ ADR ที่ต้องติดตามเป็นพิเศษคืออะไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Arabinosyl transferase ป้องกันการสร้าง Arabinogalactan ที่ผนังเซลล์เชื้อวัณโรค (Bacteriostatic); เสี่ยง Optic neuritis (<b style=\"color:#dc2626;\">ตาบอดสีแดง-เขียว</b>, ลานสายตาแคบลง) ซึ่งเสี่ยงสูงขึ้นในผู้ป่วยไตวาย (ไม่มีพิษตับ)",
-      "answerImage": "",
+      "answerImage": "images/medchem_ethambutol.png",
       "note": "Pharmacology"
     },
     {
@@ -115406,7 +115370,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เกิดปฏิสัมพันธ์ระหว่างยา (Drug Interaction) อย่างไรเมื่อรับประทาน Ibuprofen ร่วมกับ Low-dose Aspirin และมีแนวทางแก้ไขอย่างไร?",
       "questionImage": "",
       "answer": "Ibuprofen จะไปแย่งจับแบบแข่งขัน (Competitive inhibition) ที่ตำแหน่ง Acetylation site บนเอนไซม์ COX-1 ของเกล็ดเลือด ขัดขวางฤทธิ์ต้านเกล็ดเลือดของ Aspirin แก้ไขโดยให้รับประทาน Low-dose Aspirin ก่อน Ibuprofen อย่างน้อย 30 นาที",
-      "answerImage": "",
+      "answerImage": "images/comp_ibuprofen_aspirin_di.png",
       "note": ""
     },
     {
@@ -115646,7 +115610,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใดจึงไม่สามารถใช้โดปามีน (Dopamine) โดยตรงในการรักษาโรคพาร์กินสันได้?",
       "questionImage": "",
       "answer": "เพราะโดปามีนไม่สามารถผ่าน Blood-Brain Barrier: BBB ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -115682,7 +115646,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbidopa มีกลไกสำคัญอย่างไรในการเสริมฤทธิ์ Levodopa?",
       "questionImage": "",
       "answer": "ยับยั้งการเปลี่ยน Levodopa เป็น Dopamine ในเนื้อเยื่อส่วนปลาย ทำให้ Levodopa เข้าสู่สมองได้มากขึ้น",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -115694,7 +115658,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การให้ Carbidopa ร่วมกับ Levodopa ลดผลข้างเคียงของ Levodopa อย่างไร",
       "questionImage": "",
       "answer": "ลดการสร้างโดปามีนนอกสมอง",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": ""
     },
     {
@@ -115886,7 +115850,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Entacapone ต้องรับประทานสัมพันธ์กับยา Levodopa อย่างไร?",
       "questionImage": "",
       "answer": "ต้องรับประทานพร้อมกับยา Levodopa ในทุกๆ มื้อ",
-      "answerImage": "",
+      "answerImage": "images/struct_entacapone.png",
       "note": ""
     },
     {
@@ -116186,7 +116150,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาเพิ่มการเคลื่อนไหวของทางเดินอาหารชนิดใดที่ห้ามใช้ในผู้ป่วยพาร์กินสันเพราะทำให้เกิด Drug-induced parkinsonism",
       "questionImage": "",
       "answer": "Metoclopramide",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -116198,7 +116162,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาแก้คลื่นไส้ตัวใดที่ผ่าน BBB ได้น้อยมาก จึงสามารถใช้ลดอาการคลื่นไส้และช่วยเพิ่มความดันโลหิตได้",
       "questionImage": "",
       "answer": "Domperidone",
-      "answerImage": "",
+      "answerImage": "images/comp_metoclopramide_domperidone.png",
       "note": ""
     },
     {
@@ -117134,7 +117098,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ปฏิกิริยาระหว่างยาของ Sodium Valproate เมื่อใช้ร่วมกับ Lamotrigine คืออะไรและต้องปรับยาอย่างไร?",
       "questionImage": "",
       "answer": "Valproate ยับยั้งกระบวนการ Glucuronidation ของ Lamotrigine ทำให้ระดับยา Lamotrigine สูงขึ้น 2 เท่า<br> ต้อง ลดขนาดยาเริ่มต้นของ Lamotrigine ลง 50% และปรับขึ้นช้าๆ เพื่อป้องกันการเกิดผื่นแพ้ SJS",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": ""
     },
     {
@@ -117638,7 +117602,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Reversible AChE inhibitors: Physostigmine, Neostigmine, Pyridostigmine และ Donepezil ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Physostigmine (Tertiary amine): ผ่าน BBB ได้ -&gt; แก้ Anticholinergic toxicity ใน CNS\\n• Neostigmine / Pyridostigmine (Quaternary): ไม่ผ่าน BBB -&gt; รักษา Myasthenia gravis, Ileus, แก้ฤทธิ์ Non-depolarizing NMB\\n• Donepezil / Rivastigmine / Galantamine: ผ่าน BBB -&gt; รักษา Alzheimer&#039;s disease",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -117650,7 +117614,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Edrophonium ใช้แยกภาวะ Myasthenic crisis ออกจาก Cholinergic crisis ในผู้ป่วย MG อย่างไร?",
       "questionImage": "",
       "answer": "ออกฤทธิ์สั้นมาก (5–15 นาที): เมื่อฉีดแล้วกล้ามเนื้อมีแรงขึ้น = Myasthenic crisis (ยาไม่พอ -&gt; เพิ่ม Pyridostigmine); หากอ่อนแรงลง/น้ำลายฟูมปาก = Cholinergic crisis (ยาเกิน -&gt; ให้ Atropine)",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -117710,7 +117674,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยีน CYP2D6 มีผลตรงกันข้ามระหว่างยา Prodrug (Codeine, Tramadol, Tamoxifen) กับยา Active form (TCAs, Metoprolol) อย่างไร?",
       "questionImage": "",
       "answer": "• Prodrug (Codeine -&gt; Morphine, Tamoxifen -&gt; Endoxifen): คนเป็น Poor metabolizer (PM) ยาไม่ได้ผล (Codeine ต้องระวัง Ultrarapid metabolizer ด้วย เพราะผลิต Morphine พุ่งจนกดการหายใจในเด็ก -&gt; ห้ามเด็ก $&lt;12$ ปี)\\n• Active form (Amitriptyline, Nortriptyline): คนเป็น PM ระดับยาสะสมเกิดพิษ",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": "CPIC / PGx"
     },
     {
@@ -117794,7 +117758,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกของระบบ Endocannabinoid ($CB_1$ vs $CB_2$ receptors) ในสมองและผลของ THC vs CBD?",
       "questionImage": "",
       "answer": "• $CB_1$ receptor (หนาแน่นใน CNS): ยับยั้งการหลั่งสารสื่อประสาทแบบ Retrograde; THC เป็น Partial agonist ที่ $CB_1$ ทำให้เมาเคลิ้ม (Psychoactive) ลดปวด ลดอาเจียน เพิ่มความอยากอาหาร\\n• $CB_2$ receptor (เซลล์ภูมิคุ้มกัน): ลดการอักเสบ; CBD จับ $CB_1/CB_2$ น้อยมาก (ไม่เมา) แต่ออกฤทธิ์ปรับ $5\\text{-HT}_{1A}$, TRPV1 และลดการสลาย Anandamide ช่วยต้านชักและลดวิตกกังวล",
-      "answerImage": "",
+      "answerImage": "images/comp_thc_cbd.png",
       "note": "Pharmacology / Cannabis 2567 (152)"
     },
     {
@@ -117818,7 +117782,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จำแนกกลไกหลักของ Antiseizure Medications (ASMs) ทุกกลุ่ม (Na+ blocker, T-type Ca2+, SV2A, GABAergic, Broad-spectrum)?",
       "questionImage": "",
       "answer": "• $Na^+$ channel blockers (Fast inactivation): Phenytoin, Carbamazepine, Oxcarbazepine, Lamotrigine; (Slow inactivation): Lacosamide\\n• T-type $Ca^{2+}$ blocker: Ethosuximide (ใช้เฉพาะ Absence <b style=\"color:#dc2626;\">seizure</b>!)\\n• $\\alpha_2\\delta$ $Ca^{2+}$ subunit: Gabapentin, Pregabalin\\n• SV2A modulator: Levetiracetam, Brivaracetam\\n• GABA enhancers: Phenobarbital, Benzodiazepines, Vigabatrin (GABA-T inhibitor), Tiagabine\\n• Multimodal / Broad-spectrum: Valproate, Topiramate, Zonisamide, Perampanel (AMPA antagonist)",
-      "answerImage": "",
+      "answerImage": "images/struct_phenytoin.png",
       "note": "Pharmacology / Epilepsy"
     },
     {
@@ -117854,7 +117818,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบ Carbamazepine vs Oxcarbazepine (ความต่างเรื่อง CYP450, Autoinduction, Hyponatremia และ HLA-B*15:02)?",
       "questionImage": "",
       "answer": "• Carbamazepine: Strong CYP3A4/UGT inducer และเกิด Autoinduction (กระตุ้นการสลายตัวเองใน 3–5 สัปดาห์ ทำให้ต้องปรับเพิ่มขนาด!), มีพิษต่อตับ/ไขกระดูก (<b style=\"color:#dc2626;\">Aplastic anemia</b>), SIADH, ต้องตรวจ HLA-B*15:02\\n• Oxcarbazepine (Prodrug -&gt; Licarbazepine): ไม่ค่อยเกิด Autoinduction และรบกวน CYP น้อยกว่ามาก (แต่ยังลดระดับ OCP ได้!), เกิด Hyponatremia (SIADH) บ่อยกว่า Carbamazepine!, และยังเสี่ยง HLA-B*15:02 (Cross-reactivity 25–30%)",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "Pharmacology / Epilepsy (227)"
     },
     {
@@ -117878,7 +117842,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยากลุ่ม Non-ergot Dopamine Agonists (Pramipexole, Ropinirole, Rotigotine) เทียบกับ Levodopa/Carbidopa ในโรคพาร์กินสัน?",
       "questionImage": "",
       "answer": "• Levodopa/Carbidopa: ประสิทธิภาพสูงสุดในการแก้ Bradykinesia; Carbidopa ยับยั้ง Peripheral AADC ลดคลื่นไส้; กินนาน 5 ปีเกิด &#039;Wearing-off&#039; และ &#039;Dyskinesia&#039; (เลี่ยงกินพร้อมมื้อโปรตีนสูงเพราะแย่งตัวพา LAT1 ดูดซึมในลำไส้และสมอง!)\\n• Dopamine Agonists (Pramipexole/Ropinirole/Rotigotine patch): ชะลอการเกิด Dyskinesia ในคนอายุน้อย แต่เสี่ยงมากเรื่อง Impulse Control Disorders (ติดพนัน ซื้อของ เซ็กส์), Sleep attacks (หลับในกระทันหัน!), ประสาทหลอน และความดันตก",
-      "answerImage": "",
+      "answerImage": "images/comp_dopamine_levodopa_carbidopa.png",
       "note": "Pharmacology / Parkinson"
     },
     {
@@ -118010,7 +117974,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาที่ใช้รักษา Myasthenia Gravis (Pyridostigmine) และวิธีแยก Cholinergic Crisis vs Myasthenic Crisis (Edrophonium / อาการ)?",
       "questionImage": "",
       "answer": "• Pyridostigmine: Reversible AChE inhibitor (ไม่ผ่าน BBB) เพิ่ม ACh ที่ Neuromuscular junction\\n• Myasthenic crisis (ยาไม่พอ/ติดเชื้อกระตุ้น): อ่อนแรงหายใจล้มเหลว รูม่านตาขยาย ท้องผูก (ดีขึ้นเมื่อได้ Edrophonium)\\n• Cholinergic crisis (ยาเกินขนาด): อ่อนแรง + SLUDGE (น้ำลาย/น้ำตาไหล ปัสสาวะ/อุจจาระราด หัวใจเต้นช้า รูม่านตาหด Miosis) -&gt; แก้ด้วย Atropine + หยุด AChEI ชั่วคราว",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -118034,7 +117998,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สารสกัดกัญชาทางการแพทย์ (THC vs CBD): ปฏิกิริยาระหว่างยา (CYP450 Interactions) ที่สำคัญที่สุดตามคำแนะนำไทย 2567?",
       "questionImage": "",
       "answer": "• CBD ยับยั้ง CYP2C19 และ CYP3A4 อย่างแรง -&gt; ทำให้ระดับ Clobazam (และ Active metabolite N-desmethylclobazam) พุ่งสูงหลายเท่าจนง่วงซึมมาก, เพิ่มระดับ Warfarin (INR พุ่ง!), Tacrolimus, Valproate (ตับอักเสบเพิ่ม!)\\n• THC ยับยั้ง/ใช้ CYP2C9, CYP3A4 และควันกัญชาเหนี่ยวนำ CYP1A2 -&gt; ระวังคู่ Warfarin, Fluoroquinolones, Dihydropyridines, Opioids และ Benzodiazepines (เสริมฤทธิ์กดประสาท)",
-      "answerImage": "",
+      "answerImage": "images/comp_thc_cbd.png",
       "note": "Pharmacology / Cannabis 2567 (152)"
     },
     {
@@ -118526,7 +118490,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกลไกการออกฤทธิ์ (MOA) อย่างไร?",
       "questionImage": "",
       "answer": "เป็น α4β2 Nicotinic Acetylcholine Receptor Partial Agonist (โครงสร้างต้นแบบของ Varenicline) กระตุ้นหลั่ง Dopamine เล็กน้อยเพื่อบรรเทาอาการอยาก/ถอน (Agonist) พร้อมบล็อกไม่ให้นิโคตินมาจับ (Antagonist)",
-      "answerImage": "",
+      "answerImage": "images/struct_cytisine.png",
       "note": ""
     },
     {
@@ -119186,7 +119150,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกของ GABA-A receptor (Pentamer) และการออกฤทธิ์ที่ต่างกันระหว่าง Benzodiazepines vs Barbiturates vs Z-drugs?",
       "questionImage": "",
       "answer": "GABA-A เป็น $Cl^-$ ion channel (Hyperpolarization):\\n• Benzodiazepines: จับที่จุด Allosteric ($\\alpha-\\gamma$ subunit) เพิ่ม &#039;ความถี่&#039; (Frequency) การเปิดช่อง $Cl^-$ (ต้องมี GABA อยู่ด้วยจึงมี Ceiling effect ปลอดภัยกว่า)\\n• Barbiturates: เพิ่ม &#039;ระยะเวลา&#039; (Duration) การเปิดช่อง $Cl^-$ และเปิดได้เองเมื่อขนาดสูง -&gt; กดการหายใจถึงตาย!\\n• Z-drugs (Zolpidem, Zopiclone): จับจำเพาะ $\\alpha_1$ subunit เด่นเรื่องหลับ",
-      "answerImage": "",
+      "answerImage": "images/comp_bzd_lot.png",
       "note": "Psychiatric Physiology"
     },
     {
@@ -119294,7 +119258,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "TCAs (Amitriptyline, Nortriptyline) และ MAOIs: เหตุใด Nortriptyline จึงปลอดภัยกว่า Amitriptyline และกฎ Washout เมื่อเปลี่ยนยา MAOI?",
       "questionImage": "",
       "answer": "• Nortriptyline (Secondary amine) มีฤทธิ์ Anticholinergic ($\\alpha_1$/H1) และความดันตกน้อยกว่า Amitriptyline (Tertiary amine) จึงเหมาะกับผู้สูงอายุมากกว่า; พิษเกินขนาดของ TCA ทำให้ QRS กว้าง <b style=\"color:#dc2626;\">ชัก</b> หัวใจเต้นผิดจังหวะ -&gt; แก้ด้วย IV $\\text{NaHCO}_3$\\n• MAOIs: ห้ามกินอาหารที่มี Tyramine สูง (ชีส ไวน์แดง เนื้อหมัก) เสี่ยง Hypertensive crisis; และต้องเว้น Washout 14 วันเมื่อสลับกับ SSRI/SNRI (และต้องเว้น 5 สัปดาห์หลังหยุด Fluoxetine ก่อนเริ่ม MAOI!)",
-      "answerImage": "",
+      "answerImage": "images/comp_tca_amitriptyline_nortriptyline.png",
       "note": "Pharmacology"
     },
     {
@@ -119402,7 +119366,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Valproate (Divalproex), Carbamazepine และ Lamotrigine ใน Bipolar disorder: ข้อห้าม/ADR สำคัญที่สุดของแต่ละตัวคืออะไร?",
       "questionImage": "",
       "answer": "• Valproate: Teratogen รุนแรงที่สุด (Neural tube defect/IQ ต่ำ — ห้ามในหญิงวัยเจริญพันธุ์หากเลี่ยงได้!), Hepatotoxicity, Pancreatitis, Hyperammonemic encephalopathy (แก้ด้วย L-Carnitine), PCOS, <b style=\"color:#dc2626;\">Thrombocytopenia</b>\\n• Carbamazepine: ตรวจ HLA-B*15:02 (SJS/TEN), Autoinduction (CYP3A4 เร่งเผาผลาญตัวเองใน 3–5 สัปดาห์ + ลดระดับ OCP/Warfarin!), SIADH/Hyponatremia, <b style=\"color:#dc2626;\">Aplastic anemia</b>\\n• Lamotrigine: ต้องไต่ขนาดช้ามาก! (Starter kit; ลดขนาดลงครึ่งหนึ่งถ้ากินร่วมกับ Valproate เพราะ Valproate ยับยั้ง Glucuronidation ทำระดับพุ่ง 2 เท่า -&gt; เสี่ยง SJS/TEN)",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "Pharmacology / CANMAT (317)"
     },
     {
@@ -119414,7 +119378,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด Benzodiazepines กลุ่ม &#039;LOT&#039; (Lorazepam, Oxazepam, Temazepam) จึงปลอดภัยกว่า Diazepam/Alprazolam ในผู้ป่วยโรคตับและผู้สูงอายุ?",
       "questionImage": "",
       "answer": "กลุ่ม LOT ถูกเมตาบอไลต์ผ่าน Phase II Glucuronidation (UGT) เท่านั้นและไม่มี Active metabolite จึงไม่คั่งในผู้ป่วยตับแข็ง (ไม่ต้องใช้ CYP450); ต่างจาก Diazepam / Chlordiazepoxide ที่มี Active metabolites ค่าครึ่งชีวิตยาวมาก (สะสมทำให้ง่วงล้มในสูงอายุ/ตับเสื่อม)",
-      "answerImage": "",
+      "answerImage": "images/comp_bzd_lot.png",
       "note": "Pharmacology"
     },
     {
@@ -119498,7 +119462,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การแก้ฤทธิ์ Anticholinergic Toxicity (&#039;Hot as a hare, Blind as a bat, Dry as a bone, Red as a beet, Mad as a hatter&#039;) จากยา TCA/Antihistamines/Antipsychotics?",
       "questionImage": "",
       "answer": "ให้ Physostigmine IV (Cholinesterase inhibitor ที่ผ่าน BBB เข้าสมองได้ — แยกกับ Neostigmine ที่ไม่ผ่านสมอง!) แต่ต้องระวังหากเกิดจาก TCA เกินขนาดที่มี QRS กว้าง/Cardiac conduction defect <b style=\"color:#dc2626;\">ห้ามใช้</b> Physostigmine เพราะอาจเกิด Asystole/<b style=\"color:#dc2626;\">ชัก</b> -&gt; ใช้ $\\text{NaHCO}_3$ แทน!",
-      "answerImage": "",
+      "answerImage": "images/comp_achei_bbb.png",
       "note": "Pharmacology"
     },
     {
@@ -119714,7 +119678,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Pregnancy &amp; Psychiatry] ยาจิตเวชตัวใดที่มี Teratogenic risk สูงที่สุดควรเลี่ยงในหญิงตั้งครรภ์ vs ตัวที่ปลอดภัยกว่า?",
       "questionImage": "",
       "answer": "• เสี่ยงสูง/ควรเลี่ยง: Valproate (ห้ามเด็ดขาด — NTD 1–2% + พัฒนาการสมองช้า), Paroxetine (ASD/VSD หัวใจทารก), Lithium ในไตรมาสแรก (Ebstein anomaly), Carbamazepine/Phenytoin\\n• ปลอดภัยกว่า: Sertraline, Fluoxetine, Lamotrigine (แต่ต้องติดตามระดับยาเพิ่มขนาดช่วงตั้งครรภ์เพราะ Clearance พุ่ง!), Haloperidol/Quetiapine/Olanzapine ในโรคจิตเภท",
-      "answerImage": "",
+      "answerImage": "images/comp_carb_oxc_vpa_ltg.png",
       "note": "CANMAT / NICE Perinatal"
     },
     {
@@ -119846,7 +119810,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบคุณสมบัติทางเภสัชจลนศาสตร์ของ Budesonide, Fluticasone และ Ciclesonide?",
       "questionImage": "",
       "answer": "▶ 1. Budesonide:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>First-pass metabolism สูง (90%) มีความปลอดภัยและข้อมูลสะสมยาวนานที่สุดในหญิงตั้งครรภ์<br> <br> ▶ 2. Fluticasone propionate:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>มี Lipophilicity สูงมาก First-pass metabolism &gt; 99% ทำให้ยาที่ถูกกลืนมี Systemic Bioavailability ต่ำมาก (&lt; 1%)<br> <br> ▶ 3. Ciclesonide:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>เป็น Prodrug ถูกกระตุ้นเป็น Active metabolite โดยเอนไซม์ Esterase ในเนื้อเยื่อปอดเท่านั้น ช่วยลด Local ADR ในช่องปากได้ดีที่สุด",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -119882,7 +119846,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เพราะเหตุใด Formoterol จึงถูกนำมาใช้เป็น Reliever ในแนวทาง GINA ได้ แต่ Salmeterol ห้ามใช้เป็น Reliever?",
       "questionImage": "",
       "answer": "▶ ข้อแตกต่างสำคัญของ Formoterol vs Salmeterol:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>1. Formoterol:<br>  ✦ Onset รวดเร็วมาก (1-3 นาที) เทียบเท่ากับ SABA (Salbutamol)<br>  ✦ Duration ยาวนาน 12 ชั่วโมง<br>  ✦ มีคุณสมบัติ Moderate Lipophilicity และเป็น Full/High-efficacy Partial Agonist จึงออกฤทธิ์ได้ทันทีเมื่อมีอาการเหนื่อยฉุกเฉิน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>2. Salmeterol:<br>  ✦ Onset ช้ามาก (15-30 นาที) เนื่องจากมีสายโซ่ยาวจับกับ Exosite<br>  ✦ ห้ามใช้เป็น Reliever บรรเทาอาการฉับพลันเด็ดขาด ใช้ได้เฉพาะ Maintenance เท่านั้น",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -120038,7 +120002,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การจัดการโรคหืดในหญิงตั้งครรภ์ (Asthma in Pregnancy): หลักการและยาทางเลือกแรกคืออะไร?",
       "questionImage": "",
       "answer": "▶ หลักการและยาในหญิงตั้งครรภ์:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>กฎเหล็ก: &#039;การคุมหอบหืดให้สงบ มีความปลอดภัยต่อทารกมากกว่าความเสี่ยงจากยาพ่น&#039; ภาวะ Hypoxia ทำให้ทารกแท้ง คลอดก่อนกำหนด หรือพิการได้<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Inhaled Corticosteroid (ICS) ตัวเลือกแรก: Budesonide (มีข้อมูลความปลอดภัยสะสมยาวนานที่สุดในมนุษย์)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Short-Acting Beta-2 Agonist (Reliever): Salbutamol ปลอดภัยสำหรับบรรเทาอาการฉุกเฉิน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>LABA: Formoterol หรือ Salmeterol สามารถใช้ร่วมกับ ICS ได้อย่างปลอดภัยหากจำเป็น",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -120170,7 +120134,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ICS",
       "questionImage": "",
       "answer": "Budesonide, Fluticasone propionate, Fluticasone furoate, Beclomethasone, Ciclesonide",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": ""
     },
     {
@@ -120638,7 +120602,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างสำคัญระหว่าง LABA 2 ตัวหลัก: Formoterol vs Salmeterol (และ Ultra-LABA: Indacaterol, Olodaterol, Vilanterol) คืออะไร?",
       "questionImage": "",
       "answer": "• Formoterol: ออกฤทธิ์เร็ว (1–3 นาที) และนาน 12 ชม. -&gt; ใช้ได้ทั้ง Maintenance และ Reliever (AIR/MART) ร่วมกับ ICS!\\n• Salmeterol: ออกฤทธิ์ช้า (15–30 นาที) -&gt; ห้ามใช้บรรเทาอาการฉับพลัน\\n• Ultra-LABA: ออกฤทธิ์นาน 24 ชม. พ่นวันละครั้ง",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -120674,7 +120638,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการออกฤทธิ์ต้านการอักเสบของ Inhaled Corticosteroids (ICS: Budesonide, Fluticasone, Beclomethasone, Ciclesonide) คืออะไร?",
       "questionImage": "",
       "answer": "จับ Glucocorticoid receptor ในไซโตพลาซึมแล้วเข้าสู่นิวเคลียส ยับยั้งการถอดรหัสยีนสารอักเสบ (NF-$\\kappa$B, AP-1) และลด Eosinophils/Mast cells + เพิ่มจำนวน $\\beta_2$-receptors บนหลอดลม (ช่วยเสริมฤทธิ์ LABA)",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -120686,7 +120650,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ADR เฉพาะที่ vs ทั่วร่างกายของ ICS คืออะไร และ Ciclesonide มีจุดเด่นลดเชื้อราในช่องปากอย่างไร?",
       "questionImage": "",
       "answer": "• เฉพาะที่: Oropharyngeal candidiasis (เชื้อราในช่องปาก -&gt; บ้วนปากด้วยน้ำสะอาดทันทีหลังพ่นและใช้ Spacer กับ pMDI) และเสียงแหบ (Dysphonia)\\n• ทั่วร่างกาย (ขนาดสูงนาน): กดการเจริญเติบโตเด็กชั่วคราว, ต้อกระจก/ต้อหิน, กระดูกพรุน, และ Pneumonia ใน COPD\\n• Ciclesonide: Prodrug ที่ถูก Esterase ในปอดกระตุ้น จึงเกิดเชื้อราในปากน้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -120698,7 +120662,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด Fluticasone (เทียบกับ Budesonide) ในผู้ป่วย COPD จึงสัมพันธ์กับความเสี่ยง Pneumonia สูงกว่าเล็กน้อยและมี DI กับ Ritonavir?",
       "questionImage": "",
       "answer": "Fluticasone จับตัวรับแน่นกว่าและอยู่ในปอดนานกว่า (Lipophilic สูง) จึงกดภูมิเฉพาะที่มากขึ้นเล็กน้อย และถูกกำจัดผ่าน CYP3A4 เท่านั้น -&gt; หากใช้ร่วมกับ Ritonavir / Cobicistat (Strong CYP3A4i) ระดับ Fluticasone พุ่งเกิด Iatrogenic Cushing&#039;s syndrome (ควรเปลี่ยนเป็น Beclomethasone หรือลดขนาด Budesonide)",
-      "answerImage": "",
+      "answerImage": "images/comp_budesonide_formoterol.png",
       "note": "Pharmacology"
     },
     {
@@ -121130,7 +121094,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาคุมกำเนิดที่มีส่วนประกอบของโปรเจสติน Drospirenone มีข้อควรระวังเรื่องเกลือแร่ในเลือดอย่างไร?",
       "questionImage": "",
       "answer": "อาจทำให้ระดับโพแทสเซียมในเลือดสูง (Hyperkalemia) จากฤทธิ์ Antimineralocorticoid<br> ต้องระวังเป็นพิเศษในผู้ที่ใช้ร่วมกับยากลุ่ม ACEIs, ARBs หรือยาขับปัสสาวะ Spironolactone",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": ""
     },
     {
@@ -121178,7 +121142,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาคุมกำเนิดฉุกเฉินชนิด Ulipristal acetate (Ella 30 mg) มีจุดเด่นเหนือยา Levonorgestrel อย่างไร?",
       "questionImage": "",
       "answer": "สามารถรับประทานได้ภายใน 120 ชั่วโมง (5 วัน) หลังมีเพศสัมพันธ์โดยประสิทธิภาพไม่ลดลง<br> และยังคงมีประสิทธิผลดีในสตรีที่มีน้ำหนักตัวเกินหรือภาวะอ้วน",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": ""
     },
     {
@@ -121958,7 +121922,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ส่วนประกอบและข้อแตกต่างของ Progestin รุ่นต่างๆ ในยาเม็ดคุมกำเนิดชนิดฮอร์โมนรวม (COCs: Levonorgestrel vs Desogestrel/Gestodene vs Drospirenone vs Cyproterone)?",
       "questionImage": "",
       "answer": "• Gen 2 (Levonorgestrel): มีฤทธิ์ Androgenic บ้าง แต่ความเสี่ยงลิ่มเลือด (VTE) &#039;ต่ำที่สุด&#039; -&gt; เหมาะเป็นตัวเลือกแรก\\n• Gen 3 (Desogestrel, Gestodene) &amp; Gen 4 (Drospirenone — มีฤทธิ์ Antimineralocorticoid/Anti-androgen ระวัง $\\text{K}^+$ สูง!) &amp; Cyproterone (Diane-35 ต้านสิว/ขนดกแรงสุด): เสี่ยง VTE สูงกว่า Gen 2 ~1.5–2 เท่า (ไม่ควรใช้ Diane-35 เพื่อคุมกำเนิดทั่วไปในผู้ไม่มีสิว/ขนดก)",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": "Pharmacology / RTCOG Contraception"
     },
     {
@@ -121994,7 +121958,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาคุมกำเนิดฉุกเฉิน (Emergency Contraception): Levonorgestrel 1.5 mg vs Ulipristal acetate 30 mg vs Copper IUD ต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "• Levonorgestrel (1.5 mg ครั้งเดียว): กินเร็วสุดภายใน 72 ชม. (ประสิทธิผลลดลงในคนน้ำหนัก/BMI สูง $\\geq 25\\text{–}30$)\\n• Ulipristal acetate (30 mg PRM): ประสิทธิผลสูงกว่าและใช้ได้นานถึง 120 ชม. (5 วัน) ไม่ลดลงมากในคนอ้วน (แต่ต้องรอ 5 วันหลังกิน Ulipristal ก่อนเริ่ม COC/POP ต่อ!)\\n• Copper IUD: ใส่ได้ถึง 5 วันและประสิทธิผลสูงสุด (&gt;99%) ไม่ว่าน้ำหนักเท่าใด",
-      "answerImage": "",
+      "answerImage": "images/comp_coc_progestin_drospirenone.png",
       "note": "Pharmacology"
     },
     {
@@ -122774,7 +122738,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาหยอดตาลดความดันลูกตากลุ่ม Carbonic anhydrase inhibitors (เช่น Dorzolamide) มีข้อควรระวังเรื่องการแพ้ยาอย่างไร?",
       "questionImage": "",
       "answer": "มีโครงสร้างเป็นอนุพันธ์ของซัลฟา (Sulfonamide-derived drug)<br> ต้องระมัดระวังหรือหลีกเลี่ยงในผู้ป่วยที่มีประวัติแพ้ยากลุ่ม Sulfa รุนแรง",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": ""
     },
     {
@@ -122858,7 +122822,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาหยอดตา <b style=\"color:#16a34a;\">First-line</b> สำหรับต้อหินมุมเปิด (Open-angle glaucoma) คือกลุ่มใด และออกฤทธิ์อย่างไร?",
       "questionImage": "",
       "answer": "Prostaglandin analogs (เช่น Latanoprost, Travoprost, Bimatoprost) — เพิ่มการระบายน้ำตาทาง Uveoscleral outflow",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": ""
     },
     {
@@ -122870,7 +122834,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ผลข้างเคียงเฉพาะตัวของยาหยอดตากลุ่ม Prostaglandin analogs (เช่น Latanoprost) ที่ต้องแจ้งผู้ป่วยคืออะไร?",
       "questionImage": "",
       "answer": "ขนตายาวและหนาขึ้น, สีม่านตาเข้มขึ้นถาวร (Iris pigmentation), และผิวหนังรอบตาคล้ำ",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": ""
     },
     {
@@ -123122,7 +123086,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สรุปกลไกยาลดความดันลูกตา (Glaucoma) ทั้ง 6 กลุ่มหลัก: กลุ่มใดลดการ &#039;สร้าง&#039; น้ำตา vs เพิ่มการ &#039;ระบาย&#039; น้ำตา?",
       "questionImage": "",
       "answer": "• ลดการสร้าง (Decrease Aqueous Inflow): 1) Beta-blockers ($\\beta$-blocker: Timolol, Betaxolol) 2) Carbonic Anhydrase Inhibitors (Dorzolamide, Brinzolamide, Acetazolamide)\\n• เพิ่มการระบาย (Increase Outflow): 3) Prostaglandin analogs (Latanoprost, Bimatoprost — Uveoscleral) 4) Cholinergics/Miotics (Pilocarpine — Trabecular) 5) Rho-kinase inhibitors (Netarsudil — Trabecular + ลดสร้าง + ลดแรงต้านหลอดเลือดดำ)\\n• ออกฤทธิ์ทั้งสองทาง (ลดสร้าง + เพิ่ม Uveoscleral outflow): 6) $\\alpha_2$-agonists (Brimonidine, Apraclonidine)",
-      "answerImage": "",
+      "answerImage": "images/struct_pilocarpine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -123134,7 +123098,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Prostaglandin Analogs (Latanoprost, Travoprost, Bimatoprost, Tafluprost): เหตุใดจึงเป็น 1st-line ใน POAG และ ADR เฉพาะตัวของตา?",
       "questionImage": "",
       "answer": "ลด IOP ได้แรงที่สุด (25–33%) หยอดวันละ 1 ครั้งก่อนนอน (เพิ่ม Uveoscleral outflow); ผลข้างเคียงเฉพาะทางตา:\\n1) สีม่านตาเข้มขึ้นถาวร (Iris hyperpigmentation — เด่นในตาสีน้ำตาลอ่อน/เขียว)\\n2) ขนตายาว หนา ดกดำ และผิวรอบดวงตาคล้ำ (Periorbital pigmentation)\\n3) ไขมันเบ้าตายุบ (Periorbital fat atrophy), ตาแดง (Conjunctival hyperemia), Cystoid macular edema (ในผู้ผ่าตัดต้อกระจก)\\n• Latanoprost ขวดที่ยังไม่เปิดต้องแช่เย็น ($2\\text{–}8^\\circ\\text{C}$); เปิดแล้วเก็บอุณหภูมิห้องได้ 4–6 สัปดาห์",
-      "answerImage": "",
+      "answerImage": "images/struct_latanoprost.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -123146,7 +123110,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Ophthalmic Beta-blockers (Timolol, Betaxolol): ข้อห้ามทางระบบ (Systemic CIs) และวิธีหยอดตาเพื่อลดการดูดซึมเข้ากระแสเลือด?",
       "questionImage": "",
       "answer": "แม้เป็นยาหยอดตาแต่ดูดซึมผ่านท่อน้ำตา (Nasolacrimal duct) เข้ากระแสเลือดได้ (หลีกเลี่ยง First-pass metabolism!):\\n• Timolol (Non-selective $\\beta_1/\\beta_2$): ห้ามใช้ใน Asthma, Severe COPD, Bradycardia, 2nd/3rd-degree AV block, Decompensated HF! (Betaxolol เป็น $\\beta_1$-selective ปลอดภัยต่อปอดมากกว่าแต่ลด IOP น้อยกว่า)\\n• เทคนิคกันยาเข้าเลือด: กดหัวตา (Punctal occlusion / Nasolacrimal occlusion) + หลับตาเบาๆ นาน 1–2 นาทีหลังหยอด!",
-      "answerImage": "",
+      "answerImage": "images/struct_timolol.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -123158,7 +123122,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Alpha-2 Agonists (Brimonidine, Apraclonidine): ข้อห้ามในเด็กเล็กและการแพ้ยาปฏิสัมพันธ์กับ MAOIs?",
       "questionImage": "",
       "answer": "• <b style=\"color:#dc2626;\">ห้ามใช้</b> Brimonidine ในเด็กอายุ $&lt; 2$ ปี (และระวังใน $&lt;6$ ปี) เพราะยาผ่าน Blood-Brain Barrier กด CNS อย่างรุนแรง (ง่วงซึม หยุดหายใจ หัวใจเต้นช้า ความดันตก!)\\n• ห้ามใช้ในผู้ที่กิน MAO inhibitors เสี่ยง Hypertensive crisis; ADR พบบ่อยคือ ตาแดงแพ้เรื้อรัง (Allergic follicular conjunctivitis) ปากแห้ง ง่วงซึม",
-      "answerImage": "",
+      "answerImage": "images/struct_brimonidine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -123170,7 +123134,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbonic Anhydrase Inhibitors (CAIs): เทียบ Topical (Dorzolamide, Brinzolamide) vs Oral (Acetazolamide) ด้านจุดเด่นและข้อห้าม?",
       "questionImage": "",
       "answer": "• Topical: Dorzolamide (แสบตากว่า เพราะ pH ต่ำ) และ Brinzolamide (Suspension เขย่าขวดก่อนหยอด, อาจตาพร่าชั่วคราว); หยอด 2–3 ครั้ง/วัน\\n• Oral Acetazolamide: ลด IOP เร็วที่สุด (ใช้กู้วิกฤต Acute angle-closure glaucoma!) แต่เกิดชามือ-เท้า-รอบปาก (Paresthesia), Hypokalemia, Metabolic acidosis, นิ่วไต; ข้อห้าม/ระวังในผู้แพ้ Sulfonamide รุนแรง, ไต/<b style=\"color:#dc2626;\">ตับวาย</b>, และปิดมุมเรื้อรัง (ห้ามใช้ระยะยาวใน Angle-closure ที่ไม่ผ่าตัด!)",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -123182,7 +123146,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Pilocarpine (Cholinergic/Miosis) และ Netarsudil (Rho-kinase inhibitor): กลไก ข้อบ่งชี้เฉพาะ และ ADR?",
       "questionImage": "",
       "answer": "• Pilocarpine (Direct muscarinic agonist): หดรูม่านตาและดึง Ciliary muscle เปิดมุมตา -&gt; ใช้ใน Acute angle-closure glaucoma เพื่อปลดล็อก Pupillary block (หยุดใช้เมื่อ IOP ลดลงมากพอไม่ได้ผลถ้า $&gt; 40\\text{–}50$ mmHg เพราะ Sphincter ขาดเลือด!); ADR: ปวดคิ้ว ตาพร่ามืดตอนกลางคืน สายตาสั้น (Accommodative spasm), เสี่ยง Retinal detachment\\n• Netarsudil (วันละครั้งก่อนนอน): ยับยั้ง Rho kinase เพิ่ม Trabecular outflow; ADR เด่นคือ ตาแดงมากและ Cornea verticillata (ลายวนที่กระจกตาไม่กระทบการมองเห็น)",
-      "answerImage": "",
+      "answerImage": "images/struct_pilocarpine.png",
       "note": "Pharmacology / Glaucoma"
     },
     {
@@ -123638,7 +123602,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาชนิดใดใช้เป็นสารป้องกันพิษต่อหัวใจจาก Doxorubicin?",
       "questionImage": "",
       "answer": "Dexrazoxane (Zinecard)<br> ทำหน้าที่เป็น Iron chelator ดักจับธาตุเหล็กเพื่อป้องกันการเกิดอนุมูลอิสระ",
-      "answerImage": "",
+      "answerImage": "images/struct_dexrazoxane.png",
       "note": ""
     },
     {
@@ -123758,7 +123722,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สารเมแทบอไลต์ใดของ Cyclophosphamide และ Ifosfamide ที่ก่อพิษต่อกระเพาะปัสสาวะ?",
       "questionImage": "",
       "answer": "Acrolein<br> เป็นสารพิษที่ระคายเคืองและกัดเซาะเยื่อบุกระเพาะปัสสาวะโดยตรง",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -123782,7 +123746,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดการให้ยา Ifosfamide จึงจำเป็นต้องให้ยา Mesna ร่วมด้วยเสมอทุกครั้ง?",
       "questionImage": "",
       "answer": "Ifosfamide สร้างสาร Acrolein ปริมาณสูงกว่า Cyclophosphamide ถึง 3-4 เท่า<br> จึงบังคับให้ยา Mesna ในขนาด 60-100% ของขนาดยา Ifosfamide ทุกรอบการรักษา",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -124598,7 +124562,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Capecitabine (Xeloda) เปลี่ยนเป็น 5-Fluorouracil ในร่างกายได้อย่างไร?",
       "questionImage": "",
       "answer": "เป็น Oral Prodrug ที่ถูกเอนไซม์ Thymidine Phosphorylase ในเซลล์มะเร็งเปลี่ยนเป็น 5-FU<br> รับประทานวันละ 2 ครั้งหลังอาหารเช้าและเย็น นาน 14 วัน เว้น 7 วันต่อรอบ",
-      "answerImage": "",
+      "answerImage": "images/struct_capecitabine.png",
       "note": ""
     },
     {
@@ -124898,7 +124862,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Abiraterone Acetate (Zytiga) มีกลไกการยับยั้งมะเร็งต่อมลูกหมากอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ CYP17 (17alpha-hydroxylase และ C17,20-lyase) แบบถาวร<br> บล็อกการสังเคราะห์ฮอร์โมนแอนโดรเจนจากทั้งอัณฑะ ต่อมหมวกไต และจากตัวก้อนมะเร็งเอง",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": ""
     },
     {
@@ -124910,7 +124874,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดการให้ยา Abiraterone จึงต้องรับประทานคู่กับยา Prednisone เสมอ?",
       "questionImage": "",
       "answer": "การยับยั้ง CYP17 ทำให้ฮอร์โมน ACTH หลั่งสูงขึ้น ส่งผลให้เกิด Mineralocorticoid Excess<br> (ความดันโลหิตสูง, โพแทสเซียมต่ำ, บวมน้ำ) การให้ Prednisone ช่วยกดการหลั่ง ACTH",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": ""
     },
     {
@@ -125258,7 +125222,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Mesna ใช้ป้องกันพิษจากยาเคมีบำบัดตัวใด และออกฤทธิ์ด้วยกลไกใด?",
       "questionImage": "",
       "answer": "ป้องกัน Hemorrhagic cystitis จาก Cyclophosphamide และ Ifosfamide โดยจับกับ Acrolein ในกระเพาะปัสสาวะ",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": ""
     },
     {
@@ -125414,7 +125378,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จำแนก Dose-Limiting Toxicities (DLTs) และ Antidote/ป้องกันเฉพาะตัวของยาเคมีบำบัดคลาสสิก 6 ตัวหลัก?",
       "questionImage": "",
       "answer": "• Doxorubicin (Anthracycline): Cardiotoxicity (สะสมเกิน 450–550 mg/m² -&gt; ป้องกันด้วย Dexrazoxane หรือใช้ Liposomal form)\\n• Bleomycin / Busulfan: Pulmonary fibrosis (จำกัด Bleomycin สะสม $\\leq 400$ units; เลี่ยงออกซิเจนความเข้มข้นสูง!)\\n• Cisplatin: <b style=\"color:#dc2626;\">Nephrotoxicity</b> + <b style=\"color:#dc2626;\">Ototoxicity</b> + CINV แรงมาก (IV NSS Hydration + Amifostine/Mannitol)\\n• Carboplatin: <b style=\"color:#dc2626;\">Thrombocytopenia</b> เด่น (คำนวณขนาดด้วยสูตร Calvert: $\\text{Dose} = \\text{Target AUC} \\times (\\text{GFR} + 25)$!)\\n• Cyclophosphamide / Ifosfamide: Hemorrhagic cystitis (ป้องกันด้วย Mesna + Hydration; Ifosfamide ยังเกิด Encephalopathy รักษาด้วย Methylene blue!)\\n• Vincristine: <b style=\"color:#dc2626;\">Peripheral neuropathy</b> + Constipation (ห้ามฉีดเข้าไขสันหลัง Intrathecal เด็ดขาด -&gt; เสียชีวิต 100%!)",
-      "answerImage": "",
+      "answerImage": "images/comp_cyclophosphamide_acrolein_mesna.png",
       "note": "Pharmacology / Chemo DLT"
     },
     {
@@ -125438,7 +125402,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antimetabolites: 5-Fluorouracil (5-FU) / Capecitabine กับ DPD deficiency และ Methotrexate (High-dose) กับ Leucovorin Rescue?",
       "questionImage": "",
       "answer": "• 5-FU / Capecitabine: ยับยั้ง Thymidylate synthase; ต้องระวังภาวะพร่องเอนไซม์ DPD (DPYD deficiency -&gt; พิษรุนแรงถึงตาย! แก้ด้วย Uridine triacetate), Hand-Foot Syndrome (เด่นใน Capecitabine) และ Coronary vasospasm; Leucovorin เสริมฤทธิ์ 5-FU! (ตรงข้ามกับ MTX!)\\n• High-dose MTX ($&gt;500\\text{ mg/m}^2$): ให้ &#039;Leucovorin (Folinic acid)&#039; เริ่มที่ 24 ชม. หลังให้ MTX เพื่อช่วยเซลล์ปกติ (Rescue!) + IV Hydration + Urine alkalinization ($\\text{NaHCO}_3$ ให้ pH ปัสสาวะ $&gt; 7.0$) + Glucarpidase ถ้าไตวาย MTX คั่ง! (และห้ามกิน PPI/NSAIDs คู่ HD-MTX เพราะชะลอการขับ MTX!)",
-      "answerImage": "",
+      "answerImage": "images/struct_5fu.png",
       "note": "Pharmacology / Chemo"
     },
     {
@@ -125498,7 +125462,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Androgen Deprivation Therapy (ADT) ในมะเร็งต่อมลูกหมาก: GnRH agonists (Leuprolide) vs GnRH antagonists (Degarelix, Relugolix) vs Abiraterone/Enzalutamide?",
       "questionImage": "",
       "answer": "• Leuprolide / Goserelin (GnRH agonist): 2 สัปดาห์แรกกระตุ้น LH/Testosterone พุ่ง (&#039;Testosterone flare&#039; -&gt; กระดูกปวดรุนแรง/กดไขสันหลัง) จึงต้องให้ Bicalutamide คลุมก่อน 2–4 สัปดาห์!; Degarelix/Relugolix (GnRH antagonist) กด Testosterone ทันทีไม่มี Flare\\n• Abiraterone (ยับยั้ง CYP17 ลดสร้างฮอร์โมน): &#039;ต้องกินคู่ Prednisolone&#039; (5 mg OD/BID) เสมอเพื่อป้องกัน Mineralocorticoid excess (ความดันสูง บวมน้ำ K ต่ำ!)\\n• Enzalutamide / Apalutamide: ปิดกั้น Androgen receptor -&gt; ระวังชัก (Seizures) และหกล้ม",
-      "answerImage": "",
+      "answerImage": "images/struct_abiraterone.png",
       "note": "Pharmacology / Prostate (352)"
     },
     {
@@ -126902,7 +126866,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาขับปัสสาวะกลุ่มใดช่วยป้องกันภาวะโพแทสเซียมต่ำจากการใช้ Loop/Thiazide Diuretics?",
       "questionImage": "",
       "answer": "Potassium-Sparing Diuretics เช่น Spironolactone, Eplerenone หรือ Amiloride<br> ยับยั้งการทำงานของ Aldosterone ที่ท่อไตส่วนปลาย ช่วยเก็บกักโพแทสเซียมไว้ในร่างกาย",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": ""
     },
     {
@@ -127490,7 +127454,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Acetazolamide (Carbonic anhydrase inhibitor) ออกฤทธิ์ที่ใด ใช้ทางคลินิกอะไรบ้าง และทำให้สมดุลกรด-ด่างเป็นอย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้ง Carbonic anhydrase ที่ Proximal tubule (PCT) ขับ $\\text{NaHCO}_3$ ออกปัสสาวะ (ปัสสาวะเป็นด่าง) -&gt; เลือดเป็นกรดแบบ Normal Anion Gap Metabolic Acidosis + Hypokalemia; ใช้รักษา ต้อหิน (Glaucoma ลดน้ำในตา), ป้องกัน Acute Mountain Sickness และ Metabolic alkalosis",
-      "answerImage": "",
+      "answerImage": "images/comp_acetazolamide_sulfonamide.png",
       "note": "Pharmacology"
     },
     {
@@ -127514,7 +127478,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เปรียบเทียบยา Potassium-sparing diuretics 2 กลุ่มย่อย: ENaC blockers (Amiloride, Triamterene) vs MRAs (Spironolactone, Eplerenone)?",
       "questionImage": "",
       "answer": "• Amiloride / Triamterene: ปิด ENaC ที่ Collecting duct โดยไม่อาศัย Aldosterone (Amiloride ใช้แก้ Lithium-induced Nephrogenic DI ได้)\\n• Spironolactone / Eplerenone: ปิด Mineralocorticoid receptor (เพิ่มรอดชีวิตใน HFrEF และลด Ascites ใน Cirrhosis)\\n• ทั้งสองกลุ่มเสี่ยง Hyperkalemia (โดยเฉพาะเมื่อร่วม ACEi/ARB/CKD)",
-      "answerImage": "",
+      "answerImage": "images/comp_spironolactone_eplerenone.png",
       "note": "Pharmacology"
     },
     {
@@ -127634,7 +127598,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "HIF-PH Inhibitors (Roxadustat, Vadadustat, Daprodustat) ยากินรักษาโลหิตจางใน CKD ออกฤทธิ์อย่างไร?",
       "questionImage": "",
       "answer": "ยับยั้งเอนไซม์ Prolyl hydroxylase (PHD) ทำให้ HIF-$\\alpha$ ไม่ถูกทำลาย -&gt; กระตุ้นยีนสร้าง Erythropoietin (EPO) ตามธรรมชาติ และลดระดับ Hepcidin ทำให้ดูดซึมและใช้ธาตุเหล็กได้ดีขึ้น (ไม่ต้องฉีด แต่ต้องระวังความเสี่ยง CV / Thrombosis / ความดันสูง)",
-      "answerImage": "",
+      "answerImage": "images/struct_roxadustat.png",
       "note": "Pharmacology / KDIGO 2026"
     },
     {
@@ -127970,7 +127934,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Prodrug ในทางคลินิกคืออะไร พร้อมตัวอย่างยา Prodrug ที่พบบ่อย 3 ตัว?",
       "questionImage": "",
       "answer": "ยาที่อยู่ในรูปไม่ออกฤทธิ์ (Inactive) ต้องผ่าน Metabolism ในร่างกายก่อนจึงจะออกฤทธิ์ได้ เช่น Enalapril ($\\rightarrow$ Enalaprilat), Clopidogrel, Omeprazole, Oseltamivir",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": ""
     },
     {
@@ -127982,7 +127946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดผู้ป่วยที่มียีน CYP2C19 Poor Metabolizer จึงตอบสนองต่อยา Clopidogrel น้อยลง?",
       "questionImage": "",
       "answer": "Clopidogrel เป็น Prodrug ที่ต้องอาศัยเอนไซม์ CYP2C19 เปลี่ยนเป็น Active metabolite (แนะนำเปลี่ยนเป็น Prasugrel หรือ Ticagrelor)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": ""
     },
     {
@@ -127994,7 +127958,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยา Enalapril, Ramipril, Perindopril ต้องเติมหมู่ Ester เข้าไปเพื่อวัตถุประสงค์ใด (เทียบกับ Lisinopril/Captopril)?",
       "questionImage": "images/medchem_lisinopril.png",
       "answer": "เพื่อเพิ่มความละลายในไขมัน (Lipophilicity) ให้ดูดซึมทางเดินอาหารได้ดีขึ้น (จากนั้นถูก Esterase เปลี่ยนเป็นรูปกรดที่ออกฤทธิ์)",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": ""
     },
     {
@@ -128006,7 +127970,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "โครงสร้างหลัก (Pharmacophore) ของยาปฏิชีวนะกลุ่ม Beta-lactams ที่จำเป็นต่อการออกฤทธิ์คือส่วนใด?",
       "questionImage": "images/medchem_penicillin_g.png",
       "answer": "วง 4 เหลี่ยม $\\beta$-lactam ring (ถ้าถูกเอนไซม์ $\\beta$-lactamase เปิดวง ยาจะหมดฤทธิ์ทันที)",
-      "answerImage": "",
+      "answerImage": "images/medchem_betalactam_4classes.png",
       "note": ""
     },
     {
@@ -128018,7 +127982,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยา <b style=\"color:#0284c7;\">Amoxicillin</b> จึงดูดซึมทางปากดีกว่า <b style=\"color:#0284c7;\">Ampicillin</b> และทนกรดกระเพาะดีกว่า <b style=\"color:#0284c7;\">Penicillin G</b>?",
       "questionImage": "images/medchem_amoxicillin.png",
       "answer": "หมู่ $-\\text{NH}_2$ (Electron-withdrawing group) ที่ $\\alpha$-carbon ช่วยลดความไวต่อกรดในกระเพาะ และหมู่ $-\\text{OH}$ บนวงเบนซีนของ <b style=\"color:#0284c7;\">Amoxicillin</b> ช่วยเพิ่มการดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": ""
     },
     {
@@ -128030,7 +127994,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ความแตกต่างของ Isomer (Stereochemistry): ยา Esomeprazole กับ Omeprazole, และ <b style=\"color:#0284c7;\">Levothyroxine</b> กับ Dextrothyroxine?",
       "questionImage": "images/medchem_esomeprazole.png",
       "answer": "• Esomeprazole = S-isomer ของ Omeprazole (กำจัดช้ากว่า มี Bioavailability สูงกว่า)<br>• <b style=\"color:#0284c7;\">Levothyroxine</b> = L-isomer (รูปที่ออกฤทธิ์ทางชีวภาพของฮอร์โมนไทรอยด์)",
-      "answerImage": "",
+      "answerImage": "images/comp_ppi_ome_eso.png",
       "note": ""
     },
     {
@@ -128042,7 +128006,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยา Morphine จึงผ่าน Blood-Brain Barrier (BBB) ได้น้อยกว่า Heroin (Diacetylmorphine)?",
       "questionImage": "images/medchem_heroin.png",
       "answer": "Heroin มีหมู่ Acetyl 2 หมู่แทนที่หมู่ $-\\text{OH}$ ทำให้ละลายในไขมันสูงกว่า Morphine มาก จึงข้าม BBB ได้เร็วกว่า",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": ""
     },
     {
@@ -128066,7 +128030,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
       "questionImage": "images/medchem_clavulanic_acid.png",
       "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
-      "answerImage": "",
+      "answerImage": "images/comp_betalactam_inhibitors.png",
       "note": ""
     },
     {
@@ -128078,7 +128042,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
       "questionImage": "images/medchem_ciprofloxacin.png",
       "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_quinolones_chelation.png",
       "note": ""
     },
     {
@@ -128090,7 +128054,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
       "questionImage": "images/medchem_rosuvastatin.png",
       "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": ""
     },
     {
@@ -128126,7 +128090,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใดยาชาเฉพาะที่ (Local anesthetics, เบสอ่อน $pK_a$ 8.0–9.0) จึงออกฤทธิ์ลดลงในเนื้อเยื่อที่ติดเชื้ออักเสบ ($pH \\approx 6.4$)?",
       "questionImage": "",
       "answer": "เนื้อเยื่อติดเชื้อมี $pH$ ต่ำ ทำให้ยาเบสแตกตัวเป็นรูปมีประจุ ($\\text{BH}^+$) มากขึ้น รูปไม่แตกตัว ($\\text{B}$) ที่ผ่านเยื่อหุ้มเซลล์ประสาทจึงลดลง",
-      "answerImage": "",
+      "answerImage": "images/medchem_lidocaine.png",
       "note": "NotebookLM"
     },
     {
@@ -128138,7 +128102,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ค่า $\\log P = 2$ (Octanol/Water) หมายความว่าอย่างไร และยาที่มี $\\log P &lt; 0$ (เช่น Nicotinic acid $-0.20$) มีคุณสมบัติใด?",
       "questionImage": "",
       "answer": "$\\log P = 2$ ละลายใน octanol ได้ดีกว่าน้ำ $10^2$ (100) เท่า; $\\log P &lt; 0$ ชอบน้ำมาก (hydrophilic)",
-      "answerImage": "",
+      "answerImage": "images/struct_nicotinic_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -128150,7 +128114,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Warfarin: Enantiomer ใดมีฤทธิ์ต้านการแข็งตัวของเลือดแรงกว่า และตำแหน่ง Chiral carbon อยู่จุดใด?",
       "questionImage": "images/medchem_warfarin.png",
       "answer": "S-Warfarin แรงกว่า R-Warfarin และขับออกเร็วกว่า ($t_{1/2} \\approx 30$ ชม. vs 45 ชม.); Chiral carbon คือคาร์บอนที่ต่อกับวง 4-hydroxycoumarin, phenyl และสาย $-\\text{CH}_2\\text{COCH}_3$",
-      "answerImage": "",
+      "answerImage": "images/comp_warfarin_enantiomers.png",
       "note": "NotebookLM"
     },
     {
@@ -128186,7 +128150,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ยาใดเป็น Prodrug ที่ต้องถูกกระตุ้นผ่าน CYP2C19 และ CYP2D6 ตามลำดับ (พร้อมตัวยับยั้งที่ควรระวัง)?",
       "questionImage": "",
       "answer": "• CYP2C19: Clopidogrel, Proguanil (ห้ามใช้ร่วม Omeprazole/Esomeprazole)<br>• CYP2D6: Codeine, Tamoxifen (ระวัง Fluoxetine)",
-      "answerImage": "",
+      "answerImage": "images/comp_clopidogrel_ticagrelor.png",
       "note": "NotebookLM"
     },
     {
@@ -128198,7 +128162,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เหตุใด Paracetamol เกินขนาดจึงทำลายตับ และปฏิกิริยา Phase II ใดเป็นตัวทำลายพิษ NAPQI?",
       "questionImage": "",
       "answer": "Phase II (Glucuronidation/Sulfation) อิ่มตัว ยาถูกเปลี่ยนผ่าน CYP2E1/3A4 เป็น NAPQI และทำลายพิษด้วย Glutathione (GSH); หาก GSH หมด NAPQI จะจับโปรตีนตับ (แก้ด้วย NAC)",
-      "answerImage": "",
+      "answerImage": "images/comp_paracetamol_napqi.png",
       "note": "NotebookLM"
     },
     {
@@ -128210,7 +128174,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Enalapril: จุดสังเกตใดบอกว่ายาเป็น Prodrug และ ACE inhibitors ตัวใดที่เป็น Active form พร้อมออกฤทธิ์ทันที?",
       "questionImage": "images/medchem_enalapril.png",
       "answer": "Enalapril มีหมู่ ethyl ester ($-\\text{COOC}_2\\text{H}_5$) ปิดหมู่ $-\\text{COOH}$ ต้องถูก hepatic esterase เปลี่ยนเป็น Enalaprilat; Active form ทันที: Captopril (มีหมู่ $-\\text{SH}$ จับ $\\text{Zn}^{2+}$) และ Lisinopril (มี $-\\text{COOH}$ อิสระ 2 หมู่)",
-      "answerImage": "",
+      "answerImage": "images/comp_enalapril_lisinopril.png",
       "note": "NotebookLM"
     },
     {
@@ -128222,7 +128186,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Antiviral prodrugs: Valacyclovir, Famciclovir และ Oseltamivir ถูกกระตุ้นในร่างกายด้วยกลไกใด?",
       "questionImage": "images/medchem_valacyclovir.png",
       "answer": "ถูก Esterase hydrolyze เป็น active form (โดย Acyclovir/Penciclovir ต้องถูก viral thymidine kinase เติมฟอสเฟตต่อเป็น triphosphate)",
-      "answerImage": "",
+      "answerImage": "images/comp_acyclovir_valacyclovir.png",
       "note": "NotebookLM"
     },
     {
@@ -128246,7 +128210,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง <b style=\"color:#0284c7;\">Penicillin</b> V: หมู่ฟังก์ชันใดทำให้ยาทนกรดและรับประทานได้ ต่างจาก <b style=\"color:#0284c7;\">Penicillin G</b>?",
       "questionImage": "images/medchem_penicillin_v.png",
       "answer": "หมู่ phenoxy ($-\\text{O}-$) ดึงอิเล็กตรอนแบบ inductive effect ทำให้วง $\\beta$-lactam เสถียรในกรดกระเพาะ",
-      "answerImage": "",
+      "answerImage": "images/comp_peng_penv_amox.png",
       "note": "NotebookLM"
     },
     {
@@ -128258,7 +128222,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Methicillin (และกลุ่ม <b style=\"color:#0284c7;\">Oxacillin</b>/<b style=\"color:#0284c7;\">Cloxacillin</b>): จุดสังเกตใดทำให้ยาทนต่อเอนไซม์ $\\beta$-lactamase?",
       "questionImage": "images/medchem_methicillin.png",
       "answer": "มี bulky group ที่ตำแหน่ง ortho ของวงอะโรมาติก (เช่น 2,6-dimethoxy หรือ isoxazolyl) ช่วยบังแบบ steric ไม่ให้ $\\beta$-lactamase เข้าทำลาย",
-      "answerImage": "",
+      "answerImage": "images/comp_antistaph_oxacillin.png",
       "note": "NotebookLM"
     },
     {
@@ -128282,7 +128246,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Statin รูปวงปิด Lactone (Simvastatin): ยานี้จัดเป็น Prodrug เพราะเหตุใด?",
       "questionImage": "images/medchem_simvastatin.png",
       "answer": "เป็น HMG-CoA reductase inhibitor รูป Lactone (neutral) ต้องถูก hydrolyze เปิดวงในร่างกายเป็น 3,5-dihydroxyheptanoic acid จึงจะออกฤทธิ์ได้",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -128294,7 +128258,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Statin กลุ่มสังเคราะห์ (Atorvastatin): จุดสังเกตสำคัญบนโครงสร้างที่จำเป็นต่อการออกฤทธิ์คือส่วนใด?",
       "questionImage": "images/medchem_atorvastatin.png",
       "answer": "มีส่วน 3,5-dihydroxyheptanoic acid (รูปกรดเปิด พร้อมออกฤทธิ์) + วง heterocyclic (pyrrole/pyrimidine) + หมู่ para-fluorophenyl ที่ต้องไม่ coplanar กับวงกลาง",
-      "answerImage": "",
+      "answerImage": "images/comp_statins_lactone_acid.png",
       "note": "NotebookLM"
     },
     {
@@ -128306,7 +128270,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Morphine (4,5-Epoxymorphinan): หากเปลี่ยน C3-OH เป็น $-\\text{OCH}_3$ หรือเปลี่ยน C3, C6-OH เป็น $-\\text{OAc}$ จะได้ยาใด?",
       "questionImage": "images/medchem_morphine.png",
       "answer": "• C3-$-\\text{OCH}_3$ = Codeine (prodrug ผ่าน CYP2D6)<br>• C3, C6-$-\\text{OAc}$ = Heroin (lipophilic สูง ผ่าน BBB เร็วที่สุด)<br>• แทนที่ N ด้วย bulky group (allyl/cyclopropylmethyl) = Opioid antagonist",
-      "answerImage": "",
+      "answerImage": "images/comp_morphine_codeine_heroin.png",
       "note": "NotebookLM"
     },
     {
@@ -128330,7 +128294,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Antihistamine Gen 2 (Cetirizine): จุดสังเกตทางเคมีใดที่ทำให้ยาไม่ง่วงซึมต่างจาก Gen 1?",
       "questionImage": "images/medchem_cetirizine.png",
       "answer": "มีหมู่ $-\\text{COOH}$ เกิดเป็น Zwitterion ที่มีขั้วสูง (hydrophilic) และ/หรือเป็น substrate ของ P-gp ทำให้ผ่าน BBB เข้าสมองได้น้อยมาก",
-      "answerImage": "",
+      "answerImage": "images/comp_h1_gen1_gen2.png",
       "note": "NotebookLM"
     },
     {
@@ -128354,7 +128318,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "จากโครงสร้าง Corticosteroid (Prednisolone): พันธะคู่ C1–C2 และหมู่ $9\\alpha$-F ส่งผลต่อฤทธิ์ Glucocorticoid vs Mineralocorticoid อย่างไร?",
       "questionImage": "images/medchem_prednisolone.png",
       "answer": "• พันธะคู่ C1–C2: เพิ่มฤทธิ์ต้านอักเสบ และลดฤทธิ์กักเกลือ<br>• เติม $9\\alpha$-F: เพิ่มทั้งฤทธิ์ต้านอักเสบและฤทธิ์กักเกลือ (ต้องเติม $16\\text{-CH}_3$/OH เพื่อลดฤทธิ์กักเกลือ เช่น <b style=\"color:#0284c7;\">Dexamethasone</b>)",
-      "answerImage": "",
+      "answerImage": "images/comp_steroid_prednisolone_dex.png",
       "note": "NotebookLM"
     },
     {
@@ -128366,7 +128330,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Sympathomimetics: โครงสร้าง Catechol ring (3&#039;,4&#039;-di-OH เช่น Epinephrine) vs Non-catechol (Phenylephrine, Terbutaline) มีผลต่อ COMT และระยะเวลาออกฤทธิ์อย่างไร?",
       "questionImage": "images/medchem_epinephrine.png",
       "answer": "Catechol ring ถูกทำลายเร็วด้วย COMT จึงออกฤทธิ์สั้นและไม่เหมาะกิน; Non-catechol ทน COMT ออกฤทธิ์นานกว่า กินได้ และเติม bulky group ที่ N เพิ่มความจำเพาะต่อ $\\beta_2$-receptor",
-      "answerImage": "",
+      "answerImage": "images/comp_catechol_sympathomimetics.png",
       "note": "NotebookLM"
     },
     {
@@ -128894,7 +128858,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ขิง (Zingiber officinale): สารสำคัญ ข้อบ่งใช้เด่นในหญิงตั้งครรภ์ และอันตรกิริยาสำคัญคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Gingerols/Shogaols; ลดคลื่นไส้อาเจียน (ปลอดภัยในหญิงตั้งครรภ์, เมารถ, หลังผ่าตัด) และขับลม; ระวังร่วมกับ Warfarin/Antiplatelets",
-      "answerImage": "",
+      "answerImage": "images/struct_gingerol.png",
       "note": "NotebookLM"
     },
     {
@@ -128906,7 +128870,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "มะขามแขก (Senna spp.): สารสำคัญ <b style=\"color:#dc2626;\">ข้อห้ามใช้</b> และระยะเวลาห้ามใช้ติดต่อกันคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Sennosides (Anthraquinones); ห้ามใช้ในลำไส้อุดตัน/อักเสบ; ห้ามใช้ติดต่อกันเกิน 1–2 สัปดาห์ (เสี่ยงลำไส้ไม่บีบตัวและ Hypokalemia)",
-      "answerImage": "",
+      "answerImage": "images/struct_sennoside_a.png",
       "note": "NotebookLM"
     },
     {
@@ -128918,7 +128882,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "บัวบก (Centella asiatica) และ ว่านหางจระเข้ (Aloe vera): สารสำคัญ ข้อบ่งใช้ และข้อควรระวังต่างกันอย่างไร?",
       "questionImage": "",
       "answer": "บัวบก (Asiaticoside/Madecassoside): สมานแผลไฟไหม้/ลดไข้; ว่านหางจระเข้: วุ้นทาแผลไฟไหม้ (ระวังติดเชื้อจากวุ้นสด), ยางเคี่ยวเป็น &#039;ยาดำ&#039; (Anthraquinones) ใช้เป็นยาระบาย",
-      "answerImage": "",
+      "answerImage": "images/struct_asiaticoside.png",
       "note": "NotebookLM"
     },
     {
@@ -128966,7 +128930,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กวาวเครือขาว (Pueraria candollei) และ มะระขี้นก (Momordica charantia): สารสำคัญ/ฤทธิ์ทางคลินิก และข้อควรระวังคืออะไร?",
       "questionImage": "",
       "answer": "กวาวเครือขาว: สาร Miroestrol/Deoxymiroestrol (Phytoestrogen) ลดอาการวัยทอง; มะระขี้นก: ลดน้ำตาลในเลือด (ระวังในผู้ป่วย G6PD deficiency และเสริมฤทธิ์ยาลดเบาหวาน)",
-      "answerImage": "",
+      "answerImage": "images/struct_puerarin.png",
       "note": "NotebookLM"
     },
     {
@@ -129002,7 +128966,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "St. John&#039;s wort (Hypericum perforatum) มีกลไก Herb–Drug Interaction สำคัญ 2 ข้อใด และห้ามใช้ร่วมกับยาใดบ้าง?",
       "questionImage": "",
       "answer": "1) Strong CYP3A4 &amp; P-gp inducer: ลดระดับยาต้าน HIV, Warfarin, Digoxin, Cyclosporine, ยากันชัก<br>2) เพิ่ม Serotonin: ห้ามร่วมกับ SSRIs, SNRIs, TCAs, MAOIs (เสี่ยง Serotonin syndrome)",
-      "answerImage": "",
+      "answerImage": "images/struct_hyperforin.png",
       "note": "NotebookLM"
     },
     {
@@ -129926,7 +129890,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ชั่งผงยาเม็ด Aspirin ละเอียด 0.5000 g เติม 0.5000 N NaOH ปริมาตร 20.00 mL นำไปต้ม 10 นาทีเพื่อสลาย Ester จากนั้น Back-titrate เบสส่วนเกินด้วย 0.5000 N HCl ใช้ไป 8.95 mL (กำหนด MW Aspirin = 180.16 g/mol)<br> <br> จงคำนวณ % Purity ของ Aspirin?",
       "questionImage": "",
       "answer": "【ปฏิกิริยาเคมี &amp; Stoichiometry】<br> - ปฏิกิริยารวม: 1 mol Aspirin ≡ 2 mol NaOH<br>  (1) สะเทินกรด: R-COOH + OH⁻ → R-COO⁻ + H₂O (ใช้ 1 mol NaOH)<br>  (2) สลายเอสเทอร์: R-OCOCH₃ + OH⁻ → R-OH + CH₃COO⁻ (ใช้ 1 mol NaOH)<br> - การไทเทรตย้อนกลับ: NaOH(ส่วนเกิน) + HCl → NaCl + H₂O (Indicator: Phenolphthalein)<br> <br> 【หลักการ &amp; ทฤษฎี】<br> Aspirin มีหมู่ฟังก์ชัน 2 หมู่ (Carboxylic + Ester) เมื่อต้มกับเบสแก่ NaOH จะเกิด Saponification อย่างสมบูรณ์ ต้องใช้เบส 2 โมลต่อยา 1 โมล จึงใช้เทคนิค Back Titration เพื่อให้ปฏิกิริยาสมบูรณ์ 100%<br> <br> 【ขั้นตอนการคำนวณทีละขั้น】<br> - ขั้นที่ 1: mmol NaOH ทั้งหมดที่เติม = 20.00 mL × 0.5000 mmol/mL = 10.000 mmol<br> - ขั้นที่ 2: mmol HCl ที่ใช้สะเทิน NaOH ส่วนเกิน = 8.95 mL × 0.5000 mmol/mL = 4.475 mmol<br> - ขั้นที่ 3: mmol NaOH สุทธิที่ทำปฏิกิริยากับตัวยา = 10.000 - 4.475 = 5.525 mmol<br> - ขั้นที่ 4: mmol Aspirin ในตัวอย่าง = 5.525 mmol / 2 = 2.7625 mmol (ระวังตัวหาร 2 เสมอ)<br> - ขั้นที่ 5: น้ำหนัก Aspirin บริสุทธิ์ = 2.7625 mmol × 180.16 mg/mmol = 497.692 mg = 0.49769 g<br> - ขั้นที่ 6: % Purity = (0.49769 g / 0.5000 g) × 100 = 99.54% w/w<br> <br> 【สรุปคำตอบ &amp; เกณฑ์ตัดสินมาตรฐาน】<br> ▶ คำตอบสุดท้าย: 99.54% w/w<br> ▶ เกณฑ์เภสัชตำรับ USP: Aspirin Tablets ต้องมีตัวยา 90.0% - 110.0% of labeled claim → ผ่านเกณฑ์มาตรฐาน",
-      "answerImage": "",
+      "answerImage": "images/struct_aspirin.png",
       "note": "Back Titration\n Aspirin Tablets (USP)"
     },
     {
@@ -130034,7 +129998,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ชั่ง Phenobarbital (MW = 232.24 g/mol) หนัก 0.2000 g ละลายใน Dimethylformamide (DMF) 30 mL ไทเทรตด้วย 0.1000 N Sodium Methoxide (CH₃ONa) ใช้ Thymol Blue เป็น Indicator ป้องกันแก๊ส CO₂ ใช้ Titrant ไป 8.55 mL<br> <br> จงหา % Purity ของ Phenobarbital?",
       "questionImage": "",
       "answer": "【ปฏิกิริยาเคมี &amp; Stoichiometry】<br> - ปฏิกิริยา Non-Aqueous Alkalimetry: HA(Phenobarbital) + CH₃O⁻ → A⁻ + CH₃OH<br> - Stoichiometry: 1 mol Phenobarbital ≡ 1 mol CH₃ONa (1:1)<br> - Solvent: Dimethylformamide (DMF) ช่วยดึงโปรตอนออกจากกรดอ่อนมาก<br> - Titrant: 0.1 N CH₃ONa in Methanol/Toluene | Indicator: Thymol Blue (เหลือง → น้ำเงิน)<br> <br> 【หลักการ &amp; ทฤษฎี】<br> Phenobarbital เป็นยากลุ่ม Barbiturate ซึ่งเป็นกรดอ่อนมาก (pKa ~ 7.4) ต้องใช้ตัวทำละลาย Aprotic/Basic เช่น DMF และเบสแก่มาก เช่น Sodium methoxide ในการไทเทรต โดยต้องป้องกันก๊าซ CO₂ จากอากาศไม่ให้ทำปฏิกิริยากับ Titrant<br> <br> 【ขั้นตอนการคำนวณทีละขั้น】<br> - ขั้นที่ 1: mmol CH₃ONa = 8.55 mL × 0.1000 mmol/mL = 0.855 mmol<br> - ขั้นที่ 2: mmol Phenobarbital = 0.855 mmol<br> - ขั้นที่ 3: น้ำหนัก Phenobarbital บริสุทธิ์ = 0.855 mmol × 232.24 mg/mmol = 198.565 mg = 0.19857 g<br> - ขั้นที่ 4: % Purity = (0.19857 g / 0.2000 g) × 100 = 99.28% w/w<br> <br> 【สรุปคำตอบ &amp; เกณฑ์ตัดสินมาตรฐาน】<br> ▶ คำตอบสุดท้าย: 99.28% w/w<br> ▶ เกณฑ์เภสัชตำรับ USP: Phenobarbital Raw Material ต้องมีความบริสุทธิ์ 98.0% - 101.0% w/w → ผ่านเกณฑ์",
-      "answerImage": "",
+      "answerImage": "images/struct_phenobarbital.png",
       "note": "Non-Aqueous Alkalimetry\n Phenobarbital Raw Material"
     },
     {
@@ -131510,7 +131474,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "เมื่อตรวจ IR ของ aspirin พบว่า peak ที่สัมพันธ์กับ ester carbonyl ลดลงอย่างชัดเจน ขณะที่ยังพบสัญญาณของ carboxylic acid อยู่ การเปลี่ยนแปลงนี้ควรสงสัยอะไร",
       "questionImage": "",
       "answer": "ควรสงสัยการ hydrolysis ของ aspirin ไปเป็น salicylic acid เพราะหมู่ ester ถูกตัดออก ทำให้สัญญาณของ ester carbonyl ลดลง",
-      "answerImage": "",
+      "answerImage": "images/struct_aspirin.png",
       "note": ""
     },
     {
@@ -133034,7 +132998,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "<b style=\"color:#dc2626;\">ข้อห้ามใช้</b> Dibasic Calcium Phosphate (DCP / Emcompress) ร่วมกับยาปฏิชีวนะกลุ่มใด?",
       "questionImage": "",
       "answer": "Tetracyclines และ Fluoroquinolones เพราะ $Ca^{2+}$ เกิด Chelation กับยาจนลดการดูดซึม",
-      "answerImage": "",
+      "answerImage": "images/comp_tetracyclines_chelation.png",
       "note": ""
     },
     {
@@ -136358,7 +136322,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[วิเคราะห์สูตรตำรับที่ 8: Cetrimide Antiseptic Cream / Emulsifying Wax]<br> Rx<br>  Cetrimide 5 g<br>  Cetostearyl alcohol 50 g<br>  Liquid paraffin 500 g<br>  Purified water to 1000 g<br> <br> จงระบุ: 1. ชนิดของสารทำอิมัลชันและประจุไฟฟ้า 2. บทบาทหน้าที่ของ Cetostearyl alcohol 3. 🚨 ข้อห้ามใช้และสารที่เข้ากันไม่ได้เด็ดขาด (Incompatibility) ของตำรับนี้?",
       "questionImage": "",
       "answer": "▶ 1. ชนิดและประจุของสารทำอิมัลชัน:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Cetrimide (Cetrimonium bromide): สารลดแรงตึงผิวชนิดประจุบวก (Cationic surfactant)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ชนิดอิมัลชัน: O/W Emulsion (มีคุณสมบัติเป็นทั้ง O/W emulsifier และยาฆ่าเชื้อแบคทีเรีย Antiseptic ในตัว)<br> <br> ▶ 2. บทบาทของ Cetostearyl alcohol:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ทำหน้าที่เป็น Non-ionic emulsion stabilizer และ Thickening agent<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>เมื่อใช้ร่วมกับ Cetrimide จะเกิดเป็น Cetrimide Emulsifying Wax ก่อให้เกิด Complex viscoelastic film หุ้มหยดน้ำมัน ทำให้เนื้อครีมข้นเนียนและคงตัวสูง<br> <br> ▶ 3. 🚨 ข้อห้ามและสารที่เข้ากันไม่ได้เด็ดขาด (Fatal Incompatibilities):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>1. ห้ามผสมกับสารที่มีประจุลบ (Anionic substances) เด็ดขาด: เช่น สบู่โซเดียม/โพแทสเซียม, Sodium lauryl sulfate (SLS), กัมธรรมชาติที่มีประจุลบ (Acacia, Tragacanth, Sodium alginate, Carbomer)<br>  ✦ ผลกระทบ: ประจุบวกของ Cetrimide จะจับกับประจุลบ เกิดการตกตะกอน (Insoluble complex) ทำให้สูญเสียฤทธิ์ฆ่าเชื้อและอิมัลชันแตกตัวทันที<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>2. ข้อควรระวัง: ห้ามใช้กับดวงตาหรือเนื้อเยื่ออ่อนที่บอบบางเพราะสารประจุบวกระคายเคืองสูง",
-      "answerImage": "",
+      "answerImage": "images/struct_cetrimide.png",
       "note": ""
     },
     {
@@ -136394,7 +136358,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Quiz 3 - Slide 1 หน้า 63]<br> สารทำอิมัลชันในข้อใด &quot;ทนกรดได้น้อยที่สุด&quot; (สลายตัวง่ายที่สุดเมื่อเจอสภาวะกรด)?<br> A. Sodium stearate<br> B. Calcium stearate<br> C. Sorbitan monostearate<br> D. Triethanolamine stearate<br> E. Polyoxyethylene sorbitan monostearate",
       "questionImage": "",
       "answer": "▶ เฉลยคำตอบ: ข้อ A. Sodium stearate (สบู่อัลคาไลประจุเดี่ยว)<br> <br> ▶ เหตุผลและการวิเคราะห์ข้อสอบ:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Sodium stearate จัดเป็น Alkali metal soap (สบู่โลหะแอลคาไลประจุเดี่ยว) เมื่ออยู่ในสภาวะกรด (pH ต่ำ) ไอออน H+ ในกรดจะเข้าไปจับกับ Stearate ion ทันที ทำให้เปลี่ยนรูปกลับไปเป็น Free stearic acid (กรดไขมันอิสระที่ไม่ละลายน้ำและไม่มีฤทธิ์ลดแรงตึงผิว) ส่งผลให้อิมัลชันแตกตัวทันที จึงทนกรดได้ต่ำที่สุดในบรรดาตัวเลือกทั้งหมด!<br> <br> ▶ ลำดับความทนกรดของสารทำอิมัลชัน:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>กลุ่ม Non-ionic (ข้อ C: Span 60, ข้อ E: Tween 60) ➔ ทนกรดได้ดีที่สุด เพราะไม่มีประจุ ไม่แตกตัวเป็นไอออน<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Amine soap (ข้อ D: Triethanolamine stearate) ➔ ทนกรดได้ปานกลาง (ทนกว่า Alkali soaps)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Metallic soap (ข้อ B: Calcium stearate) ➔ ทนกรดได้มากกว่าสบู่โซเดียม<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Alkali soap (ข้อ A: Sodium stearate) ➔ ไวต่อกรดมากที่สุด (ทนกรดน้อยที่สุด)",
-      "answerImage": "",
+      "answerImage": "images/struct_sodium_stearate.png",
       "note": ""
     },
     {
@@ -136406,7 +136370,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "[Quiz 4 - Slide 1 หน้า 64]<br> สารทำอิมัลชันในข้อใด &quot;เข้ากันไม่ได้กับสารที่มีประจุลบ&quot; (Incompatible with Anionic substances)?<br> A. Acacia<br> B. Cetrimide<br> C. Sodium stearate<br> D. Sorbitan monostearate<br> E. Polyoxyethylene sorbitan monostearate",
       "questionImage": "",
       "answer": "▶ เฉลยคำตอบ: ข้อ B. Cetrimide (เซทริไมด์)<br> <br> ▶ เหตุผลและการวิเคราะห์ข้อสอบ:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Cetrimide เป็นสารลดแรงตึงผิวกลุ่ม Cationic surfactant (Quaternary ammonium salt) ซึ่งแตกตัวให้ประจุบวก (+) ในสารละลาย<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>🚨 Fatal Incompatibility: เมื่อนำสารประจุบวกมาเจอกับสารประจุลบ (Anionic substances เช่น สบู่, SLS, กัม Acacia/Tragacanth, Sodium alginate, Carbomer) ประจุบวกและลบจะดึงดูดกันทันที เกิดเป็นสารประกอบเชิงซ้อนที่ไม่ละลายน้ำและตกตะกอน (Precipitation / Insoluble complex) ทำให้สูญเสียฤทธิ์ฆ่าเชื้อและอิมัลชันแตกตัวทันที<br> <br> ▶ วิเคราะห์ตัวเลือกอื่น:<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ข้อ A (Acacia) &amp; ข้อ C (Sodium stearate): เป็นสารที่มีประจุลบ จึงเข้ากับสารประจุลบได้<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>ข้อ D (Sorbitan monostearate / Span) &amp; ข้อ E (Polysorbate / Tween): เป็นสารไม่มีประจุ (Non-ionic) เข้ากันได้กับสารเกือบทุกประจุ",
-      "answerImage": "",
+      "answerImage": "images/struct_cetrimide.png",
       "note": ""
     },
     {
@@ -136562,7 +136526,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Carbomer (Carbopol) ต้องปรับสภาวะใดจึงจะพองตัวเกิดความหนืดเป็นเจลใสได้เต็มที่ และข้อควรระวังคืออะไร?",
       "questionImage": "",
       "answer": "ต้อง ปรับค่า pH ด้วยด่าง (Neutralization) เช่น Triethanolamine (TEA) หรือ NaOH ให้ $pH \\approx 6 - 7$ (เพื่อให้หมู่ Carboxylic acid แตกตัวเป็นประจุลบแล้วผลักกันคลายเกลียว)<br>• ข้อควรระวัง: ไวต่อ Electrolyte/เกลือแร่สูง (ถ้ามีไอออนมากความหนืดจะตกทันที)",
-      "answerImage": "",
+      "answerImage": "images/struct_acrylic_acid.png",
       "note": ""
     },
     {
