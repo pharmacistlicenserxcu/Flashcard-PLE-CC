@@ -15708,7 +15708,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15732,7 +15732,7 @@ window.OFFLINE_CARDS = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15756,7 +15756,7 @@ window.OFFLINE_CARDS = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง<br> ▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)",
-      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15768,7 +15768,7 @@ window.OFFLINE_CARDS = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)<br> ▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15876,7 +15876,7 @@ window.OFFLINE_CARDS = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": " ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง<br> แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ",
-      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15900,7 +15900,7 @@ window.OFFLINE_CARDS = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "1. เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)<br> 2. นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก<br> 3. เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง",
-      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15948,7 +15948,7 @@ window.OFFLINE_CARDS = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -15984,7 +15984,7 @@ window.OFFLINE_CARDS = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -16020,7 +16020,7 @@ window.OFFLINE_CARDS = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -16056,7 +16056,7 @@ window.OFFLINE_CARDS = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<br> ▶ TQD: เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state",
-      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -16104,7 +16104,7 @@ window.OFFLINE_CARDS = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039; เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง",
-      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -16812,7 +16812,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-Formoterol):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1-2: สูด Low-dose ICS-formoterol เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-formoterol เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium-dose ICS-formoterol เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-formoterol (MART) + Add-on LAMA / Biologics",
       "answerImage": "",
       "note": ""
@@ -16824,7 +16824,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1: สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 2: สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ<br> <br> ▶ ข้อกำหนดสำคัญ: ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม",
       "answerImage": "",
       "note": ""
@@ -21707,7 +21707,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "ยา Enalapril, Ramipril, Perindopril ต้องเติมหมู่ Ester เข้าไปเพื่อวัตถุประสงค์ใด (เทียบกับ Lisinopril/Captopril)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_lisinopril.png",
       "answer": "เพื่อเพิ่มความละลายในไขมัน (Lipophilicity) ให้ดูดซึมทางเดินอาหารได้ดีขึ้น (จากนั้นถูก Esterase เปลี่ยนเป็นรูปกรดที่ออกฤทธิ์)",
       "answerImage": "",
       "note": ""
@@ -21731,7 +21731,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยา <b style=\"color:#0284c7;\">Amoxicillin</b> จึงดูดซึมทางปากดีกว่า <b style=\"color:#0284c7;\">Ampicillin</b> และทนกรดกระเพาะดีกว่า <b style=\"color:#0284c7;\">Penicillin G</b>?",
-      "questionImage": "",
+      "questionImage": "images/medchem_amoxicillin.png",
       "answer": "หมู่ $-\\text{NH}_2$ (Electron-withdrawing group) ที่ $\\alpha$-carbon ช่วยลดความไวต่อกรดในกระเพาะ และหมู่ $-\\text{OH}$ บนวงเบนซีนของ <b style=\"color:#0284c7;\">Amoxicillin</b> ช่วยเพิ่มการดูดซึม",
       "answerImage": "",
       "note": ""
@@ -21743,7 +21743,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "ความแตกต่างของ Isomer (Stereochemistry): ยา Esomeprazole กับ Omeprazole, และ <b style=\"color:#0284c7;\">Levothyroxine</b> กับ Dextrothyroxine?",
-      "questionImage": "",
+      "questionImage": "images/medchem_esomeprazole.png",
       "answer": "• Esomeprazole = S-isomer ของ Omeprazole (กำจัดช้ากว่า มี Bioavailability สูงกว่า)<br>• <b style=\"color:#0284c7;\">Levothyroxine</b> = L-isomer (รูปที่ออกฤทธิ์ทางชีวภาพของฮอร์โมนไทรอยด์)",
       "answerImage": "",
       "note": ""
@@ -21755,7 +21755,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยา Morphine จึงผ่าน Blood-Brain Barrier (BBB) ได้น้อยกว่า Heroin (Diacetylmorphine)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_heroin.png",
       "answer": "Heroin มีหมู่ Acetyl 2 หมู่แทนที่หมู่ $-\\text{OH}$ ทำให้ละลายในไขมันสูงกว่า Morphine มาก จึงข้าม BBB ได้เร็วกว่า",
       "answerImage": "",
       "note": ""
@@ -21767,7 +21767,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "สาร Metformin มีหมู่ฟังก์ชันใดเป็นโครงสร้างหลัก และเหตุใดจึงมีโอกาสเกิด Lactic acidosis ในผู้ป่วยไตวาย?",
-      "questionImage": "",
+      "questionImage": "images/medchem_metformin.png",
       "answer": "เป็นกลุ่ม Biguanide (ไม่มีการเปลี่ยนแปลงที่ตับ ขับออกทางไต 100% ในรูปเดิม)",
       "answerImage": "",
       "note": ""
@@ -21779,7 +21779,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
-      "questionImage": "",
+      "questionImage": "images/medchem_clavulanic_acid.png",
       "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
       "answerImage": "",
       "note": ""
@@ -21791,7 +21791,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
-      "questionImage": "",
+      "questionImage": "images/medchem_ciprofloxacin.png",
       "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
       "answerImage": "",
       "note": ""
@@ -21803,7 +21803,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
-      "questionImage": "",
+      "questionImage": "images/medchem_rosuvastatin.png",
       "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
       "answerImage": "",
       "note": ""
@@ -21875,7 +21875,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "<b style=\"color:#0284c7;\">Ethambutol</b> มี 3 stereoisomers: รูปใดใช้ออกฤทธิ์ต้านวัณโรค และรูปใดเสี่ยงทำให้เกิดพิษต่อตา (ตาบอด)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_ethambutol.png",
       "answer": "รูปออกฤทธิ์: D-isomer / S,S-(+)-<b style=\"color:#0284c7;\">ethambutol</b>; รูปที่เสี่ยงพิษตาบอด: L-isomer / R,R-(-)-<b style=\"color:#0284c7;\">ethambutol</b> (meso form มีฤทธิ์เพียง 1/16)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -21887,7 +21887,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "คู่ Enantiomer ของ Methadone และ Tramadol รูปใดมีฤทธิ์แรงกว่า และเหตุใด Tramadol จึงขายในรูป Racemate?",
-      "questionImage": "",
+      "questionImage": "images/medchem_tramadol.png",
       "answer": "Methadone: R-enantiomer แรงกว่า; Tramadol: (2R,3R)-(+) แรงกว่า 30 เท่า แต่ขายรูป racemate เพื่อลดผลข้างเคียง (improved tolerability)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -21935,7 +21935,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "Antiviral prodrugs: Valacyclovir, Famciclovir และ Oseltamivir ถูกกระตุ้นในร่างกายด้วยกลไกใด?",
-      "questionImage": "",
+      "questionImage": "images/medchem_aztreonam.png",
       "answer": "ถูก Esterase hydrolyze เป็น active form (โดย Acyclovir/Penciclovir ต้องถูก viral thymidine kinase เติมฟอสเฟตต่อเป็น triphosphate)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -22067,7 +22067,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "จากโครงสร้าง Corticosteroid (Prednisolone): พันธะคู่ C1–C2 และหมู่ $9\\alpha$-F ส่งผลต่อฤทธิ์ Glucocorticoid vs Mineralocorticoid อย่างไร?",
-      "questionImage": "images/medchem_prednisolone.png",
+      "questionImage": "images/medchem_epinephrine.png",
       "answer": "• พันธะคู่ C1–C2: เพิ่มฤทธิ์ต้านอักเสบ และลดฤทธิ์กักเกลือ<br>• เติม $9\\alpha$-F: เพิ่มทั้งฤทธิ์ต้านอักเสบและฤทธิ์กักเกลือ (ต้องเติม $16\\text{-CH}_3$/OH เพื่อลดฤทธิ์กักเกลือ เช่น <b style=\"color:#0284c7;\">Dexamethasone</b>)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -22265,7 +22265,7 @@ window.OFFLINE_CARDS = {
       "question": "ฟ้าทะลายโจร (Andrographis paniculata): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้ที่ออกสอบบ่อยคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Andrographolide; ข้อบ่งใช้: ไข้ เจ็บคอ หวัด ท้องเสียไม่ติดเชื้อ; <b style=\"color:#dc2626;\">ห้ามใช้</b>: หญิงตั้งครรภ์/ให้นมบุตร และเจ็บคอจาก Strep. group A (ตุ่มหนอง/ไข้สูง)",
-      "answerImage": "",
+      "answerImage": "images/herb_andrographolide.png",
       "note": "NotebookLM"
     },
     {
@@ -22277,7 +22277,7 @@ window.OFFLINE_CARDS = {
       "question": "ขมิ้นชัน (Curcuma longa): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้สำคัญคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Curcuminoids; ผงแก้ท้องอืด/โรคกระเพาะ, สารสกัดแก้ข้อเข่าเสื่อม; <b style=\"color:#dc2626;\">ห้ามใช้</b>: ท่อน้ำดีอุดตัน (ระวังนิ่วถุงน้ำดี และหลีกเลี่ยงร่วมกับ NSAIDs/Warfarin)",
-      "answerImage": "",
+      "answerImage": "images/herb_curcumin.png",
       "note": "NotebookLM"
     },
     {
@@ -22289,7 +22289,7 @@ window.OFFLINE_CARDS = {
       "question": "พริก (Capsicum spp.): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้ทาภายนอกคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Capsaicin; ทาบรรเทาปวดข้อ/กล้ามเนื้อ; ห้ามทารอบดวงตา ผิวบอบบาง หรือผิวแตก/มีแผล",
-      "answerImage": "",
+      "answerImage": "images/herb_capsaicin.png",
       "note": "NotebookLM"
     },
     {
@@ -22385,7 +22385,7 @@ window.OFFLINE_CARDS = {
       "question": "ขี้เหล็ก (Senna siamea) และ กระเทียม (Allium sativum): สารสำคัญและข้อควรระวังในการเตรียม/รูปแบบยาคืออะไร?",
       "questionImage": "",
       "answer": "ขี้เหล็ก: สาร Barakol (ช่วยนอนหลับ ต้องต้มใบอ่อน/ดอกก่อนเพื่อลดพิษตับ); กระเทียม: Alliin -&gt; Allicin (ต้องทำเป็น enteric-coated เพราะ Allinase ถูกทำลายที่ $pH &lt; 3.5$)",
-      "answerImage": "",
+      "answerImage": "images/herb_allicin.png",
       "note": "NotebookLM"
     },
     {
@@ -24683,7 +24683,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
+      "questionImage": "",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -24695,7 +24695,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
+      "questionImage": "",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -24707,7 +24707,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
+      "questionImage": "",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -24719,7 +24719,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
+      "questionImage": "",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -24731,7 +24731,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
+      "questionImage": "",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -24743,7 +24743,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
+      "questionImage": "",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -24755,7 +24755,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
+      "questionImage": "",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -24767,7 +24767,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
+      "questionImage": "",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -24973,7 +24973,7 @@ window.OFFLINE_CARDS = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "สมการ Specific Rotation: $[\\alpha]^T_\\lambda = \\frac{\\alpha}{l \\times c}$<br>• $\\alpha$ = observed rotation (องศา)<br>• $l$ = ความยาวหลอด (dm, decimeter = 10 cm)<br>• $c$ = ความเข้มข้น (g/mL หรือ g/100 mL ถ้าใช้สูตร $\\frac{100 \\times \\alpha}{l \\times c}$)",
-      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -32511,7 +32511,7 @@ window.OFFLINE_CARDS = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -51776,7 +51776,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -51800,7 +51800,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -51824,7 +51824,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง<br> ▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)",
-      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -51836,7 +51836,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)<br> ▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -51944,7 +51944,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": " ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง<br> แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ",
-      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -51968,7 +51968,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "1. เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)<br> 2. นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก<br> 3. เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง",
-      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -52016,7 +52016,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -52052,7 +52052,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -52088,7 +52088,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -52124,7 +52124,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<br> ▶ TQD: เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state",
-      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -52172,7 +52172,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039; เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง",
-      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -52878,7 +52878,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-Formoterol):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1-2: สูด Low-dose ICS-formoterol เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-formoterol เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium-dose ICS-formoterol เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-formoterol (MART) + Add-on LAMA / Biologics",
       "answerImage": "",
       "note": ""
@@ -52890,7 +52890,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1: สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 2: สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ<br> <br> ▶ ข้อกำหนดสำคัญ: ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม",
       "answerImage": "",
       "note": ""
@@ -57762,7 +57762,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "ยา Enalapril, Ramipril, Perindopril ต้องเติมหมู่ Ester เข้าไปเพื่อวัตถุประสงค์ใด (เทียบกับ Lisinopril/Captopril)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_lisinopril.png",
       "answer": "เพื่อเพิ่มความละลายในไขมัน (Lipophilicity) ให้ดูดซึมทางเดินอาหารได้ดีขึ้น (จากนั้นถูก Esterase เปลี่ยนเป็นรูปกรดที่ออกฤทธิ์)",
       "answerImage": "",
       "note": ""
@@ -57786,7 +57786,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยา <b style=\"color:#0284c7;\">Amoxicillin</b> จึงดูดซึมทางปากดีกว่า <b style=\"color:#0284c7;\">Ampicillin</b> และทนกรดกระเพาะดีกว่า <b style=\"color:#0284c7;\">Penicillin G</b>?",
-      "questionImage": "",
+      "questionImage": "images/medchem_amoxicillin.png",
       "answer": "หมู่ $-\\text{NH}_2$ (Electron-withdrawing group) ที่ $\\alpha$-carbon ช่วยลดความไวต่อกรดในกระเพาะ และหมู่ $-\\text{OH}$ บนวงเบนซีนของ <b style=\"color:#0284c7;\">Amoxicillin</b> ช่วยเพิ่มการดูดซึม",
       "answerImage": "",
       "note": ""
@@ -57798,7 +57798,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "ความแตกต่างของ Isomer (Stereochemistry): ยา Esomeprazole กับ Omeprazole, และ <b style=\"color:#0284c7;\">Levothyroxine</b> กับ Dextrothyroxine?",
-      "questionImage": "",
+      "questionImage": "images/medchem_esomeprazole.png",
       "answer": "• Esomeprazole = S-isomer ของ Omeprazole (กำจัดช้ากว่า มี Bioavailability สูงกว่า)<br>• <b style=\"color:#0284c7;\">Levothyroxine</b> = L-isomer (รูปที่ออกฤทธิ์ทางชีวภาพของฮอร์โมนไทรอยด์)",
       "answerImage": "",
       "note": ""
@@ -57810,7 +57810,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยา Morphine จึงผ่าน Blood-Brain Barrier (BBB) ได้น้อยกว่า Heroin (Diacetylmorphine)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_heroin.png",
       "answer": "Heroin มีหมู่ Acetyl 2 หมู่แทนที่หมู่ $-\\text{OH}$ ทำให้ละลายในไขมันสูงกว่า Morphine มาก จึงข้าม BBB ได้เร็วกว่า",
       "answerImage": "",
       "note": ""
@@ -57822,7 +57822,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "สาร Metformin มีหมู่ฟังก์ชันใดเป็นโครงสร้างหลัก และเหตุใดจึงมีโอกาสเกิด Lactic acidosis ในผู้ป่วยไตวาย?",
-      "questionImage": "",
+      "questionImage": "images/medchem_metformin.png",
       "answer": "เป็นกลุ่ม Biguanide (ไม่มีการเปลี่ยนแปลงที่ตับ ขับออกทางไต 100% ในรูปเดิม)",
       "answerImage": "",
       "note": ""
@@ -57834,7 +57834,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
-      "questionImage": "",
+      "questionImage": "images/medchem_clavulanic_acid.png",
       "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
       "answerImage": "",
       "note": ""
@@ -57846,7 +57846,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
-      "questionImage": "",
+      "questionImage": "images/medchem_ciprofloxacin.png",
       "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
       "answerImage": "",
       "note": ""
@@ -57858,7 +57858,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
-      "questionImage": "",
+      "questionImage": "images/medchem_rosuvastatin.png",
       "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
       "answerImage": "",
       "note": ""
@@ -57930,7 +57930,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "<b style=\"color:#0284c7;\">Ethambutol</b> มี 3 stereoisomers: รูปใดใช้ออกฤทธิ์ต้านวัณโรค และรูปใดเสี่ยงทำให้เกิดพิษต่อตา (ตาบอด)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_ethambutol.png",
       "answer": "รูปออกฤทธิ์: D-isomer / S,S-(+)-<b style=\"color:#0284c7;\">ethambutol</b>; รูปที่เสี่ยงพิษตาบอด: L-isomer / R,R-(-)-<b style=\"color:#0284c7;\">ethambutol</b> (meso form มีฤทธิ์เพียง 1/16)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -57942,7 +57942,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "คู่ Enantiomer ของ Methadone และ Tramadol รูปใดมีฤทธิ์แรงกว่า และเหตุใด Tramadol จึงขายในรูป Racemate?",
-      "questionImage": "",
+      "questionImage": "images/medchem_tramadol.png",
       "answer": "Methadone: R-enantiomer แรงกว่า; Tramadol: (2R,3R)-(+) แรงกว่า 30 เท่า แต่ขายรูป racemate เพื่อลดผลข้างเคียง (improved tolerability)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -57990,7 +57990,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "Antiviral prodrugs: Valacyclovir, Famciclovir และ Oseltamivir ถูกกระตุ้นในร่างกายด้วยกลไกใด?",
-      "questionImage": "",
+      "questionImage": "images/medchem_aztreonam.png",
       "answer": "ถูก Esterase hydrolyze เป็น active form (โดย Acyclovir/Penciclovir ต้องถูก viral thymidine kinase เติมฟอสเฟตต่อเป็น triphosphate)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -58122,7 +58122,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "จากโครงสร้าง Corticosteroid (Prednisolone): พันธะคู่ C1–C2 และหมู่ $9\\alpha$-F ส่งผลต่อฤทธิ์ Glucocorticoid vs Mineralocorticoid อย่างไร?",
-      "questionImage": "images/medchem_prednisolone.png",
+      "questionImage": "images/medchem_epinephrine.png",
       "answer": "• พันธะคู่ C1–C2: เพิ่มฤทธิ์ต้านอักเสบ และลดฤทธิ์กักเกลือ<br>• เติม $9\\alpha$-F: เพิ่มทั้งฤทธิ์ต้านอักเสบและฤทธิ์กักเกลือ (ต้องเติม $16\\text{-CH}_3$/OH เพื่อลดฤทธิ์กักเกลือ เช่น <b style=\"color:#0284c7;\">Dexamethasone</b>)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -58316,7 +58316,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ฟ้าทะลายโจร (Andrographis paniculata): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้ที่ออกสอบบ่อยคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Andrographolide; ข้อบ่งใช้: ไข้ เจ็บคอ หวัด ท้องเสียไม่ติดเชื้อ; <b style=\"color:#dc2626;\">ห้ามใช้</b>: หญิงตั้งครรภ์/ให้นมบุตร และเจ็บคอจาก Strep. group A (ตุ่มหนอง/ไข้สูง)",
-      "answerImage": "",
+      "answerImage": "images/herb_andrographolide.png",
       "note": "NotebookLM"
     },
     {
@@ -58328,7 +58328,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ขมิ้นชัน (Curcuma longa): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้สำคัญคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Curcuminoids; ผงแก้ท้องอืด/โรคกระเพาะ, สารสกัดแก้ข้อเข่าเสื่อม; <b style=\"color:#dc2626;\">ห้ามใช้</b>: ท่อน้ำดีอุดตัน (ระวังนิ่วถุงน้ำดี และหลีกเลี่ยงร่วมกับ NSAIDs/Warfarin)",
-      "answerImage": "",
+      "answerImage": "images/herb_curcumin.png",
       "note": "NotebookLM"
     },
     {
@@ -58340,7 +58340,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "พริก (Capsicum spp.): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้ทาภายนอกคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Capsaicin; ทาบรรเทาปวดข้อ/กล้ามเนื้อ; ห้ามทารอบดวงตา ผิวบอบบาง หรือผิวแตก/มีแผล",
-      "answerImage": "",
+      "answerImage": "images/herb_capsaicin.png",
       "note": "NotebookLM"
     },
     {
@@ -58436,7 +58436,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ขี้เหล็ก (Senna siamea) และ กระเทียม (Allium sativum): สารสำคัญและข้อควรระวังในการเตรียม/รูปแบบยาคืออะไร?",
       "questionImage": "",
       "answer": "ขี้เหล็ก: สาร Barakol (ช่วยนอนหลับ ต้องต้มใบอ่อน/ดอกก่อนเพื่อลดพิษตับ); กระเทียม: Alliin -&gt; Allicin (ต้องทำเป็น enteric-coated เพราะ Allinase ถูกทำลายที่ $pH &lt; 3.5$)",
-      "answerImage": "",
+      "answerImage": "images/herb_allicin.png",
       "note": "NotebookLM"
     },
     {
@@ -60728,7 +60728,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
+      "questionImage": "",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -60740,7 +60740,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
+      "questionImage": "",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -60752,7 +60752,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
+      "questionImage": "",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -60764,7 +60764,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
+      "questionImage": "",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -60776,7 +60776,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
+      "questionImage": "",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -60788,7 +60788,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
+      "questionImage": "",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -60800,7 +60800,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
+      "questionImage": "",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -60812,7 +60812,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
+      "questionImage": "",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -61018,7 +61018,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "สมการ Specific Rotation: $[\\alpha]^T_\\lambda = \\frac{\\alpha}{l \\times c}$<br>• $\\alpha$ = observed rotation (องศา)<br>• $l$ = ความยาวหลอด (dm, decimeter = 10 cm)<br>• $c$ = ความเข้มข้น (g/mL หรือ g/100 mL ถ้าใช้สูตร $\\frac{100 \\times \\alpha}{l \\times c}$)",
-      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -68542,7 +68542,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -87794,7 +87794,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -87818,7 +87818,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -87842,7 +87842,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง<br> ▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)",
-      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -87854,7 +87854,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)<br> ▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -87962,7 +87962,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": " ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง<br> แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ",
-      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -87986,7 +87986,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "1. เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)<br> 2. นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก<br> 3. เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง",
-      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -88034,7 +88034,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -88070,7 +88070,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -88106,7 +88106,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -88142,7 +88142,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<br> ▶ TQD: เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state",
-      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -88190,7 +88190,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039; เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง",
-      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -88896,7 +88896,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-Formoterol):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1-2: สูด Low-dose ICS-formoterol เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-formoterol เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium-dose ICS-formoterol เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-formoterol (MART) + Add-on LAMA / Biologics",
       "answerImage": "",
       "note": ""
@@ -88908,7 +88908,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
+      "questionImage": "",
       "answer": "▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 1: สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 2: สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 3: สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 4: สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ<br>  <span style=\"color:#64748b; font-weight:bold; margin-right:4px;\">↳</span>Step 5: สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ<br> <br> ▶ ข้อกำหนดสำคัญ: ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม",
       "answerImage": "",
       "note": ""
@@ -93780,7 +93780,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "ยา Enalapril, Ramipril, Perindopril ต้องเติมหมู่ Ester เข้าไปเพื่อวัตถุประสงค์ใด (เทียบกับ Lisinopril/Captopril)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_lisinopril.png",
       "answer": "เพื่อเพิ่มความละลายในไขมัน (Lipophilicity) ให้ดูดซึมทางเดินอาหารได้ดีขึ้น (จากนั้นถูก Esterase เปลี่ยนเป็นรูปกรดที่ออกฤทธิ์)",
       "answerImage": "",
       "note": ""
@@ -93804,7 +93804,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยา <b style=\"color:#0284c7;\">Amoxicillin</b> จึงดูดซึมทางปากดีกว่า <b style=\"color:#0284c7;\">Ampicillin</b> และทนกรดกระเพาะดีกว่า <b style=\"color:#0284c7;\">Penicillin G</b>?",
-      "questionImage": "",
+      "questionImage": "images/medchem_amoxicillin.png",
       "answer": "หมู่ $-\\text{NH}_2$ (Electron-withdrawing group) ที่ $\\alpha$-carbon ช่วยลดความไวต่อกรดในกระเพาะ และหมู่ $-\\text{OH}$ บนวงเบนซีนของ <b style=\"color:#0284c7;\">Amoxicillin</b> ช่วยเพิ่มการดูดซึม",
       "answerImage": "",
       "note": ""
@@ -93816,7 +93816,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "ความแตกต่างของ Isomer (Stereochemistry): ยา Esomeprazole กับ Omeprazole, และ <b style=\"color:#0284c7;\">Levothyroxine</b> กับ Dextrothyroxine?",
-      "questionImage": "",
+      "questionImage": "images/medchem_esomeprazole.png",
       "answer": "• Esomeprazole = S-isomer ของ Omeprazole (กำจัดช้ากว่า มี Bioavailability สูงกว่า)<br>• <b style=\"color:#0284c7;\">Levothyroxine</b> = L-isomer (รูปที่ออกฤทธิ์ทางชีวภาพของฮอร์โมนไทรอยด์)",
       "answerImage": "",
       "note": ""
@@ -93828,7 +93828,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยา Morphine จึงผ่าน Blood-Brain Barrier (BBB) ได้น้อยกว่า Heroin (Diacetylmorphine)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_heroin.png",
       "answer": "Heroin มีหมู่ Acetyl 2 หมู่แทนที่หมู่ $-\\text{OH}$ ทำให้ละลายในไขมันสูงกว่า Morphine มาก จึงข้าม BBB ได้เร็วกว่า",
       "answerImage": "",
       "note": ""
@@ -93840,7 +93840,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "สาร Metformin มีหมู่ฟังก์ชันใดเป็นโครงสร้างหลัก และเหตุใดจึงมีโอกาสเกิด Lactic acidosis ในผู้ป่วยไตวาย?",
-      "questionImage": "",
+      "questionImage": "images/medchem_metformin.png",
       "answer": "เป็นกลุ่ม Biguanide (ไม่มีการเปลี่ยนแปลงที่ตับ ขับออกทางไต 100% ในรูปเดิม)",
       "answerImage": "",
       "note": ""
@@ -93852,7 +93852,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
-      "questionImage": "",
+      "questionImage": "images/medchem_clavulanic_acid.png",
       "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
       "answerImage": "",
       "note": ""
@@ -93864,7 +93864,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
-      "questionImage": "",
+      "questionImage": "images/medchem_ciprofloxacin.png",
       "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
       "answerImage": "",
       "note": ""
@@ -93876,7 +93876,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
-      "questionImage": "",
+      "questionImage": "images/medchem_rosuvastatin.png",
       "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
       "answerImage": "",
       "note": ""
@@ -93948,7 +93948,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "<b style=\"color:#0284c7;\">Ethambutol</b> มี 3 stereoisomers: รูปใดใช้ออกฤทธิ์ต้านวัณโรค และรูปใดเสี่ยงทำให้เกิดพิษต่อตา (ตาบอด)?",
-      "questionImage": "",
+      "questionImage": "images/medchem_ethambutol.png",
       "answer": "รูปออกฤทธิ์: D-isomer / S,S-(+)-<b style=\"color:#0284c7;\">ethambutol</b>; รูปที่เสี่ยงพิษตาบอด: L-isomer / R,R-(-)-<b style=\"color:#0284c7;\">ethambutol</b> (meso form มีฤทธิ์เพียง 1/16)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -93960,7 +93960,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.2 Stereochemistry",
       "track": "Clinic",
       "question": "คู่ Enantiomer ของ Methadone และ Tramadol รูปใดมีฤทธิ์แรงกว่า และเหตุใด Tramadol จึงขายในรูป Racemate?",
-      "questionImage": "",
+      "questionImage": "images/medchem_tramadol.png",
       "answer": "Methadone: R-enantiomer แรงกว่า; Tramadol: (2R,3R)-(+) แรงกว่า 30 เท่า แต่ขายรูป racemate เพื่อลดผลข้างเคียง (improved tolerability)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -94008,7 +94008,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.3 Prodrug & Drug Metabolism",
       "track": "Clinic",
       "question": "Antiviral prodrugs: Valacyclovir, Famciclovir และ Oseltamivir ถูกกระตุ้นในร่างกายด้วยกลไกใด?",
-      "questionImage": "",
+      "questionImage": "images/medchem_aztreonam.png",
       "answer": "ถูก Esterase hydrolyze เป็น active form (โดย Acyclovir/Penciclovir ต้องถูก viral thymidine kinase เติมฟอสเฟตต่อเป็น triphosphate)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -94140,7 +94140,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "17.4 SAR & Drug Design",
       "track": "Clinic",
       "question": "จากโครงสร้าง Corticosteroid (Prednisolone): พันธะคู่ C1–C2 และหมู่ $9\\alpha$-F ส่งผลต่อฤทธิ์ Glucocorticoid vs Mineralocorticoid อย่างไร?",
-      "questionImage": "images/medchem_prednisolone.png",
+      "questionImage": "images/medchem_epinephrine.png",
       "answer": "• พันธะคู่ C1–C2: เพิ่มฤทธิ์ต้านอักเสบ และลดฤทธิ์กักเกลือ<br>• เติม $9\\alpha$-F: เพิ่มทั้งฤทธิ์ต้านอักเสบและฤทธิ์กักเกลือ (ต้องเติม $16\\text{-CH}_3$/OH เพื่อลดฤทธิ์กักเกลือ เช่น <b style=\"color:#0284c7;\">Dexamethasone</b>)",
       "answerImage": "",
       "note": "NotebookLM"
@@ -94334,7 +94334,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ฟ้าทะลายโจร (Andrographis paniculata): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้ที่ออกสอบบ่อยคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Andrographolide; ข้อบ่งใช้: ไข้ เจ็บคอ หวัด ท้องเสียไม่ติดเชื้อ; <b style=\"color:#dc2626;\">ห้ามใช้</b>: หญิงตั้งครรภ์/ให้นมบุตร และเจ็บคอจาก Strep. group A (ตุ่มหนอง/ไข้สูง)",
-      "answerImage": "",
+      "answerImage": "images/herb_andrographolide.png",
       "note": "NotebookLM"
     },
     {
@@ -94346,7 +94346,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ขมิ้นชัน (Curcuma longa): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้สำคัญคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Curcuminoids; ผงแก้ท้องอืด/โรคกระเพาะ, สารสกัดแก้ข้อเข่าเสื่อม; <b style=\"color:#dc2626;\">ห้ามใช้</b>: ท่อน้ำดีอุดตัน (ระวังนิ่วถุงน้ำดี และหลีกเลี่ยงร่วมกับ NSAIDs/Warfarin)",
-      "answerImage": "",
+      "answerImage": "images/herb_curcumin.png",
       "note": "NotebookLM"
     },
     {
@@ -94358,7 +94358,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "พริก (Capsicum spp.): สารสำคัญ ข้อบ่งใช้ และข้อห้ามใช้ทาภายนอกคืออะไร?",
       "questionImage": "",
       "answer": "สารสำคัญ: Capsaicin; ทาบรรเทาปวดข้อ/กล้ามเนื้อ; ห้ามทารอบดวงตา ผิวบอบบาง หรือผิวแตก/มีแผล",
-      "answerImage": "",
+      "answerImage": "images/herb_capsaicin.png",
       "note": "NotebookLM"
     },
     {
@@ -94454,7 +94454,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ขี้เหล็ก (Senna siamea) และ กระเทียม (Allium sativum): สารสำคัญและข้อควรระวังในการเตรียม/รูปแบบยาคืออะไร?",
       "questionImage": "",
       "answer": "ขี้เหล็ก: สาร Barakol (ช่วยนอนหลับ ต้องต้มใบอ่อน/ดอกก่อนเพื่อลดพิษตับ); กระเทียม: Alliin -&gt; Allicin (ต้องทำเป็น enteric-coated เพราะ Allinase ถูกทำลายที่ $pH &lt; 3.5$)",
-      "answerImage": "",
+      "answerImage": "images/herb_allicin.png",
       "note": "NotebookLM"
     },
     {
@@ -96744,7 +96744,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
+      "questionImage": "",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -96756,7 +96756,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
+      "questionImage": "",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -96768,7 +96768,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
+      "questionImage": "",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -96780,7 +96780,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
+      "questionImage": "",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -96792,7 +96792,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
+      "questionImage": "",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -96804,7 +96804,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
+      "questionImage": "",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -96816,7 +96816,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
+      "questionImage": "",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -96828,7 +96828,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
+      "questionImage": "",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -97034,7 +97034,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "สมการ Specific Rotation: $[\\alpha]^T_\\lambda = \\frac{\\alpha}{l \\times c}$<br>• $\\alpha$ = observed rotation (องศา)<br>• $l$ = ความยาวหลอด (dm, decimeter = 10 cm)<br>• $c$ = ความเข้มข้น (g/mL หรือ g/100 mL ถ้าใช้สูตร $\\frac{100 \\times \\alpha}{l \\times c}$)",
-      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -104558,7 +104558,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
+      "answerImage": "",
       "note": ""
     },
     {
