@@ -222,11 +222,14 @@
       </div>
 
       <div class="fe-quick-strip">
-        <button type="button" class="fe-hero-selector-btn" id="feHeroSelectorBtn" onclick="window.FEUI.openModal('barracks')" title="เปิดคลังตัวละคร Hero Compendium">
-          <img id="feSelectorPort" class="fe-pixel" src="" alt="">
-          <span id="feSelectorLabel">Lyn · Myrmidon (5/5)</span>
-          <span class="fe-selector-caret">เปลี่ยนตัว ▾</span>
-        </button>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="fe-hero-selector-btn" id="feHeroSelectorBtn" onclick="window.FEUI.openModal('barracks')" title="เปิดคลังตัวละคร Hero Compendium">
+            <img id="feSelectorPort" class="fe-pixel" src="" alt="">
+            <span id="feSelectorLabel">Lyn · Myrmidon (5/5)</span>
+            <span class="fe-selector-caret">เปลี่ยนตัว ▾</span>
+          </button>
+          <button type="button" class="fe-revive-pill" id="feReviveQuickBtn" onclick="window.FEUI.reviveAllKo()" style="display:none;" title="ใช้ Gold ชุบชีวิตตัวละครที่ KO ทันที"></button>
+        </div>
         <div class="fe-inv-strip" id="feInvStrip"></div>
       </div>
     `;
@@ -307,12 +310,11 @@
 
   function updateExpBar(unit) {
     if (!unit) return;
-    const isMax = unit.lv >= 20;
-    const expVal = isMax ? 100 : Math.max(0, Math.min(100, Number(unit.exp) || 0));
+    const expVal = Math.max(0, Math.min(99, Number(unit.exp) || 0));
     const fill = document.getElementById('fePlayerExpFill');
     const text = document.getElementById('fePlayerExpText');
     if (fill) fill.style.transform = `scaleX(${expVal / 100})`;
-    if (text) text.textContent = isMax ? 'MAX' : `${expVal} / 100`;
+    if (text) text.textContent = `${expVal} / 100`;
   }
 
   function updateHpBarsOnly(unit, enemy, eventTag = '') {
@@ -648,6 +650,18 @@
     if (selPort) selPort.src = resolveImg(hero?.portrait) || '';
     if (selLbl) selLbl.textContent = `${hero?.name || unit.id} · ${uCls?.name || ''} (${state.activeParty.length}/5)`;
 
+    const revBtn = document.getElementById('feReviveQuickBtn');
+    if (revBtn && window.FEProgression?.computeReviveAllCost) {
+      const koUnits = state.units.filter((u) => u.retreated || u.hp <= 0);
+      if (koUnits.length > 0) {
+        const revCost = window.FEProgression.computeReviveAllCost(catalog, koUnits);
+        revBtn.style.display = 'inline-flex';
+        revBtn.innerHTML = `<img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt=""><span>ชุบชีวิต (${koUnits.length}) · ${revCost.toLocaleString()}G</span>`;
+      } else {
+        revBtn.style.display = 'none';
+      }
+    }
+
     const eq = window.FECombat.getEquippedWeapon(catalog, unit);
     const invEl = document.getElementById('feInvStrip');
     if (invEl) {
@@ -791,9 +805,17 @@
     const inParty = curUnit && state.activeParty.includes(curUnit.id);
     const isActive = curUnit && state.activeUnitId === curUnit.id;
     const canDeploy = curUnit && !curUnit.retreated && curUnit.hp > 0;
+    const isKo = curUnit && (curUnit.retreated || curUnit.hp <= 0);
+    const revCost = isKo ? window.FEProgression.computeReviveCost(catalog, curUnit) : 0;
+    const caps = window.FEProgression.getStatCaps(catalog, curCls);
     const sk = catalog.skills?.[curCls?.skill];
     const numStr = `#${String(cur.idx + 1).padStart(3, '0')}`;
     const stats = curUnit ? curUnit.stats : (curCls?.base || {});
+    const fmtPStat = (k, label) => {
+      const v = stats[k] || 0;
+      const capped = curUnit && v >= (caps[k] || 99);
+      return `<div class="fe-pstat"><span>${label}</span><b class="${capped ? 'fe-stat-capped' : ''}" title="${capped ? `เต็มเพดานคลาส (${caps[k]})` : `เพดานคลาส: ${caps[k]}`}">${k === 'hp' && curUnit ? `${curUnit.hp}/${v}` : v}</b></div>`;
+    };
 
     return `
       <div class="fe-podium-stage" id="fePodiumStage">
@@ -823,20 +845,27 @@
 
         <div class="fe-podium-stats-bar">
           <div class="fe-pstat"><span>LV</span><b>${curUnit ? curUnit.lv : 1}</b></div>
-          <div class="fe-pstat"><span>HP</span><b>${curUnit ? `${curUnit.hp}/${curUnit.stats.hp}` : stats.hp}</b></div>
-          <div class="fe-pstat"><span>ATK</span><b>${stats.atk || 0}</b></div>
-          <div class="fe-pstat"><span>SKL</span><b>${stats.skl || 0}</b></div>
-          <div class="fe-pstat"><span>SPD</span><b>${stats.spd || 0}</b></div>
-          <div class="fe-pstat"><span>DEF</span><b>${stats.def || 0}</b></div>
-          <div class="fe-pstat"><span>RES</span><b>${stats.res || 0}</b></div>
+          ${fmtPStat('hp', 'HP')}
+          ${fmtPStat('atk', 'ATK')}
+          ${fmtPStat('skl', 'SKL')}
+          ${fmtPStat('spd', 'SPD')}
+          ${fmtPStat('def', 'DEF')}
+          ${fmtPStat('res', 'RES')}
           <div class="fe-pstat skill"><span>SKILL</span><b>${esc(sk?.name || '-')}</b></div>
         </div>
 
         <div class="fe-podium-actions">
           ${curUnit ? `
-            <button type="button" class="fe-btn-sm green" ${(!canDeploy || isActive) ? 'disabled' : ''} onclick="window.FEUI.deployHero('${curUnit.id}')">
-              ${isActive ? 'ลงสนามอยู่แล้ว' : (canDeploy ? 'ส่งลงสนาม' : 'HP หมด')}
-            </button>
+            ${isKo ? `
+              <button type="button" class="fe-revive-pill" onclick="window.FEUI.reviveHero('${curUnit.id}')">
+                <img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt="">
+                <span>ชุบชีวิต (${revCost.toLocaleString()}G)</span>
+              </button>
+            ` : `
+              <button type="button" class="fe-btn-sm green" ${(!canDeploy || isActive) ? 'disabled' : ''} onclick="window.FEUI.deployHero('${curUnit.id}')">
+                ${isActive ? 'ลงสนามอยู่แล้ว' : 'ส่งลงสนาม'}
+              </button>
+            `}
             <button type="button" class="fe-btn-sm ${inParty ? 'gold' : 'sec'}" onclick="window.FEUI.togglePartyMember('${curUnit.id}')">
               ${inParty ? 'อยู่ในทีมหลัก (5 คน)' : '+ ใส่ทีมหลัก'}
             </button>
@@ -948,11 +977,14 @@
         }
       }
 
+      const koUnits = state.units.filter((u) => u.retreated || u.hp <= 0);
+      const koAllCost = koUnits.length ? window.FEProgression.computeReviveAllCost(catalog, koUnits) : 0;
       let html = `
         <div class="fe-tabs" style="align-items:center;">
           <button type="button" class="fe-tab-btn ${dexMode === 'story' ? 'active' : ''}" onclick="window.FEUI.setDexMode('story')">Story Roster (${catalog.heroes.length} คลาสไม่ซ้ำ)</button>
           <button type="button" class="fe-tab-btn ${dexMode === 'vault' ? 'active' : ''}" onclick="window.FEUI.setDexMode('vault')">Vault ทั้งหมด (${totalVault})</button>
-          <div style="margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;">
+          <div style="margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            ${koUnits.length ? `<button type="button" class="fe-revive-pill" onclick="window.FEUI.reviveAllKo()"><img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt=""><span>ชุบทั้งหมด (${koUnits.length} · ${koAllCost.toLocaleString()}G)</span></button>` : ''}
             ${dexMode === 'story' ? `
               <button type="button" class="fe-btn-sm ${dexView === 'podium' ? 'gold' : 'sec'}" onclick="window.FEUI.setDexView('podium')">Podium</button>
               <button type="button" class="fe-btn-sm ${dexView === 'grid' ? 'gold' : 'sec'}" onclick="window.FEUI.setDexView('grid')">Grid</button>
@@ -1122,6 +1154,9 @@
       const inParty = state.activeParty.includes(unit.id);
       const isActive = state.activeUnitId === unit.id;
       const canDeploy = !unit.retreated && unit.hp > 0;
+      const isUnitKo = unit.retreated || unit.hp <= 0;
+      const revCost = isUnitKo ? window.FEProgression.computeReviveCost(catalog, unit) : 0;
+      const caps = window.FEProgression.getStatCaps(catalog, cls);
       const eq = window.FECombat.getEquippedWeapon(catalog, unit);
       const fc = window.FECombat.getBattleForecast(catalog, unit, state.currentEnemy, state.combo || 0);
       const gifSrc = cls?.previewGif ? resolveImg(cls.previewGif) : '';
@@ -1143,23 +1178,30 @@
 
       if (statusPage === 1) {
         const sk = catalog.skills?.[cls.skill];
+        const sCell = (lbl, k) => {
+          const val = unit.stats[k] || 0;
+          const cap = caps[k] || 30;
+          const isCap = val >= cap;
+          return `<div class="fe-gba-stat-item"><span class="lbl">${lbl}</span><span class="val ${isCap ? 'fe-stat-capped' : ''}">${val}<small style="opacity:0.6;font-size:0.78em;">/${cap}</small></span></div>`;
+        };
         rightContent += `
           <div class="fe-gba-stat-grid">
-            <div class="fe-gba-stat-item"><span class="lbl">Str</span><span class="val">${unit.stats.atk}</span></div>
+            ${sCell('Str', 'atk')}
             <div class="fe-gba-stat-item"><span class="lbl">Kills</span><span class="val">${unit.kills}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">Mag</span><span class="val">${unit.stats.atk}</span></div>
+            ${sCell('Mag', 'atk')}
             <div class="fe-gba-stat-item"><span class="lbl">Wins</span><span class="val">${unit.wins}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">Skill</span><span class="val">${unit.stats.skl}</span></div>
+            ${sCell('Skill', 'skl')}
             <div class="fe-gba-stat-item"><span class="lbl">Tier</span><span class="val">${cls.tier}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">Spd</span><span class="val">${unit.stats.spd}</span></div>
+            ${sCell('Spd', 'spd')}
             <div class="fe-gba-stat-item"><span class="lbl">Join</span><span class="val">Ch.${unit.chapterRecruited}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">Luck</span><span class="val">${unit.stats.lck}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">Cond</span><span class="val">${unit.retreated ? 'KO' : 'Ready'}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">Def</span><span class="val">${unit.stats.def}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">Res</span><span class="val">${unit.stats.res}</span></div>
-            <div class="fe-gba-stat-item"><span class="lbl">HP</span><span class="val">${unit.stats.hp}</span></div>
+            ${sCell('Luck', 'lck')}
+            <div class="fe-gba-stat-item"><span class="lbl">Cond</span><span class="val" style="${unit.retreated ? 'color:#f87171;' : ''}">${unit.retreated ? 'KO' : 'Ready'}</span></div>
+            ${sCell('Def', 'def')}
+            <div class="fe-gba-stat-item"><span class="lbl">Res</span><span class="val ${unit.stats.res >= caps.res ? 'fe-stat-capped' : ''}">${unit.stats.res}<small style="opacity:0.6;font-size:0.78em;">/${caps.res}</small></span></div>
+            ${sCell('HP', 'hp')}
             <div class="fe-gba-stat-item"><span class="lbl">EXP</span><span class="val">${unit.exp}/100</span></div>
           </div>
+          <div style="font-size:11px;color:#94a3b8;">ค่าพลัง <span class="fe-stat-capped" style="font-weight:700;">สีเขียว</span> = เต็มเพดานคลาส (เลเวลอัปต่อได้ไม่จำกัด · เปลี่ยนคลาสเพื่อปลดเพดาน Stat)</div>
           <div style="font-size:12px;color:#cbd5e1;line-height:1.5;">${esc(hero.bio)}</div>
           <div>
             <div style="font-size:12px;font-weight:700;color:#fde68a;margin-bottom:4px;">Class Skill</div>
@@ -1222,7 +1264,8 @@
       bodyEl.innerHTML = `
         <div class="fe-tabs" style="align-items:center;">
           <button type="button" class="fe-btn-sm sec" onclick="window.FEUI.openModal('barracks')">← Hero Compendium</button>
-          <div style="margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;">
+          <div style="margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            ${isUnitKo ? `<button type="button" class="fe-revive-pill" onclick="window.FEUI.reviveHero('${unit.id}')"><img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt=""><span>ชุบชีวิต (${revCost.toLocaleString()}G)</span></button>` : ''}
             <button type="button" class="fe-btn-sm ${inParty ? 'gold' : 'sec'}" onclick="window.FEUI.togglePartyMember('${unit.id}')">${inParty ? 'ในทีม ✓' : '+ ใส่ทีม 5 คน'}</button>
             <button type="button" class="fe-btn-sm green" ${(!canDeploy || isActive) ? 'disabled' : ''} onclick="window.FEUI.deployHero('${unit.id}')">${isActive ? 'ลงสนามอยู่' : (canDeploy ? 'ส่งลงสนาม' : 'HP หมด')}</button>
           </div>
@@ -1479,7 +1522,7 @@
     closeModal,
     openActiveProfile() {
       const st = ctxRef?.getState();
-      if (st) openStatus(st.activeUnitId);
+      if (st) window.FEUI.openStatus(st.activeUnitId);
     },
     openStatus(uid) {
       statusPage = 1;
@@ -1515,7 +1558,7 @@
       if (targetIdx === podiumIndex) {
         const list = getFilteredStoryHeroes(ctxRef.catalog, ctxRef.getState());
         const item = list[targetIdx];
-        if (item?.unit) openStatus(item.unit.id);
+        if (item?.unit) window.FEUI.openStatus(item.unit.id);
         return;
       }
       podiumIndex = targetIdx;
@@ -1606,9 +1649,38 @@
     toggleCollapse() {
       const el = document.getElementById('feBattleArena');
       if (!el) return;
-      el.classList.toggle('collapsed');
+      const collapsed = el.classList.toggle('collapsed');
+      document.body.classList.toggle('fe-arena-collapsed', collapsed);
       const btn = document.getElementById('feCollapseBtn');
-      if (btn) btn.textContent = el.classList.contains('collapsed') ? '▸' : '▾';
+      if (btn) btn.textContent = collapsed ? '▸' : '▾';
+    },
+    reviveHero(uid) {
+      const st = ctxRef.getState();
+      const res = window.FEProgression.reviveUnit(ctxRef.catalog, st, uid);
+      if (!res.ok) {
+        if (window.FEAudio) window.FEAudio.play('cancel');
+        showToast('ไม่สามารถชุบชีวิตได้', res.msg);
+        return;
+      }
+      if (window.FEAudio) window.FEAudio.play('heal');
+      const unit = st.units.find((u) => u.id === uid);
+      const h = window.FEProgression.resolveCatalogHeroAndClass(ctxRef.catalog, unit)?.hero;
+      showToast('ชุบชีวิตสำเร็จ', `ฟื้นคืนชีพ <b>${esc(h?.name || uid)}</b> HP เต็มแล้ว (-${res.cost.toLocaleString()}G)`);
+      ctxRef.saveAndRefresh();
+      if (activeModal) renderModalContent();
+    },
+    reviveAllKo() {
+      const st = ctxRef.getState();
+      const res = window.FEProgression.reviveAllKoUnits(ctxRef.catalog, st);
+      if (!res.ok) {
+        if (window.FEAudio) window.FEAudio.play('cancel');
+        showToast('ไม่สามารถชุบชีวิตได้', res.msg);
+        return;
+      }
+      if (window.FEAudio) window.FEAudio.play('heal');
+      showToast('ชุบชีวิตทีมสำเร็จ', res.msg);
+      ctxRef.saveAndRefresh();
+      if (activeModal) renderModalContent();
     },
     quickUseOrEquip(slotIdx) {
       const st = ctxRef.getState();

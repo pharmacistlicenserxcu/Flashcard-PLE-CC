@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <!-- KaTeX Math Equation Engine (Local Offline PWA) -->
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
-  <link rel="stylesheet" href="assets/fe/fe-mode.css?v=15">
+  <link rel="stylesheet" href="assets/fe/fe-mode.css?v=16">
   <script src="vendor/katex/katex.min.js"></script>
   <script src="vendor/katex/auto-render.min.js"></script>
   <style>
@@ -123,10 +123,10 @@
       .kbd-hints-bar { display: none !important; }
       .study-viewport { padding: 8px 12px 14px !important; }
       .topbar { padding: 10px 12px !important; }
-      .card { min-height: 320px !important; }
-      .card-face { padding: 18px 16px !important; }
-      .question-text { font-size: clamp(16.5px, 4.3vw, 18.5px) !important; line-height: 1.6 !important; }
-      .answer-text { font-size: clamp(15px, 3.9vw, 16.5px) !important; line-height: 1.65 !important; }
+      .card { min-height: clamp(360px, 46dvh, 480px) !important; }
+      .card-face { padding: 16px 15px 12px !important; }
+      .question-text { font-size: clamp(16.5px, 4.3vw, 19px) !important; line-height: 1.6 !important; }
+      .answer-text { font-size: clamp(15px, 3.9vw, 16.8px) !important; line-height: 1.65 !important; }
       .action-btn { height: auto !important; min-height: 48px !important; padding: 12px 14px !important; font-size: clamp(14px, 3.7vw, 15px) !important; border-radius: 13px !important; white-space: normal !important; }
       .study-mode-segmented { margin: 4px auto 6px !important; }
       .sm-seg-btn { padding: 6px 8px !important; font-size: 12px !important; }
@@ -483,7 +483,7 @@
     }
     
     .card-wrap {
-      width: 100%; flex: 1; display: flex; align-items: stretch; min-height: 320px;
+      width: 100%; flex: 1; display: flex; align-items: stretch; min-height: clamp(380px, 50dvh, 560px);
       perspective: 1200px;
       touch-action: pan-y;
       position: relative;
@@ -525,7 +525,7 @@
     }
 
     .card {
-      width: 100%; border-radius: var(--r-lg); cursor: grab; position: relative;
+      width: 100%; min-height: inherit; border-radius: var(--r-lg); cursor: grab; position: relative;
       transform-style: preserve-3d;
       -webkit-transform-style: preserve-3d;
       transition: transform 0.42s cubic-bezier(0.4, 0.2, 0.2, 1), box-shadow 0.2s, border-color 0.2s;
@@ -558,8 +558,8 @@
       position: absolute; inset: 0; border-radius: var(--r-lg);
       backface-visibility: hidden; -webkit-backface-visibility: hidden;
       transform: translateZ(1px); /* Prevent 3D Z-fighting on GPU */
-      overflow-y: auto; display: flex; flex-direction: column;
-      padding: 22px 20px;
+      overflow: hidden; display: flex; flex-direction: column;
+      padding: 18px 22px 14px;
     }
     .card-face-front {
       background: var(--card); border: 1px solid var(--border);
@@ -597,38 +597,69 @@
     .dot-today { background: var(--clinic); }
     .dot-new { background: var(--border); }
 
-    .card-img-wrap { display: none; text-align: center; margin: 6px 0 10px; flex-shrink: 0; }
+    .card-img-wrap { display: none; text-align: center; margin: 2px 0 4px; flex-shrink: 0; }
     .card-img-wrap.show { display: block; }
-    .card-img { max-width: 100%; max-height: 200px; border-radius: 10px; border: 1px solid var(--border); object-fit: contain; }
+    .card-img { max-width: 100%; max-height: clamp(175px, 28vh, 270px); border-radius: 10px; border: 1px solid var(--border); object-fit: contain; }
 
+    .card-scroll {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      padding: 4px 4px 8px;
+      scrollbar-width: thin;
+      overscroll-behavior: contain;
+    }
+    .card-scroll-inner {
+      margin: auto 0;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
     .card-body {
-      flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      text-align: center; padding: 8px 0; min-height: 0;
+      flex: 0 0 auto; width: 100%; display: flex; flex-direction: column; align-items: center;
+      text-align: center; padding: 2px 0;
     }
     .question-text {
-      font-size: clamp(16.5px, 2.2vw, 19px);
+      font-size: clamp(17px, 1.7vw, 21px);
       font-weight: 700;
       line-height: 1.65;
       color: var(--ink);
       width: 100%;
-      margin: auto 0;
+      margin: 0;
       overflow-wrap: break-word;
       word-break: normal;
       white-space: pre-line;
       text-align: center;
     }
     
-    .answer-block { display: none; text-align: left; width: 100%; margin: auto 0; animation: fadeInAnswer 0.22s cubic-bezier(0.2, 0.9, 0.3, 1); }
+    .answer-block { display: none; text-align: left; width: 100%; margin: 0; animation: fadeInAnswer 0.22s cubic-bezier(0.2, 0.9, 0.3, 1); }
     .answer-block.show { display: block; }
     @keyframes fadeInAnswer { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
     .answer-label { display: none; }
     .answer-text {
-      font-size: clamp(15px, 1.9vw, 16.5px);
-      line-height: 1.65;
+      font-size: clamp(15.5px, 1.45vw, 17.5px);
+      line-height: 1.68;
       color: var(--ink);
       font-weight: 500;
       overflow-wrap: break-word;
       word-break: normal;
+    }
+    .flip-hint {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding-top: 10px;
+      margin-top: 6px;
+      border-top: 1px solid rgba(148, 163, 184, 0.24);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-soft);
     }
 
 
@@ -1595,7 +1626,7 @@
         <div class="card-wrap">
           <div class="swipe-action-badge left-badge" id="swipeLeftBadge"></div>
           <div class="swipe-action-badge right-badge" id="swipeRightBadge"></div>
-          <div class="card" id="flashcard" onclick="flipCard()" style="min-height:320px;">
+          <div class="card" id="flashcard" onclick="flipCard()">
 
             <!-- ── FRONT FACE (Question) ── -->
             <div class="card-face card-face-front">
@@ -1613,12 +1644,16 @@
                 </div>
               </div>
 
-              <div class="card-img-wrap" id="qImgWrap">
-                <img class="card-img" id="qImg" src="" alt="รูปคำถาม" onclick="openImgLightbox(this.src, event)">
-              </div>
+              <div class="card-scroll">
+                <div class="card-scroll-inner">
+                  <div class="card-img-wrap" id="qImgWrap">
+                    <img class="card-img" id="qImg" src="" alt="รูปคำถาม" onclick="openImgLightbox(this.src, event)">
+                  </div>
 
-              <div class="card-body">
-                <div class="question-text" id="questionText">กำลังโหลด...</div>
+                  <div class="card-body">
+                    <div class="question-text" id="questionText">กำลังโหลด...</div>
+                  </div>
+                </div>
               </div>
 
               <div class="flip-hint" id="flipHint">
@@ -1639,15 +1674,19 @@
                 </div>
               </div>
 
-              <div class="card-img-wrap" id="aImgWrap">
-                <img class="card-img" id="aImg" src="" alt="รูปคำตอบ" onclick="openImgLightbox(this.src, event)">
-              </div>
+              <div class="card-scroll">
+                <div class="card-scroll-inner">
+                  <div class="card-img-wrap" id="aImgWrap">
+                    <img class="card-img" id="aImg" src="" alt="รูปคำตอบ" onclick="openImgLightbox(this.src, event)">
+                  </div>
 
-              <div class="card-body" style="padding: 8px 0;">
-                <div class="answer-block show" id="answerBlock">
-                  <div class="answer-label">คำตอบ</div>
-                  <div class="card-img-wrap" id="aImgWrap2" style="display:none;"></div>
-                  <div class="answer-text" id="answerText"></div>
+                  <div class="card-body">
+                    <div class="answer-block show" id="answerBlock">
+                      <div class="answer-label">คำตอบ</div>
+                      <div class="card-img-wrap" id="aImgWrap2" style="display:none;"></div>
+                      <div class="answer-text" id="answerText"></div>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -6638,15 +6677,15 @@ window.google.script.run = (function() {
 </script>
 
 <!-- Fire Emblem GBA Gamification Modules -->
-<script defer src="assets/fe/fe-catalog-data.js?v=15"></script>
-<script defer src="assets/fe/fe-full-repo-index.js?v=15"></script>
-<script defer src="assets/fe/fe-audio.js?v=15"></script>
-<script defer src="assets/fe/fe-cloud.js?v=15"></script>
-<script defer src="assets/fe/fe-engine.js?v=15"></script>
-<script defer src="assets/fe/fe-combat.js?v=15"></script>
-<script defer src="assets/fe/fe-progression.js?v=15"></script>
-<script defer src="assets/fe/fe-ui.js?v=15"></script>
-<script defer src="assets/fe/fe-mode.js?v=15"></script>
+<script defer src="assets/fe/fe-catalog-data.js?v=16"></script>
+<script defer src="assets/fe/fe-full-repo-index.js?v=16"></script>
+<script defer src="assets/fe/fe-audio.js?v=16"></script>
+<script defer src="assets/fe/fe-cloud.js?v=16"></script>
+<script defer src="assets/fe/fe-engine.js?v=16"></script>
+<script defer src="assets/fe/fe-combat.js?v=16"></script>
+<script defer src="assets/fe/fe-progression.js?v=16"></script>
+<script defer src="assets/fe/fe-ui.js?v=16"></script>
+<script defer src="assets/fe/fe-mode.js?v=16"></script>
 
 </body>
 </html>

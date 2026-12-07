@@ -392,29 +392,81 @@
     };
   }
 
+  const STAT_KEYS = ['hp', 'atk', 'skl', 'spd', 'lck', 'def', 'res'];
+
+  function getStatCaps(catalog, unitOrClass) {
+    const cls = unitOrClass && unitOrClass.base
+      ? unitOrClass
+      : resolveCatalogHeroAndClass(catalog, unitOrClass)?.cls;
+    const tier = cls?.tier || 1;
+    const key = `${cls?.id || ''} ${cls?.name || ''}`.toLowerCase();
+
+    if (tier <= 1) {
+      return { hp: 60, atk: 20, skl: 20, spd: 20, lck: 30, def: 20, res: 20 };
+    }
+    if (tier === 2) {
+      if (/swordmaster|assassin|rogue|blader|samurai|ronin|lyn|eirika|lucina|marth|miku|kitsune|muse/.test(key)) {
+        return { hp: 60, atk: 24, skl: 29, spd: 30, lck: 30, def: 22, res: 23 };
+      }
+      if (/berserker|zerker|warrior|hero|hector|gladiator|oni|greil|edelgard/.test(key)) {
+        return { hp: 60, atk: 30, skl: 27, spd: 26, lck: 30, def: 25, res: 22 };
+      }
+      if (/general|great_knight|heavy|oswin/.test(key)) {
+        return { hp: 60, atk: 29, skl: 26, spd: 24, lck: 30, def: 30, res: 25 };
+      }
+      if (/wyvern|falco|pegas|griffon|harrier|camilla|arbalest|sky_wrench/.test(key)) {
+        return { hp: 60, atk: 27, skl: 26, spd: 28, lck: 30, def: 27, res: 24 };
+      }
+      if (/sniper|ranger|nomad|bow/.test(key)) {
+        return { hp: 60, atk: 25, skl: 30, spd: 28, lck: 30, def: 24, res: 24 };
+      }
+      if (/sage|bishop|druid|valkyrie|mage|summoner|arcanist|witch|miko|angel|diviner|tamamo|micaiah|celica|court_mage|magus|rose_lord/.test(key)) {
+        return { hp: 60, atk: 28, skl: 27, spd: 26, lck: 30, def: 22, res: 30 };
+      }
+      return { hp: 60, atk: 26, skl: 27, spd: 26, lck: 30, def: 25, res: 25 };
+    }
+    // Tier 3 (Radiant Dawn / Overclass caps)
+    if (/trueblade|sephiroth|artoria/.test(key)) {
+      return { hp: 70, atk: 34, skl: 40, spd: 40, lck: 40, def: 28, res: 28 };
+    }
+    if (/baron|sentinel|vanguard|mahout|heracles|zephiel|greil|heavy_infantry|harbinger/.test(key)) {
+      return { hp: 80, atk: 40, skl: 34, spd: 32, lck: 40, def: 40, res: 30 };
+    }
+    if (/archsage|necromancer|oracle|dragon|grima/.test(key)) {
+      return { hp: 75, atk: 40, skl: 36, spd: 35, lck: 40, def: 32, res: 40 };
+    }
+    return { hp: 75, atk: 36, skl: 40, spd: 38, lck: 40, def: 34, res: 34 };
+  }
+
   function grantExpAndLevelUp(catalog, unit, expAmount) {
     const cls = resolveCatalogHeroAndClass(catalog, unit).cls;
     const growths = cls?.growth || { hp: 70, atk: 50, skl: 50, spd: 50, lck: 40, def: 35, res: 30 };
+    const caps = getStatCaps(catalog, cls);
     unit.exp += expAmount;
     const levelUps = [];
-    while (unit.exp >= 100 && unit.lv < 20) {
+    while (unit.exp >= 100) {
       unit.exp -= 100;
       const oldLv = unit.lv;
       const oldStats = cloneStats(unit.stats);
       unit.lv += 1;
       const gains = {};
-      for (const stat of ['hp', 'atk', 'skl', 'spd', 'lck', 'def', 'res']) {
+      for (const stat of STAT_KEYS) {
+        const cap = caps[stat] || 30;
+        if ((unit.stats[stat] || 0) >= cap) continue;
         const rate = growths[stat] || 40;
         const inc = Math.random() * 100 < rate ? 1 : 0;
         if (inc > 0) {
-          unit.stats[stat] += inc;
-          gains[stat] = inc;
+          const nextVal = Math.min(cap, (unit.stats[stat] || 0) + inc);
+          const actual = nextVal - (unit.stats[stat] || 0);
+          if (actual > 0) {
+            unit.stats[stat] = nextVal;
+            gains[stat] = actual;
+          }
         }
       }
-      if (gains.hp) unit.hp = Math.min(unit.stats.hp, unit.hp + gains.hp);
-      levelUps.push({ oldLv, lv: unit.lv, oldStats, newStats: cloneStats(unit.stats), gains });
+      if (gains.hp && !unit.retreated) unit.hp = Math.min(unit.stats.hp, unit.hp + gains.hp);
+      levelUps.push({ oldLv, lv: unit.lv, oldStats, newStats: cloneStats(unit.stats), gains, caps });
     }
-    if (unit.lv >= 20) unit.exp = 0;
     return levelUps;
   }
 
@@ -535,13 +587,17 @@
     unit.classId = newCls.id;
     unit.lv = 1;
     unit.exp = 0;
-    unit.stats.hp += 3;
-    unit.stats.atk += 2;
-    unit.stats.skl += 2;
-    unit.stats.spd += 2;
-    unit.stats.def += 2;
-    unit.stats.res += 2;
+    const newCaps = getStatCaps(catalog, newCls);
+    const promoAdds = { hp: 3, atk: 2, skl: 2, spd: 2, def: 2, res: 2 };
+    const actualGains = { hp: 0, atk: 0, skl: 0, spd: 0, def: 0, res: 0 };
+    for (const [k, add] of Object.entries(promoAdds)) {
+      const prev = unit.stats[k] || 0;
+      const next = Math.min(newCaps[k] || 40, prev + add);
+      unit.stats[k] = next;
+      actualGains[k] = Math.max(0, next - prev);
+    }
     unit.hp = unit.stats.hp;
+    unit.retreated = false;
     unit.wexp = unit.wexp || {};
     for (const wt of newCls.weaponTypes) {
       unit.wexp[wt] = Math.max(unit.wexp[wt] || 0, newCls.tier >= 3 ? 75 : 40);
@@ -552,7 +608,7 @@
       newClassId: newCls.id,
       oldClassName: oldCls.name,
       newClassName: newCls.name,
-      gains: { hp: 3, atk: 2, skl: 2, spd: 2, def: 2, res: 2 },
+      gains: actualGains,
     };
   }
 
@@ -633,22 +689,44 @@
 
     if (def.kind === 'booster') {
       const statKey = def.type;
+      const caps = getStatCaps(catalog, unit);
       if (statKey === 'all') {
-        ['hp', 'atk', 'skl', 'spd', 'lck', 'def', 'res'].forEach((k) => {
-          unit.stats[k] = (unit.stats[k] || 0) + def.mt;
+        let boostedCount = 0;
+        STAT_KEYS.forEach((k) => {
+          const cap = caps[k] || 30;
+          const prev = unit.stats[k] || 0;
+          if (prev < cap) {
+            const next = Math.min(cap, prev + def.mt);
+            if (next > prev) {
+              if (k === 'hp') {
+                unit.hp = Math.max(0, unit.hp) + (next - prev);
+                if (unit.hp > 0) unit.retreated = false;
+              }
+              unit.stats[k] = next;
+              boostedCount += 1;
+            }
+          }
         });
-        unit.hp = Math.max(0, unit.hp) + def.mt;
-        if (unit.hp > 0) unit.retreated = false;
+        if (boostedCount === 0) {
+          return { ok: false, msg: 'ค่าพลังทุกช่องเต็มเพดานคลาสนี้แล้ว (เปลี่ยนคลาสเพื่อปลดเพดาน Stat!)' };
+        }
         arr.splice(slotIdx, 1);
-        return { ok: true, kind: 'booster', msg: `${def.name}: ทุกสเตตัส +${def.mt} ถาวร!` };
+        return { ok: true, kind: 'booster', msg: `${def.name}: ทุกสเตตัสที่ยังไม่เต็ม +${def.mt} ถาวร!` };
       }
-      unit.stats[statKey] = (unit.stats[statKey] || 0) + def.mt;
+      const cap = caps[statKey] || 30;
+      const prev = unit.stats[statKey] || 0;
+      if (prev >= cap) {
+        return { ok: false, msg: `${statKey.toUpperCase()} เต็มเพดานคลาสนี้แล้ว (${cap})` };
+      }
+      const next = Math.min(cap, prev + def.mt);
+      const gained = next - prev;
+      unit.stats[statKey] = next;
       if (statKey === 'hp') {
-        unit.hp = Math.max(0, unit.hp) + def.mt;
+        unit.hp = Math.max(0, unit.hp) + gained;
         if (unit.hp > 0) unit.retreated = false;
       }
       arr.splice(slotIdx, 1);
-      return { ok: true, kind: 'booster', msg: `${def.name}: ${statKey.toUpperCase()} +${def.mt} ถาวร!` };
+      return { ok: true, kind: 'booster', msg: `${def.name}: ${statKey.toUpperCase()} +${gained} ถาวร!` };
     }
 
     if (def.kind === 'repair') {
@@ -693,6 +771,52 @@
     return { ok: true, unit, msg: `Recruit สำเร็จ${cost ? ` (-${cost}G)` : ' (Sandbox ฟรี)'}!` };
   }
 
+  function computeReviveCost(catalog, unit) {
+    if (!unit) return 600;
+    const cls = resolveCatalogHeroAndClass(catalog, unit)?.cls;
+    const tier = cls?.tier || 1;
+    const raw = 500 + (unit.lv || 1) * 75 + (tier - 1) * 450;
+    return Math.round(raw / 50) * 50;
+  }
+
+  function computeReviveAllCost(catalog, koUnits) {
+    if (!koUnits || !koUnits.length) return 0;
+    const sum = koUnits.reduce((acc, u) => acc + computeReviveCost(catalog, u), 0);
+    if (koUnits.length >= 2) {
+      return Math.round((sum * 0.9) / 50) * 50;
+    }
+    return sum;
+  }
+
+  function reviveUnit(catalog, state, unitId) {
+    const unit = state.units.find((u) => u.id === unitId);
+    if (!unit) return { ok: false, msg: 'ไม่พบตัวละคร' };
+    if (!unit.retreated && unit.hp > 0) return { ok: false, msg: 'ตัวละครนี้ยังมีชีวิตอยู่' };
+    const cost = computeReviveCost(catalog, unit);
+    if ((state.gold || 0) < cost) {
+      return { ok: false, cost, msg: `Gold ไม่พอสำหรับชุบชีวิต (ต้องใช้ ${cost.toLocaleString()}G)` };
+    }
+    state.gold -= cost;
+    unit.retreated = false;
+    unit.hp = unit.stats.hp;
+    return { ok: true, cost, msg: `ชุบชีวิตสำเร็จ (-${cost.toLocaleString()}G)` };
+  }
+
+  function reviveAllKoUnits(catalog, state) {
+    const koList = (state.units || []).filter((u) => u.retreated || u.hp <= 0);
+    if (!koList.length) return { ok: false, msg: 'ไม่มีตัวละครที่ KO อยู่' };
+    const totalCost = computeReviveAllCost(catalog, koList);
+    if ((state.gold || 0) < totalCost) {
+      return { ok: false, cost: totalCost, msg: `Gold ไม่พอสำหรับชุบทั้งหมด (${totalCost.toLocaleString()}G)` };
+    }
+    state.gold -= totalCost;
+    for (const u of koList) {
+      u.retreated = false;
+      u.hp = u.stats.hp;
+    }
+    return { ok: true, count: koList.length, cost: totalCost, msg: `ชุบชีวิต ${koList.length} ตัวละครแล้ว (-${totalCost.toLocaleString()}G)` };
+  }
+
   window.FEProgression = {
     DEFAULT_STARTER_IDS,
     createInitialSave,
@@ -702,6 +826,7 @@
     recruitVaultUnit,
     pickBiomeForChapter,
     spawnNextEnemy,
+    getStatCaps,
     grantExpAndLevelUp,
     healEntireParty,
     findAlivePartyMember,
@@ -710,6 +835,10 @@
     promoteUnit,
     getShopUnlockTier,
     computeSellPrice,
+    computeReviveCost,
+    computeReviveAllCost,
+    reviveUnit,
+    reviveAllKoUnits,
     buyItem,
     sellItem,
     useConsumable,

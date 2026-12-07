@@ -26,6 +26,7 @@
     const arena = document.getElementById('feBattleArena');
     if (arena) arena.classList.toggle('hidden', !enabled);
     document.body.classList.toggle('fe-theme-active', enabled);
+    if (!enabled) document.body.classList.remove('fe-arena-collapsed');
     if (window.FEAudio?.setActiveMode) window.FEAudio.setActiveMode(enabled);
   }
 
