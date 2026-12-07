@@ -6,7 +6,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "1. Musculoskeleton",
     "track": "Clinic",
-    "count": 224,
+    "count": 223,
     "subtopics": [
       "Gout & Hyperuricemia",
       "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -1647,18 +1647,6 @@ window.OFFLINE_CARDS = {
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
-      "question": "ยีนในระบบภูมิคุ้มกันกลุ่มใดมีความสัมพันธ์กับการเกิดโรค RA สูงที่สุด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">HLA-DRB1 alleles ที่มีลำดับกรดอะมิโนจำเพาะเรียกว่า Shared Epitope (SE)</div><div class=\"fc-para\">ทำหน้าที่จับและนำเสนอ Citrullinated antigens ให้แก่เซลล์ T-lymphocyte</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "1. Musculoskeleton::97",
-      "itemNo": "95",
-      "group": "1. Musculoskeleton",
-      "subTopic": "Rheumatoid Arthritis",
-      "track": "Clinic",
       "question": "ปัจจัยเสี่ยงด้านสิ่งแวดล้อมที่สำคัญที่สุดในการกระตุ้นให้เกิดโรค RA คืออะไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">การสูบบุหรี่ (Cigarette smoking)</div><div class=\"fc-para\">กระตุ้นเอนไซม์ PAD ในปอด นำไปสู่การเปลี่ยน Arginine เป็น Citrulline ซึ่งกระตุ้นภูมิต่อต้านตัวเอง</div>",
@@ -1666,8 +1654,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::98",
-      "itemNo": "96",
+      "id": "1. Musculoskeleton::97",
+      "itemNo": "95",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1678,8 +1666,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::99",
-      "itemNo": "97",
+      "id": "1. Musculoskeleton::98",
+      "itemNo": "96",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1690,8 +1678,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::100",
-      "itemNo": "98",
+      "id": "1. Musculoskeleton::99",
+      "itemNo": "97",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1702,8 +1690,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::101",
-      "itemNo": "99",
+      "id": "1. Musculoskeleton::100",
+      "itemNo": "98",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1714,8 +1702,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::102",
-      "itemNo": "100",
+      "id": "1. Musculoskeleton::101",
+      "itemNo": "99",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1726,8 +1714,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::103",
-      "itemNo": "101",
+      "id": "1. Musculoskeleton::102",
+      "itemNo": "100",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1738,8 +1726,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::104",
-      "itemNo": "102",
+      "id": "1. Musculoskeleton::103",
+      "itemNo": "101",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1750,8 +1738,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::105",
-      "itemNo": "103",
+      "id": "1. Musculoskeleton::104",
+      "itemNo": "102",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1762,8 +1750,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::106",
-      "itemNo": "104",
+      "id": "1. Musculoskeleton::105",
+      "itemNo": "103",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1774,8 +1762,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::107",
-      "itemNo": "105",
+      "id": "1. Musculoskeleton::106",
+      "itemNo": "104",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1786,8 +1774,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::108",
-      "itemNo": "106",
+      "id": "1. Musculoskeleton::107",
+      "itemNo": "105",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1798,8 +1786,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::109",
-      "itemNo": "107",
+      "id": "1. Musculoskeleton::108",
+      "itemNo": "106",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1810,8 +1798,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::110",
-      "itemNo": "108",
+      "id": "1. Musculoskeleton::109",
+      "itemNo": "107",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1822,8 +1810,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::111",
-      "itemNo": "109",
+      "id": "1. Musculoskeleton::110",
+      "itemNo": "108",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1834,8 +1822,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::112",
-      "itemNo": "110",
+      "id": "1. Musculoskeleton::111",
+      "itemNo": "109",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1846,8 +1834,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::113",
-      "itemNo": "111",
+      "id": "1. Musculoskeleton::112",
+      "itemNo": "110",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1858,8 +1846,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::114",
-      "itemNo": "112",
+      "id": "1. Musculoskeleton::113",
+      "itemNo": "111",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1870,8 +1858,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::115",
-      "itemNo": "113",
+      "id": "1. Musculoskeleton::114",
+      "itemNo": "112",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1882,8 +1870,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::116",
-      "itemNo": "114",
+      "id": "1. Musculoskeleton::115",
+      "itemNo": "113",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1894,8 +1882,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::117",
-      "itemNo": "115",
+      "id": "1. Musculoskeleton::116",
+      "itemNo": "114",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1906,8 +1894,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::118",
-      "itemNo": "116",
+      "id": "1. Musculoskeleton::117",
+      "itemNo": "115",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1918,8 +1906,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::119",
-      "itemNo": "117",
+      "id": "1. Musculoskeleton::118",
+      "itemNo": "116",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1930,8 +1918,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::120",
-      "itemNo": "118",
+      "id": "1. Musculoskeleton::119",
+      "itemNo": "117",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1942,8 +1930,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::121",
-      "itemNo": "119",
+      "id": "1. Musculoskeleton::120",
+      "itemNo": "118",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1954,8 +1942,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::122",
-      "itemNo": "120",
+      "id": "1. Musculoskeleton::121",
+      "itemNo": "119",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1966,8 +1954,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::123",
-      "itemNo": "121",
+      "id": "1. Musculoskeleton::122",
+      "itemNo": "120",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1978,8 +1966,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::124",
-      "itemNo": "122",
+      "id": "1. Musculoskeleton::123",
+      "itemNo": "121",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -1990,8 +1978,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::125",
-      "itemNo": "123",
+      "id": "1. Musculoskeleton::124",
+      "itemNo": "122",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2002,8 +1990,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::126",
-      "itemNo": "124",
+      "id": "1. Musculoskeleton::125",
+      "itemNo": "123",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2014,8 +2002,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::127",
-      "itemNo": "125",
+      "id": "1. Musculoskeleton::126",
+      "itemNo": "124",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2026,8 +2014,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::128",
-      "itemNo": "126",
+      "id": "1. Musculoskeleton::127",
+      "itemNo": "125",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2038,8 +2026,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::129",
-      "itemNo": "127",
+      "id": "1. Musculoskeleton::128",
+      "itemNo": "126",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2050,8 +2038,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::130",
-      "itemNo": "128",
+      "id": "1. Musculoskeleton::129",
+      "itemNo": "127",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2062,8 +2050,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::131",
-      "itemNo": "129",
+      "id": "1. Musculoskeleton::130",
+      "itemNo": "128",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2074,8 +2062,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::132",
-      "itemNo": "130",
+      "id": "1. Musculoskeleton::131",
+      "itemNo": "129",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2086,8 +2074,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::133",
-      "itemNo": "131",
+      "id": "1. Musculoskeleton::132",
+      "itemNo": "130",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -2098,8 +2086,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::134",
-      "itemNo": "132",
+      "id": "1. Musculoskeleton::133",
+      "itemNo": "131",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2110,8 +2098,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::135",
-      "itemNo": "133",
+      "id": "1. Musculoskeleton::134",
+      "itemNo": "132",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2122,8 +2110,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::136",
-      "itemNo": "134",
+      "id": "1. Musculoskeleton::135",
+      "itemNo": "133",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2134,8 +2122,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::137",
-      "itemNo": "135",
+      "id": "1. Musculoskeleton::136",
+      "itemNo": "134",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2146,8 +2134,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::138",
-      "itemNo": "136",
+      "id": "1. Musculoskeleton::137",
+      "itemNo": "135",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2158,8 +2146,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::139",
-      "itemNo": "137",
+      "id": "1. Musculoskeleton::138",
+      "itemNo": "136",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2170,8 +2158,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::140",
-      "itemNo": "138",
+      "id": "1. Musculoskeleton::139",
+      "itemNo": "137",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2182,8 +2170,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::141",
-      "itemNo": "139",
+      "id": "1. Musculoskeleton::140",
+      "itemNo": "138",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2194,8 +2182,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::142",
-      "itemNo": "140",
+      "id": "1. Musculoskeleton::141",
+      "itemNo": "139",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2206,8 +2194,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::143",
-      "itemNo": "141",
+      "id": "1. Musculoskeleton::142",
+      "itemNo": "140",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2218,8 +2206,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::144",
-      "itemNo": "142",
+      "id": "1. Musculoskeleton::143",
+      "itemNo": "141",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2230,8 +2218,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::145",
-      "itemNo": "143",
+      "id": "1. Musculoskeleton::144",
+      "itemNo": "142",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2242,8 +2230,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::146",
-      "itemNo": "144",
+      "id": "1. Musculoskeleton::145",
+      "itemNo": "143",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2254,8 +2242,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::147",
-      "itemNo": "145",
+      "id": "1. Musculoskeleton::146",
+      "itemNo": "144",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2266,8 +2254,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::148",
-      "itemNo": "146",
+      "id": "1. Musculoskeleton::147",
+      "itemNo": "145",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2278,8 +2266,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::149",
-      "itemNo": "147",
+      "id": "1. Musculoskeleton::148",
+      "itemNo": "146",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2290,8 +2278,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::150",
-      "itemNo": "148",
+      "id": "1. Musculoskeleton::149",
+      "itemNo": "147",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2302,8 +2290,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::151",
-      "itemNo": "149",
+      "id": "1. Musculoskeleton::150",
+      "itemNo": "148",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2314,8 +2302,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::152",
-      "itemNo": "150",
+      "id": "1. Musculoskeleton::151",
+      "itemNo": "149",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2326,8 +2314,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::153",
-      "itemNo": "151",
+      "id": "1. Musculoskeleton::152",
+      "itemNo": "150",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2338,8 +2326,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::154",
-      "itemNo": "152",
+      "id": "1. Musculoskeleton::153",
+      "itemNo": "151",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2350,8 +2338,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::155",
-      "itemNo": "153",
+      "id": "1. Musculoskeleton::154",
+      "itemNo": "152",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2362,8 +2350,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::156",
-      "itemNo": "154",
+      "id": "1. Musculoskeleton::155",
+      "itemNo": "153",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2374,8 +2362,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::157",
-      "itemNo": "155",
+      "id": "1. Musculoskeleton::156",
+      "itemNo": "154",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2386,8 +2374,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::158",
-      "itemNo": "156",
+      "id": "1. Musculoskeleton::157",
+      "itemNo": "155",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2398,8 +2386,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::159",
-      "itemNo": "157",
+      "id": "1. Musculoskeleton::158",
+      "itemNo": "156",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2410,8 +2398,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::160",
-      "itemNo": "158",
+      "id": "1. Musculoskeleton::159",
+      "itemNo": "157",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2422,8 +2410,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::161",
-      "itemNo": "159",
+      "id": "1. Musculoskeleton::160",
+      "itemNo": "158",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2434,8 +2422,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::162",
-      "itemNo": "160",
+      "id": "1. Musculoskeleton::161",
+      "itemNo": "159",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2446,8 +2434,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::163",
-      "itemNo": "161",
+      "id": "1. Musculoskeleton::162",
+      "itemNo": "160",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2458,8 +2446,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::164",
-      "itemNo": "162",
+      "id": "1. Musculoskeleton::163",
+      "itemNo": "161",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2470,8 +2458,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::165",
-      "itemNo": "163",
+      "id": "1. Musculoskeleton::164",
+      "itemNo": "162",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2482,8 +2470,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::166",
-      "itemNo": "164",
+      "id": "1. Musculoskeleton::165",
+      "itemNo": "163",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2494,8 +2482,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::167",
-      "itemNo": "165",
+      "id": "1. Musculoskeleton::166",
+      "itemNo": "164",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2506,8 +2494,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::168",
-      "itemNo": "166",
+      "id": "1. Musculoskeleton::167",
+      "itemNo": "165",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2518,8 +2506,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::169",
-      "itemNo": "167",
+      "id": "1. Musculoskeleton::168",
+      "itemNo": "166",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2530,8 +2518,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::170",
-      "itemNo": "168",
+      "id": "1. Musculoskeleton::169",
+      "itemNo": "167",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2542,8 +2530,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::171",
-      "itemNo": "169",
+      "id": "1. Musculoskeleton::170",
+      "itemNo": "168",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2554,8 +2542,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::172",
-      "itemNo": "170",
+      "id": "1. Musculoskeleton::171",
+      "itemNo": "169",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2566,8 +2554,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::173",
-      "itemNo": "171",
+      "id": "1. Musculoskeleton::172",
+      "itemNo": "170",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2578,8 +2566,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::174",
-      "itemNo": "172",
+      "id": "1. Musculoskeleton::173",
+      "itemNo": "171",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2590,8 +2578,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::175",
-      "itemNo": "173",
+      "id": "1. Musculoskeleton::174",
+      "itemNo": "172",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2602,8 +2590,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::176",
-      "itemNo": "174",
+      "id": "1. Musculoskeleton::175",
+      "itemNo": "173",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2614,8 +2602,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::177",
-      "itemNo": "175",
+      "id": "1. Musculoskeleton::176",
+      "itemNo": "174",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2626,8 +2614,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::178",
-      "itemNo": "176",
+      "id": "1. Musculoskeleton::177",
+      "itemNo": "175",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -2638,7 +2626,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::179",
+      "id": "1. Musculoskeleton::178",
       "itemNo": "178",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2650,7 +2638,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::180",
+      "id": "1. Musculoskeleton::179",
       "itemNo": "179",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2662,7 +2650,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::181",
+      "id": "1. Musculoskeleton::180",
       "itemNo": "180",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2674,7 +2662,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::182",
+      "id": "1. Musculoskeleton::181",
       "itemNo": "181",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2686,7 +2674,7 @@ window.OFFLINE_CARDS = {
       "note": "Bone Physiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::183",
+      "id": "1. Musculoskeleton::182",
       "itemNo": "182",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2698,7 +2686,7 @@ window.OFFLINE_CARDS = {
       "note": "Joint Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::184",
+      "id": "1. Musculoskeleton::183",
       "itemNo": "183",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2710,7 +2698,7 @@ window.OFFLINE_CARDS = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::185",
+      "id": "1. Musculoskeleton::184",
       "itemNo": "184",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2722,7 +2710,7 @@ window.OFFLINE_CARDS = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::186",
+      "id": "1. Musculoskeleton::185",
       "itemNo": "185",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2734,7 +2722,7 @@ window.OFFLINE_CARDS = {
       "note": "NSAIDs Physiology"
     },
     {
-      "id": "1. Musculoskeleton::187",
+      "id": "1. Musculoskeleton::186",
       "itemNo": "186",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2746,7 +2734,7 @@ window.OFFLINE_CARDS = {
       "note": "Gout Physiology"
     },
     {
-      "id": "1. Musculoskeleton::188",
+      "id": "1. Musculoskeleton::187",
       "itemNo": "187",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2758,7 +2746,7 @@ window.OFFLINE_CARDS = {
       "note": "Rheumatology Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::189",
+      "id": "1. Musculoskeleton::188",
       "itemNo": "188",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -2770,7 +2758,7 @@ window.OFFLINE_CARDS = {
       "note": "Bone Pathophysiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::190",
+      "id": "1. Musculoskeleton::189",
       "itemNo": "189",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2782,7 +2770,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::191",
+      "id": "1. Musculoskeleton::190",
       "itemNo": "190",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2794,7 +2782,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::192",
+      "id": "1. Musculoskeleton::191",
       "itemNo": "191",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2806,7 +2794,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::193",
+      "id": "1. Musculoskeleton::192",
       "itemNo": "192",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2818,7 +2806,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::194",
+      "id": "1. Musculoskeleton::193",
       "itemNo": "193",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2830,7 +2818,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / DI"
     },
     {
-      "id": "1. Musculoskeleton::195",
+      "id": "1. Musculoskeleton::194",
       "itemNo": "194",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2842,7 +2830,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::196",
+      "id": "1. Musculoskeleton::195",
       "itemNo": "195",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2854,7 +2842,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Gout (273)"
     },
     {
-      "id": "1. Musculoskeleton::197",
+      "id": "1. Musculoskeleton::196",
       "itemNo": "196",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2866,7 +2854,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::198",
+      "id": "1. Musculoskeleton::197",
       "itemNo": "197",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2878,7 +2866,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::199",
+      "id": "1. Musculoskeleton::198",
       "itemNo": "198",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2890,7 +2878,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::200",
+      "id": "1. Musculoskeleton::199",
       "itemNo": "199",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2902,7 +2890,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::201",
+      "id": "1. Musculoskeleton::200",
       "itemNo": "200",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2914,7 +2902,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::202",
+      "id": "1. Musculoskeleton::201",
       "itemNo": "201",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2926,7 +2914,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::203",
+      "id": "1. Musculoskeleton::202",
       "itemNo": "202",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2938,7 +2926,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (386)"
     },
     {
-      "id": "1. Musculoskeleton::204",
+      "id": "1. Musculoskeleton::203",
       "itemNo": "203",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2950,7 +2938,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::205",
+      "id": "1. Musculoskeleton::204",
       "itemNo": "204",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2962,7 +2950,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / OA (398)"
     },
     {
-      "id": "1. Musculoskeleton::206",
+      "id": "1. Musculoskeleton::205",
       "itemNo": "205",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2974,7 +2962,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::207",
+      "id": "1. Musculoskeleton::206",
       "itemNo": "206",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2986,7 +2974,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Bone"
     },
     {
-      "id": "1. Musculoskeleton::208",
+      "id": "1. Musculoskeleton::207",
       "itemNo": "207",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -2998,7 +2986,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::209",
+      "id": "1. Musculoskeleton::208",
       "itemNo": "208",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3010,7 +2998,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::210",
+      "id": "1. Musculoskeleton::209",
       "itemNo": "209",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3022,7 +3010,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::211",
+      "id": "1. Musculoskeleton::210",
       "itemNo": "210",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3034,7 +3022,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::212",
+      "id": "1. Musculoskeleton::211",
       "itemNo": "211",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -3046,7 +3034,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai HLA-B*58:01 2564 (273)"
     },
     {
-      "id": "1. Musculoskeleton::213",
+      "id": "1. Musculoskeleton::212",
       "itemNo": "212",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -3058,7 +3046,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR Gout 2020"
     },
     {
-      "id": "1. Musculoskeleton::214",
+      "id": "1. Musculoskeleton::213",
       "itemNo": "213",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -3070,7 +3058,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR 2019 / NICE 2022 / Thai OA (241/386/398)"
     },
     {
-      "id": "1. Musculoskeleton::215",
+      "id": "1. Musculoskeleton::214",
       "itemNo": "214",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -3082,7 +3070,7 @@ window.OFFLINE_CARDS = {
       "note": "NICE 2022 / ACR 2019 / Thai 2562"
     },
     {
-      "id": "1. Musculoskeleton::216",
+      "id": "1. Musculoskeleton::215",
       "itemNo": "215",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3094,7 +3082,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::217",
+      "id": "1. Musculoskeleton::216",
       "itemNo": "216",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3106,7 +3094,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::218",
+      "id": "1. Musculoskeleton::217",
       "itemNo": "217",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3118,7 +3106,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::219",
+      "id": "1. Musculoskeleton::218",
       "itemNo": "218",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3130,7 +3118,7 @@ window.OFFLINE_CARDS = {
       "note": "ASAS-EULAR"
     },
     {
-      "id": "1. Musculoskeleton::220",
+      "id": "1. Musculoskeleton::219",
       "itemNo": "219",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3142,7 +3130,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR GIOP / Thai 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::221",
+      "id": "1. Musculoskeleton::220",
       "itemNo": "220",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3154,7 +3142,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::222",
+      "id": "1. Musculoskeleton::221",
       "itemNo": "221",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -3166,7 +3154,7 @@ window.OFFLINE_CARDS = {
       "note": "Endocrine / Bone Lab"
     },
     {
-      "id": "1. Musculoskeleton::223",
+      "id": "1. Musculoskeleton::222",
       "itemNo": "222",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -3178,7 +3166,7 @@ window.OFFLINE_CARDS = {
       "note": "IDSA / Orthopedic Guide"
     },
     {
-      "id": "1. Musculoskeleton::224",
+      "id": "1. Musculoskeleton::223",
       "itemNo": "223",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -3190,7 +3178,7 @@ window.OFFLINE_CARDS = {
       "note": "ACP Low Back Pain"
     },
     {
-      "id": "1. Musculoskeleton::225",
+      "id": "1. Musculoskeleton::224",
       "itemNo": "224",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -3202,7 +3190,7 @@ window.OFFLINE_CARDS = {
       "note": "ACR Reproductive 2020"
     },
     {
-      "id": "1. Musculoskeleton::226",
+      "id": "1. Musculoskeleton::225",
       "itemNo": "225",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -13393,7 +13381,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "การหลั่งกรดของ Parietal cells ในกระเพาะอาหารถูกกระตุ้นผ่านตัวรับ 3 ชนิดใด และขั้นตอนสุดท้ายคือปั๊มใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Histamine จับ $H_2$ receptor ($G_s \\rightarrow$ เพิ่ม $\\text{cAMP}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ACh (Vagus) จับ $M_3$ receptor ($G_q \\rightarrow$ เพิ่ม $\\text{Ca}^{2+}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Gastrin จับ $\\text{CCK}_2$ receptor (กระตุ้น $\\text{Ca}^{2+}$ และกระตุ้น ECL cell หลั่ง Histamine)</div></div><div class=\"fc-para\"><span class=\"fc-arrow\">→</span> ทั้งหมดกระตุ้นปั๊ม $\\text{H}^+/\\text{K}^+$-ATPase (Proton pump) ขับ $\\text{H}^+$ ออกสู่กระเพาะ</div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Histamine จับ $H_2$ receptor ($G_s \\rightarrow$ เพิ่ม $\\text{cAMP}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ACh (Vagus) จับ $M_3$ receptor ($G_q \\rightarrow$ เพิ่ม $\\text{Ca}^{2+}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Gastrin จับ $\\text{CCK}_2$ receptor (กระตุ้น $\\text{Ca}^{2+}$ และกระตุ้น ECL cell หลั่ง Histamine) <span class=\"fc-arrow\">→</span> ทั้งหมดกระตุ้นปั๊ม $\\text{H}^+/\\text{K}^+$-ATPase (Proton pump) ขับ $\\text{H}^+$ ออกสู่กระเพาะ</div></div>",
       "answerImage": "",
       "note": "Physiology"
     },
@@ -49265,18 +49253,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
-      "question": "ยีนในระบบภูมิคุ้มกันกลุ่มใดมีความสัมพันธ์กับการเกิดโรค RA สูงที่สุด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">HLA-DRB1 alleles ที่มีลำดับกรดอะมิโนจำเพาะเรียกว่า Shared Epitope (SE)</div><div class=\"fc-para\">ทำหน้าที่จับและนำเสนอ Citrullinated antigens ให้แก่เซลล์ T-lymphocyte</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "1. Musculoskeleton::97",
-      "itemNo": "95",
-      "group": "1. Musculoskeleton",
-      "subTopic": "Rheumatoid Arthritis",
-      "track": "Clinic",
       "question": "ปัจจัยเสี่ยงด้านสิ่งแวดล้อมที่สำคัญที่สุดในการกระตุ้นให้เกิดโรค RA คืออะไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">การสูบบุหรี่ (Cigarette smoking)</div><div class=\"fc-para\">กระตุ้นเอนไซม์ PAD ในปอด นำไปสู่การเปลี่ยน Arginine เป็น Citrulline ซึ่งกระตุ้นภูมิต่อต้านตัวเอง</div>",
@@ -49284,8 +49260,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::98",
-      "itemNo": "96",
+      "id": "1. Musculoskeleton::97",
+      "itemNo": "95",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49296,8 +49272,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::99",
-      "itemNo": "97",
+      "id": "1. Musculoskeleton::98",
+      "itemNo": "96",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49308,8 +49284,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::100",
-      "itemNo": "98",
+      "id": "1. Musculoskeleton::99",
+      "itemNo": "97",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49320,8 +49296,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::101",
-      "itemNo": "99",
+      "id": "1. Musculoskeleton::100",
+      "itemNo": "98",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49332,8 +49308,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::102",
-      "itemNo": "100",
+      "id": "1. Musculoskeleton::101",
+      "itemNo": "99",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49344,8 +49320,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::103",
-      "itemNo": "101",
+      "id": "1. Musculoskeleton::102",
+      "itemNo": "100",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49356,8 +49332,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::104",
-      "itemNo": "102",
+      "id": "1. Musculoskeleton::103",
+      "itemNo": "101",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49368,8 +49344,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::105",
-      "itemNo": "103",
+      "id": "1. Musculoskeleton::104",
+      "itemNo": "102",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49380,8 +49356,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::106",
-      "itemNo": "104",
+      "id": "1. Musculoskeleton::105",
+      "itemNo": "103",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49392,8 +49368,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::107",
-      "itemNo": "105",
+      "id": "1. Musculoskeleton::106",
+      "itemNo": "104",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49404,8 +49380,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::108",
-      "itemNo": "106",
+      "id": "1. Musculoskeleton::107",
+      "itemNo": "105",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49416,8 +49392,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::109",
-      "itemNo": "107",
+      "id": "1. Musculoskeleton::108",
+      "itemNo": "106",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49428,8 +49404,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::110",
-      "itemNo": "108",
+      "id": "1. Musculoskeleton::109",
+      "itemNo": "107",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49440,8 +49416,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::111",
-      "itemNo": "109",
+      "id": "1. Musculoskeleton::110",
+      "itemNo": "108",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49452,8 +49428,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::112",
-      "itemNo": "110",
+      "id": "1. Musculoskeleton::111",
+      "itemNo": "109",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49464,8 +49440,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::113",
-      "itemNo": "111",
+      "id": "1. Musculoskeleton::112",
+      "itemNo": "110",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49476,8 +49452,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::114",
-      "itemNo": "112",
+      "id": "1. Musculoskeleton::113",
+      "itemNo": "111",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49488,8 +49464,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::115",
-      "itemNo": "113",
+      "id": "1. Musculoskeleton::114",
+      "itemNo": "112",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49500,8 +49476,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::116",
-      "itemNo": "114",
+      "id": "1. Musculoskeleton::115",
+      "itemNo": "113",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49512,8 +49488,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::117",
-      "itemNo": "115",
+      "id": "1. Musculoskeleton::116",
+      "itemNo": "114",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49524,8 +49500,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::118",
-      "itemNo": "116",
+      "id": "1. Musculoskeleton::117",
+      "itemNo": "115",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49536,8 +49512,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::119",
-      "itemNo": "117",
+      "id": "1. Musculoskeleton::118",
+      "itemNo": "116",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49548,8 +49524,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::120",
-      "itemNo": "118",
+      "id": "1. Musculoskeleton::119",
+      "itemNo": "117",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49560,8 +49536,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::121",
-      "itemNo": "119",
+      "id": "1. Musculoskeleton::120",
+      "itemNo": "118",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49572,8 +49548,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::122",
-      "itemNo": "120",
+      "id": "1. Musculoskeleton::121",
+      "itemNo": "119",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49584,8 +49560,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::123",
-      "itemNo": "121",
+      "id": "1. Musculoskeleton::122",
+      "itemNo": "120",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49596,8 +49572,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::124",
-      "itemNo": "122",
+      "id": "1. Musculoskeleton::123",
+      "itemNo": "121",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49608,8 +49584,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::125",
-      "itemNo": "123",
+      "id": "1. Musculoskeleton::124",
+      "itemNo": "122",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49620,8 +49596,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::126",
-      "itemNo": "124",
+      "id": "1. Musculoskeleton::125",
+      "itemNo": "123",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49632,8 +49608,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::127",
-      "itemNo": "125",
+      "id": "1. Musculoskeleton::126",
+      "itemNo": "124",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49644,8 +49620,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::128",
-      "itemNo": "126",
+      "id": "1. Musculoskeleton::127",
+      "itemNo": "125",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49656,8 +49632,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::129",
-      "itemNo": "127",
+      "id": "1. Musculoskeleton::128",
+      "itemNo": "126",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49668,8 +49644,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::130",
-      "itemNo": "128",
+      "id": "1. Musculoskeleton::129",
+      "itemNo": "127",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49680,8 +49656,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::131",
-      "itemNo": "129",
+      "id": "1. Musculoskeleton::130",
+      "itemNo": "128",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49692,8 +49668,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::132",
-      "itemNo": "130",
+      "id": "1. Musculoskeleton::131",
+      "itemNo": "129",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49704,8 +49680,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::133",
-      "itemNo": "131",
+      "id": "1. Musculoskeleton::132",
+      "itemNo": "130",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -49716,8 +49692,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::134",
-      "itemNo": "132",
+      "id": "1. Musculoskeleton::133",
+      "itemNo": "131",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49728,8 +49704,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::135",
-      "itemNo": "133",
+      "id": "1. Musculoskeleton::134",
+      "itemNo": "132",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49740,8 +49716,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::136",
-      "itemNo": "134",
+      "id": "1. Musculoskeleton::135",
+      "itemNo": "133",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49752,8 +49728,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::137",
-      "itemNo": "135",
+      "id": "1. Musculoskeleton::136",
+      "itemNo": "134",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49764,8 +49740,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::138",
-      "itemNo": "136",
+      "id": "1. Musculoskeleton::137",
+      "itemNo": "135",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49776,8 +49752,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::139",
-      "itemNo": "137",
+      "id": "1. Musculoskeleton::138",
+      "itemNo": "136",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49788,8 +49764,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::140",
-      "itemNo": "138",
+      "id": "1. Musculoskeleton::139",
+      "itemNo": "137",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49800,8 +49776,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::141",
-      "itemNo": "139",
+      "id": "1. Musculoskeleton::140",
+      "itemNo": "138",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49812,8 +49788,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::142",
-      "itemNo": "140",
+      "id": "1. Musculoskeleton::141",
+      "itemNo": "139",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49824,8 +49800,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::143",
-      "itemNo": "141",
+      "id": "1. Musculoskeleton::142",
+      "itemNo": "140",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49836,8 +49812,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::144",
-      "itemNo": "142",
+      "id": "1. Musculoskeleton::143",
+      "itemNo": "141",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49848,8 +49824,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::145",
-      "itemNo": "143",
+      "id": "1. Musculoskeleton::144",
+      "itemNo": "142",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49860,8 +49836,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::146",
-      "itemNo": "144",
+      "id": "1. Musculoskeleton::145",
+      "itemNo": "143",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49872,8 +49848,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::147",
-      "itemNo": "145",
+      "id": "1. Musculoskeleton::146",
+      "itemNo": "144",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49884,8 +49860,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::148",
-      "itemNo": "146",
+      "id": "1. Musculoskeleton::147",
+      "itemNo": "145",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49896,8 +49872,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::149",
-      "itemNo": "147",
+      "id": "1. Musculoskeleton::148",
+      "itemNo": "146",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49908,8 +49884,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::150",
-      "itemNo": "148",
+      "id": "1. Musculoskeleton::149",
+      "itemNo": "147",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49920,8 +49896,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::151",
-      "itemNo": "149",
+      "id": "1. Musculoskeleton::150",
+      "itemNo": "148",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49932,8 +49908,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::152",
-      "itemNo": "150",
+      "id": "1. Musculoskeleton::151",
+      "itemNo": "149",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49944,8 +49920,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::153",
-      "itemNo": "151",
+      "id": "1. Musculoskeleton::152",
+      "itemNo": "150",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49956,8 +49932,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::154",
-      "itemNo": "152",
+      "id": "1. Musculoskeleton::153",
+      "itemNo": "151",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49968,8 +49944,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::155",
-      "itemNo": "153",
+      "id": "1. Musculoskeleton::154",
+      "itemNo": "152",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49980,8 +49956,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::156",
-      "itemNo": "154",
+      "id": "1. Musculoskeleton::155",
+      "itemNo": "153",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -49992,8 +49968,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::157",
-      "itemNo": "155",
+      "id": "1. Musculoskeleton::156",
+      "itemNo": "154",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50004,8 +49980,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::158",
-      "itemNo": "156",
+      "id": "1. Musculoskeleton::157",
+      "itemNo": "155",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50016,8 +49992,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::159",
-      "itemNo": "157",
+      "id": "1. Musculoskeleton::158",
+      "itemNo": "156",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50028,8 +50004,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::160",
-      "itemNo": "158",
+      "id": "1. Musculoskeleton::159",
+      "itemNo": "157",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50040,8 +50016,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::161",
-      "itemNo": "159",
+      "id": "1. Musculoskeleton::160",
+      "itemNo": "158",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50052,8 +50028,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::162",
-      "itemNo": "160",
+      "id": "1. Musculoskeleton::161",
+      "itemNo": "159",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50064,8 +50040,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::163",
-      "itemNo": "161",
+      "id": "1. Musculoskeleton::162",
+      "itemNo": "160",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50076,8 +50052,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::164",
-      "itemNo": "162",
+      "id": "1. Musculoskeleton::163",
+      "itemNo": "161",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50088,8 +50064,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::165",
-      "itemNo": "163",
+      "id": "1. Musculoskeleton::164",
+      "itemNo": "162",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50100,8 +50076,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::166",
-      "itemNo": "164",
+      "id": "1. Musculoskeleton::165",
+      "itemNo": "163",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50112,8 +50088,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::167",
-      "itemNo": "165",
+      "id": "1. Musculoskeleton::166",
+      "itemNo": "164",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50124,8 +50100,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::168",
-      "itemNo": "166",
+      "id": "1. Musculoskeleton::167",
+      "itemNo": "165",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50136,8 +50112,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::169",
-      "itemNo": "167",
+      "id": "1. Musculoskeleton::168",
+      "itemNo": "166",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50148,8 +50124,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::170",
-      "itemNo": "168",
+      "id": "1. Musculoskeleton::169",
+      "itemNo": "167",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50160,8 +50136,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::171",
-      "itemNo": "169",
+      "id": "1. Musculoskeleton::170",
+      "itemNo": "168",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50172,8 +50148,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::172",
-      "itemNo": "170",
+      "id": "1. Musculoskeleton::171",
+      "itemNo": "169",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50184,8 +50160,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::173",
-      "itemNo": "171",
+      "id": "1. Musculoskeleton::172",
+      "itemNo": "170",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50196,8 +50172,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::174",
-      "itemNo": "172",
+      "id": "1. Musculoskeleton::173",
+      "itemNo": "171",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50208,8 +50184,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::175",
-      "itemNo": "173",
+      "id": "1. Musculoskeleton::174",
+      "itemNo": "172",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50220,8 +50196,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::176",
-      "itemNo": "174",
+      "id": "1. Musculoskeleton::175",
+      "itemNo": "173",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50232,8 +50208,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::177",
-      "itemNo": "175",
+      "id": "1. Musculoskeleton::176",
+      "itemNo": "174",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50244,8 +50220,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::178",
-      "itemNo": "176",
+      "id": "1. Musculoskeleton::177",
+      "itemNo": "175",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -50256,7 +50232,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::179",
+      "id": "1. Musculoskeleton::178",
       "itemNo": "178",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50268,7 +50244,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::180",
+      "id": "1. Musculoskeleton::179",
       "itemNo": "179",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50280,7 +50256,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::181",
+      "id": "1. Musculoskeleton::180",
       "itemNo": "180",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50292,7 +50268,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::182",
+      "id": "1. Musculoskeleton::181",
       "itemNo": "181",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50304,7 +50280,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Physiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::183",
+      "id": "1. Musculoskeleton::182",
       "itemNo": "182",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50316,7 +50292,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Joint Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::184",
+      "id": "1. Musculoskeleton::183",
       "itemNo": "183",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50328,7 +50304,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::185",
+      "id": "1. Musculoskeleton::184",
       "itemNo": "184",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50340,7 +50316,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::186",
+      "id": "1. Musculoskeleton::185",
       "itemNo": "185",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50352,7 +50328,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NSAIDs Physiology"
     },
     {
-      "id": "1. Musculoskeleton::187",
+      "id": "1. Musculoskeleton::186",
       "itemNo": "186",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50364,7 +50340,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Physiology"
     },
     {
-      "id": "1. Musculoskeleton::188",
+      "id": "1. Musculoskeleton::187",
       "itemNo": "187",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50376,7 +50352,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Rheumatology Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::189",
+      "id": "1. Musculoskeleton::188",
       "itemNo": "188",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -50388,7 +50364,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Pathophysiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::190",
+      "id": "1. Musculoskeleton::189",
       "itemNo": "189",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50400,7 +50376,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::191",
+      "id": "1. Musculoskeleton::190",
       "itemNo": "190",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50412,7 +50388,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::192",
+      "id": "1. Musculoskeleton::191",
       "itemNo": "191",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50424,7 +50400,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::193",
+      "id": "1. Musculoskeleton::192",
       "itemNo": "192",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50436,7 +50412,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::194",
+      "id": "1. Musculoskeleton::193",
       "itemNo": "193",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50448,7 +50424,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / DI"
     },
     {
-      "id": "1. Musculoskeleton::195",
+      "id": "1. Musculoskeleton::194",
       "itemNo": "194",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50460,7 +50436,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::196",
+      "id": "1. Musculoskeleton::195",
       "itemNo": "195",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50472,7 +50448,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout (273)"
     },
     {
-      "id": "1. Musculoskeleton::197",
+      "id": "1. Musculoskeleton::196",
       "itemNo": "196",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50484,7 +50460,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::198",
+      "id": "1. Musculoskeleton::197",
       "itemNo": "197",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50496,7 +50472,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::199",
+      "id": "1. Musculoskeleton::198",
       "itemNo": "198",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50508,7 +50484,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::200",
+      "id": "1. Musculoskeleton::199",
       "itemNo": "199",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50520,7 +50496,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::201",
+      "id": "1. Musculoskeleton::200",
       "itemNo": "200",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50532,7 +50508,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::202",
+      "id": "1. Musculoskeleton::201",
       "itemNo": "201",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50544,7 +50520,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::203",
+      "id": "1. Musculoskeleton::202",
       "itemNo": "202",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50556,7 +50532,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (386)"
     },
     {
-      "id": "1. Musculoskeleton::204",
+      "id": "1. Musculoskeleton::203",
       "itemNo": "203",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50568,7 +50544,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::205",
+      "id": "1. Musculoskeleton::204",
       "itemNo": "204",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50580,7 +50556,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (398)"
     },
     {
-      "id": "1. Musculoskeleton::206",
+      "id": "1. Musculoskeleton::205",
       "itemNo": "205",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50592,7 +50568,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::207",
+      "id": "1. Musculoskeleton::206",
       "itemNo": "206",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50604,7 +50580,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Bone"
     },
     {
-      "id": "1. Musculoskeleton::208",
+      "id": "1. Musculoskeleton::207",
       "itemNo": "207",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -50616,7 +50592,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::209",
+      "id": "1. Musculoskeleton::208",
       "itemNo": "208",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50628,7 +50604,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::210",
+      "id": "1. Musculoskeleton::209",
       "itemNo": "209",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50640,7 +50616,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::211",
+      "id": "1. Musculoskeleton::210",
       "itemNo": "210",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50652,7 +50628,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::212",
+      "id": "1. Musculoskeleton::211",
       "itemNo": "211",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -50664,7 +50640,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai HLA-B*58:01 2564 (273)"
     },
     {
-      "id": "1. Musculoskeleton::213",
+      "id": "1. Musculoskeleton::212",
       "itemNo": "212",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -50676,7 +50652,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Gout 2020"
     },
     {
-      "id": "1. Musculoskeleton::214",
+      "id": "1. Musculoskeleton::213",
       "itemNo": "213",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -50688,7 +50664,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR 2019 / NICE 2022 / Thai OA (241/386/398)"
     },
     {
-      "id": "1. Musculoskeleton::215",
+      "id": "1. Musculoskeleton::214",
       "itemNo": "214",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -50700,7 +50676,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NICE 2022 / ACR 2019 / Thai 2562"
     },
     {
-      "id": "1. Musculoskeleton::216",
+      "id": "1. Musculoskeleton::215",
       "itemNo": "215",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50712,7 +50688,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::217",
+      "id": "1. Musculoskeleton::216",
       "itemNo": "216",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50724,7 +50700,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::218",
+      "id": "1. Musculoskeleton::217",
       "itemNo": "217",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50736,7 +50712,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::219",
+      "id": "1. Musculoskeleton::218",
       "itemNo": "218",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50748,7 +50724,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASAS-EULAR"
     },
     {
-      "id": "1. Musculoskeleton::220",
+      "id": "1. Musculoskeleton::219",
       "itemNo": "219",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50760,7 +50736,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR GIOP / Thai 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::221",
+      "id": "1. Musculoskeleton::220",
       "itemNo": "220",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50772,7 +50748,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::222",
+      "id": "1. Musculoskeleton::221",
       "itemNo": "221",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -50784,7 +50760,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Endocrine / Bone Lab"
     },
     {
-      "id": "1. Musculoskeleton::223",
+      "id": "1. Musculoskeleton::222",
       "itemNo": "222",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -50796,7 +50772,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "IDSA / Orthopedic Guide"
     },
     {
-      "id": "1. Musculoskeleton::224",
+      "id": "1. Musculoskeleton::223",
       "itemNo": "223",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -50808,7 +50784,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACP Low Back Pain"
     },
     {
-      "id": "1. Musculoskeleton::225",
+      "id": "1. Musculoskeleton::224",
       "itemNo": "224",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -50820,7 +50796,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Reproductive 2020"
     },
     {
-      "id": "1. Musculoskeleton::226",
+      "id": "1. Musculoskeleton::225",
       "itemNo": "225",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -61003,7 +60979,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "การหลั่งกรดของ Parietal cells ในกระเพาะอาหารถูกกระตุ้นผ่านตัวรับ 3 ชนิดใด และขั้นตอนสุดท้ายคือปั๊มใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Histamine จับ $H_2$ receptor ($G_s \\rightarrow$ เพิ่ม $\\text{cAMP}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ACh (Vagus) จับ $M_3$ receptor ($G_q \\rightarrow$ เพิ่ม $\\text{Ca}^{2+}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Gastrin จับ $\\text{CCK}_2$ receptor (กระตุ้น $\\text{Ca}^{2+}$ และกระตุ้น ECL cell หลั่ง Histamine)</div></div><div class=\"fc-para\"><span class=\"fc-arrow\">→</span> ทั้งหมดกระตุ้นปั๊ม $\\text{H}^+/\\text{K}^+$-ATPase (Proton pump) ขับ $\\text{H}^+$ ออกสู่กระเพาะ</div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Histamine จับ $H_2$ receptor ($G_s \\rightarrow$ เพิ่ม $\\text{cAMP}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ACh (Vagus) จับ $M_3$ receptor ($G_q \\rightarrow$ เพิ่ม $\\text{Ca}^{2+}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Gastrin จับ $\\text{CCK}_2$ receptor (กระตุ้น $\\text{Ca}^{2+}$ และกระตุ้น ECL cell หลั่ง Histamine) <span class=\"fc-arrow\">→</span> ทั้งหมดกระตุ้นปั๊ม $\\text{H}^+/\\text{K}^+$-ATPase (Proton pump) ขับ $\\text{H}^+$ ออกสู่กระเพาะ</div></div>",
       "answerImage": "",
       "note": "Physiology"
     },
@@ -96815,18 +96791,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
-      "question": "ยีนในระบบภูมิคุ้มกันกลุ่มใดมีความสัมพันธ์กับการเกิดโรค RA สูงที่สุด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">HLA-DRB1 alleles ที่มีลำดับกรดอะมิโนจำเพาะเรียกว่า Shared Epitope (SE)</div><div class=\"fc-para\">ทำหน้าที่จับและนำเสนอ Citrullinated antigens ให้แก่เซลล์ T-lymphocyte</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "1. Musculoskeleton::97",
-      "itemNo": "95",
-      "group": "1. Musculoskeleton",
-      "subTopic": "Rheumatoid Arthritis",
-      "track": "Clinic",
       "question": "ปัจจัยเสี่ยงด้านสิ่งแวดล้อมที่สำคัญที่สุดในการกระตุ้นให้เกิดโรค RA คืออะไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">การสูบบุหรี่ (Cigarette smoking)</div><div class=\"fc-para\">กระตุ้นเอนไซม์ PAD ในปอด นำไปสู่การเปลี่ยน Arginine เป็น Citrulline ซึ่งกระตุ้นภูมิต่อต้านตัวเอง</div>",
@@ -96834,8 +96798,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::98",
-      "itemNo": "96",
+      "id": "1. Musculoskeleton::97",
+      "itemNo": "95",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96846,8 +96810,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::99",
-      "itemNo": "97",
+      "id": "1. Musculoskeleton::98",
+      "itemNo": "96",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96858,8 +96822,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::100",
-      "itemNo": "98",
+      "id": "1. Musculoskeleton::99",
+      "itemNo": "97",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96870,8 +96834,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::101",
-      "itemNo": "99",
+      "id": "1. Musculoskeleton::100",
+      "itemNo": "98",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96882,8 +96846,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::102",
-      "itemNo": "100",
+      "id": "1. Musculoskeleton::101",
+      "itemNo": "99",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96894,8 +96858,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::103",
-      "itemNo": "101",
+      "id": "1. Musculoskeleton::102",
+      "itemNo": "100",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96906,8 +96870,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::104",
-      "itemNo": "102",
+      "id": "1. Musculoskeleton::103",
+      "itemNo": "101",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96918,8 +96882,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::105",
-      "itemNo": "103",
+      "id": "1. Musculoskeleton::104",
+      "itemNo": "102",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96930,8 +96894,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::106",
-      "itemNo": "104",
+      "id": "1. Musculoskeleton::105",
+      "itemNo": "103",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96942,8 +96906,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::107",
-      "itemNo": "105",
+      "id": "1. Musculoskeleton::106",
+      "itemNo": "104",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96954,8 +96918,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::108",
-      "itemNo": "106",
+      "id": "1. Musculoskeleton::107",
+      "itemNo": "105",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96966,8 +96930,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::109",
-      "itemNo": "107",
+      "id": "1. Musculoskeleton::108",
+      "itemNo": "106",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96978,8 +96942,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::110",
-      "itemNo": "108",
+      "id": "1. Musculoskeleton::109",
+      "itemNo": "107",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -96990,8 +96954,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::111",
-      "itemNo": "109",
+      "id": "1. Musculoskeleton::110",
+      "itemNo": "108",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97002,8 +96966,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::112",
-      "itemNo": "110",
+      "id": "1. Musculoskeleton::111",
+      "itemNo": "109",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97014,8 +96978,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::113",
-      "itemNo": "111",
+      "id": "1. Musculoskeleton::112",
+      "itemNo": "110",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97026,8 +96990,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::114",
-      "itemNo": "112",
+      "id": "1. Musculoskeleton::113",
+      "itemNo": "111",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97038,8 +97002,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::115",
-      "itemNo": "113",
+      "id": "1. Musculoskeleton::114",
+      "itemNo": "112",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97050,8 +97014,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::116",
-      "itemNo": "114",
+      "id": "1. Musculoskeleton::115",
+      "itemNo": "113",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97062,8 +97026,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::117",
-      "itemNo": "115",
+      "id": "1. Musculoskeleton::116",
+      "itemNo": "114",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97074,8 +97038,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::118",
-      "itemNo": "116",
+      "id": "1. Musculoskeleton::117",
+      "itemNo": "115",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97086,8 +97050,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::119",
-      "itemNo": "117",
+      "id": "1. Musculoskeleton::118",
+      "itemNo": "116",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97098,8 +97062,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::120",
-      "itemNo": "118",
+      "id": "1. Musculoskeleton::119",
+      "itemNo": "117",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97110,8 +97074,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::121",
-      "itemNo": "119",
+      "id": "1. Musculoskeleton::120",
+      "itemNo": "118",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97122,8 +97086,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::122",
-      "itemNo": "120",
+      "id": "1. Musculoskeleton::121",
+      "itemNo": "119",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97134,8 +97098,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::123",
-      "itemNo": "121",
+      "id": "1. Musculoskeleton::122",
+      "itemNo": "120",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97146,8 +97110,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::124",
-      "itemNo": "122",
+      "id": "1. Musculoskeleton::123",
+      "itemNo": "121",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97158,8 +97122,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::125",
-      "itemNo": "123",
+      "id": "1. Musculoskeleton::124",
+      "itemNo": "122",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97170,8 +97134,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::126",
-      "itemNo": "124",
+      "id": "1. Musculoskeleton::125",
+      "itemNo": "123",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97182,8 +97146,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::127",
-      "itemNo": "125",
+      "id": "1. Musculoskeleton::126",
+      "itemNo": "124",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97194,8 +97158,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::128",
-      "itemNo": "126",
+      "id": "1. Musculoskeleton::127",
+      "itemNo": "125",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97206,8 +97170,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::129",
-      "itemNo": "127",
+      "id": "1. Musculoskeleton::128",
+      "itemNo": "126",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97218,8 +97182,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::130",
-      "itemNo": "128",
+      "id": "1. Musculoskeleton::129",
+      "itemNo": "127",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97230,8 +97194,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::131",
-      "itemNo": "129",
+      "id": "1. Musculoskeleton::130",
+      "itemNo": "128",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97242,8 +97206,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::132",
-      "itemNo": "130",
+      "id": "1. Musculoskeleton::131",
+      "itemNo": "129",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97254,8 +97218,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::133",
-      "itemNo": "131",
+      "id": "1. Musculoskeleton::132",
+      "itemNo": "130",
       "group": "1. Musculoskeleton",
       "subTopic": "Rheumatoid Arthritis",
       "track": "Clinic",
@@ -97266,8 +97230,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::134",
-      "itemNo": "132",
+      "id": "1. Musculoskeleton::133",
+      "itemNo": "131",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97278,8 +97242,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::135",
-      "itemNo": "133",
+      "id": "1. Musculoskeleton::134",
+      "itemNo": "132",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97290,8 +97254,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::136",
-      "itemNo": "134",
+      "id": "1. Musculoskeleton::135",
+      "itemNo": "133",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97302,8 +97266,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::137",
-      "itemNo": "135",
+      "id": "1. Musculoskeleton::136",
+      "itemNo": "134",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97314,8 +97278,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::138",
-      "itemNo": "136",
+      "id": "1. Musculoskeleton::137",
+      "itemNo": "135",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97326,8 +97290,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::139",
-      "itemNo": "137",
+      "id": "1. Musculoskeleton::138",
+      "itemNo": "136",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97338,8 +97302,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::140",
-      "itemNo": "138",
+      "id": "1. Musculoskeleton::139",
+      "itemNo": "137",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97350,8 +97314,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::141",
-      "itemNo": "139",
+      "id": "1. Musculoskeleton::140",
+      "itemNo": "138",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97362,8 +97326,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::142",
-      "itemNo": "140",
+      "id": "1. Musculoskeleton::141",
+      "itemNo": "139",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97374,8 +97338,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::143",
-      "itemNo": "141",
+      "id": "1. Musculoskeleton::142",
+      "itemNo": "140",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97386,8 +97350,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::144",
-      "itemNo": "142",
+      "id": "1. Musculoskeleton::143",
+      "itemNo": "141",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97398,8 +97362,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::145",
-      "itemNo": "143",
+      "id": "1. Musculoskeleton::144",
+      "itemNo": "142",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97410,8 +97374,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::146",
-      "itemNo": "144",
+      "id": "1. Musculoskeleton::145",
+      "itemNo": "143",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97422,8 +97386,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::147",
-      "itemNo": "145",
+      "id": "1. Musculoskeleton::146",
+      "itemNo": "144",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97434,8 +97398,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::148",
-      "itemNo": "146",
+      "id": "1. Musculoskeleton::147",
+      "itemNo": "145",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97446,8 +97410,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::149",
-      "itemNo": "147",
+      "id": "1. Musculoskeleton::148",
+      "itemNo": "146",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97458,8 +97422,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::150",
-      "itemNo": "148",
+      "id": "1. Musculoskeleton::149",
+      "itemNo": "147",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97470,8 +97434,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::151",
-      "itemNo": "149",
+      "id": "1. Musculoskeleton::150",
+      "itemNo": "148",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97482,8 +97446,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::152",
-      "itemNo": "150",
+      "id": "1. Musculoskeleton::151",
+      "itemNo": "149",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97494,8 +97458,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::153",
-      "itemNo": "151",
+      "id": "1. Musculoskeleton::152",
+      "itemNo": "150",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97506,8 +97470,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::154",
-      "itemNo": "152",
+      "id": "1. Musculoskeleton::153",
+      "itemNo": "151",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97518,8 +97482,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::155",
-      "itemNo": "153",
+      "id": "1. Musculoskeleton::154",
+      "itemNo": "152",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97530,8 +97494,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::156",
-      "itemNo": "154",
+      "id": "1. Musculoskeleton::155",
+      "itemNo": "153",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97542,8 +97506,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::157",
-      "itemNo": "155",
+      "id": "1. Musculoskeleton::156",
+      "itemNo": "154",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97554,8 +97518,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::158",
-      "itemNo": "156",
+      "id": "1. Musculoskeleton::157",
+      "itemNo": "155",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97566,8 +97530,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::159",
-      "itemNo": "157",
+      "id": "1. Musculoskeleton::158",
+      "itemNo": "156",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97578,8 +97542,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::160",
-      "itemNo": "158",
+      "id": "1. Musculoskeleton::159",
+      "itemNo": "157",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97590,8 +97554,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::161",
-      "itemNo": "159",
+      "id": "1. Musculoskeleton::160",
+      "itemNo": "158",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97602,8 +97566,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::162",
-      "itemNo": "160",
+      "id": "1. Musculoskeleton::161",
+      "itemNo": "159",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97614,8 +97578,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::163",
-      "itemNo": "161",
+      "id": "1. Musculoskeleton::162",
+      "itemNo": "160",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97626,8 +97590,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::164",
-      "itemNo": "162",
+      "id": "1. Musculoskeleton::163",
+      "itemNo": "161",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97638,8 +97602,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::165",
-      "itemNo": "163",
+      "id": "1. Musculoskeleton::164",
+      "itemNo": "162",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97650,8 +97614,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::166",
-      "itemNo": "164",
+      "id": "1. Musculoskeleton::165",
+      "itemNo": "163",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97662,8 +97626,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::167",
-      "itemNo": "165",
+      "id": "1. Musculoskeleton::166",
+      "itemNo": "164",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97674,8 +97638,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::168",
-      "itemNo": "166",
+      "id": "1. Musculoskeleton::167",
+      "itemNo": "165",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97686,8 +97650,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::169",
-      "itemNo": "167",
+      "id": "1. Musculoskeleton::168",
+      "itemNo": "166",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97698,8 +97662,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::170",
-      "itemNo": "168",
+      "id": "1. Musculoskeleton::169",
+      "itemNo": "167",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97710,8 +97674,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::171",
-      "itemNo": "169",
+      "id": "1. Musculoskeleton::170",
+      "itemNo": "168",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97722,8 +97686,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::172",
-      "itemNo": "170",
+      "id": "1. Musculoskeleton::171",
+      "itemNo": "169",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97734,8 +97698,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::173",
-      "itemNo": "171",
+      "id": "1. Musculoskeleton::172",
+      "itemNo": "170",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97746,8 +97710,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::174",
-      "itemNo": "172",
+      "id": "1. Musculoskeleton::173",
+      "itemNo": "171",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97758,8 +97722,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::175",
-      "itemNo": "173",
+      "id": "1. Musculoskeleton::174",
+      "itemNo": "172",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97770,8 +97734,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::176",
-      "itemNo": "174",
+      "id": "1. Musculoskeleton::175",
+      "itemNo": "173",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97782,8 +97746,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::177",
-      "itemNo": "175",
+      "id": "1. Musculoskeleton::176",
+      "itemNo": "174",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97794,8 +97758,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::178",
-      "itemNo": "176",
+      "id": "1. Musculoskeleton::177",
+      "itemNo": "175",
       "group": "1. Musculoskeleton",
       "subTopic": "Gout & Hyperuricemia",
       "track": "Clinic",
@@ -97806,7 +97770,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "1. Musculoskeleton::179",
+      "id": "1. Musculoskeleton::178",
       "itemNo": "178",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97818,7 +97782,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::180",
+      "id": "1. Musculoskeleton::179",
       "itemNo": "179",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97830,7 +97794,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::181",
+      "id": "1. Musculoskeleton::180",
       "itemNo": "180",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97842,7 +97806,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai PGx Guideline (273)"
     },
     {
-      "id": "1. Musculoskeleton::182",
+      "id": "1. Musculoskeleton::181",
       "itemNo": "181",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97854,7 +97818,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Physiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::183",
+      "id": "1. Musculoskeleton::182",
       "itemNo": "182",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97866,7 +97830,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Joint Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::184",
+      "id": "1. Musculoskeleton::183",
       "itemNo": "183",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97878,7 +97842,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::185",
+      "id": "1. Musculoskeleton::184",
       "itemNo": "184",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97890,7 +97854,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::186",
+      "id": "1. Musculoskeleton::185",
       "itemNo": "185",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97902,7 +97866,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NSAIDs Physiology"
     },
     {
-      "id": "1. Musculoskeleton::187",
+      "id": "1. Musculoskeleton::186",
       "itemNo": "186",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97914,7 +97878,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Gout Physiology"
     },
     {
-      "id": "1. Musculoskeleton::188",
+      "id": "1. Musculoskeleton::187",
       "itemNo": "187",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97926,7 +97890,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Rheumatology Pathophysiology"
     },
     {
-      "id": "1. Musculoskeleton::189",
+      "id": "1. Musculoskeleton::188",
       "itemNo": "188",
       "group": "1. Musculoskeleton",
       "subTopic": "Physiology & Pathophysiology",
@@ -97938,7 +97902,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Bone Pathophysiology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::190",
+      "id": "1. Musculoskeleton::189",
       "itemNo": "189",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97950,7 +97914,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::191",
+      "id": "1. Musculoskeleton::190",
       "itemNo": "190",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97962,7 +97926,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::192",
+      "id": "1. Musculoskeleton::191",
       "itemNo": "191",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97974,7 +97938,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::193",
+      "id": "1. Musculoskeleton::192",
       "itemNo": "192",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97986,7 +97950,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::194",
+      "id": "1. Musculoskeleton::193",
       "itemNo": "193",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -97998,7 +97962,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / DI"
     },
     {
-      "id": "1. Musculoskeleton::195",
+      "id": "1. Musculoskeleton::194",
       "itemNo": "194",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98010,7 +97974,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::196",
+      "id": "1. Musculoskeleton::195",
       "itemNo": "195",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98022,7 +97986,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout (273)"
     },
     {
-      "id": "1. Musculoskeleton::197",
+      "id": "1. Musculoskeleton::196",
       "itemNo": "196",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98034,7 +97998,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::198",
+      "id": "1. Musculoskeleton::197",
       "itemNo": "197",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98046,7 +98010,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::199",
+      "id": "1. Musculoskeleton::198",
       "itemNo": "198",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98058,7 +98022,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::200",
+      "id": "1. Musculoskeleton::199",
       "itemNo": "199",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98070,7 +98034,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / RA"
     },
     {
-      "id": "1. Musculoskeleton::201",
+      "id": "1. Musculoskeleton::200",
       "itemNo": "200",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98082,7 +98046,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Osteoporosis (387)"
     },
     {
-      "id": "1. Musculoskeleton::202",
+      "id": "1. Musculoskeleton::201",
       "itemNo": "201",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98094,7 +98058,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::203",
+      "id": "1. Musculoskeleton::202",
       "itemNo": "202",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98106,7 +98070,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (386)"
     },
     {
-      "id": "1. Musculoskeleton::204",
+      "id": "1. Musculoskeleton::203",
       "itemNo": "203",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98118,7 +98082,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (241/386)"
     },
     {
-      "id": "1. Musculoskeleton::205",
+      "id": "1. Musculoskeleton::204",
       "itemNo": "204",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98130,7 +98094,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / OA (398)"
     },
     {
-      "id": "1. Musculoskeleton::206",
+      "id": "1. Musculoskeleton::205",
       "itemNo": "205",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98142,7 +98106,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / NSAIDs"
     },
     {
-      "id": "1. Musculoskeleton::207",
+      "id": "1. Musculoskeleton::206",
       "itemNo": "206",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98154,7 +98118,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Bone"
     },
     {
-      "id": "1. Musculoskeleton::208",
+      "id": "1. Musculoskeleton::207",
       "itemNo": "207",
       "group": "1. Musculoskeleton",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -98166,7 +98130,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Gout"
     },
     {
-      "id": "1. Musculoskeleton::209",
+      "id": "1. Musculoskeleton::208",
       "itemNo": "208",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98178,7 +98142,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::210",
+      "id": "1. Musculoskeleton::209",
       "itemNo": "209",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98190,7 +98154,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::211",
+      "id": "1. Musculoskeleton::210",
       "itemNo": "210",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98202,7 +98166,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::212",
+      "id": "1. Musculoskeleton::211",
       "itemNo": "211",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -98214,7 +98178,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai HLA-B*58:01 2564 (273)"
     },
     {
-      "id": "1. Musculoskeleton::213",
+      "id": "1. Musculoskeleton::212",
       "itemNo": "212",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Gout & HLA-B*58:01 (Thai/ACR)",
@@ -98226,7 +98190,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Gout 2020"
     },
     {
-      "id": "1. Musculoskeleton::214",
+      "id": "1. Musculoskeleton::213",
       "itemNo": "213",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -98238,7 +98202,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR 2019 / NICE 2022 / Thai OA (241/386/398)"
     },
     {
-      "id": "1. Musculoskeleton::215",
+      "id": "1. Musculoskeleton::214",
       "itemNo": "214",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoarthritis (Thai/NICE/ACR)",
@@ -98250,7 +98214,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NICE 2022 / ACR 2019 / Thai 2562"
     },
     {
-      "id": "1. Musculoskeleton::216",
+      "id": "1. Musculoskeleton::215",
       "itemNo": "215",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98262,7 +98226,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::217",
+      "id": "1. Musculoskeleton::216",
       "itemNo": "216",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98274,7 +98238,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::218",
+      "id": "1. Musculoskeleton::217",
       "itemNo": "217",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98286,7 +98250,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR RA 2021"
     },
     {
-      "id": "1. Musculoskeleton::219",
+      "id": "1. Musculoskeleton::218",
       "itemNo": "218",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98298,7 +98262,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASAS-EULAR"
     },
     {
-      "id": "1. Musculoskeleton::220",
+      "id": "1. Musculoskeleton::219",
       "itemNo": "219",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98310,7 +98274,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR GIOP / Thai 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::221",
+      "id": "1. Musculoskeleton::220",
       "itemNo": "220",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98322,7 +98286,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Osteoporosis 2564 (387)"
     },
     {
-      "id": "1. Musculoskeleton::222",
+      "id": "1. Musculoskeleton::221",
       "itemNo": "221",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Osteoporosis (Thai 2564)",
@@ -98334,7 +98298,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Endocrine / Bone Lab"
     },
     {
-      "id": "1. Musculoskeleton::223",
+      "id": "1. Musculoskeleton::222",
       "itemNo": "222",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -98346,7 +98310,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "IDSA / Orthopedic Guide"
     },
     {
-      "id": "1. Musculoskeleton::224",
+      "id": "1. Musculoskeleton::223",
       "itemNo": "223",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -98358,7 +98322,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACP Low Back Pain"
     },
     {
-      "id": "1. Musculoskeleton::225",
+      "id": "1. Musculoskeleton::224",
       "itemNo": "224",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Rheumatoid Arthritis & AS (ACR/ASAS)",
@@ -98370,7 +98334,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACR Reproductive 2020"
     },
     {
-      "id": "1. Musculoskeleton::226",
+      "id": "1. Musculoskeleton::225",
       "itemNo": "225",
       "group": "1. Musculoskeleton",
       "subTopic": "Guideline: Musculoskeletal Pain & Septic Arthritis",
@@ -108553,7 +108517,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "การหลั่งกรดของ Parietal cells ในกระเพาะอาหารถูกกระตุ้นผ่านตัวรับ 3 ชนิดใด และขั้นตอนสุดท้ายคือปั๊มใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Histamine จับ $H_2$ receptor ($G_s \\rightarrow$ เพิ่ม $\\text{cAMP}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ACh (Vagus) จับ $M_3$ receptor ($G_q \\rightarrow$ เพิ่ม $\\text{Ca}^{2+}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Gastrin จับ $\\text{CCK}_2$ receptor (กระตุ้น $\\text{Ca}^{2+}$ และกระตุ้น ECL cell หลั่ง Histamine)</div></div><div class=\"fc-para\"><span class=\"fc-arrow\">→</span> ทั้งหมดกระตุ้นปั๊ม $\\text{H}^+/\\text{K}^+$-ATPase (Proton pump) ขับ $\\text{H}^+$ ออกสู่กระเพาะ</div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Histamine จับ $H_2$ receptor ($G_s \\rightarrow$ เพิ่ม $\\text{cAMP}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ACh (Vagus) จับ $M_3$ receptor ($G_q \\rightarrow$ เพิ่ม $\\text{Ca}^{2+}$)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Gastrin จับ $\\text{CCK}_2$ receptor (กระตุ้น $\\text{Ca}^{2+}$ และกระตุ้น ECL cell หลั่ง Histamine) <span class=\"fc-arrow\">→</span> ทั้งหมดกระตุ้นปั๊ม $\\text{H}^+/\\text{K}^+$-ATPase (Proton pump) ขับ $\\text{H}^+$ ออกสู่กระเพาะ</div></div>",
       "answerImage": "",
       "note": "Physiology"
     },

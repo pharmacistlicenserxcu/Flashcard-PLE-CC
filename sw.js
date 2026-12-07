@@ -1,19 +1,19 @@
-const CACHE_NAME = 'pharmacu-flashcard-private-v17';
+const CACHE_NAME = 'pharmacu-flashcard-private-v19';
 const ASSETS = [
   './',
   './index.html',
   './flashcard-data-offline.js',
   './manifest.json',
-  './assets/fe/fe-mode.css?v=17',
-  './assets/fe/fe-catalog-data.js?v=17',
-  './assets/fe/fe-full-repo-index.js?v=17',
-  './assets/fe/fe-audio.js?v=17',
-  './assets/fe/fe-cloud.js?v=17',
-  './assets/fe/fe-engine.js?v=17',
-  './assets/fe/fe-combat.js?v=17',
-  './assets/fe/fe-progression.js?v=17',
-  './assets/fe/fe-ui.js?v=17',
-  './assets/fe/fe-mode.js?v=17',
+  './assets/fe/fe-mode.css?v=18',
+  './assets/fe/fe-catalog-data.js?v=18',
+  './assets/fe/fe-full-repo-index.js?v=18',
+  './assets/fe/fe-audio.js?v=18',
+  './assets/fe/fe-cloud.js?v=18',
+  './assets/fe/fe-engine.js?v=18',
+  './assets/fe/fe-combat.js?v=18',
+  './assets/fe/fe-progression.js?v=18',
+  './assets/fe/fe-ui.js?v=18',
+  './assets/fe/fe-mode.js?v=18',
   './assets/fe/fe-catalog.json',
   './assets/fe/ui/fe_battle_frame.png',
   './assets/fe/ui/fe_promo_frame.png',
@@ -68,6 +68,25 @@ self.addEventListener('fetch', (e) => {
           }).catch(() => cached);
         })
       )
+    );
+    return;
+  }
+  // Network-first for HTML/JS/JSON on same-origin so updates deploy immediately, falling back to cache offline
+  if (url.origin === self.location.origin && (
+    e.request.mode === 'navigate' ||
+    url.pathname.endsWith('.html') ||
+    url.pathname.endsWith('.js') ||
+    url.pathname.endsWith('.json') ||
+    url.pathname.endsWith('/')
+  )) {
+    e.respondWith(
+      fetch(e.request).then((netRes) => {
+        if (netRes && netRes.ok) {
+          const copy = netRes.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(e.request, copy));
+        }
+        return netRes;
+      }).catch(() => caches.match(e.request))
     );
     return;
   }
