@@ -1,0 +1,1 @@
+{"id":"brave_nomad","fw":54,"fh":55,"frameCount":3,"anchorX":32,"anchorY":53,"anims":{"idle":[[0,4]],"attack":[[0,4]],"crit":[[0,4]],"dodge":[[0,1],[1,2],[2,1],[1,4]]},"hitStep":0,"critHitStep":0,"syntheticCrit":false,"syntheticDodge":false}

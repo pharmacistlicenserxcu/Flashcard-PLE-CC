@@ -132,7 +132,7 @@
     const vulnDef = catalog.items.find((i) => i.id === 'vulnerary');
 
     const inv = [];
-    if (wDef) inv.push({ id: wDef.id, uses: wDef.uses });
+    if (wDef) inv.push({ id: wDef.id, uses: wDef.infinite || wDef.kind === 'weapon' ? 999 : wDef.uses });
     if (vulnDef) inv.push({ id: vulnDef.id, uses: vulnDef.uses });
 
     return {
@@ -164,7 +164,7 @@
       chapter: 1,
       wave: 1,
       maxWaves: 9,
-      biomeId: catalog.biomes[0]?.id || 'plains',
+      biomeId: catalog.biomes.find((b) => b.id === 'desert')?.id || catalog.biomes[0]?.id || 'desert',
       towerFloor: 1,
       towerWave: 1,
       towerMaxWaves: 5,
@@ -201,6 +201,98 @@
     return bList[(ch - 1) % bList.length];
   }
 
+  function inferEntranceType(catalog, enemyObj) {
+    if (!enemyObj) return 'humanoid';
+    if (enemyObj.entranceType) return enemyObj.entranceType;
+    if (enemyObj.isBoss || enemyObj.isEpicBoss) return 'boss';
+    const cid = String(enemyObj.classId || '').toLowerCase();
+    const cls = catalog?.classes?.[cid];
+    if (cls?.moveType === 'burrower' || /bael|revenant|entombed|spider|zombie/.test(cid + ' ' + (enemyObj.title || ''))) return 'burrower';
+    if (cls?.moveType === 'flying' || /gargoyle|deathgoyle|wyvern|pegas|falco|griffon|harrier|malig|dragon/.test(cid + ' ' + (enemyObj.title || ''))) return 'flying';
+    return 'humanoid';
+  }
+
+  function migrateSave(catalog, save) {
+    if (!save || !catalog) return save;
+    const heroMap = new Map((catalog.heroes || []).map((h) => [h.id, h]));
+    const classSet = new Set(Object.keys(catalog.classes || {}));
+    const itemMap = new Map((catalog.items || []).map((i) => [i.id, i]));
+    const LEGACY_HERO_REMAP = {
+      cordelia: 'sumia',
+      robin: 'robin',
+      karel: 'karel',
+      raven: 'gerik',
+      lloyd: 'joshua',
+      linus: 'echidna',
+      ursula: 'larachel',
+      limstella: 'lewyn',
+      lonqu: 'joshua',
+      owain: 'ryoma',
+      felix: 'ryoma',
+      alear: 'byleth',
+      cloud: 'ike',
+      rutger: 'joshua',
+      finn: 'seth',
+    };
+
+    const normalizeInv = (arr) => {
+      if (!Array.isArray(arr)) return [];
+      const out = [];
+      for (const slot of arr) {
+        if (!slot) continue;
+        if (slot.id === 'hammerne') {
+          save.gold = (save.gold || 0) + 3200;
+          continue;
+        }
+        const def = itemMap.get(slot.id);
+        if (def && (def.kind === 'weapon' || def.infinite)) {
+          out.push({ id: slot.id, uses: 999 });
+        } else {
+          out.push(slot);
+        }
+      }
+      return out;
+    };
+
+    if (Array.isArray(save.units)) {
+      const seenUnitIds = new Set();
+      const cleanedUnits = [];
+      for (const u of save.units) {
+        if (!u) continue;
+        let nextId = u.id;
+        if (!heroMap.has(nextId) && !String(nextId).startsWith('repo_')) {
+          nextId = LEGACY_HERO_REMAP[nextId] || 'lyn';
+        }
+        if (seenUnitIds.has(nextId)) continue;
+        seenUnitIds.add(nextId);
+        u.id = nextId;
+        const heroDef = heroMap.get(nextId);
+        if (heroDef && !classSet.has(u.classId)) {
+          u.classId = heroDef.classId;
+        }
+        u.inv = normalizeInv(u.inv);
+        if (!u.inv.some((s) => itemMap.get(s.id)?.kind === 'weapon')) {
+          const fallback = STARTER_WEAPONS[u.classId] || 'iron_sword';
+          if (itemMap.has(fallback)) u.inv.unshift({ id: fallback, uses: 999 });
+        }
+        cleanedUnits.push(u);
+      }
+      save.units = cleanedUnits;
+      if (Array.isArray(save.activeParty)) {
+        save.activeParty = save.activeParty.map((id) => (seenUnitIds.has(id) ? id : null)).filter(Boolean);
+        if (!save.activeParty.length && save.units.length) save.activeParty = [save.units[0].id];
+      }
+      if (!seenUnitIds.has(save.activeUnitId) && save.units.length) {
+        save.activeUnitId = save.activeParty?.[0] || save.units[0].id;
+      }
+    }
+    save.convoy = normalizeInv(save.convoy);
+    if (save.currentEnemy) {
+      save.currentEnemy.entranceType = inferEntranceType(catalog, save.currentEnemy);
+    }
+    return save;
+  }
+
   function spawnNextEnemy(catalog, state) {
     const isTower = state.mode === 'tower';
     const levelBase = isTower
@@ -230,6 +322,7 @@
         stats,
         isBoss: true,
         isEpicBoss: false,
+        entranceType: 'boss',
         recruitHeroId: chosen.id,
         portrait: chosen.portrait,
         quotes: chosen.quotes,
@@ -250,10 +343,14 @@
           hp: pick.b[0], atk: pick.b[1], skl: pick.b[2],
           spd: pick.b[3], lck: pick.b[4], def: pick.b[5], res: pick.b[6],
         }, levelBase, false, false);
+        const vaultTitle = fullRepo.categories?.[pick.c] || 'Vault Foe';
+        const vEnt = /Monster|Spider|Bael|Zombie/i.test(vaultTitle + ' ' + pick.n)
+          ? 'burrower'
+          : (/Pegs|Wyvern|Griffon|Gargoyle/i.test(vaultTitle + ' ' + pick.n) ? 'flying' : 'humanoid');
         return {
           id: pick.id,
           name: pick.n,
-          title: fullRepo.categories?.[pick.c] || 'Vault Foe',
+          title: vaultTitle,
           classId: pick.id,
           lv: levelBase,
           hp: stats.hp,
@@ -261,6 +358,7 @@
           stats,
           isBoss: false,
           isEpicBoss: false,
+          entranceType: vEnt,
           recruitHeroId: null,
           portrait: pick.p,
           quotes: { intro: 'เตรียมรับมือ!', defeat: 'อึก...' },
@@ -287,6 +385,7 @@
       stats,
       isBoss,
       isEpicBoss,
+      entranceType: chosen.entranceType || inferEntranceType(catalog, chosen),
       recruitHeroId: null,
       portrait: chosen.portrait,
       quotes: chosen.quotes,
@@ -300,6 +399,8 @@
     const levelUps = [];
     while (unit.exp >= 100 && unit.lv < 20) {
       unit.exp -= 100;
+      const oldLv = unit.lv;
+      const oldStats = cloneStats(unit.stats);
       unit.lv += 1;
       const gains = {};
       for (const stat of ['hp', 'atk', 'skl', 'spd', 'lck', 'def', 'res']) {
@@ -311,7 +412,7 @@
         }
       }
       if (gains.hp) unit.hp = Math.min(unit.stats.hp, unit.hp + gains.hp);
-      levelUps.push({ lv: unit.lv, gains });
+      levelUps.push({ oldLv, lv: unit.lv, oldStats, newStats: cloneStats(unit.stats), gains });
     }
     if (unit.lv >= 20) unit.exp = 0;
     return levelUps;
@@ -457,6 +558,9 @@
 
   function computeSellPrice(itemDef, uses) {
     if (!itemDef || !itemDef.price) return 0;
+    if (itemDef.infinite || itemDef.kind === 'weapon') {
+      return Math.max(50, Math.floor(itemDef.price * 0.5));
+    }
     const ratio = itemDef.uses > 0 ? Math.max(0, Math.min(1, uses / itemDef.uses)) : 1;
     return Math.max(10, Math.floor(itemDef.price * 0.5 * ratio));
   }
@@ -467,7 +571,7 @@
     if (state.gold < def.price) return { ok: false, msg: 'Gold ไม่เพียงพอ' };
 
     const unit = state.units.find((u) => u.id === targetUnitId);
-    const entry = { id: def.id, uses: def.uses };
+    const entry = { id: def.id, uses: (def.infinite || def.kind === 'weapon') ? 999 : def.uses };
     if (unit && unit.inv.length < 4) {
       unit.inv.push(entry);
       state.gold -= def.price;
@@ -575,6 +679,7 @@
   window.FEProgression = {
     DEFAULT_STARTER_IDS,
     createInitialSave,
+    migrateSave,
     resolveCatalogHeroAndClass,
     makeUnitInstance,
     recruitVaultUnit,

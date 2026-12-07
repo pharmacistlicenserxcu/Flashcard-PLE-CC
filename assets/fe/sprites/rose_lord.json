@@ -1,0 +1,1 @@
+{"id":"rose_lord","fw":178,"fh":54,"frameCount":21,"anchorX":145,"anchorY":49,"anims":{"idle":[[0,4]],"attack":[[1,4],[2,4],[3,4],[4,20],[5,4],[6,4],[7,4],[8,4]],"crit":[[9,4],[10,4],[11,4],[12,4],[4,20],[13,4],[4,20],[14,4],[15,4],[16,4],[17,4]],"dodge":[[18,4],[19,4],[20,4]]},"hitStep":6,"critHitStep":4,"syntheticCrit":false,"syntheticDodge":false}

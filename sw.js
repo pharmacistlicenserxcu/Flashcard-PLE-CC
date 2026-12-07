@@ -1,20 +1,34 @@
-const CACHE_NAME = 'pharmacu-flashcard-private-v10';
+const CACHE_NAME = 'pharmacu-flashcard-private-v12';
 const ASSETS = [
   './',
   './index.html',
   './flashcard-data-offline.js',
   './manifest.json',
-  './assets/fe/fe-mode.css?v=10',
-  './assets/fe/fe-catalog-data.js?v=10',
-  './assets/fe/fe-full-repo-index.js?v=10',
-  './assets/fe/fe-audio.js?v=10',
-  './assets/fe/fe-cloud.js?v=10',
-  './assets/fe/fe-engine.js?v=10',
-  './assets/fe/fe-combat.js?v=10',
-  './assets/fe/fe-progression.js?v=10',
-  './assets/fe/fe-ui.js?v=10',
-  './assets/fe/fe-mode.js?v=10',
-  './assets/fe/fe-catalog.json'
+  './assets/fe/fe-mode.css?v=12',
+  './assets/fe/fe-catalog-data.js?v=12',
+  './assets/fe/fe-full-repo-index.js?v=12',
+  './assets/fe/fe-audio.js?v=12',
+  './assets/fe/fe-cloud.js?v=12',
+  './assets/fe/fe-engine.js?v=12',
+  './assets/fe/fe-combat.js?v=12',
+  './assets/fe/fe-progression.js?v=12',
+  './assets/fe/fe-ui.js?v=12',
+  './assets/fe/fe-mode.js?v=12',
+  './assets/fe/fe-catalog.json',
+  './assets/fe/ui/fe_battle_frame.png',
+  './assets/fe/ui/fe_name_enemy.png',
+  './assets/fe/ui/fe_name_player.png',
+  './assets/fe/ui/fe_window_gold.png',
+  './assets/fe/ui/fe_window_navy.png',
+  './assets/fe/ui/icons/heroes.png',
+  './assets/fe/ui/icons/bag.png',
+  './assets/fe/ui/icons/shop.png',
+  './assets/fe/ui/icons/map.png',
+  './assets/fe/ui/icons/gold.png',
+  './assets/fe/ui/icons/bgm_on.png',
+  './assets/fe/ui/icons/bgm_off.png',
+  './assets/fe/ui/icons/sfx_on.png',
+  './assets/fe/ui/icons/sfx_off.png'
 ];
 
 self.addEventListener('install', (e) => {

@@ -4,21 +4,40 @@ Assets compiled from **Klokinator/FE-Repo** (FEUniverse Community Graphics Repos
 All original spriters and creators retain credit for their respective works:
 
 ## Battle Animations
+- **angel ([Custom Magi] [F] Angel by GabrielKnight)**: Made by GabrielKnight.
+- **arbalest ([Griffon] [U] Arbalest v1 by Ayr)**: Arbalest Bow by Ayr.
+- **arcanist ([Devisian-Custom] [M] Arcanist by Devisian_Nights)**: OG art by Devisian_Nights
 - **archer ([Archer-Base] Vanilla FE7 Rebecca [F])**: F2U/F2E
 - **archsage ([Sage-Custom] Fire Sage [F] by RedBean)**: F2U/F2E
+- **artoria ([FE8 Eirika-Reskin] T1 Artoria Pendragon Repal [F])**: F2U/F2E
 - **assassin ([Assassin-Base] Jaffar Vanilla +Weapons [M])**: F2U/F2E
+- **ballista ([Ballista] FE5 Ballista [M] by Spud)**: F2U/F2E
 - **baron ([Emperor-Custom] Hardin [M] by REALxViPerZ)**: F2U/F2E
+- **battle_mage ([Mage-Custom] Battle Mage (King Mage) [M] by Dejais)**: F2U/F2E
 - **berserker ([Berserker-Base] Vanilla +Magic [M])**: F2U/F2E
 - **bishop ([Monk-Reskin] Bald with Bishop Hat [M] by RRSKAI)**: F2U/F2E
+- **blader_f ([FE7 Lyn-Variant] T1 Blader Myrmidon V2 [F] by Leo_Link)**: F2U/E
 - **boss_demon_king ([Boss-Base] [U] Vanilla Demon King +FE6-7)**: IS, Marlon0024, SHYUTERz
 - **boss_duma ([Boss-Base] Fell God Duma by Jotari)**: F2U/F2E
 - **boss_fire_dragon ([Boss-Base] [U] Vanilla FE7 Fire Dragon +FE8)**: IS, Marlon0024, SHYUTERz
 - **boss_ice_dragon ([Dragon-Custom] [U] Elibian Nights Ice Dragon by SqRtOfPi)**: SqRtOfPi, shadowofchaos, Marlon0024
 - **boss_idunn ([Boss-Base] [U] Vanilla FE6 Idunn +FE7-8)**: IS, Marlon0024, SHYUTERz
+- **brave_nomad ([FE7 Lyn-Style] Brave Lyn Nomad [F] by RedBean)**: F2U/F2E
 - **brawler ([Brawler] Martial Monk [F] by SteamingTofu)**: F2U/F2E
+- **brighid_lord ([Custom-Lord] Halberd Brighid [F] by Sphealnuke)**: F2U/F2E
+- **bushido_zerker ([Berserker-Custom] Bushido Swordzerker [M] by Intestine)**: F2U/F2E
 - **cavalier ([Cavalier-Base] [M] Vanilla +Weapons)**: Vanilla Cavalier by IS.
+- **chocobo_rider ([Cavalier-Custom] [F] Chocobo Rider by SkidMarc25)**: Animation by SkidMarc25.
+- **cleric ([T1 Cleric-Base] Vanilla FE7 Serra +Sword [F])**: F2U/F2E
+- **court_mage ([FE6 Roy-Variant] Court Mage [U] by Cynon)**: F2U/F2E
 - **dark_flier ([Peg T2 Reskin] [M] Dark Flier by LJ_Reflet)**: Lance ("Black Beauty" Reskin) by TBA.
 - **dark_knight ([Dark Knight] Mageknight-Style [M] by Teraspark)**: F2U/F2E
+- **dark_mage ([Custom DM] Dark Mage Tharja [F] by SteamingTofu)**: F2U/F2E
+- **deva ([Peg Custom] [F] Deva by Ayr)**: Ayr
+- **divine_dragon ([Dragon-L95] [U] Divine Dragon Tiki by Jotari)**: The base Tiki animation was done by Tykky.
+- **diviner ([Custom Magi] [F] Diviner Orochi by Sphealnuke)**: Animation by Sphealnuke
+- **dragon_mage ([Dragon-Custom] Dragon Mage V3 [U] by zephyr_atw)**: F2U/F2E
+- **dragoon ([Dragoon] Dragoon [U] by Mercenary Lord)**: F2U/F2E
 - **dread_fighter ([Sword FE16 Custom] Dread Fighter [M] by Nuramon)**: F2U/F2E
 - **druid ([Druid-Reskin] [M] Horned Druid by Dejais)**: F2U/F2E
 - **enemy_bael ([Spider-Base] [U] Vanilla FE8 Bael)**: Made by IS.
@@ -33,21 +52,34 @@ All original spriters and creators retain credit for their respective works:
 - **enemy_maelduin ([Centaur-Base] [M] Vanilla FE8 Maelduin)**: Vanilla animation by IS.
 - **enemy_revenant ([Zombie-Base] [U] Revenant Vanilla +Weapons)**: Vanilla animation by IS.
 - **enemy_wight ([Skeleton-Base] [U] Wight Repal by Teraspark +Weapons)**: Made by Teraspark, Wan.
+- **esper_knight ([Custom Lance] Infantry Esper Knight [M] by MeatOfJustice)**: F2U/F2E
 - **falcoknight ([Peg T2 Variant] [F] Falcoknight v2 +Weapons)**: Improved Falcoknight by Flasuban.
+- **fan_bard ([Bard-Style] [M] Elffin Sonneteer by Marlon0024)**: Animation by Marlon0024.
 - **fan_beatrix ([Custom-Lord] FF9 Beatrix [F] by Sphealnuke)**: F2U/F2E
 - **fan_dancer ([Dancer-Base] [F] Vanilla FE8 Tethys +Weapons)**: Vanilla animation by IS
 - **fan_moogle ([Dancer-Custom] [Soldier-Reskin] FF6 - Moogle by Warren)**: Unarmed (Dance) by Warren with input from Klokinator.
+- **fan_muse ([Dancer-Custom] [F] Gypsy-Muse by Alexsplode)**: Muse animations by Alexsplode.
 - **fan_sephiroth ([Swordmaster-Custom] [M] FF7 - Sephiroth by SHYUTERz)**: F2U/F2E
 - **fan_witch ([Custom Magi] [F] Witch Nuibaba (Fingerless Gloves) by Nuramon)**: F2U/F2E
 - **fan_youli ([Custom-Lord] T2 Mahou Shoujo Princess Youli [F] by Redbean)**: F2U/F2E
 - **fighter ([Fighter-Base] Vanilla + Weapons [M])**: F2U/F2E
 - **general ([General-Base] Vanilla +Weapons [U])**: F2U/F2E
+- **gladiator ([Fighter-Custom] Gladiator Fergus [M] by ZoramineFae)**: F2U/F2E
 - **gold_knight ([Paladin-Custom] [M] Helmetless Gold Knight by Nuramon and CranJam)**: Original animation made by Nuramon.
+- **grand_mahout ([Cavalry-Custom] [U] Grand Mahout by Orihara_Saki)**: 制作者/Creator
 - **grappler ([Brawler] Claw Grappler [F] by Dora Drago)**: F2U/F2E
 - **great_knight ([Paladin-Custom] [M] Leo's Great Knight by Leo_Link)**: Animation by Leo_Link.
+- **greil_hero ([FE9 Lord Custom] Greil Hero [M] by Cipher Lee)**: F2U/F2E
 - **griffon_lord ([Griffon] [U] Griffon v2 SoA by Ayr)**: Hi! Ayr here. You probably don't know me, but I made this animation for use in the romhack Staff Of Ages.
+- **grima_vessel ([Dragon-Custom] [F] Grima and Robin by Dejais)**: F2U/F2E
 - **halberdier ([Custom Halb] Halberdier [F] by Black Mage)**: F2U/F2E
+- **harbinger ([FE7 Hector-Variant] T2 Harbinger [U] by Nuramon)**: F2U/F2E
+- **harrier ([Peg Custom] [F] Harrier by Ayr)**: Ayr - Animation + Script.
+- **hawk_zerker ([Berserker-Hawkeye] Hawkzerker [F] by Maiser6)**: F2U/F2E
+- **heavy_infantry ([FE8 Ephraim-Custom] T2 Heavy Infantry [M] by Nuramon)**: F2U/F2E
+- **heracles ([Berserker-Custom] Fate Berserker Heracles [M] by Sphealnuke)**: Animation by Sphealnuke
 - **hero ([Hero-Base] Vanilla FE7-8 +Weapons [M])**: F2U/F2E
+- **hero_f ([Hero-Base] Vanilla FE6 Echidna +Lance [F])**: F2U/F2E
 - **kitsune ([Kitsune-Custom] [U] Heroes Selkie by Norikins)**: Animation by Norikins.
 - **knight ([Knight-Base] Vanilla +Weapons [U])**: F2U/F2E
 - **lord_alm ([FE15 Lord Custom] Alm T2 [M] by Nuramon)**: F2U/F2E
@@ -55,13 +87,13 @@ All original spriters and creators retain credit for their respective works:
 - **lord_celica ([FE8 Eirika-Variant] Priestess Celica T2 [F] by RedBean)**: F2U/F2E
 - **lord_chrom ([FE13 Lord Custom] Chrom [M] by Blaze King)**: F2U/F2E
 - **lord_edelgard ([FE16 Lord Custom] Edelgard by Obsidian_Daddy)**: F2U/F2E
-- **lord_eirika ([FE8 Eirika-Base] T1 Beta Eirika [F])**: F2U/F2E
+- **lord_eirika ([FE8 Eirika-Base] T2 Vanilla +Weapons [F])**: F2U/F2E
 - **lord_eliwood ([FE7 Eliwood-Base] T2 Vanilla +Weapons [M])**: F2U/F2E
-- **lord_ephraim ([FE8 Ephraim-Base] [M] T1 Repal by ARvc)**: Vanilla animation by IS.
-- **lord_hector ([FE7 Hector-Base] T1 Repal (Improved) [M] by Nuramon)**: F2U/F2E
+- **lord_ephraim ([FE8 Ephraim-Base] T2 Vanilla +Weapons [M])**: F2U/F2E
+- **lord_hector ([FE7 Hector-Base] T2 Repal [M] by Temp)**: Vanilla animation by IS.
 - **lord_leif ([FE5 Lord Custom] Leif Lord [M] by Obsidian Daddy)**: F2U/F2E
 - **lord_lucina ([FE7 Eliwood-Variant] T1 Lucina Slash [F] by Caim Van Fang)**: F2U/F2E
-- **lord_lyn ([FE7 Lyn-Base] T1 Remake [F] by RedBean)**: F2U/F2E
+- **lord_lyn ([FE7 Lyn-Base] T2 Vanilla +Weapons [F])**: F2U/F2E
 - **lord_marth ([FE7 Eliwood-Variant] T1 Marth Slash [M] by Caim Van Fang)**: F2U/F2E
 - **lord_micaiah ([FE10 Lord Custom] Light Mage Micaiah [F] by Cipher Lee)**: F2U/F2E
 - **lord_roy ([FE6 Roy-Reskin] Master Lord [M] by UltraFenix)**: F2U/F2E
@@ -70,23 +102,57 @@ All original spriters and creators retain credit for their respective works:
 - **lord_zephiel ([FE7 Eliwood-Variant] T1 Prince Zephiel [M] by Teraspark)**: F2U/F2E
 - **mage ([Mage-Base] Vanilla FE7-8 +Fix [F] by Shin19)**: F2U/F2E
 - **mage_knight ([MK-Base] Vanilla +Weapons [F])**: F2U/F2E
+- **magus_lord ([FE8 Eirika-Variant] T2 Magus Lord [F] by Sirknite031)**: F2U/F2E
+- **maid ([Assassin-Custom] Maid [F] by SteamingTofu)**: Created by SteamingTofu.
+- **malig_queen ([WK Custom] [F] Malig Queen by DatonDemand, Leo_Link Alt)**: Animation by Leo_Link.
 - **manakete ([Manakete-Base] [F] FE8 Myrrh Repal Teraspark)**: Made by .
-- **marksman ([Ballista] Innes Alt [M] by Seal)**: F2U/F2E
+- **marksman ([Ballista] Sniper [F] by St Jack)**: F2U/F2E
+- **master_knight ([Great Lord-Custom] Master Knight [F] by tatata)**: F2U/F2E
+- **mercenary ([Mercenary-Base] Repal v2 [M] by Eldritch)**: F2U/F2E
+- **miko ([Custom Magi] [F] Miko V.2 by RedBean)**: Made by Red Bean.
+- **miku ([FE7 Lyn-Reskin] T2 Hatsune Miku [F])**: F2U/F2E
 - **monk ([Monk-Base] Vanilla FE6-8 [M])**: F2U/F2E
 - **myrmidon ([Myrmidon-Base] Vanilla FE6-8 Generic [M])**: F2U/F2E
+- **mystic_knight ([FE6 Roy-Variant] Mystic Knight [F] by Linkain)**: F2U/F2E
 - **necromancer ([T3 Necromancer-Base] Vanilla FE8 Lyon +Weapons [M])**: F2U/F2E
-- **paladin ([Paladin-Base] [F] Vanilla +Weapons)**: Vanilla animation by IS.
+- **nephilim ([Peg Custom] [F] Nephilim by Ayr)**: Ayr
+- **oni_chieftain ([Axe-Custom] Oni Chieftain [F] by Dora Drago)**: F2U/F2E
+- **oracle ([Custom Oracle] [M] Oracle by GabrielKnight)**: Made by GabrielKnight. 
+- **paladin ([Paladin-Base] [M] Vanilla +Weapons)**: Vanilla animation by IS.
+- **paladin_f ([Paladin-Base] [F] Vanilla +Weapons)**: Vanilla animation by IS.
 - **pegasus_knight ([Peg Custom] [F] Pegasus Knight by RedBean)**: F2U/F2E
+- **pirate ([Pirate-Base] Repal [M] by Skitty)**: F2U/F2E
 - **ranger ([Ranger-Base] [F] Vanilla)**: Vanilla animation by IS.
+- **rogue ([Rogue-Base] Repal +Staff (Community Effort) [M])**: F2U/F2E
+- **ronin ([FE7 Lyn-Reskin] T2 Ronin [M] by Seliost1)**: F2U/F2E
+- **rose_lord ([FE7 Lyn-Variant] Rose Mage Lord [F] by VelevetKitsune)**: F2U/F2E
 - **sage ([Sage-Base] Vanilla FE6 +Fixes [M])**: F2U/F2E
+- **sage_f ([Mage-Base] Vanilla FE6 Lilina +Staff [F])**: F2U/F2E
+- **samurai_rogue ([Rogue-Variant] Samurai - Iaijutsu Rogue [F])**: F2U/F2E
 - **sentinel ([Custom Lance] Sentinel [U] by Nuramon)**: F2U/F2E
 - **shaman ([Shaman-Base] Vanilla FE8 [F])**: F2U/F2E
-- **sniper ([Ballista] Sniper [F] by St Jack)**: F2U/F2E
+- **sky_wrench ([Bird-Rider] [F] Sky and Wrench by Stephano)**: Sky & Wrench by Stephano.
+- **sniper ([Ballista] Innes Alt [M] by Seal)**: F2U/F2E
+- **sniper_f ([Ballista] Louise [F] by St Jack)**: F2U/F2E
 - **soldier ([Custom Lance] Nephenee [F] by RedBean)**: F2U/F2E
+- **spartan ([Custom Lance] Spartan [M] by Vilkalizer)**: F2U/F2E
+- **summoner ([T2 Summoner-Base] Vanilla +Axes [M])**: F2U/F2E
+- **swashbuckler ([Axe-Custom] Swashbuckler [M] by Yellowtoad)**: F2U/F2E
 - **swordmaster ([Swordmaster-Base] Vanilla FE7 Guy [M])**: F2U/F2E
+- **swordmaster_f ([Swordmaster-Base] Pants [F])**: F2U/F2E
+- **tactician ([Custom Magi] [F] Grima Robin by MeatofJustice)**: F2U/F2E
+- **tamamo ([Custom Magi] Tamamo (FEShadows) [F] by UltraFenix)**: F2U/F2E
+- **thief ([Thief-Base] Cath Custom [F] by RedBean)**: F2U/F2E
+- **trickster ([Rogue-Reskin] Trickster [M] by Leo_Link)**: F2U/F2E
+- **troubadour ([Troubadour-Base] Vanilla FE7 +Swords [F] by TBA)**: F2U/F2E
 - **trueblade ([Swordmaster-Custom] Ryoma [M] by Dejais)**: F2U/F2E
+- **valkyr_griffon ([Griffon] Valkyr [F] by DatonDemand, Ayr, What's anAubin)**: F2U/F2E
+- **valkyrie ([Valkyrie-Base] Vanilla +Alt [F])**: F2U/F2E
 - **vanguard ([FE10 Lord Custom] Ike Vanguard [M] by FlyingAce24)**: F2U/F2E
+- **war_cleric ([Custom Magi] [F] War Cleric by SkidMarc25)**: Animation by SkidMarc25.
 - **warrior ([Warrior-Base] Repal Bandana [M] by Pushwall)**: F2U/F2E
+- **wolf_laguz ([Manakete-Custom] [F] Wolf-Laguz by DatonDemand)**: Unarmed by DatonDemand
+- **wyvern_knight ([Peg T2 Reskin] [F] Falcoknight with Wyvern Knight Motions by Redbean)**: F2U/F2E
 - **wyvern_lord ([WL Variant] [U] Armless Wyvern by Leo_Link)**: Animation by Leo_Link.
 - **wyvern_rider ([WR Reskin] [F] Helmetless by eCut)**: Animation by eCut.
 
@@ -94,103 +160,136 @@ All original spriters and creators retain credit for their respective works:
 - **anna_shop (Anna (Enhanced Shopkeeper) {Alice, Plant Academy} [F2E].png)**: Cameo Characters (Anna and Jake)
 - **boss_dragon (Duma (Part 1) {L95}.png)**: FE02, 15 Mugs (Gaiden, Echoes)
 - **enemy_generic (Bandit (Sideburns).png)**: Generic Characters (Villagers, Goons, and Loons)
-- **hero_alear (Alear (Male) {Laodgase}.png)**: FE17 Mugs (Engage)
 - **hero_alm (Alm {Atey}.png)**: FE02, 15 Mugs (Gaiden, Echoes)
+- **hero_altina (Karla.png)**: Vanilla FE07
 - **hero_amelia (Amelia.png)**: Vanilla
+- **hero_angela (Micaiahbody.png)**: FE10 Vanilla Mugs (Full Portraits)
+- **hero_anna_rogue (Anna FE6.png)**: Cameo Characters (Anna and Jake)
+- **hero_annette (Annette {Yasako} [F2E].png)**: FE16 Mugs (Three Houses + Three Hopes)
+- **hero_aran (Oboro {Atey}.png)**: FE14 Mugs (Fates)
+- **hero_artoria (Eirika.png)**: Vanilla
+- **hero_artur (Artur.png)**: Vanilla
 - **hero_arvis (Arvis.png)**: Stephano, Zane
+- **hero_ashnard (Ashnard.png)**: FE9 Vanilla Mugs (Full Portraits)
+- **hero_aversa (Aversa {Garytop} [F2E].png)**: FE13 Mugs (Awakening)
 - **hero_ayra (ayra.png)**: Stephano, Zane
 - **hero_azura (Azura {Fenriel} [F2E].png)**: FE14 Mugs (Fates)
+- **hero_bastian (Tauroneo.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_beatrix (Celica {Atey}.png)**: FE02, 15 Mugs (Gaiden, Echoes)
-- **hero_berkut (Berkut {CavalryUnits} [F2E].png)**: FE02, 15 Mugs (Gaiden, Echoes)
+- **hero_beck (Jeorge {Glaceo} [F2E].png)**: FE01, 03, 11, 12 Mugs (Shadow Dragon, Mystery, and Remakes)
 - **hero_black_knight (Black Knight {Garytop} [F2E].png)**: FE09-10 Mugs (Path of Radiance, Radiant Dawn)
+- **hero_brave_lyn (Lyn.png)**: Vanilla FE07
+- **hero_brighid (Titania.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_byleth (Byleth {Sterling Glovner}.png)**: FE16 Mugs (Three Houses + Three Hopes)
 - **hero_caeda (Caeda {Bord}.png)**: Non-GBA style
 - **hero_caellach (Caellach.png)**: Vanilla
 - **hero_camilla (Camilla {Cygnus}.png)**: FE14 Mugs (Fates)
 - **hero_camus (Camus {Atey}.png)**: FE01, 03, 11, 12 Mugs (Shadow Dragon, Mystery, and Remakes)
+- **hero_canas (Canas.png)**: Vanilla FE07
+- **hero_caspar (Balthus {MeatofJustice} [F2E].png)**: FE16 Mugs (Three Houses + Three Hopes)
+- **hero_cath (Cath.png)**: Lenh, Obsidian Daddy
 - **hero_celica (Celica {Atey}.png)**: FE02, 15 Mugs (Gaiden, Echoes)
+- **hero_cherch (Cherche {Fenriel} [F2E].png)**: FE13 Mugs (Awakening)
 - **hero_chrom (Chrom {SatoshiKura}.png)**: FE13 Mugs (Awakening)
+- **hero_clarine (Clarine.png)**: Vanilla FE06
 - **hero_claude (Claude {Melia, CranJam}.png)**: FE16 Mugs (Three Houses + Three Hopes)
-- **hero_cloud (Cloud {Fenriel} [F2E].png)**: Final Fantasy
-- **hero_cordelia (Cordelia {Jeorge_Reds}.png)**: FE13 Mugs (Awakening)
+- **hero_colin (Matthew.png)**: Vanilla FE07
 - **hero_cormag (Cormag.png)**: Vanilla
 - **hero_corrin (Corrin M {Lenh} [F2E].png)**: FE14 Mugs (Fates)
-- **hero_dante (Dante {Wasdye}.png)**: Devil May Cry
+- **hero_dart (Dart.png)**: Vanilla FE07
 - **hero_dimitri (Dimitri (War Arc, KoL Armor) {GratedShtick, JeyTheCount} [F2E].png)**: FE16 Mugs (Three Houses + Three Hopes)
+- **hero_echidna (Echidna.png)**: Vanilla FE06
 - **hero_edelgard (Edelgard {Melia}.png)**: Non-GBA style
 - **hero_eirika (Eirika.png)**: Vanilla
+- **hero_eirika_m (Eirika.png)**: Vanilla
+- **hero_elffin (Elffin.png)**: Lenh, Obsidian Daddy
 - **hero_elincia (Elincia.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_eliwood (Eliwood.png)**: Vanilla FE06
 - **hero_ephraim (Ephraim.png)**: Vanilla
-- **hero_fae (Fae.png)**: Lenh, Obsidian Daddy
-- **hero_felix (Felix {Glacoe}.png)**: Non-GBA style
-- **hero_finn (Finn.png)**: Stephano, Zane
+- **hero_felicia (Felicia {Garytop} [F2E].png)**: FE14 Mugs (Fates)
+- **hero_fergus (Fergus.png)**: Stephano, Zane
+- **hero_florina (Florina.png)**: Vanilla FE07
 - **hero_franz (Franz.png)**: Vanilla
+- **hero_frederick (Frederick {Eden} [F2E].png)**: FE13 Mugs (Awakening)
+- **hero_geese (Geese.png)**: Lenh, Obsidian Daddy
 - **hero_gerik (Gerik.png)**: Vanilla
+- **hero_greil (Greil.png)**: FE9 Vanilla Mugs (Full Portraits)
+- **hero_grima (Robin Female {Zorua}.png)**: FE13 Mugs (Awakening)
 - **hero_haar (Haar.png)**: FE9 Vanilla Mugs (Full Portraits)
+- **hero_hawkeye (Hawkeye.png)**: Vanilla FE07
 - **hero_hector (Hector.png)**: Vanilla FE06
+- **hero_heracles (Duma (Part 1) {L95}.png)**: FE02, 15 Mugs (Gaiden, Echoes)
 - **hero_hinoka (Hinoka {Sme} [F2E].png)**: FE14 Mugs (Fates)
-- **hero_idunn (Idunn.png)**: Vanilla FE06
+- **hero_idunn_mage (Idunn.png)**: Vanilla FE06
 - **hero_ike (ikevanguard.png)**: FE10 Vanilla Mugs (Portraits +Frames)
 - **hero_innes (Innes.png)**: Vanilla
 - **hero_jaffar (Jaffar.png)**: Vanilla FE07
 - **hero_joshua (Joshua.png)**: Vanilla
+- **hero_kain (Aran.png)**: FE10 Vanilla Mugs (Full Portraits)
 - **hero_karel (Karel.png)**: Vanilla FE06
 - **hero_knoll (Knoll.png)**: Vanilla
+- **hero_lachesis (Lachesis.png)**: Stephano, Zane
 - **hero_larachel (L'Arachel.png)**: Vanilla
 - **hero_leif (Leif.png)**: Stephano, Zane
 - **hero_lewyn (Lewyn.png)**: Stephano, Zane
 - **hero_lilina (Lilina.png)**: Vanilla FE06
-- **hero_limstella (Limstella.png)**: Vanilla FE07
-- **hero_linus (Linus.png)**: Vanilla FE07
-- **hero_lloyd (Lloyd.png)**: Vanilla FE07
-- **hero_lonqu (Lon'qu {Garytop} [F2E].png)**: FE13 Mugs (Awakening)
+- **hero_lissa (Lissa {Garytop} [F2E].png)**: FE13 Mugs (Awakening)
 - **hero_louise (Louise.png)**: Vanilla FE07
 - **hero_lucina (Lucina {SatoshiKura}.png)**: FE13 Mugs (Awakening)
 - **hero_lucius (Lucius.png)**: Vanilla FE07
+- **hero_lukas (Lukas {Blade}.png)**: FE02, 15 Mugs (Gaiden, Echoes)
 - **hero_lute (Lute.png)**: Vanilla
 - **hero_lyn (Lyn.png)**: Vanilla FE07
 - **hero_lyon (Lyon.png)**: Vanilla
-- **hero_lysithea (Lysithea {Wasdye}.png)**: FE16 Mugs (Three Houses + Three Hopes)
+- **hero_maribelle (Ninian.png)**: Vanilla FE07
 - **hero_marisa (Marisa.png)**: Vanilla
 - **hero_marth (Marth {Atey}.png)**: FE01, 03, 11, 12 Mugs (Shadow Dragon, Mystery, and Remakes)
 - **hero_mia (Mia.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_micaiah (Micaiahbody.png)**: FE10 Vanilla Mugs (Full Portraits)
+- **hero_miku (Tethys.png)**: Vanilla
 - **hero_minerva (Minerva {Wasdye} [F2E].png)**: FE01, 03, 11, 12 Mugs (Shadow Dragon, Mystery, and Remakes)
+- **hero_moogle (Nino.png)**: Vanilla FE07
 - **hero_myrrh (Myrrh.png)**: Vanilla
-- **hero_naesala (Naesala.png)**: FE9 Vanilla Mugs (Full Portraits)
+- **hero_nailah (Petrine.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_navarre (Navarre {DonkinDo}.png)**: FE01, 03, 11, 12 Mugs (Shadow Dragon, Mystery, and Remakes)
 - **hero_neimi (Neimi.png)**: Vanilla
 - **hero_nephenee (Nephenee.png)**: FE9 Vanilla Mugs (Full Portraits)
+- **hero_niime (Athos.png)**: Vanilla FE07
 - **hero_nino (Nino.png)**: Vanilla FE07
 - **hero_nuibaba (Aversa {Garytop} [F2E].png)**: FE13 Mugs (Awakening)
 - **hero_ogma (Ogma {Bord}.png)**: Non-GBA style
-- **hero_owain (Owain {Garytop} [F2E].png)**: FE13 Mugs (Awakening)
+- **hero_orochi (Orochi {Garytop} [F2E].png)**: FE14 Mugs (Fates)
+- **hero_oswin (Oswin.png)**: Vanilla FE07
 - **hero_pent (Pent.png)**: Vanilla FE07
-- **hero_raven (Raven.png)**: Vanilla FE07
 - **hero_reinhardt (Reinhardt.png)**: Stephano, Zane
+- **hero_rinkah (Rinkah {Garytop} [F2E].png)**: FE14 Mugs (Fates)
 - **hero_robin (Robin Female {Zorua}.png)**: FE13 Mugs (Awakening)
 - **hero_ross (Ross.png)**: Vanilla
 - **hero_roy (Roy.png)**: Vanilla FE06
-- **hero_rutger (Rutger.png)**: Vanilla FE06
 - **hero_ryoma (Ryoma {Fenriel} [F2E].png)**: FE14 Mugs (Fates)
+- **hero_sain (Franz.png)**: Vanilla
+- **hero_sakura_miko (Sakura {Fenriel} [F2E].png)**: FE14 Mugs (Fates)
 - **hero_seliph (Seliph.png)**: Stephano, Zane
 - **hero_selkie (Azura {Fenriel} [F2E].png)**: FE14 Mugs (Fates)
 - **hero_sephiroth (Sephiroth {Fenriel} [F2E].png)**: Final Fantasy
+- **hero_serra (Serra.png)**: Vanilla FE07
 - **hero_seth (Seth.png)**: Vanilla
+- **hero_sigrun (Sigrun.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_sigurd (Sigurd.png)**: Stephano, Zane
 - **hero_sonia (Sonia.png)**: Vanilla FE07
-- **hero_soren (Soren.png)**: FE9 Vanilla Mugs (Full Portraits)
+- **hero_sophia (Sophia.png)**: Vanilla FE06
+- **hero_sumia (Sumia {Garytop} [F2E].png)**: FE13 Mugs (Awakening)
+- **hero_syrene (Syrene.png)**: Vanilla
 - **hero_takumi (Takumi {Thekealganon}.png)**: FE14 Mugs (Fates)
+- **hero_tamamo (Azura {Fenriel} [F2E].png)**: FE14 Mugs (Fates)
 - **hero_tana (Tana.png)**: Vanilla
 - **hero_tethys (Tethys.png)**: Vanilla
 - **hero_tharja (Tharja {SatoshiKura}.png)**: FE13 Mugs (Awakening)
-- **hero_tibarn (Tibarn.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_tiki (Tiki {L95}.png)**: FE01, 03, 11, 12 Mugs (Shadow Dragon, Mystery, and Remakes)
 - **hero_titania (Titania.png)**: FE9 Vanilla Mugs (Full Portraits)
-- **hero_ursula (Ursula.png)**: Vanilla FE07
 - **hero_valter (Valter.png)**: Vanilla
-- **hero_vergil (Vergil {Wasdye}.png)**: Devil May Cry
+- **hero_vergil (Lon'qu {Garytop} [F2E].png)**: FE13 Mugs (Awakening)
+- **hero_xander (Xander {Garytop} [F2E].png)**: FE14 Mugs (Fates)
 - **hero_youli (Nino.png)**: Vanilla FE07
 - **hero_zelgius (Zelgius.png)**: FE9 Vanilla Mugs (Full Portraits)
 - **hero_zephiel (Zephiel.png)**: Vanilla FE06

@@ -1,0 +1,1 @@
+{"id":"pirate","fw":122,"fh":50,"frameCount":12,"anchorX":80,"anchorY":48,"anims":{"idle":[[0,1]],"attack":[[0,1],[1,14],[2,3],[3,3],[4,1],[5,3],[6,3],[0,1]],"crit":[[0,1],[7,15],[8,2],[9,3],[0,30],[1,14],[2,3],[3,3],[4,1],[5,3],[6,3],[0,1]],"dodge":[[0,1],[10,3],[11,1],[10,3]]},"hitStep":3,"critHitStep":7,"syntheticCrit":false,"syntheticDodge":false}

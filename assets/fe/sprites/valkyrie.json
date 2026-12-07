@@ -1,0 +1,1 @@
+{"id":"valkyrie","fw":46,"fh":56,"frameCount":9,"anchorX":26,"anchorY":54,"anims":{"idle":[[0,1]],"attack":[[0,3],[1,4],[2,3],[3,1],[2,3],[1,2]],"crit":[[0,3],[1,4],[2,3],[4,3],[5,3],[6,3],[4,3],[5,3],[6,3],[3,15],[2,3],[1,1],[0,4]],"dodge":[[0,1],[7,3],[8,1],[7,3]]},"hitStep":3,"critHitStep":11,"syntheticCrit":false,"syntheticDodge":false}

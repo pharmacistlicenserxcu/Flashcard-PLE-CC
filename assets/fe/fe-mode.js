@@ -10,21 +10,23 @@
   let initialized = false;
   let initPromise = null;
   let enabled = true;
+  let pendingSpawnTimer = null;
 
   function syncToggleButtons() {
     const lobbyBtn = document.getElementById('feLobbyToggleBtn');
     if (lobbyBtn) {
       lobbyBtn.className = 'fe-lobby-toggle ' + (enabled ? '' : 'off');
-      lobbyBtn.innerHTML = enabled ? '⚔️ โหมดเกม FE: เปิด' : '⚔️ โหมดเกม FE: ปิด';
+      lobbyBtn.textContent = enabled ? 'โหมดเกม Fire Emblem: เปิด' : 'โหมดเกม Fire Emblem: ปิด';
     }
     const topBtn = document.getElementById('feTopbarToggleBtn');
     if (topBtn) {
       topBtn.className = 'fe-topbar-toggle ' + (enabled ? '' : 'off');
-      topBtn.textContent = enabled ? '⚔️ FE ON' : '⚔️ FE OFF';
+      topBtn.textContent = enabled ? 'FE ON' : 'FE OFF';
     }
     const arena = document.getElementById('feBattleArena');
     if (arena) arena.classList.toggle('hidden', !enabled);
     document.body.classList.toggle('fe-theme-active', enabled);
+    if (window.FEAudio?.setActiveMode) window.FEAudio.setActiveMode(enabled);
   }
 
   function saveAndRefresh() {
@@ -52,7 +54,9 @@
       }
 
       const local = window.FECloud.loadLocal(currentUsername);
-      saveState = local || window.FEProgression.createInitialSave(catalog);
+      saveState = local
+        ? window.FEProgression.migrateSave(catalog, local)
+        : window.FEProgression.createInitialSave(catalog);
 
       window.FEUI.ensureArenaDOM();
       const canvas = document.getElementById('feBattleCanvas');
@@ -62,21 +66,18 @@
         getState: () => saveState,
         saveAndRefresh,
         replaceState(newObj) {
-          saveState = newObj;
+          saveState = window.FEProgression.migrateSave(catalog, newObj);
           saveAndRefresh();
         },
       });
-      window.FECloud.setStatusListener(() => {
-        // Reflected in Barracks header when open
-      });
+      window.FECloud.setStatusListener(() => {});
 
       syncToggleButtons();
       initialized = true;
 
-      // Async cloud pull merge
       const merged = await window.FECloud.pullFromCloud(currentUsername);
       if (merged) {
-        saveState = merged;
+        saveState = window.FEProgression.migrateSave(catalog, merged);
         window.FEUI.renderArenaHUD();
       }
       return true;
@@ -86,7 +87,13 @@
 
   function maybeShowBossIntro(enemy) {
     if (!enemy || !enemy.isBoss || !enemy.quotes?.intro) return;
-    window.FEEngine.showDialogue(enemy.name, enemy.portrait, enemy.quotes.intro, 4200);
+    window.FEEngine.showDialogue(enemy.name, enemy.portrait, enemy.quotes.intro, 4000);
+  }
+
+  function flushPendingEnemySpawn() {
+    if (!pendingSpawnTimer) return;
+    clearTimeout(pendingSpawnTimer);
+    pendingSpawnTimer = null;
   }
 
   const FEGameMode = {
@@ -106,7 +113,7 @@
       }
       syncToggleButtons();
       const msg = enabled
-        ? '⚔️ เปิดโหมดเกม Fire Emblem แล้ว (เข้าทบทวนการ์ดเพื่อเริ่มสู้ได้เลย!)'
+        ? 'เปิดโหมดเกม Fire Emblem แล้ว'
         : 'ปิดโหมดเกม Fire Emblem แล้ว (แสดงเฉพาะ Flashcard)';
       if (typeof window.showToast === 'function') {
         window.showToast(msg);
@@ -122,7 +129,9 @@
         return;
       }
       const loaded = await window.FECloud.pullFromCloud(currentUsername);
-      saveState = loaded || window.FEProgression.createInitialSave(catalog);
+      saveState = loaded
+        ? window.FEProgression.migrateSave(catalog, loaded)
+        : window.FEProgression.createInitialSave(catalog);
       window.FEUI.renderArenaHUD();
     },
     onCardShown(card) {
@@ -139,6 +148,7 @@
         window.FEUI.showHint(guard.msg);
         return;
       }
+      flushPendingEnemySpawn();
       window.FECombat.markActionCommitted(card);
       saveState.stats.totalCards = (saveState.stats.totalCards || 0) + 1;
 
@@ -150,6 +160,7 @@
       const hero = resolvedHero.hero;
 
       if (status === 'มั่นใจ') {
+        window.FEUI.flashCardFeedback('correct');
         const res = window.FECombat.executeConfidentTurn(catalog, saveState, unit, enemy);
         const actions = res.hits.map((h, idx) => ({
           side: 'player',
@@ -166,6 +177,7 @@
               unit.hp = Math.min(unit.stats.hp, unit.hp + res.healedHp);
             }
             window.FEEngine.updateHpRatios(unit.hp / unit.stats.hp, enemy.hp / enemy.maxHp);
+            window.FEUI.updateHpBarsOnly(unit, enemy, res.healedHp > 0 && idx === 0 ? 'heal' : 'enemy-hurt');
           },
         }));
 
@@ -175,46 +187,52 @@
             saveState.gold += res.goldEarned;
             const lvUps = window.FEProgression.grantExpAndLevelUp(catalog, unit, res.expGained);
             window.FEEngine.floatText('player', `+${res.expGained} EXP`, '#38bdf8');
+            window.FEUI.pulseRewards(res.goldEarned, saveState.combo || 0);
 
-            if (res.brokenItems.length) {
-              if (window.FEAudio) window.FEAudio.play('weaponBreak');
-              for (const b of res.brokenItems) {
-                window.FEUI.showToast('💥 อาวุธพัง!', `${b.brokenName} ใช้งานครบจำนวนครั้งแล้ว`);
-              }
-            }
             for (const ru of res.rankUps) {
-              window.FEUI.showToast('⬆️ Weapon Rank Up!', `${hero?.name} ใช้ ${ru.type.toUpperCase()} ถึงระดับ <b>${ru.rank}</b>!`);
+              window.FEUI.showToast('Weapon Rank Up', `${hero?.name} ใช้ ${ru.type.toUpperCase()} ถึงระดับ <b>${ru.rank}</b>`);
             }
-            for (const lu of lvUps) {
+            if (lvUps.length) {
               if (window.FEAudio) window.FEAudio.play('levelUp');
-              const statBadges = Object.entries(lu.gains).map(([k, v]) => `${k.toUpperCase()}+${v}`).join(' ');
-              window.FEUI.showToast(`✨ ${hero?.name} LV ${lu.lv}!`, statBadges || 'Stat Roll Complete');
+              window.FEEngine.triggerLevelUpVfx();
+              const latest = lvUps[lvUps.length - 1];
+              window.FEUI.showLevelUpPopup(hero, resolvedHero.cls, latest);
             }
 
             if (enemy.hp <= 0) {
+              const lootText = `+${res.goldEarned}G`;
               if (enemy.isBoss && enemy.quotes?.defeat) {
-                window.FEEngine.showDialogue(enemy.name, enemy.portrait, enemy.quotes.defeat, 3200);
+                window.FEEngine.showDialogue(enemy.name, enemy.portrait, enemy.quotes.defeat, 3000);
               }
+              window.FEEngine.triggerEnemyDefeat(lootText);
               const ev = window.FEProgression.handleEnemyDefeated(catalog, saveState, unit, enemy);
               if (ev.recruitedHero) {
                 if (window.FEAudio) window.FEAudio.play('recruit');
-                window.FEUI.showToast(`🎉 Recruit: ${ev.recruitedHero.name}!`, `${ev.recruitedHero.title} เข้าร่วม Barracks แล้ว!`);
-                window.FEEngine.showDialogue(ev.recruitedHero.name, ev.recruitedHero.portrait, ev.recruitedHero.quotes?.recruit, 4500);
+                window.FEUI.showToast(`Recruit: ${ev.recruitedHero.name}`, `${ev.recruitedHero.title} เข้าร่วม Hero Compendium แล้ว`);
+                window.FEEngine.showDialogue(ev.recruitedHero.name, ev.recruitedHero.portrait, ev.recruitedHero.quotes?.recruit, 4200);
               } else if (ev.duplicateSeal) {
-                window.FEUI.showToast('🎖️ Chapter Cleared!', 'ได้รับ Master Seal + 350G (ตัวละครนี้มีอยู่แล้ว)');
+                window.FEUI.showToast('Chapter Cleared', 'ได้รับ Master Seal + 350G');
               } else if (ev.chapterCleared) {
-                window.FEUI.showToast(`🏆 Chapter ${saveState.chapter - 1} Cleared!`, ev.epicDrops.length ? `ดรอปแรร์: ${ev.epicDrops.join(', ')}` : 'ฮีลเต็มทั้งทีม!');
+                window.FEUI.showToast(`Chapter ${saveState.chapter - 1} Cleared`, ev.epicDrops.length ? `ดรอปแรร์: ${ev.epicDrops.join(', ')}` : 'ฟื้นฟู HP เต็มทั้งทีม');
               } else if (ev.towerCleared) {
-                window.FEUI.showToast('🏰 Tower Floor Cleared!', 'ได้รับ Gold โบนัสและฮีลเต็มทั้งทีม!');
+                window.FEUI.showToast('Tower Floor Cleared', 'ได้รับ Gold โบนัสและฟื้นฟู HP เต็มทั้งทีม');
               }
-              maybeShowBossIntro(saveState.currentEnemy);
+              const nextEnemy = saveState.currentEnemy;
+              pendingSpawnTimer = setTimeout(() => {
+                pendingSpawnTimer = null;
+                saveAndRefresh();
+                maybeShowBossIntro(nextEnemy);
+              }, 380);
+              window.FECloud.scheduleCloudSave(currentUsername, saveState);
+              window.FEUI.updateExpAndBadgesOnly(saveState, unit);
+              return;
             }
             saveAndRefresh();
           };
         }
         window.FEEngine.enqueueSequence(actions, true);
       } else {
-        // ไม่มั่นใจ -> ศัตรูสวนกลับ (มีโอกาส Dodge) + ยังได้ Training EXP ~40%
+        window.FEUI.flashCardFeedback('wrong');
         const res = window.FECombat.executeUnsureTurn(catalog, saveState, unit, enemy);
         window.FEEngine.enqueueSequence([
           {
@@ -226,14 +244,15 @@
             onHit() {
               unit.hp = Math.max(0, unit.hp - res.dmg);
               window.FEEngine.updateHpRatios(unit.hp / unit.stats.hp, enemy.hp / enemy.maxHp);
+              window.FEUI.updateHpBarsOnly(unit, enemy, res.dmg > 0 ? 'player-hurt' : '');
             },
             onComplete() {
               const lvUps = window.FEProgression.grantExpAndLevelUp(catalog, unit, res.trainingExp);
-              window.FEEngine.floatText('player', `+${res.trainingExp} Training`, '#93c5fd');
-              for (const lu of lvUps) {
+              window.FEEngine.floatText('player', `+${res.trainingExp} EXP`, '#93c5fd');
+              if (lvUps.length) {
                 if (window.FEAudio) window.FEAudio.play('levelUp');
-                const statBadges = Object.entries(lu.gains).map(([k, v]) => `${k.toUpperCase()}+${v}`).join(' ');
-                window.FEUI.showToast(`✨ ${hero?.name} LV ${lu.lv}!`, statBadges || 'Training Level Up!');
+                window.FEEngine.triggerLevelUpVfx();
+                window.FEUI.showLevelUpPopup(hero, resolvedHero.cls, lvUps[lvUps.length - 1]);
               }
 
               if (unit.hp <= 0) {
@@ -243,14 +262,13 @@
                 if (nextAlive) {
                   saveState.activeUnitId = nextAlive.id;
                   const nh = window.FEProgression.resolveCatalogHeroAndClass(catalog, nextAlive).hero;
-                  window.FEUI.showToast('🛡️ Party Relay!', `${hero?.name} ถอยทัพ — ส่ง <b>${nh?.name}</b> ลงสู้ต่อ!`);
+                  window.FEUI.showToast('Party Relay', `${hero?.name} ถอยทัพ — ส่ง <b>${nh?.name}</b> ลงสู้ต่อ`);
                 } else {
-                  // All 5 retreated -> Chapter Retry with full HP!
                   if (saveState.mode === 'tower') saveState.towerWave = 1;
                   else saveState.wave = 1;
                   window.FEProgression.healEntireParty(saveState);
                   saveState.currentEnemy = window.FEProgression.spawnNextEnemy(catalog, saveState);
-                  window.FEUI.showToast('🔄 Chapter Retry!', 'ทีมถอยทัพครบ 5 คน — เริ่มด่านนี้ใหม่พร้อมฮีลเต็มทั้งทีม!');
+                  window.FEUI.showToast('Chapter Retry', 'ทีมถอยทัพครบ 5 คน — เริ่มด่านนี้ใหม่พร้อมฟื้นฟู HP เต็มทั้งทีม');
                 }
               }
               saveAndRefresh();

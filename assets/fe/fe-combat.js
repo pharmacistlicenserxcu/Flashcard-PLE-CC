@@ -65,8 +65,10 @@
     if (!unit || !Array.isArray(unit.inv)) return null;
     for (let i = 0; i < unit.inv.length; i++) {
       const slot = unit.inv[i];
-      if (!slot || slot.uses <= 0) continue;
+      if (!slot) continue;
       const def = getItemDef(catalog, slot.id);
+      if (!def || def.kind !== 'weapon') continue;
+      if (!def.infinite && slot.uses <= 0) continue;
       if (canUnitUseWeapon(catalog, unit, def)) {
         return { slotIndex: i, slot, def };
       }
@@ -175,13 +177,13 @@
   }
 
   function consumeWeaponUse(catalog, unit, equipped) {
-    if (!equipped || equipped.def.infinite) return { broke: false, brokenName: '' };
+    // Weapons never break (infinite durability)
+    if (!equipped || equipped.def?.kind === 'weapon' || equipped.def?.infinite) {
+      return { broke: false, brokenName: '' };
+    }
     equipped.slot.uses = Math.max(0, equipped.slot.uses - 1);
     if (equipped.slot.uses > 0) return { broke: false, brokenName: '' };
     const name = equipped.def.name;
-    if (equipped.def.repairable) {
-      return { broke: true, depleted: true, brokenName: name };
-    }
     unit.inv.splice(equipped.slotIndex, 1);
     return { broke: true, depleted: false, brokenName: name };
   }
@@ -228,7 +230,7 @@
       if (!flippedCurrent) {
         return { allowed: false, reason: 'unflipped', msg: 'พลิกดูเฉลยก่อนโจมตี' };
       }
-      if (now - lastActionAt < 800) {
+      if (now - lastActionAt < 300) {
         return { allowed: false, reason: 'cooldown', msg: 'รอจังหวะสักครู่...' };
       }
       if (card?.id && ratedSessionCards.has(card.id)) {

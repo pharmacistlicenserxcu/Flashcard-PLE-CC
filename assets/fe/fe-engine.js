@@ -1,14 +1,18 @@
 /**
  * Fire Emblem GBA Canvas Animation Engine (Authentic 240x160 3:2 Renderer).
- * Supports both Core 78 Sprite Sheets AND all 2,030 Extended FE-Repo Vault units
- * via Dual Asset Resolver (Local _FE_Repo_Assets -> jsDelivr CDN -> GitHub Raw).
+ * Features:
+ * - Living Pixel Idle Loop (breathing, hover, shadow pulse) in Arena & Podium Canvases
+ * - Monster Entrance Animations (burrower, flying, humanoid, boss)
+ * - Combat Dash + Trail + Weapon Slash + Hit Flash + Particles + Knockback
+ * - Enemy Defeat Dissolve & Loot Drop VFX + Level-Up Gold Pillar
+ * - Respects prefers-reduced-motion and caps canvas-only screen shake
  */
 (function () {
   const NATIVE_W = 240;
   const NATIVE_H = 160;
-  const PLAYER_X = 188;
-  const ENEMY_X = 52;
-  const GROUND_Y = 104;
+  const PLAYER_X = 186;
+  const ENEMY_X = 54;
+  const GROUND_Y = 96;
   const TICK_MS = 1000 / 60;
 
   let canvas = null;
@@ -22,6 +26,14 @@
   const syncSprites = new Map();
   const syncImages = new Map();
   const repoIdleCache = new Map();
+  const idleCanvasRegistry = new Map(); // canvasEl -> { classId, moveType, variantIdx, hoverSeed }
+
+  const reducedMotionQuery = typeof window !== 'undefined' && window.matchMedia
+    ? window.matchMedia('(prefers-reduced-motion: reduce)')
+    : null;
+  function isReducedMotion() {
+    return !!(reducedMotionQuery && reducedMotionQuery.matches);
+  }
 
   const state = {
     biome: null,
@@ -29,6 +41,7 @@
     playerVariantIdx: 0,
     enemyClassId: null,
     enemyVariantIdx: 0,
+    enemyEntranceType: 'humanoid',
     playerHpRatio: 1,
     enemyHpRatio: 1,
     playerDisplayRatio: 1,
@@ -39,19 +52,28 @@
     enemyStep: 0,
     playerTickAcc: 0,
     enemyTickAcc: 0,
+    idleClockMs: 0,
     playerFlashMs: 0,
     enemyFlashMs: 0,
+    playerHurtMs: 0,
+    enemyHurtMs: 0,
+    playerKnockX: 0,
+    enemyKnockX: 0,
     hitStopMs: 0,
     shakeMs: 0,
     shakeMag: 0,
     promoGlowMs: 0,
+    levelUpVfxMs: 0,
+    entranceAnim: null, // { type, elapsedMs, durMs, shockFired }
+    enemyDefeatAnim: null, // { elapsedMs, durMs, lootLabel }
+    shockwave: null, // { x, y, elapsedMs, durMs, color }
     spellVfx: null,
     slashVfx: null,
-    lungeAnim: null, // { side, targetSide, elapsedMs, durMs, hitAtMs, act }
+    lungeAnim: null, // { side, targetSide, elapsedMs, durMs, hitAtMs, act, maxDash }
+    particles: [],
     floaters: [],
     activeQueue: [],
     currentAction: null,
-    activeGifOverlay: null, // kept unused for combat; sprites animate cleanly on canvas
   };
 
   function encodeRepoPath(relPath) {
@@ -89,13 +111,11 @@
     try {
       const idata = g.getImageData(0, 0, c.width, c.height);
       const d = idata.data;
-      // Clear top-right FEBuilder palette bar
       for (let py = 0; py < Math.min(10, c.height); py++) {
         for (let px = Math.max(0, c.width - 42); px < c.width; px++) {
           d[(py * c.width + px) * 4 + 3] = 0;
         }
       }
-      // Sample dominant edge background color (top-left, mid-left, mid-right)
       const samples = [
         [2, 14],
         [2, Math.min(c.height - 2, 40)],
@@ -175,7 +195,6 @@
     loadImageWithFallback(primary, fb).then((im) => {
       if (!im) return;
       const cleaned = removeChromaKeyToCanvas(im);
-      // Compute tight bottom anchor
       let anchorX = Math.floor(cleaned.width / 2);
       let anchorY = cleaned.height - 6;
       try {
@@ -224,7 +243,28 @@
   }
 
   function addFloater(x, y, text, color = '#fff', scale = 1) {
-    state.floaters.push({ x, y, vy: -0.4, text, color, lifeMs: 950, maxMs: 950, scale });
+    state.floaters.push({ x, y, vy: -0.45, text, color, lifeMs: 950, maxMs: 950, scale });
+  }
+
+  function spawnParticles(x, y, colors, count = 10, opts = {}) {
+    if (isReducedMotion()) return;
+    const cap = Math.min(count, 18);
+    for (let i = 0; i < cap; i++) {
+      if (state.particles.length >= 42) state.particles.shift();
+      const angle = (opts.angleMin ?? -Math.PI) + Math.random() * ((opts.angleMax ?? Math.PI) - (opts.angleMin ?? -Math.PI));
+      const speed = (opts.speedMin ?? 0.5) + Math.random() * ((opts.speedMax ?? 2.2) - (opts.speedMin ?? 0.5));
+      state.particles.push({
+        x: x + (Math.random() - 0.5) * (opts.spreadX ?? 10),
+        y: y + (Math.random() - 0.5) * (opts.spreadY ?? 8),
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed + (opts.vyBias ?? -0.6),
+        gravity: opts.gravity ?? 0.06,
+        size: opts.size ?? (Math.random() < 0.5 ? 2 : 3),
+        color: colors[i % colors.length],
+        lifeMs: opts.lifeMs ?? (320 + Math.random() * 240),
+        maxMs: opts.lifeMs ?? 480,
+      });
+    }
   }
 
   function resetAnim(side, animName) {
@@ -239,23 +279,84 @@
     }
   }
 
-  function triggerVaultGifOverlay(side, repoId, variantIdx, durMs) {
-    const entry = window.FE_FULL_REPO?.entries?.find((e) => e.id === repoId);
-    const v = entry?.v?.[variantIdx] || entry?.v?.[0];
-    if (!v?.[1]) return;
-    const gifUrl = resolveFeRepoUrl(v[1]);
-    const el = document.getElementById('feVaultGifOverlay');
-    if (el) {
-      el.src = gifUrl;
-      el.className = 'fe-vault-gif-overlay show ' + side;
-    }
-    state.activeGifOverlay = { side, untilMs: performance.now() + durMs };
+  function getMoveType(classId) {
+    if (catalog?.classes?.[classId]?.moveType) return catalog.classes[classId].moveType;
+    const s = String(classId || '').toLowerCase();
+    if (/pegas|falco|wyvern|griffon|harrier|malig|gargoyle|dragon|angel/.test(s)) return 'flying';
+    if (/mage|sage|druid|witch|necro|gorgon|oracle|miko/.test(s)) return 'hover';
+    return 'infantry';
   }
 
-  function hideVaultGifOverlay() {
-    const el = document.getElementById('feVaultGifOverlay');
-    if (el) el.className = 'fe-vault-gif-overlay';
-    state.activeGifOverlay = null;
+  function computeIdleMotion(side, classId, clockMs) {
+    if (isReducedMotion()) return { x: 0, y: 0, sx: 1, sy: 1, shadowScale: 1 };
+    const mt = getMoveType(classId);
+    const phase = side === 'player' ? 0 : 1.7;
+    if (mt === 'flying') {
+      const hover = Math.sin(clockMs / 310 + phase) * 2.6;
+      return {
+        x: Math.cos(clockMs / 620 + phase) * 0.8,
+        y: hover - 4,
+        sx: 1,
+        sy: 1,
+        shadowScale: 1 - (hover + 4) * 0.03,
+      };
+    }
+    if (mt === 'hover') {
+      const lev = Math.sin(clockMs / 420 + phase) * 1.4;
+      return { x: 0, y: lev - 1.5, sx: 1, sy: 1, shadowScale: 1 - lev * 0.02 };
+    }
+    // Crisp GBA breathing cycle (subtle squash/stretch around bottom feet anchor)
+    const breath = Math.sin(clockMs / 380 + phase);
+    const step = breath > 0.2 ? 1 : (breath < -0.5 ? -1 : 0);
+    return {
+      x: 0,
+      y: step === 1 ? -0.6 : 0,
+      sx: step === -1 ? 1.02 : 1,
+      sy: step === 1 ? 1.03 : (step === -1 ? 0.97 : 1),
+      shadowScale: 1,
+    };
+  }
+
+  function triggerEnemyEntrance(type = 'humanoid') {
+    if (isReducedMotion()) {
+      state.entranceAnim = null;
+      return;
+    }
+    const durMap = { burrower: 520, flying: 540, boss: 600, humanoid: 440 };
+    state.entranceAnim = {
+      type: type || 'humanoid',
+      elapsedMs: 0,
+      durMs: durMap[type] || 440,
+      shockFired: false,
+    };
+    if (type === 'burrower') {
+      spawnParticles(ENEMY_X, GROUND_Y - 2, ['#d6b680', '#a8844c', '#7c5d32'], 12, {
+        angleMin: -Math.PI, angleMax: 0, speedMin: 0.6, speedMax: 1.9, vyBias: -1.1, lifeMs: 420,
+      });
+    }
+  }
+
+  function triggerEnemyDefeat(lootLabel = '') {
+    if (isReducedMotion()) {
+      state.enemyDefeatAnim = null;
+      return;
+    }
+    state.enemyFlashMs = 180;
+    state.enemyDefeatAnim = { elapsedMs: 0, durMs: 440, lootLabel };
+    spawnParticles(ENEMY_X, GROUND_Y - 22, ['#fde047', '#f8fafc', '#fbbf24', '#93c5fd'], 14, {
+      speedMin: 0.8, speedMax: 2.5, vyBias: -1.0, lifeMs: 480,
+    });
+    if (lootLabel) {
+      addFloater(ENEMY_X, 34, lootLabel, '#fde047', 1.05);
+    }
+  }
+
+  function triggerLevelUpVfx() {
+    if (isReducedMotion()) return;
+    state.levelUpVfxMs = 950;
+    spawnParticles(PLAYER_X, GROUND_Y - 12, ['#fde047', '#fef08a', '#ffffff', '#60a5fa'], 18, {
+      angleMin: -Math.PI * 0.85, angleMax: -Math.PI * 0.15, speedMin: 0.8, speedMax: 2.3, vyBias: -1.4, gravity: -0.02, lifeMs: 650,
+    });
   }
 
   function advanceSide(side, dtMs) {
@@ -316,34 +417,47 @@
   }
 
   function fireActionImpact(act) {
+    const tx = act.targetSide === 'enemy' ? ENEMY_X : PLAYER_X;
     if (act.dodged) {
       resetAnim(act.targetSide, 'dodge');
       if (window.FEAudio) window.FEAudio.play('dodge');
-      addFloater(act.targetSide === 'player' ? PLAYER_X : ENEMY_X, 48, 'MISS!', '#93c5fd', 1.05);
+      addFloater(tx, 46, 'MISS!', '#93c5fd', 1.05);
       if (typeof act.onHit === 'function') act.onHit();
       return;
     }
 
     if (act.isBlocked) {
       if (window.FEAudio) window.FEAudio.play('dodge');
-      addFloater(act.targetSide === 'player' ? PLAYER_X : ENEMY_X, 46, 'GUARD! 0', '#fde047', 1.05);
+      addFloater(tx, 46, 'GUARD! 0', '#fde047', 1.05);
+      spawnParticles(tx, GROUND_Y - 22, ['#fde047', '#ffffff'], 8, { speedMin: 0.7, speedMax: 1.8 });
       if (typeof act.onHit === 'function') act.onHit();
       return;
     }
 
-    state.hitStopMs = act.isCrit ? 110 : 65;
-    if (act.targetSide === 'enemy') state.enemyFlashMs = 140;
-    else state.playerFlashMs = 140;
+    const reduced = isReducedMotion();
+    state.hitStopMs = reduced ? 0 : (act.isCrit ? 95 : 55);
+    if (act.targetSide === 'enemy') {
+      state.enemyFlashMs = 150;
+      state.enemyHurtMs = reduced ? 0 : 210;
+      state.enemyKnockX = reduced ? 0 : (act.isCrit ? -11 : -6);
+    } else {
+      state.playerFlashMs = 150;
+      state.playerHurtMs = reduced ? 0 : 210;
+      state.playerKnockX = reduced ? 0 : 6;
+    }
 
-    state.shakeMs = act.isCrit ? 260 : 120;
-    state.shakeMag = act.isCrit ? 4.5 : 2;
+    // Mild, bounded canvas-only screen shake
+    if (!reduced) {
+      state.shakeMs = act.isCrit ? 200 : 120;
+      state.shakeMag = act.isCrit ? 3.5 : 2.0;
+    }
 
     if (act.spellType && catalog?.spells?.[act.spellType]) {
       ensureImg(catalog.spells[act.spellType].src);
-      state.spellVfx = { id: act.spellType, targetSide: act.targetSide, elapsedMs: 0, durMs: 420 };
+      state.spellVfx = { id: act.spellType, targetSide: act.targetSide, elapsedMs: 0, durMs: 400 };
     } else {
       state.slashVfx = {
-        x: act.targetSide === 'enemy' ? ENEMY_X : PLAYER_X,
+        x: tx,
         y: GROUND_Y - 26,
         side: act.side,
         isCrit: !!act.isCrit,
@@ -352,16 +466,26 @@
       };
     }
 
+    // Impact sparks
+    const sparkColors = act.isCrit
+      ? ['#fde047', '#ffffff', '#f97316']
+      : (act.targetSide === 'enemy' ? ['#ffffff', '#93c5fd', '#fde047'] : ['#fca5a5', '#ef4444', '#ffffff']);
+    spawnParticles(tx, GROUND_Y - 24, sparkColors, act.isCrit ? 16 : 10, {
+      speedMin: 0.9,
+      speedMax: act.isCrit ? 3.2 : 2.2,
+      vyBias: -0.7,
+      lifeMs: act.isCrit ? 440 : 320,
+    });
+
     if (window.FEAudio) {
       if (act.isCrit) window.FEAudio.play('crit');
       else if (act.spellType) window.FEAudio.play('magic');
       else window.FEAudio.play('hit');
     }
 
-    const tx = act.targetSide === 'enemy' ? ENEMY_X : PLAYER_X;
     const label = act.isCrit ? `CRIT -${act.damage}!` : `-${act.damage}`;
     const color = act.isCrit ? '#fde047' : (act.targetSide === 'enemy' ? '#ffffff' : '#fca5a5');
-    addFloater(tx, 46, label, color, act.isCrit ? 1.25 : 1.0);
+    addFloater(tx, 44, label, color, act.isCrit ? 1.32 : 1.05);
 
     if (typeof act.onHit === 'function') act.onHit();
   }
@@ -395,15 +519,29 @@
 
     if (bundle) {
       resetAnim(next.side, next.isCrit ? 'crit' : 'attack');
+      // Subtle forward dash + trail even on GBA sprite animations for crisp RPG feel
+      if (!isReducedMotion() && !next.spellType) {
+        state.lungeAnim = {
+          side: next.side,
+          targetSide: next.targetSide,
+          elapsedMs: 0,
+          durMs: 520,
+          hitAtMs: 9999, // sprite hitStep handles impact
+          act: next,
+          maxDash: 36,
+          spriteBacked: true,
+        };
+      }
     } else {
-      // Extended Vault repo_* unit or sprite still loading: animate fluid canvas dash lunge + slash VFX!
       state.lungeAnim = {
         side: next.side,
         targetSide: next.targetSide,
         elapsedMs: 0,
-        durMs: 680,
-        hitAtMs: 280,
+        durMs: 620,
+        hitAtMs: 250,
         act: next,
+        maxDash: 94,
+        spriteBacked: false,
       };
     }
   }
@@ -413,44 +551,91 @@
     if (!la) return { x: 0, y: 0, trails: [] };
     const p = Math.max(0, Math.min(1, la.elapsedMs / la.durMs));
     const dir = side === 'enemy' ? 1 : -1;
+    const maxDash = la.maxDash || 90;
     if (la.side === side) {
       let dist = 0;
       let hop = 0;
-      if (p < 0.2) {
-        dist = -10 * (p / 0.2);
+      if (p < 0.18) {
+        dist = -6 * (p / 0.18);
       } else if (p < 0.42) {
-        const t = (p - 0.2) / 0.22;
-        dist = -10 + 102 * t;
-        hop = -Math.sin(t * Math.PI) * 10;
+        const t = (p - 0.18) / 0.24;
+        dist = -6 + (maxDash + 6) * t;
+        hop = -Math.sin(t * Math.PI) * (la.spriteBacked ? 4 : 9);
       } else if (p < 0.65) {
         const t = (p - 0.42) / 0.23;
-        dist = 92 - 14 * t;
+        dist = maxDash - 10 * t;
       } else {
         const t = (p - 0.65) / 0.35;
-        dist = 78 * (1 - t);
-        hop = -Math.sin(t * Math.PI) * 6;
+        dist = (maxDash - 10) * (1 - t);
+        hop = -Math.sin(t * Math.PI) * 4;
       }
       const x = dir * dist;
-      const trails = (p >= 0.22 && p <= 0.58)
-        ? [{ x: x - dir * 12, y: hop * 0.7, a: 0.38 }, { x: x - dir * 24, y: hop * 0.4, a: 0.18 }]
+      const trails = (p >= 0.2 && p <= 0.56)
+        ? [
+            { x: x - dir * 10, y: hop * 0.7, a: 0.36 },
+            { x: x - dir * 20, y: hop * 0.4, a: 0.16 },
+          ]
         : [];
       return { x, y: hop, trails };
     }
-    if (la.targetSide === side && p >= 0.38 && p <= 0.65) {
+    if (la.targetSide === side && p >= 0.38 && p <= 0.65 && !la.spriteBacked) {
       const dodged = la.act?.dodged;
       return { x: dodged ? -dir * 16 : -dir * 4, y: dodged ? -4 : 0, trails: [] };
     }
     return { x: 0, y: 0, trails: [] };
   }
 
-  function drawUnit(side) {
-    if (state.activeGifOverlay && state.activeGifOverlay.side === side) return;
+  function computeEntranceOffset(side) {
+    if (side !== 'enemy' || !state.entranceAnim) return { x: 0, y: 0, clipGround: false, alpha: 1 };
+    const ea = state.entranceAnim;
+    const p = Math.max(0, Math.min(1, ea.elapsedMs / ea.durMs));
+    const easeOut = 1 - Math.pow(1 - p, 3);
+    if (ea.type === 'burrower') {
+      return { x: 0, y: (1 - easeOut) * 40, clipGround: true, alpha: Math.min(1, p * 2.2) };
+    }
+    if (ea.type === 'flying') {
+      return {
+        x: (1 - easeOut) * -58,
+        y: (1 - easeOut) * -42 - Math.sin(p * Math.PI) * 8,
+        clipGround: false,
+        alpha: Math.min(1, p * 2.5),
+      };
+    }
+    if (ea.type === 'boss') {
+      if (p < 0.65) {
+        const t = p / 0.65;
+        return { x: 0, y: (1 - t * t) * -76, clipGround: false, alpha: 1 };
+      }
+      const bounce = Math.sin(((p - 0.65) / 0.35) * Math.PI) * -4;
+      return { x: 0, y: bounce, clipGround: false, alpha: 1 };
+    }
+    // humanoid walk-in
+    const bob = p < 0.95 ? -Math.abs(Math.sin(p * Math.PI * 3)) * 2.5 : 0;
+    return { x: (1 - easeOut) * -52, y: bob, clipGround: false, alpha: Math.min(1, p * 3) };
+  }
 
+  function drawUnit(side) {
     const classId = side === 'player' ? state.playerClassId : state.enemyClassId;
     const baseX = side === 'player' ? PLAYER_X : ENEMY_X;
     const baseY = GROUND_Y;
     const flashMs = side === 'player' ? state.playerFlashMs : state.enemyFlashMs;
+    const knockX = side === 'player' ? state.playerKnockX : state.enemyKnockX;
     const lunge = computeLungeOffset(side);
+    const ent = computeEntranceOffset(side);
+
+    const isAttacking = (side === 'player' ? state.playerAnim : state.enemyAnim) !== 'idle' || !!state.lungeAnim;
+    const idleMo = isAttacking ? { x: 0, y: 0, sx: 1, sy: 1, shadowScale: 1 } : computeIdleMotion(side, classId, state.idleClockMs);
+
+    let defeatAlpha = 1;
+    let defeatY = 0;
+    if (side === 'enemy' && state.enemyDefeatAnim) {
+      const dp = Math.min(1, state.enemyDefeatAnim.elapsedMs / state.enemyDefeatAnim.durMs);
+      defeatAlpha = Math.max(0, 1 - dp);
+      defeatY = dp * 6;
+    }
+
+    const totalX = baseX + lunge.x + knockX + ent.x + idleMo.x;
+    const totalY = baseY + lunge.y + ent.y + idleMo.y + defeatY;
 
     const bundle = syncSprites.get(classId);
     if (bundle) {
@@ -461,7 +646,7 @@
       const { fw, fh, anchorX, anchorY } = bundle.meta;
       const scale = fh > 92 ? 92 / fh : 1;
 
-      let offsetX = lunge.x, offsetY = lunge.y;
+      let offsetX = 0, offsetY = 0;
       if (animName === 'dodge' && bundle.meta.syntheticDodge) {
         offsetX += side === 'player' ? 12 : -12;
         offsetY -= 3;
@@ -469,25 +654,32 @@
         offsetY -= Math.sin((step / Math.max(1, seq.length)) * Math.PI) * 8;
       }
 
-      for (const tr of lunge.trails) {
-        ctx.save();
-        ctx.globalAlpha = tr.a;
-        ctx.translate(Math.round(baseX + tr.x), Math.round(baseY + tr.y));
-        ctx.scale(side === 'enemy' ? -scale : scale, scale);
-        ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
-        ctx.restore();
+      if (defeatAlpha > 0.25 && !state.entranceAnim) {
+        for (const tr of lunge.trails) {
+          ctx.save();
+          ctx.globalAlpha = tr.a;
+          ctx.translate(Math.round(baseX + tr.x), Math.round(baseY + tr.y));
+          ctx.scale(side === 'enemy' ? -scale : scale, scale);
+          ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+          ctx.restore();
+        }
       }
 
       ctx.save();
-      ctx.translate(Math.round(baseX + offsetX), Math.round(baseY + offsetY));
-      ctx.scale(side === 'enemy' ? -scale : scale, scale);
+      if (ent.clipGround) {
+        ctx.beginPath();
+        ctx.rect(0, 0, NATIVE_W, GROUND_Y + 2);
+        ctx.clip();
+      }
+      ctx.globalAlpha = Math.min(ent.alpha, defeatAlpha);
+      ctx.translate(Math.round(totalX + offsetX), Math.round(totalY + offsetY));
+      ctx.scale((side === 'enemy' ? -scale : scale) * idleMo.sx, scale * idleMo.sy);
       if (flashMs > 0) ctx.filter = 'brightness(2.8) contrast(1.2)';
       ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
       ctx.restore();
       return;
     }
 
-    // Extended Vault Unit idle / lunge dash frame
     if (String(classId).startsWith('repo_')) {
       const vIdx = side === 'player' ? state.playerVariantIdx : (state.enemyVariantIdx || 0);
       const repoBundle = repoIdleCache.get(`${classId}:${vIdx}`);
@@ -503,8 +695,14 @@
           ctx.restore();
         }
         ctx.save();
-        ctx.translate(Math.round(baseX + lunge.x), Math.round(baseY + lunge.y));
-        ctx.scale(side === 'enemy' ? -scale : scale, scale);
+        if (ent.clipGround) {
+          ctx.beginPath();
+          ctx.rect(0, 0, NATIVE_W, GROUND_Y + 2);
+          ctx.clip();
+        }
+        ctx.globalAlpha = Math.min(ent.alpha, defeatAlpha);
+        ctx.translate(Math.round(totalX), Math.round(totalY));
+        ctx.scale((side === 'enemy' ? -scale : scale) * idleMo.sx, scale * idleMo.sy);
         if (flashMs > 0) ctx.filter = 'brightness(2.8)';
         ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
         ctx.restore();
@@ -512,16 +710,154 @@
     }
   }
 
+  function getIdleContentBounds(bundle, idleIdx) {
+    if (bundle._idleBounds) return bundle._idleBounds;
+    const { fw, fh, anchorX, anchorY } = bundle.meta;
+    let bounds = { cx: anchorX, by: anchorY, bw: fw * 0.5, bh: fh * 0.65 };
+    try {
+      const off = document.createElement('canvas');
+      off.width = fw;
+      off.height = fh;
+      const og = off.getContext('2d');
+      og.drawImage(bundle.img, idleIdx * fw, 0, fw, fh, 0, 0, fw, fh);
+      const data = og.getImageData(0, 0, fw, fh).data;
+      let minX = fw, minY = fh, maxX = -1, maxY = -1;
+      for (let y = 0; y < fh; y++) {
+        for (let x = 0; x < fw; x++) {
+          if (data[(y * fw + x) * 4 + 3] > 20) {
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            if (y < minY) minY = y;
+            if (y > maxY) maxY = y;
+          }
+        }
+      }
+      if (maxX >= minX && maxY >= minY) {
+        bounds = {
+          cx: (minX + maxX + 1) / 2,
+          by: maxY + 1,
+          bw: maxX - minX + 1,
+          bh: maxY - minY + 1,
+        };
+      }
+    } catch (_) {}
+    bundle._idleBounds = bounds;
+    return bounds;
+  }
+
+  function renderIdlePreviews(clockMs) {
+    if (idleCanvasRegistry.size === 0) return;
+    for (const [cv, info] of idleCanvasRegistry.entries()) {
+      if (!cv.isConnected) {
+        idleCanvasRegistry.delete(cv);
+        continue;
+      }
+      const bundle = syncSprites.get(info.classId);
+      if (!bundle) {
+        ensureSprite(info.classId, info.variantIdx || 0);
+        continue;
+      }
+      const { fw, fh, anims } = bundle.meta;
+      const idleIdx = anims?.idle?.[0]?.[0] || 0;
+      const bnd = getIdleContentBounds(bundle, idleIdx);
+      const cw = cv.width || 120;
+      const ch = cv.height || 96;
+      const g = cv.getContext('2d');
+      if (!g) continue;
+      g.imageSmoothingEnabled = false;
+      g.clearRect(0, 0, cw, ch);
+
+      const mt = info.moveType || getMoveType(info.classId);
+      const reduced = isReducedMotion();
+      let dy = 0;
+      let sy = 1;
+      let sx = 1;
+      if (!reduced) {
+        const t = clockMs + (info.hoverSeed || 0);
+        if (mt === 'flying') {
+          dy = Math.sin(t / 300) * 2.5 - 3;
+        } else if (mt === 'hover') {
+          dy = Math.sin(t / 420) * 1.4 - 1.5;
+        } else {
+          const b = Math.sin(t / 380);
+          sy = b > 0.25 ? 1.03 : (b < -0.45 ? 0.97 : 1);
+          sx = b < -0.45 ? 1.02 : 1;
+        }
+      }
+
+      // Compute tight scale using trimmed sprite bounding box so small/large sprites fill the podium
+      const fitScale = Math.max(
+        1.1,
+        Math.min((cw - 16) / Math.max(12, bnd.bw), (ch - 18) / Math.max(16, bnd.bh), 2.35)
+      );
+      // Soft podium shadow
+      g.save();
+      g.fillStyle = 'rgba(15, 23, 42, 0.45)';
+      g.beginPath();
+      g.ellipse(cw / 2, ch - 8, 22 * (1 - dy * 0.02), 5, 0, 0, Math.PI * 2);
+      g.fill();
+      g.restore();
+
+      g.save();
+      g.translate(Math.round(cw / 2), Math.round(ch - 9 + dy));
+      g.scale(fitScale * sx, fitScale * sy);
+      g.drawImage(bundle.img, idleIdx * fw, 0, fw, fh, -bnd.cx, -bnd.by, fw, fh);
+      g.restore();
+    }
+  }
+
   function renderFrame(ts) {
     if (!lastTs) lastTs = ts;
     const dtMs = Math.min(50, ts - lastTs);
     lastTs = ts;
+    state.idleClockMs += dtMs;
 
     if (canvas && ctx) {
       if (state.playerFlashMs > 0) state.playerFlashMs = Math.max(0, state.playerFlashMs - dtMs);
       if (state.enemyFlashMs > 0) state.enemyFlashMs = Math.max(0, state.enemyFlashMs - dtMs);
       if (state.shakeMs > 0) state.shakeMs = Math.max(0, state.shakeMs - dtMs);
       if (state.promoGlowMs > 0) state.promoGlowMs = Math.max(0, state.promoGlowMs - dtMs);
+      if (state.levelUpVfxMs > 0) state.levelUpVfxMs = Math.max(0, state.levelUpVfxMs - dtMs);
+
+      if (state.playerHurtMs > 0) {
+        state.playerHurtMs = Math.max(0, state.playerHurtMs - dtMs);
+        state.playerKnockX *= Math.pow(0.84, dtMs / 16);
+      } else {
+        state.playerKnockX = 0;
+      }
+      if (state.enemyHurtMs > 0) {
+        state.enemyHurtMs = Math.max(0, state.enemyHurtMs - dtMs);
+        state.enemyKnockX *= Math.pow(0.84, dtMs / 16);
+      } else {
+        state.enemyKnockX = 0;
+      }
+
+      if (state.entranceAnim) {
+        const ea = state.entranceAnim;
+        ea.elapsedMs += dtMs;
+        if (ea.type === 'boss' && !ea.shockFired && ea.elapsedMs / ea.durMs >= 0.65) {
+          ea.shockFired = true;
+          state.shakeMs = 170;
+          state.shakeMag = 3.5;
+          state.shockwave = { x: ENEMY_X, y: GROUND_Y - 2, elapsedMs: 0, durMs: 360, color: '#fde047' };
+          spawnParticles(ENEMY_X, GROUND_Y - 2, ['#fde047', '#d6b680', '#ffffff'], 14, {
+            angleMin: -Math.PI, angleMax: 0, speedMin: 0.9, speedMax: 2.6, vyBias: -0.9, lifeMs: 420,
+          });
+        } else if (ea.type === 'flying' && !ea.shockFired && ea.elapsedMs / ea.durMs >= 0.8) {
+          ea.shockFired = true;
+          spawnParticles(ENEMY_X, GROUND_Y - 2, ['#e2e8f0', '#d6b680'], 8, {
+            angleMin: -Math.PI, angleMax: 0, speedMin: 0.7, speedMax: 1.8, vyBias: -0.5, lifeMs: 300,
+          });
+        }
+        if (ea.elapsedMs >= ea.durMs) state.entranceAnim = null;
+      }
+
+      if (state.enemyDefeatAnim) {
+        state.enemyDefeatAnim.elapsedMs += dtMs;
+        if (state.enemyDefeatAnim.elapsedMs >= state.enemyDefeatAnim.durMs) {
+          state.enemyDefeatAnim = null;
+        }
+      }
 
       if (state.hitStopMs > 0) {
         state.hitStopMs = Math.max(0, state.hitStopMs - dtMs);
@@ -531,14 +867,15 @@
         if (state.lungeAnim) {
           const la = state.lungeAnim;
           la.elapsedMs += dtMs;
-          if (!la.act.hitFired && la.elapsedMs >= la.hitAtMs) {
+          if (!la.spriteBacked && !la.act.hitFired && la.elapsedMs >= la.hitAtMs) {
             la.act.hitFired = true;
             fireActionImpact(la.act);
           }
           if (la.elapsedMs >= la.durMs) {
             const doneSide = la.side;
+            const wasSprite = la.spriteBacked;
             state.lungeAnim = null;
-            onSideAnimDone(doneSide);
+            if (!wasSprite) onSideAnimDone(doneSide);
           }
         }
       }
@@ -550,19 +887,18 @@
       ctx.fillStyle = '#182238';
       ctx.fillRect(0, 0, NATIVE_W, NATIVE_H);
 
-      if (state.shakeMs > 0) {
+      if (state.shakeMs > 0 && !isReducedMotion()) {
         const dx = (Math.random() - 0.5) * 2 * state.shakeMag;
         const dy = (Math.random() - 0.5) * 2 * state.shakeMag;
         ctx.translate(dx, dy);
       }
 
-      // 1. Background + Clean Seamless HD-2D Terrain Ground + Unit Shadows
       const biome = state.biome;
       const groundPalettes = {
+        desert: ['#d4ae6a', '#a88145', '#6e5226'],
         plains: ['#4b6b2b', '#334d1d', '#243615'],
         forest: ['#335c2c', '#21401c', '#152912'],
         castle: ['#6c7280', '#4a505c', '#2d323b'],
-        desert: ['#c9a462', '#9e7b42', '#6b5128'],
         mountain: ['#7c6852', '#574838', '#382e23'],
         ruins: ['#585466', '#3a3745', '#222029'],
         tower: ['#627294', '#404c66', '#262e3d'],
@@ -570,7 +906,7 @@
         snow: ['#9bb8cc', '#6f8ea6', '#486278'],
         volcano: ['#5c3228', '#3d1f18', '#24110c'],
       };
-      const gp = groundPalettes[biome?.id] || groundPalettes.plains;
+      const gp = groundPalettes[biome?.id] || groundPalettes.desert;
 
       if (biome) {
         ensureImg(biome.bg);
@@ -579,7 +915,6 @@
           ctx.drawImage(bgImg, 0, 0, NATIVE_W, NATIVE_H);
         }
       }
-      // Seamless ground floor below y = GROUND_Y - 6
       const gTop = GROUND_Y - 6;
       const grad = ctx.createLinearGradient(0, gTop, 0, NATIVE_H);
       grad.addColorStop(0, gp[0]);
@@ -590,22 +925,39 @@
       ctx.fillStyle = 'rgba(255, 255, 255, 0.16)';
       ctx.fillRect(0, gTop, NATIVE_W, 1);
 
-      // Soft ground shadows under both fighters
+      // Dynamic ground shadows under both fighters
+      const eIdle = computeIdleMotion('enemy', state.enemyClassId, state.idleClockMs);
+      const pIdle = computeIdleMotion('player', state.playerClassId, state.idleClockMs);
       ctx.save();
       ctx.fillStyle = 'rgba(0, 0, 0, 0.42)';
       ctx.beginPath();
-      ctx.ellipse(ENEMY_X, GROUND_Y - 1, 18, 4, 0, 0, Math.PI * 2);
+      ctx.ellipse(ENEMY_X, GROUND_Y - 1, Math.max(8, 18 * eIdle.shadowScale), 4, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.beginPath();
-      ctx.ellipse(PLAYER_X, GROUND_Y - 1, 18, 4, 0, 0, Math.PI * 2);
+      ctx.ellipse(PLAYER_X, GROUND_Y - 1, Math.max(8, 18 * pIdle.shadowScale), 4, 0, 0, Math.PI * 2);
       ctx.fill();
       ctx.restore();
 
-      // 2. Units
       drawUnit('enemy');
       drawUnit('player');
 
-      // 3. Spell VFX
+      // Shockwave Ring (Boss impact)
+      if (state.shockwave) {
+        const sw = state.shockwave;
+        sw.elapsedMs += dtMs;
+        const p = Math.min(1, sw.elapsedMs / sw.durMs);
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, 1 - p);
+        ctx.strokeStyle = sw.color;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.ellipse(sw.x, sw.y, 12 + p * 34, 4 + p * 9, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+        if (sw.elapsedMs >= sw.durMs) state.shockwave = null;
+      }
+
+      // Spell VFX
       if (state.spellVfx) {
         state.spellVfx.elapsedMs += dtMs;
         const sp = catalog?.spells?.[state.spellVfx.id];
@@ -625,7 +977,7 @@
         if (state.spellVfx.elapsedMs >= state.spellVfx.durMs) state.spellVfx = null;
       }
 
-      // 3b. Melee Slash Arc VFX
+      // Melee Slash Arc VFX
       if (state.slashVfx) {
         const sv = state.slashVfx;
         sv.elapsedMs += dtMs;
@@ -637,7 +989,7 @@
         ctx.strokeStyle = sv.isCrit ? '#fde047' : (sv.side === 'enemy' ? '#f87171' : '#93c5fd');
         ctx.lineWidth = sv.isCrit ? 4 : 3;
         ctx.beginPath();
-        ctx.arc(0, 0, 18 + prog * 10, -Math.PI * 0.45, Math.PI * 0.4);
+        ctx.arc(0, 0, 18 + prog * 11, -Math.PI * 0.45, Math.PI * 0.4);
         ctx.stroke();
         ctx.strokeStyle = '#ffffff';
         ctx.lineWidth = 1.5;
@@ -649,16 +1001,40 @@
         if (sv.elapsedMs >= sv.durMs) state.slashVfx = null;
       }
 
-      // 4. Promotion Glow
-      if (state.promoGlowMs > 0) {
+      // Impact & Dust Particles
+      for (let i = state.particles.length - 1; i >= 0; i--) {
+        const pt = state.particles[i];
+        pt.x += pt.vx * (dtMs / 16);
+        pt.y += pt.vy * (dtMs / 16);
+        pt.vy += pt.gravity * (dtMs / 16);
+        pt.lifeMs -= dtMs;
+        if (pt.lifeMs <= 0) {
+          state.particles.splice(i, 1);
+          continue;
+        }
         ctx.save();
-        const alpha = Math.sin((state.promoGlowMs / 900) * Math.PI) * 0.72;
-        ctx.fillStyle = `rgba(253, 224, 71, ${Math.max(0, alpha)})`;
-        ctx.fillRect(PLAYER_X - 28, 0, 56, NATIVE_H);
+        ctx.globalAlpha = Math.min(1, pt.lifeMs / 180);
+        ctx.fillStyle = pt.color;
+        ctx.fillRect(Math.round(pt.x), Math.round(pt.y), pt.size, pt.size);
         ctx.restore();
       }
 
-      // 5. Floating Numbers
+      // Promotion / Level-Up Gold Pillar
+      if (state.promoGlowMs > 0 || state.levelUpVfxMs > 0) {
+        const curMs = Math.max(state.promoGlowMs, state.levelUpVfxMs);
+        const maxMs = state.promoGlowMs > 0 ? 900 : 950;
+        ctx.save();
+        const alpha = Math.sin((curMs / maxMs) * Math.PI) * 0.48;
+        const pillarGrad = ctx.createLinearGradient(PLAYER_X - 24, 0, PLAYER_X + 24, 0);
+        pillarGrad.addColorStop(0, 'rgba(253, 224, 71, 0)');
+        pillarGrad.addColorStop(0.5, `rgba(253, 224, 71, ${Math.max(0, alpha)})`);
+        pillarGrad.addColorStop(1, 'rgba(253, 224, 71, 0)');
+        ctx.fillStyle = pillarGrad;
+        ctx.fillRect(PLAYER_X - 24, 0, 48, GROUND_Y + 4);
+        ctx.restore();
+      }
+
+      // Floating Damage / EXP / Loot Numbers
       for (let i = state.floaters.length - 1; i >= 0; i--) {
         const fl = state.floaters[i];
         fl.y += fl.vy * (dtMs / 16);
@@ -682,6 +1058,7 @@
       ctx.restore();
     }
 
+    renderIdlePreviews(state.idleClockMs);
     rafId = requestAnimationFrame(renderFrame);
   }
 
@@ -697,10 +1074,10 @@
       iEl.src = skillData.icon || '';
       iEl.style.display = skillData.icon ? 'inline-block' : 'none';
     }
-    if (nEl) nEl.textContent = skillData.name || 'SKILL!';
+    if (nEl) nEl.textContent = skillData.name || 'SKILL';
     el.className = 'fe-cutin show ' + (side === 'enemy' ? 'enemy' : 'player');
     clearTimeout(cutInTimer);
-    cutInTimer = setTimeout(() => el.classList.remove('show'), 950);
+    cutInTimer = setTimeout(() => el.classList.remove('show'), 900);
   }
 
   let dlgTimer = null;
@@ -759,7 +1136,7 @@
         rafId = requestAnimationFrame(renderFrame);
       }
     },
-    setScene({ biome, playerClassId, playerVariantIdx, enemyClassId, playerHpRatio, enemyHpRatio }) {
+    setScene({ biome, playerClassId, playerVariantIdx, enemyClassId, enemyEntranceType, playerHpRatio, enemyHpRatio }) {
       if (biome) {
         state.biome = biome;
         preloadBiome(biome);
@@ -770,9 +1147,14 @@
         ensureSprite(playerClassId, state.playerVariantIdx);
       }
       if (enemyClassId) {
+        const enemyChanged = state.enemyClassId !== enemyClassId;
         state.enemyClassId = enemyClassId;
         state.enemyVariantIdx = 0;
+        if (enemyEntranceType) state.enemyEntranceType = enemyEntranceType;
         ensureSprite(enemyClassId, 0);
+        if (enemyChanged) {
+          triggerEnemyEntrance(enemyEntranceType || state.enemyEntranceType);
+        }
       }
       if (typeof playerHpRatio === 'number') {
         state.playerHpRatio = Math.max(0, Math.min(1, playerHpRatio));
@@ -783,13 +1165,28 @@
         state.enemyDisplayRatio = state.enemyHpRatio;
       }
     },
+    triggerEnemyEntrance,
+    triggerEnemyDefeat,
+    triggerLevelUpVfx,
+    registerIdleCanvas(canvasEl, classId, moveType, variantIdx = 0) {
+      if (!canvasEl || !classId) return;
+      ensureSprite(classId, variantIdx);
+      idleCanvasRegistry.set(canvasEl, {
+        classId,
+        moveType: moveType || getMoveType(classId),
+        variantIdx,
+        hoverSeed: Math.floor(Math.random() * 1400),
+      });
+    },
+    clearIdleCanvases() {
+      idleCanvasRegistry.clear();
+    },
     updateHpRatios(playerRatio, enemyRatio) {
       state.playerHpRatio = Math.max(0, Math.min(1, playerRatio));
       state.enemyHpRatio = Math.max(0, Math.min(1, enemyRatio));
     },
     enqueueSequence(actions, interrupt = true) {
       if (interrupt) {
-        hideVaultGifOverlay();
         state.lungeAnim = null;
         state.slashVfx = null;
         if (state.currentAction) {
@@ -825,7 +1222,6 @@
         if (!im || !canvasEl.isConnected) return;
         const cleaned = removeChromaKeyToCanvas(im);
         if (!cleaned) return;
-        // Crop tight bounding box of non-transparent pixels
         let minX = 0, minY = 0, maxX = cleaned.width, maxY = cleaned.height;
         try {
           const d = cleaned.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, cleaned.width, cleaned.height).data;
