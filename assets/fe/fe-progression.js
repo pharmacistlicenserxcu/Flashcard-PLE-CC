@@ -507,9 +507,10 @@
   }
 
   function hasMasterSeal(state, unit) {
-    const inUnit = unit.inv.findIndex((s) => s.id === 'master_seal');
+    const isSealId = (id) => /(?:^|_)master_seal$|crest$|crown$|seal$|contract$|whip$|brace$|guiding_ring$|orions_bolt$/i.test(id || '');
+    const inUnit = unit.inv.findIndex((s) => isSealId(s.id));
     if (inUnit >= 0) return { where: 'unit', idx: inUnit };
-    const inConvoy = state.convoy.findIndex((s) => s.id === 'master_seal');
+    const inConvoy = state.convoy.findIndex((s) => isSealId(s.id));
     if (inConvoy >= 0) return { where: 'convoy', idx: inConvoy };
     return null;
   }
@@ -545,13 +546,20 @@
     for (const wt of newCls.weaponTypes) {
       unit.wexp[wt] = Math.max(unit.wexp[wt] || 0, newCls.tier >= 3 ? 75 : 40);
     }
-    return { ok: true, newClassName: newCls.name };
+    return {
+      ok: true,
+      oldClassId: oldCls.id,
+      newClassId: newCls.id,
+      oldClassName: oldCls.name,
+      newClassName: newCls.name,
+      gains: { hp: 3, atk: 2, skl: 2, spd: 2, def: 2, res: 2 },
+    };
   }
 
   function getShopUnlockTier(state) {
     const maxCh = Math.max(state.chapter || 1, state.stats?.maxChapter || 1);
     return {
-      maxRankIdx: maxCh >= 6 ? 5 : maxCh >= 4 ? 4 : maxCh >= 2 ? 3 : 2,
+      maxRankIdx: maxCh >= 5 ? 5 : maxCh >= 3 ? 4 : maxCh >= 2 ? 3 : 2,
       secretOpen: maxCh >= 1,
     };
   }
@@ -625,6 +633,15 @@
 
     if (def.kind === 'booster') {
       const statKey = def.type;
+      if (statKey === 'all') {
+        ['hp', 'atk', 'skl', 'spd', 'lck', 'def', 'res'].forEach((k) => {
+          unit.stats[k] = (unit.stats[k] || 0) + def.mt;
+        });
+        unit.hp = Math.max(0, unit.hp) + def.mt;
+        if (unit.hp > 0) unit.retreated = false;
+        arr.splice(slotIdx, 1);
+        return { ok: true, kind: 'booster', msg: `${def.name}: ทุกสเตตัส +${def.mt} ถาวร!` };
+      }
       unit.stats[statKey] = (unit.stats[statKey] || 0) + def.mt;
       if (statKey === 'hp') {
         unit.hp = Math.max(0, unit.hp) + def.mt;

@@ -1046,6 +1046,170 @@ def build_all():
         ("talisman", "Talisman", "booster", "res", "E", 2, 100, 0, 1, 4000, ["Items - Base"], ["Talisman.png"]),
     ]
 
+    # Expand Shop Catalog dynamically from _FE_Repo_Assets/Item Icons (clean, deduplicated, zero off-brand/broken)
+    def clean_item_display_name(stem: str) -> str:
+        s = re.sub(r"\{[^}]*\}", "", stem)
+        s = re.sub(r"\[[^\]]*\]", "", s)
+        s = re.sub(r"\([^)]*\)", "", s)
+        s = re.sub(r"\s+(?:v\d+|\d+|alt|old|wip|edit|new|recolor|glowing)$", "", s, flags=re.I)
+        s = re.sub(r"\s{2,}", " ", s).strip(" -_")
+        # Fix common contraction spacing from filenames e.g. "Afa s Drops" -> "Afa's Drops"
+        s = re.sub(r"\b([A-Za-z]+) s\b", r"\1's", s)
+        return s
+
+    def classify_weapon_tier(name_l: str):
+        s_tier = ("durandal", "ragnell", "alondite", "falchion", "tyrfing", "balmung", "mystletainn",
+                  "binding blade", "sieglinde", "siegmund", "sol katti", "mani katti", "armads",
+                  "basilikos", "urvan", "hauteclere", "helswath", "freikugel", "gradivus", "gungnir",
+                  "gae bolg", "wishblade", "rex hasta", "parthia", "yewfelle", "double bow", "rienfleche",
+                  "forseti", "valflame", "mjolnir", "rexcalibur", "rexflame", "rexbolt", "rexaura",
+                  "aureola", "book of naga", "abraxas", "creiddylad", "apocalypse", "naglfar",
+                  "loptous", "goetia", "caladbolg", "amiti", "mercurius", "vague katti", "regal blade",
+                  "eckesachs", "omega saber", "gurgurant", "brynhildr", "fujin yumi", "raijinto", "siegfried")
+        a_tier = ("silver", "regal", "vague", "tornado", "blizzard", "meteor", "thoron", "bolganone",
+                  "valaura", "starlight", "seraphim", "death", "jormungandr", "waste", "greatbow",
+                  "greatlance", "tomahawk", "baselard", "imperial", "shine bright", "bright lance",
+                  "beacon bow", "crusader", "shadowkiller", "fiendcleaver")
+        b_tier = ("brave", "arcfire", "arcthunder", "arcwind", "elblizzard", "celica's gale", "dire thunder",
+                  "gigascalibur", "nosferatu", "bani", "banshee", "mire", "worm", "ruina",
+                  "light brand", "wind sword", "sonic sword", "levin sword", "flame lance", "bolt axe",
+                  "bolt naginata", "shining bow", "crescent bow", "emerald", "dragon axe", "dracospear",
+                  "killer blade", "killing blade", "dragonbow", "arbalest", "heavy crossbow")
+        c_tier = ("killer", "reaver", "armorslayer", "horseslayer", "wyrmslayer", "zanbato", "halberd",
+                  "hammer", "heavy spear", "wing spear", "laguzslayer", "elfire", "elwind", "elthunder",
+                  "ellight", "scythe", "deathsickle", "stiletto", "shamshir", "wo dao", "short spear",
+                  "short axe", "poleaxe", "battle axe", "longbow", "guard bow", "crossbow", "bowgun")
+        d_tier = ("steel", "poison", "dark", "devil", "blade", "great", "club", "glaive", "pike",
+                  "kukri", "dagger", "knife", "hand axe", "javelin", "hunter", "ember", "wind", "thunder")
+        if any(k in name_l for k in s_tier):
+            return ("S", 18, 86, 12, 18500)
+        if any(k in name_l for k in a_tier):
+            return ("A", 14, 80, 5, 12800)
+        if any(k in name_l for k in b_tier):
+            return ("B", 11, 78, 8, 8800)
+        if any(k in name_l for k in c_tier):
+            return ("C", 9, 80, 15, 5200)
+        if any(k in name_l for k in d_tier):
+            return ("D", 7, 78, 3, 2700)
+        return ("E", 5, 90, 2, 1300)
+
+    def should_skip_item(stem: str, clean_name: str) -> bool:
+        sl = stem.lower()
+        cl = clean_name.lower()
+        bad = ("unknown", "broken", "template", "empty", "blank", "dropbox", "excel", "facebook",
+               "universe", "minecraft", "jojo", "locacaca", "blaster", "laser", "lightsaber", "jetpack",
+               "chair", "monke", "pandan", "paint brush", "kaga", "stand arrow", "birthday cake",
+               "sprite can", "poison mutton", "dagon", "cow blade", "z saber", "the mouse", "the slice",
+               "gold axe", "gold bow", "gold sword", "golden crossbow", "gold dagger", "gold katana",
+               "gold blade", "gold hammer", "x ")
+        if not cl or len(cl) < 3 or len(cl) > 28:
+            return True
+        if any(b in sl or b in cl for b in bad):
+            return True
+        if re.search(r"\bicon\s*\d+$", cl, re.I):
+            return True
+        return False
+
+    seen_item_names = {x[1].lower() for x in ITEM_SPECS}
+    seen_item_ids = {x[0] for x in ITEM_SPECS}
+
+    def add_curated_weapon_category(wtype: str, folders: list[str], limit: int):
+        candidates = []
+        for fld in folders:
+            d = REPO_ROOT / "Item Icons" / fld
+            if not d.exists():
+                continue
+            for p in sorted(d.glob("*.png"), key=lambda x: x.name.lower()):
+                cname = clean_item_display_name(p.stem)
+                if should_skip_item(p.stem, cname):
+                    continue
+                if cname.lower() in seen_item_names:
+                    continue
+                # Prefer clean vanilla/Blitz/Artist Unknown/Batima/LordGlenn icons first
+                prio = 0 if ("Vanilla" in p.name or "Icon Blitz" in p.name or "LordGlenn" in p.name) else 1
+                candidates.append((prio, cname, fld, p.name))
+        candidates.sort(key=lambda t: (t[0], t[1].lower()))
+        added = 0
+        for _, cname, fld, fname in candidates:
+            if cname.lower() in seen_item_names:
+                continue
+            iid = f"{wtype}_{re.sub(r'[^a-z0-9]+', '_', cname.lower()).strip('_')}"
+            if iid in seen_item_ids:
+                continue
+            rank, base_mt, base_hit, base_crit, base_price = classify_weapon_tier(cname.lower())
+            mt_bonus = 2 if wtype in ("axe", "dark") else (1 if wtype == "lance" else 0)
+            hit_adj = -5 if wtype == "axe" else (5 if wtype in ("sword", "light") else 0)
+            crit_bonus = 10 if any(k in cname.lower() for k in ("killer", "killing", "wo dao", "shamshir", "luce", "excalibur")) else 0
+            seen_item_names.add(cname.lower())
+            seen_item_ids.add(iid)
+            ITEM_SPECS.append((
+                iid, cname, "weapon", wtype, rank,
+                base_mt + mt_bonus, min(100, max(50, base_hit + hit_adj)), base_crit + crit_bonus,
+                999, base_price, [fld], [fname]
+            ))
+            added += 1
+            if added >= limit:
+                break
+
+    add_curated_weapon_category("sword", ["Swords - Base", "Swords - Daggers"], 38)
+    add_curated_weapon_category("lance", ["Lances - Base", "Lances - Scythes"], 34)
+    add_curated_weapon_category("axe", ["Axes - Base", "Axes - Hammers"], 34)
+    add_curated_weapon_category("bow", ["Bows - Base", "Bows - Crossbows"], 32)
+    add_curated_weapon_category("anima", ["Magic - Anima"], 32)
+    add_curated_weapon_category("light", ["Magic - Light"], 24)
+    add_curated_weapon_category("dark", ["Magic - Dark"], 24)
+
+    # Extra Healing Foods & Potions from Items - Consumables and Food
+    heal_extras = [
+        ("Bread", 8, 3, 180), ("Cheese", 10, 3, 240), ("Berry", 10, 4, 260),
+        ("Apple Juice", 14, 3, 340), ("Tea", 14, 3, 360), ("Coffee", 16, 3, 420),
+        ("Orange", 15, 3, 380), ("Cake", 20, 2, 520), ("Meat", 22, 3, 600),
+        ("Drumstick", 22, 3, 620), ("Turkey", 32, 3, 920), ("Fish", 18, 3, 480),
+        ("Golden Fish", 45, 2, 1200), ("Golden Apple", 40, 2, 1100),
+        ("Medpac", 30, 3, 880), ("Pegacheese", 26, 2, 740), ("Lifefruit", 999, 2, 1650),
+        ("Persephone", 999, 2, 1800), ("Nectar", 55, 2, 1350),
+    ]
+    for cname, heal_amt, uses_cnt, price_g in heal_extras:
+        if cname.lower() in seen_item_names:
+            continue
+        iid = f"heal_{re.sub(r'[^a-z0-9]+', '_', cname.lower()).strip('_')}"
+        seen_item_names.add(cname.lower())
+        ITEM_SPECS.append((iid, cname, "heal", "item", "E", heal_amt, 100, 0, uses_cnt, price_g, ["Items - Consumables and Food", "Items - Base", "Items - Misc"], [cname]))
+
+    # Extra Promotion Seals & Permanent Stat Boosters / All-Stat Fruits
+    extra_specials = [
+        ("earth_seal", "Earth Seal", "seal", "item", 1, 2400, ["Items - Base"], ["Earth Seal.png"]),
+        ("heaven_seal", "Heaven Seal", "seal", "item", 1, 2600, ["Items - Base"], ["Heaven Seal.png"]),
+        ("ocean_seal", "Ocean Seal", "seal", "item", 1, 2400, ["Items - Base"], ["Ocean Seal.png"]),
+        ("fell_contract", "Fell Contract", "seal", "item", 1, 2500, ["Items - Base"], ["Fell Contract.png"]),
+        ("elysian_whip", "Elysian Whip", "seal", "item", 1, 2300, ["Items - Base"], ["Elysian Whip.png"]),
+        ("master_crown", "Master Crown", "seal", "item", 1, 3200, ["Items - Base"], ["Master Crown.png"]),
+        ("holy_crown", "Holy Crown", "seal", "item", 1, 3200, ["Items - Base"], ["Holy Crown.png"]),
+        ("second_seal", "Second Seal", "seal", "item", 1, 2600, ["Items - Base"], ["Second Seal.png"]),
+        ("lunar_brace", "Lunar Brace", "seal", "item", 1, 2800, ["Items - Base"], ["Lunar Brace.png"]),
+        ("body_ring", "Body Ring", "booster", "hp", 5, 3200, ["Items - Base"], ["Body Ring.png"]),
+        ("boots_item", "Boots", "booster", "spd", 3, 5500, ["Items - Base"], ["Boots.png"]),
+        ("speed_ring", "Speed Ring", "booster", "spd", 2, 4200, ["Items - Base"], ["Speed Ring.png"]),
+        ("filla_might", "Filla's Might", "booster", "atk", 3, 5600, ["Items - Base"], ["Filla s Might.png"]),
+        ("ninis_grace", "Ninis's Grace", "booster", "def", 3, 5600, ["Items - Base"], ["Ninis s Grace.png"]),
+        ("sets_litany", "Set's Litany", "booster", "skl", 3, 5200, ["Items - Base"], ["Set's Litany.png"]),
+        ("afas_drops", "Afa's Drops", "booster", "all", 1, 6800, ["Items - Base"], ["Afa s Drops.png"]),
+        ("metis_tome", "Metis's Tome", "booster", "all", 1, 6800, ["Items - Base"], ["Metis s Tome.png"]),
+        ("ambrosia", "Ambrosia", "booster", "all", 2, 11500, ["Items - Consumables and Food"], ["Ambrosia.png"]),
+        ("soma_fruit", "Soma", "booster", "all", 2, 11500, ["Items - Consumables and Food"], ["Soma.png"]),
+        ("angel_fruit", "Angel Fruit", "booster", "lck", 3, 3800, ["Items - Consumables and Food"], ["Angel Fruit.png"]),
+        ("spirit_fruit", "Spirit Fruit", "booster", "res", 3, 4600, ["Items - Consumables and Food"], ["Spirit Fruit.png"]),
+        ("wisdom_fruit", "Wisdom Fruit", "booster", "skl", 3, 4600, ["Items - Consumables and Food"], ["Wisdom Fruit.png"]),
+        ("delphi_shield", "Delphi Shield", "booster", "def", 3, 5800, ["Items - Base"], ["Delphi Shield.png"]),
+        ("fili_shield", "Fili Shield", "booster", "res", 3, 5800, ["Items - Base"], ["Fili Shield.png"]),
+    ]
+    for iid, iname, ikind, wtype, mt_val, price_g, flds, pats in extra_specials:
+        if iid in seen_item_ids or iname.lower() in seen_item_names:
+            continue
+        seen_item_ids.add(iid)
+        seen_item_names.add(iname.lower())
+        ITEM_SPECS.append((iid, iname, ikind, wtype, "E", mt_val, 100, 0, 1, price_g, flds, pats))
+
     items_list = []
     for iid, iname, ikind, wtype, rank, mt, hit, crit, uses, price, folders, pats in ITEM_SPECS:
         icon_path = compile_icon(iid, folders, pats, ICONS_DIR)

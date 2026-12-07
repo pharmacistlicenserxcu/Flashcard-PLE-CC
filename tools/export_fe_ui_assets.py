@@ -57,6 +57,24 @@ def extract_battle_hud():
     player_name = knock_out_bg(im.crop((189, 5, 251, 27)), bg_rgb, tolerance=3)
     scale_nearest(player_name, 3).save(OUT_DIR / "fe_name_player.png")
 
+    # Promotion Screen Frame (all-royal-blue bottom frame, mirrored symmetrically from Sokaballa's Promotion Screen.png)
+    promo_src = (
+        REPO_ROOT
+        / "BGs, Interface Elements"
+        / "Battle Frames & Backgrounds"
+        / "Sokaballa's Battle Screen"
+        / "Promotion Screen.png"
+    )
+    if promo_src.exists():
+        pr = Image.open(promo_src).convert("RGBA")
+        p_bg = pr.getpixel((0, 0))[:3]
+        right_half = knock_out_bg(pr.crop((0, 4, 123, 56)), p_bg, tolerance=3)
+        left_half = right_half.transpose(Image.FLIP_LEFT_RIGHT)
+        promo_full = Image.new("RGBA", (246, 52), (0, 0, 0, 0))
+        promo_full.paste(left_half, (0, 0))
+        promo_full.paste(right_half, (123, 0))
+        scale_nearest(promo_full, 3).save(OUT_DIR / "fe_promo_frame.png")
+
     # Authentic GBA 9-slice windowskin from Augenis's Save Control Menu (x=72..160, y=5..27)
     scm_src = (
         REPO_ROOT

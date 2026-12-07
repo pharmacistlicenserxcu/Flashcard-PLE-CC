@@ -28,10 +28,14 @@
 
   let bagUnitId = null;
   let supplyCat = 'all';
-  let shopCat = 'sword';
+  let shopCat = 'all';
+  let shopSearch = '';
+  let shopRank = 'all';
   let shopTargetUnitId = null;
   let hintTimer = null;
   let levelUpTimer = null;
+  let levelUpStatTimers = [];
+  let promoTimers = [];
   let cardFlashTimer = null;
 
   function esc(str) {
@@ -335,24 +339,38 @@
     updateExpBar(unit);
   }
 
+  function clearTimerList(list) {
+    while (list.length) clearTimeout(list.pop());
+  }
+
   function showLevelUpPopup(hero, cls, lu) {
     const el = document.getElementById('feLevelUpPopup');
     if (!el || !lu) return;
+    clearTimeout(levelUpTimer);
+    clearTimerList(levelUpStatTimers);
+
+    if (window.FEAudio) window.FEAudio.play('levelUp');
+
     const statLabels = [
       ['hp', 'HP'], ['atk', 'ATK'], ['skl', 'SKL'], ['spd', 'SPD'],
       ['lck', 'LCK'], ['def', 'DEF'], ['res', 'RES'],
     ];
-    const statsHtml = statLabels.map(([k, lbl]) => {
+    const statsHtml = statLabels.map(([k, lbl], idx) => {
       const val = lu.newStats ? lu.newStats[k] : '';
-      const up = lu.gains && lu.gains[k] ? `<span class="fe-lv-plus">+${lu.gains[k]}</span>` : '';
-      return `<div class="fe-lv-cell"><span>${lbl}</span><b>${val}</b>${up}</div>`;
+      const gain = lu.gains && lu.gains[k] ? lu.gains[k] : 0;
+      const oldVal = typeof val === 'number' ? Math.max(0, val - gain) : val;
+      return `<div class="fe-lv-cell" data-lv-cell="${idx}" data-new-val="${val}" data-gain="${gain}">
+        <span>${lbl}</span>
+        <b>${oldVal}</b>
+        <span class="fe-lv-plus" style="opacity:0;">${gain ? `+${gain} ★` : '&nbsp;'}</span>
+      </div>`;
     }).join('');
 
     el.innerHTML = `
       <div class="fe-lv-head">
         ${hero?.portrait ? `<img class="fe-pixel" src="${resolveImg(hero.portrait)}" alt="">` : ''}
         <div>
-          <div class="fe-lv-kicker">LEVEL UP</div>
+          <div class="fe-lv-kicker">★ LEVEL UP! ★</div>
           <div class="fe-lv-name">${esc(hero?.name || 'Hero')} · ${esc(cls?.name || '')}</div>
           <div class="fe-lv-num">LV ${lu.oldLv || Math.max(1, lu.lv - 1)} → <b>LV ${lu.lv}</b></div>
         </div>
@@ -360,13 +378,156 @@
       <div class="fe-lv-grid">${statsHtml}</div>
     `;
     el.classList.add('show');
-    clearTimeout(levelUpTimer);
-    levelUpTimer = setTimeout(() => el.classList.remove('show'), 3400);
+
+    // Staggered GBA Stat-Up reveals + crystalline "Ding!" ping per gained stat
+    let dingPitch = 0;
+    const cells = el.querySelectorAll('.fe-lv-cell');
+    cells.forEach((cell, idx) => {
+      const t = setTimeout(() => {
+        if (!el.classList.contains('show')) return;
+        const gain = Number(cell.getAttribute('data-gain') || 0);
+        const newVal = cell.getAttribute('data-new-val');
+        const bEl = cell.querySelector('b');
+        const plusEl = cell.querySelector('.fe-lv-plus');
+        cell.classList.add('is-revealed');
+        if (bEl && newVal !== null) bEl.textContent = newVal;
+        if (gain > 0) {
+          cell.classList.add('is-up');
+          if (plusEl) plusEl.style.opacity = '1';
+          if (window.FEAudio) window.FEAudio.play('statUp', dingPitch++);
+        }
+      }, 240 + idx * 160);
+      levelUpStatTimers.push(t);
+    });
+
+    levelUpTimer = setTimeout(() => el.classList.remove('show'), 4600);
   }
 
   function hideLevelUpPopup() {
     clearTimeout(levelUpTimer);
+    clearTimerList(levelUpStatTimers);
     document.getElementById('feLevelUpPopup')?.classList.remove('show');
+  }
+
+  function ensurePromoOverlayDOM() {
+    if (document.getElementById('fePromoBackdrop')) return;
+    const pb = document.createElement('div');
+    pb.id = 'fePromoBackdrop';
+    pb.className = 'fe-promo-backdrop';
+    pb.onclick = (e) => {
+      if (e.target === pb) closePromoTheater();
+    };
+    pb.innerHTML = `
+      <div class="fe-promo-box" role="dialog" aria-modal="true" onclick="event.stopPropagation()">
+        <div class="fe-promo-head">
+          <div class="fe-promo-title">
+            <img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/emblem.png" alt="">
+            <span id="fePromoHeroTitle">Class Change!</span>
+          </div>
+          <button type="button" class="fe-modal-close" onclick="window.FEUI.closePromoTheater()" aria-label="ปิด">✕</button>
+        </div>
+        <div class="fe-promo-stage">
+          <canvas id="fePromoCanvas" class="fe-canvas fe-pixel" width="240" height="160"></canvas>
+          <div class="fe-promo-banner" id="fePromoBanner">CLASS CHANGE!</div>
+          <div class="fe-promo-hud">
+            <img class="fe-promo-hud-bg fe-pixel" src="assets/fe/ui/fe_promo_frame.png" alt="" aria-hidden="true">
+            <div class="fe-promo-hud-top">
+              <div class="fe-promo-side-tag" id="fePromoOldTag">Tier 1</div>
+              <div class="fe-promo-cls-name" id="fePromoOldName">Myrmidon</div>
+              <div class="fe-promo-cls-name new" id="fePromoNewName">Swordmaster</div>
+              <div class="fe-promo-side-tag" id="fePromoNewTag">Tier 2</div>
+            </div>
+            <div class="fe-promo-hud-bot" id="fePromoGainsRow"></div>
+          </div>
+        </div>
+        <div class="fe-promo-foot">
+          <span id="fePromoStatusNote" style="font-size:12px;color:#fde68a;font-weight:600;">กำลังปลุกพลังเปลี่ยนคลาส...</span>
+          <button type="button" class="fe-btn-sm gold" onclick="window.FEUI.closePromoTheater()">ดำเนินการต่อ</button>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(pb);
+  }
+
+  function closePromoTheater() {
+    clearTimerList(promoTimers);
+    window.FEEngine?.stopPromotionTheater?.();
+    document.getElementById('fePromoBackdrop')?.classList.remove('show');
+  }
+
+  function openPromoTheater({ hero, oldCls, newCls, gains, variantIdx = 0, isPreview = false }) {
+    ensurePromoOverlayDOM();
+    clearTimerList(promoTimers);
+    const pb = document.getElementById('fePromoBackdrop');
+    const cv = document.getElementById('fePromoCanvas');
+    const titleEl = document.getElementById('fePromoHeroTitle');
+    const bannerEl = document.getElementById('fePromoBanner');
+    const oldNameEl = document.getElementById('fePromoOldName');
+    const newNameEl = document.getElementById('fePromoNewName');
+    const oldTagEl = document.getElementById('fePromoOldTag');
+    const newTagEl = document.getElementById('fePromoNewTag');
+    const gainsRow = document.getElementById('fePromoGainsRow');
+    const noteEl = document.getElementById('fePromoStatusNote');
+
+    if (titleEl) titleEl.textContent = `${hero?.name || 'Hero'} · ${isPreview ? 'Promotion Preview' : 'Class Promotion!'}`;
+    if (bannerEl) {
+      bannerEl.textContent = 'AWAKENING CLASS...';
+      bannerEl.classList.remove('transformed');
+    }
+    if (oldNameEl) oldNameEl.textContent = oldCls?.name || '';
+    if (newNameEl) {
+      newNameEl.textContent = '???';
+      newNameEl.classList.remove('revealed');
+    }
+    if (oldTagEl) oldTagEl.textContent = `T${oldCls?.tier || 1}`;
+    if (newTagEl) newTagEl.textContent = `T${newCls?.tier || 2}`;
+    if (noteEl) noteEl.textContent = 'กำลังปลุกพลังแห่งแสง...';
+
+    const gainEntries = [
+      ['HP', gains?.hp ?? 3],
+      ['ATK', gains?.atk ?? 2],
+      ['SKL', gains?.skl ?? 2],
+      ['SPD', gains?.spd ?? 2],
+      ['DEF', gains?.def ?? 2],
+      ['RES', gains?.res ?? 2],
+    ];
+    if (gainsRow) {
+      gainsRow.innerHTML = gainEntries.map(([lbl, val], idx) => `
+        <div class="fe-promo-gain-cell" data-pgain="${idx}">
+          <span>${lbl}</span><b>+${val}</b>
+        </div>
+      `).join('');
+    }
+
+    pb.classList.add('show');
+    window.FEEngine?.playPromotionTheater?.(cv, {
+      oldClassId: oldCls?.id,
+      newClassId: newCls?.id,
+      variantIdx,
+      onTransformed() {
+        if (bannerEl) {
+          bannerEl.textContent = `${newCls?.name || 'PROMOTED'}!`;
+          bannerEl.classList.add('transformed');
+        }
+        if (newNameEl) {
+          newNameEl.textContent = newCls?.name || '';
+          newNameEl.classList.add('revealed');
+        }
+        if (noteEl) noteEl.textContent = `เปลี่ยนคลาสเป็น ${newCls?.name || ''} สำเร็จ! กำลังแสดงท่วงท่าใหม่...`;
+      },
+      onDone() {
+        if (noteEl) noteEl.textContent = `${hero?.name || 'Hero'} พร้อมรบในฐานะ ${newCls?.name || ''} แล้ว!`;
+        const cells = gainsRow ? gainsRow.querySelectorAll('.fe-promo-gain-cell') : [];
+        cells.forEach((cell, idx) => {
+          const t = setTimeout(() => {
+            if (!pb.classList.contains('show')) return;
+            cell.classList.add('is-up');
+            if (window.FEAudio) window.FEAudio.play('statUp', idx);
+          }, 120 + idx * 140);
+          promoTimers.push(t);
+        });
+      },
+    });
   }
 
   function renderArenaHUD() {
@@ -1048,7 +1209,8 @@
               ${cls.promotesTo.map((tcId) => {
                 const tc = catalog.classes[tcId];
                 if (!tc) return '';
-                return `<button type="button" class="fe-btn-sm gold" ${canProm ? '' : 'disabled'} onclick="window.FEUI.doPromote('${unit.id}', '${tcId}')">เป็น ${esc(tc.name)} (T${tc.tier})</button>`;
+                return `<button type="button" class="fe-btn-sm gold" ${canProm ? '' : 'disabled'} onclick="window.FEUI.doPromote('${unit.id}', '${tcId}')">เป็น ${esc(tc.name)} (T${tc.tier})</button>
+                        <button type="button" class="fe-btn-sm sec" onclick="window.FEUI.previewPromotion('${unit.id}', '${tcId}')" title="ดูตัวอย่างอนิเมชันเปลี่ยนคลาส">ดูตัวอย่างเปลี่ยนคลาส</button>`;
               }).join('')}
             </div>
           </div>`;
@@ -1107,7 +1269,7 @@
         : `<img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/bag.png" alt=""><span>Bag & Convoy</span><span class="fe-badge gold"><img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt="">${state.gold}G</span>`;
 
       const catTabs = isShop
-        ? [['sword', 'Sword'], ['lance', 'Lance'], ['axe', 'Axe'], ['bow', 'Bow'], ['anima', 'Anima'], ['light', 'Light'], ['dark', 'Dark'], ['item', 'Heal'], ['secret', 'Seal/Boost'], ['sell', 'ขาย 50%']]
+        ? [['all', 'All'], ['sword', 'Sword'], ['lance', 'Lance'], ['axe', 'Axe'], ['bow', 'Bow'], ['anima', 'Anima'], ['light', 'Light'], ['dark', 'Dark'], ['item', 'Heal'], ['secret', 'Seal/Boost'], ['sell', 'ขาย 50%']]
         : [['all', 'All'], ['sword', 'Sword'], ['lance', 'Lance'], ['axe', 'Axe'], ['bow', 'Bow'], ['anima', 'Anima'], ['light', 'Light'], ['dark', 'Dark'], ['item', 'Items']];
 
       const activeTab = isShop ? shopCat : supplyCat;
@@ -1158,24 +1320,43 @@
         });
         if (!rightListHtml) rightListHtml = `<div class="fe-supply-item">ไม่มีไอเท็มให้ขาย</div>`;
       } else {
-        const items = catalog.items.filter((i) => {
-          if (activeTab === 'secret') return ['seal', 'booster'].includes(i.kind);
-          if (activeTab === 'item') return i.kind === 'heal';
-          return i.kind === 'weapon' && i.type === activeTab;
-        });
+        const q = shopSearch.trim().toLowerCase();
+        const items = catalog.items
+          .filter((i) => {
+            if (activeTab === 'secret' && !['seal', 'booster'].includes(i.kind)) return false;
+            else if (activeTab === 'item' && i.kind !== 'heal') return false;
+            else if (activeTab !== 'all' && activeTab !== 'secret' && activeTab !== 'item') {
+              if (!(i.kind === 'weapon' && i.type === activeTab)) return false;
+            }
+            if (shopRank !== 'all' && i.rank !== shopRank) return false;
+            if (q && !`${i.name} ${i.type} ${i.rank}`.toLowerCase().includes(q)) return false;
+            return true;
+          })
+          .sort((a, b) => {
+            const ua = (['seal', 'booster', 'heal'].includes(a.kind) || window.FECombat.rankIdx(a.rank) <= unlock.maxRankIdx) ? 0 : 1;
+            const ub = (['seal', 'booster', 'heal'].includes(b.kind) || window.FECombat.rankIdx(b.rank) <= unlock.maxRankIdx) ? 0 : 1;
+            if (ua !== ub) return ua - ub;
+            return (a.price || 0) - (b.price || 0);
+          });
+        if (!items.length) {
+          rightListHtml = `<div class="fe-supply-item" style="opacity:0.7;">ไม่พบไอเท็มตามคำค้นหาในหมวดนี้</div>`;
+        }
         for (const item of items) {
           const rIdx = window.FECombat.rankIdx(item.rank);
-          const unlocked = activeTab === 'secret' || rIdx <= unlock.maxRankIdx;
+          const unlocked = ['seal', 'booster', 'heal'].includes(item.kind) || rIdx <= unlock.maxRankIdx;
           const canBuy = unlocked && state.gold >= item.price;
+          const statDesc = item.type === 'all' ? 'All Stats' : String(item.type || '').toUpperCase();
           const info = item.kind === 'weapon'
-            ? `Rank ${item.rank} · Mt ${item.mt} · Hit ${item.hit} · Crit ${item.crit} · ∞ ถาวร`
-            : (item.kind === 'heal' ? `ฟื้น HP ${item.mt >= 999 ? 'Full' : '+' + item.mt} · Uses ${item.uses}` : `Stat Booster · Uses ${item.uses}`);
-          rightListHtml += `<div class="fe-supply-item" style="${unlocked ? '' : 'opacity:0.45;'}">
-            <div style="display:flex;align-items:center;gap:8px;">
+            ? `${item.type.toUpperCase()} · Rank ${item.rank} · Mt ${item.mt} · Hit ${item.hit} · Crit ${item.crit} · ∞ ถาวร`
+            : (item.kind === 'heal'
+              ? `ฟื้น HP ${item.mt >= 999 ? 'Full' : '+' + item.mt} · Uses ${item.uses}`
+              : (item.kind === 'seal' ? `Promotion Seal · Uses ${item.uses}` : `${statDesc} +${item.mt} ถาวร · Uses ${item.uses}`));
+          rightListHtml += `<div class="fe-supply-item" style="${unlocked ? '' : 'opacity:0.48;'}">
+            <div style="display:flex;align-items:center;gap:8px;min-width:0;">
               ${item.icon ? `<img class="fe-wicon-mini fe-pixel" src="${item.icon}">` : ''}
-              <div><div style="font-size:13.5px;"><b>${esc(item.name)}</b></div><div style="font-size:12px;color:#94a3b8;">${info}</div></div>
+              <div style="min-width:0;"><div style="font-size:13.5px;"><b>${esc(item.name)}</b></div><div style="font-size:12px;color:#94a3b8;">${info}</div></div>
             </div>
-            <button type="button" class="fe-btn-sm gold fe-mono" ${canBuy ? '' : 'disabled'} onclick="window.FEUI.doBuy('${item.id}')">${unlocked ? `${item.price.toLocaleString()}G` : `Ch.${rIdx}+`}</button>
+            <button type="button" class="fe-btn-sm gold fe-mono" ${canBuy ? '' : 'disabled'} onclick="window.FEUI.doBuy('${item.id}')">${unlocked ? `${item.price.toLocaleString()}G` : `Ch.${rIdx >= 5 ? 5 : rIdx === 4 ? 3 : 2}+`}</button>
           </div>`;
         }
       }
@@ -1219,6 +1400,13 @@
                 </button>`;
               }).join('')}
             </div>
+            ${isShop && activeTab !== 'sell' ? `<div class="fe-shop-filter-bar">
+              <input type="search" value="${esc(shopSearch)}" placeholder="ค้นหาชื่ออาวุธ/ไอเท็มในร้าน..." oninput="window.FEUI.setShopSearch(this.value)">
+              <select onchange="window.FEUI.setShopRank(this.value)" aria-label="กรองตาม Rank">
+                <option value="all" ${shopRank === 'all' ? 'selected' : ''}>ทุก Rank</option>
+                ${['E', 'D', 'C', 'B', 'A', 'S'].map((rk) => `<option value="${rk}" ${shopRank === rk ? 'selected' : ''}>Rank ${rk}</option>`).join('')}
+              </select>
+            </div>` : ''}
             <div class="fe-supply-list">${rightListHtml}</div>
           </div>
         </div>
@@ -1386,6 +1574,13 @@
     setBagUnit(uid) { bagUnitId = uid; renderModalContent(); },
     setSupplyCat(c) { supplyCat = c; renderModalContent(); },
     setShopTab(t) { shopCat = t; renderModalContent(); },
+    setShopSearch(q) {
+      shopSearch = q;
+      renderModalContent();
+      const inp = document.querySelector('.fe-shop-filter-bar input');
+      if (inp) { inp.focus(); inp.setSelectionRange(q.length, q.length); }
+    },
+    setShopRank(r) { shopRank = r; renderModalContent(); },
     setShopTarget(uid) { shopTargetUnitId = uid; renderModalContent(); },
     toggleBgm() {
       if (window.FEAudio) {
@@ -1507,16 +1702,44 @@
     doPromote(uid, targetClassId) {
       const st = ctxRef.getState();
       const unit = st.units.find((u) => u.id === uid);
+      const oldCls = ctxRef.catalog.classes[unit?.classId];
+      const hero = window.FEProgression.resolveCatalogHeroAndClass(ctxRef.catalog, unit).hero;
       const res = window.FEProgression.promoteUnit(ctxRef.catalog, st, unit, targetClassId);
       if (res.ok) {
+        const newCls = ctxRef.catalog.classes[res.newClassId];
         window.FEEngine.triggerPromotionGlow();
-        showToast('Class Promotion', `เปลี่ยนคลาสเป็น <b>${esc(res.newClassName)}</b> สำเร็จ`);
         ctxRef.saveAndRefresh();
         renderModalContent();
+        openPromoTheater({
+          hero,
+          oldCls,
+          newCls,
+          gains: res.gains,
+          variantIdx: unit.variantIdx || 0,
+          isPreview: false,
+        });
+        showToast('Class Promotion', `เปลี่ยนคลาสเป็น <b>${esc(res.newClassName)}</b> สำเร็จ`);
       } else {
         showToast('ยังไม่สามารถเปลี่ยนคลาส', res.msg);
       }
     },
+    previewPromotion(uid, targetClassId) {
+      const st = ctxRef.getState();
+      const unit = st.units.find((u) => u.id === uid);
+      const oldCls = ctxRef.catalog.classes[unit?.classId];
+      const newCls = ctxRef.catalog.classes[targetClassId];
+      const hero = window.FEProgression.resolveCatalogHeroAndClass(ctxRef.catalog, unit).hero;
+      if (!oldCls || !newCls) return;
+      openPromoTheater({
+        hero,
+        oldCls,
+        newCls,
+        gains: { hp: 3, atk: 2, skl: 2, spd: 2, def: 2, res: 2 },
+        variantIdx: unit?.variantIdx || 0,
+        isPreview: true,
+      });
+    },
+    closePromoTheater,
     doBuy(itemId) {
       const st = ctxRef.getState();
       const res = window.FEProgression.buyItem(ctxRef.catalog, st, shopTargetUnitId || st.activeUnitId, itemId);

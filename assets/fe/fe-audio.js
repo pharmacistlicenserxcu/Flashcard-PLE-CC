@@ -444,7 +444,7 @@
         startBgmIfReady();
       }
     },
-    play(sfx) {
+    play(sfx, extra) {
       if (muted) return;
       switch (sfx) {
         case 'cursor':
@@ -489,12 +489,61 @@
           tone(784, 0.06, 'square', 0.09, 0.1);
           tone(1046, 0.14, 'square', 0.1, 0.15);
           break;
-        case 'levelUp':
-          [523, 587, 659, 784, 1046].forEach((f, i) => tone(f, 0.12, 'square', 0.08, i * 0.08));
+        case 'levelUp': {
+          // Authentic GBA FE7/FE8 Level-Up Fanfare (Lead + Harmony + Bass)
+          const lead = [
+            [587.3, 0.08, 0.00], [659.3, 0.08, 0.08], [740.0, 0.08, 0.16],
+            [880.0, 0.12, 0.24], [740.0, 0.08, 0.36], [880.0, 0.11, 0.44],
+            [1174.7, 0.42, 0.56],
+          ];
+          const harm = [
+            [392.0, 0.14, 0.00], [440.0, 0.14, 0.16],
+            [587.3, 0.18, 0.24], [740.0, 0.42, 0.56],
+          ];
+          const bass = [
+            [146.8, 0.22, 0.00], [196.0, 0.22, 0.24], [293.7, 0.45, 0.56],
+          ];
+          lead.forEach(([f, d, dl]) => tone(f, d, 'square', 0.08, dl));
+          harm.forEach(([f, d, dl]) => tone(f, d, 'triangle', 0.075, dl));
+          bass.forEach(([f, d, dl]) => tone(f, d, 'sawtooth', 0.055, dl));
           break;
-        case 'promote':
-          [392, 494, 587, 784, 988, 1175].forEach((f, i) => tone(f, 0.14, 'square', 0.09, i * 0.09));
+        }
+        case 'statUp': {
+          // Crisp GBA Stat-Up Ping ("Ding!")
+          const step = Number(extra) || 0;
+          const baseF = 987.77 + Math.min(step, 6) * 55;
+          tone(baseF, 0.045, 'square', 0.07, 0);
+          tone(baseF * 1.334, 0.12, 'triangle', 0.095, 0.035);
           break;
+        }
+        case 'promoteCharge': {
+          // Shimmering GBA Class-Change Light Beam Ascent (~1.2s)
+          const arp = [392, 494, 587, 740, 784, 988, 1175, 1318, 1480, 1568, 1760, 1976];
+          arp.forEach((f, i) => tone(f, 0.14, 'triangle', 0.065, i * 0.09, f * 1.06));
+          noise(1.05, 0.045, 0.05);
+          tone(260, 1.05, 'sine', 0.06, 0.05, 1040);
+          break;
+        }
+        case 'promote': {
+          // Full Triumphant GBA Promotion Victory Fanfare
+          const pLead = [
+            [523.3, 0.11, 0.00], [659.3, 0.11, 0.11], [784.0, 0.14, 0.22],
+            [1046.5, 0.22, 0.36], [987.8, 0.11, 0.58], [1046.5, 0.12, 0.69],
+            [1318.5, 0.52, 0.82],
+          ];
+          const pHarm = [
+            [392.0, 0.20, 0.00], [523.3, 0.20, 0.22],
+            [659.3, 0.30, 0.36], [784.0, 0.52, 0.82],
+          ];
+          const pBass = [
+            [130.8, 0.20, 0.00], [196.0, 0.20, 0.22],
+            [261.6, 0.32, 0.36], [261.6, 0.55, 0.82],
+          ];
+          pLead.forEach(([f, d, dl]) => tone(f, d, 'square', 0.09, dl));
+          pHarm.forEach(([f, d, dl]) => tone(f, d, 'triangle', 0.085, dl));
+          pBass.forEach(([f, d, dl]) => tone(f, d, 'sawtooth', 0.065, dl));
+          break;
+        }
         case 'recruit':
           [440, 554, 659, 880].forEach((f, i) => tone(f, 0.13, 'triangle', 0.1, i * 0.08));
           break;

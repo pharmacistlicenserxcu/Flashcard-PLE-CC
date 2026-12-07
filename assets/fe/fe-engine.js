@@ -353,9 +353,284 @@
 
   function triggerLevelUpVfx() {
     if (isReducedMotion()) return;
-    state.levelUpVfxMs = 950;
-    spawnParticles(PLAYER_X, GROUND_Y - 12, ['#fde047', '#fef08a', '#ffffff', '#60a5fa'], 18, {
-      angleMin: -Math.PI * 0.85, angleMax: -Math.PI * 0.15, speedMin: 0.8, speedMax: 2.3, vyBias: -1.4, gravity: -0.02, lifeMs: 650,
+    state.levelUpVfxMs = 1350;
+    state.playerFlashMs = 260;
+    state.shockwave = { x: PLAYER_X, y: GROUND_Y - 10, elapsedMs: 0, durMs: 520, color: '#fde047' };
+    spawnParticles(PLAYER_X, GROUND_Y - 12, ['#fde047', '#fef08a', '#ffffff', '#60a5fa'], 26, {
+      angleMin: -Math.PI * 0.92, angleMax: -Math.PI * 0.08, speedMin: 0.9, speedMax: 2.8, vyBias: -1.6, gravity: -0.02, lifeMs: 820,
+    });
+  }
+
+  let promoTheaterRaf = null;
+  function stopPromotionTheater() {
+    if (promoTheaterRaf) {
+      cancelAnimationFrame(promoTheaterRaf);
+      promoTheaterRaf = null;
+    }
+  }
+
+  function playPromotionTheater(canvasEl, opts) {
+    stopPromotionTheater();
+    if (!canvasEl) return;
+    const oldClassId = opts.oldClassId;
+    const newClassId = opts.newClassId;
+    const variantIdx = opts.variantIdx || 0;
+    const reduced = isReducedMotion();
+
+    Promise.all([
+      loadSpriteMeta(oldClassId),
+      loadSpriteMeta(newClassId),
+    ]).then(([oldBundle, newBundle]) => {
+      if (!canvasEl.isConnected) return;
+      const g = canvasEl.getContext('2d');
+      if (!g) return;
+      g.imageSmoothingEnabled = false;
+
+      const W = 240;
+      const H = 160;
+      const PLAT_X = 132;
+      const PLAT_Y = 96;
+      const stars = Array.from({ length: 28 }, (_, i) => ({
+        x: (i * 47 + 19) % W,
+        y: (i * 29 + 11) % 102,
+        p: i * 0.7,
+      }));
+      const sparks = [];
+      let transformed = false;
+      let atkDone = false;
+      let atkStep = 0;
+      let atkAcc = 0;
+      let lastVisibleIdx = 0;
+      const frameBoundsCache = new Map();
+      const startTs = performance.now();
+      let prevTs = startTs;
+
+      function getFrameBox(bundle, fIdx) {
+        const key = `${bundle.meta?.id || ''}:${fIdx}`;
+        if (frameBoundsCache.has(key)) return frameBoundsCache.get(key);
+        const { fw, fh } = bundle.meta;
+        let box = null;
+        try {
+          const off = document.createElement('canvas');
+          off.width = fw;
+          off.height = fh;
+          const og = off.getContext('2d');
+          og.drawImage(bundle.img, fIdx * fw, 0, fw, fh, 0, 0, fw, fh);
+          const data = og.getImageData(0, 0, fw, fh).data;
+          let minX = fw, minY = fh, maxX = -1, maxY = -1;
+          for (let y = 0; y < fh; y += 2) {
+            for (let x = 0; x < fw; x += 2) {
+              if (data[(y * fw + x) * 4 + 3] > 20) {
+                if (x < minX) minX = x;
+                if (x > maxX) maxX = x;
+                if (y < minY) minY = y;
+                if (y > maxY) maxY = y;
+              }
+            }
+          }
+          if (maxX >= minX && maxY >= minY) {
+            box = { minX, maxX, minY, maxY, w: maxX - minX + 1, h: maxY - minY + 1 };
+          }
+        } catch (_) {}
+        frameBoundsCache.set(key, box);
+        return box;
+      }
+
+      if (!reduced && window.FEAudio) {
+        window.FEAudio.play('promoteCharge');
+      }
+      if (reduced) {
+        transformed = true;
+        if (typeof opts.onTransformed === 'function') opts.onTransformed();
+        if (typeof opts.onDone === 'function') opts.onDone();
+      }
+
+      function drawPlatform(cx, cy, glowAlpha) {
+        g.save();
+        // GBA promotion pedestal stone slab
+        g.fillStyle = '#1e293b';
+        g.fillRect(cx - 46, cy + 2, 92, 10);
+        g.fillStyle = '#334155';
+        g.fillRect(cx - 44, cy - 2, 88, 6);
+        g.fillStyle = '#64748b';
+        g.fillRect(cx - 42, cy - 2, 84, 2);
+        if (glowAlpha > 0) {
+          g.fillStyle = `rgba(253, 224, 71, ${glowAlpha * 0.55})`;
+          g.beginPath();
+          g.ellipse(cx, cy, 42, 7, 0, 0, Math.PI * 2);
+          g.fill();
+        }
+        g.restore();
+      }
+
+      function frame(ts) {
+        if (!canvasEl.isConnected) {
+          stopPromotionTheater();
+          return;
+        }
+        const dt = Math.min(50, ts - prevTs);
+        prevTs = ts;
+        const elapsed = reduced ? 3600 : (ts - startTs);
+
+        // Background starry void
+        const bgGrad = g.createLinearGradient(0, 0, 0, H);
+        bgGrad.addColorStop(0, '#070b19');
+        bgGrad.addColorStop(0.65, '#101d3b');
+        bgGrad.addColorStop(1, '#090e1c');
+        g.fillStyle = bgGrad;
+        g.fillRect(0, 0, W, H);
+
+        for (const st of stars) {
+          const a = 0.35 + 0.55 * Math.abs(Math.sin(ts / 520 + st.p));
+          g.fillStyle = `rgba(226, 232, 240, ${a.toFixed(2)})`;
+          g.fillRect(st.x, st.y, 1.5, 1.5);
+        }
+
+        // Phase logic
+        const chargeDur = 1280;
+        const flashPeak = 1350;
+        const atkStart = 1650;
+
+        if (!transformed && elapsed >= flashPeak) {
+          transformed = true;
+          if (window.FEAudio) window.FEAudio.play('promote');
+          if (typeof opts.onTransformed === 'function') opts.onTransformed();
+          for (let i = 0; i < 28; i++) {
+            const ang = (Math.PI * 2 * i) / 28;
+            const spd = 1.2 + (i % 4) * 0.65;
+            sparks.push({
+              x: PLAT_X,
+              y: PLAT_Y - 18,
+              vx: Math.cos(ang) * spd,
+              vy: Math.sin(ang) * spd - 0.5,
+              life: 700,
+              maxLife: 700,
+              col: i % 2 === 0 ? '#fde047' : '#38bdf8',
+            });
+          }
+        }
+
+        const chargeRatio = Math.min(1, elapsed / chargeDur);
+        drawPlatform(PLAT_X, PLAT_Y, transformed ? 0.45 : 0.25 + chargeRatio * 0.75);
+
+        // Rising light pillar & rings during charge
+        if (!transformed) {
+          const bw = 18 + chargeRatio * 28;
+          const pGrad = g.createLinearGradient(PLAT_X - bw, 0, PLAT_X + bw, 0);
+          pGrad.addColorStop(0, 'rgba(56, 189, 248, 0)');
+          pGrad.addColorStop(0.5, `rgba(253, 224, 71, ${(0.22 + chargeRatio * 0.48).toFixed(2)})`);
+          pGrad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+          g.fillStyle = pGrad;
+          g.fillRect(PLAT_X - bw, 0, bw * 2, PLAT_Y + 2);
+
+          // Ascending rings
+          for (let r = 0; r < 3; r++) {
+            const prog = ((elapsed / 420) + r * 0.33) % 1;
+            const ry = PLAT_Y - prog * 56;
+            const rw = 28 - prog * 10;
+            g.strokeStyle = `rgba(253, 224, 71, ${(1 - prog).toFixed(2)})`;
+            g.lineWidth = 1.5;
+            g.beginPath();
+            g.ellipse(PLAT_X, ry, rw, 5, 0, 0, Math.PI * 2);
+            g.stroke();
+          }
+        }
+
+        // Select sprite & frame
+        const bundle = transformed ? (newBundle || oldBundle) : (oldBundle || newBundle);
+        if (bundle && bundle.meta) {
+          const { fw, fh, anchorX, anchorY, anims } = bundle.meta;
+          let frameIdx = anims?.idle?.[0]?.[0] || 0;
+          let drawX = PLAT_X;
+          let drawY = PLAT_Y;
+
+          if (!transformed) {
+            const jit = chargeRatio > 0.45 ? Math.sin(elapsed * 0.14) * chargeRatio * 2.2 : 0;
+            drawX += jit;
+            lastVisibleIdx = frameIdx;
+          } else if (elapsed >= atkStart && !atkDone) {
+            const seq = anims?.attack && anims.attack.length ? anims.attack : anims?.idle;
+            if (seq && seq.length > 1) {
+              atkAcc += dt;
+              const fDur = Math.max(18, (seq[atkStep]?.[1] || 4) * TICK_MS);
+              if (atkAcc >= fDur) {
+                atkAcc -= fDur;
+                atkStep += 1;
+                if (atkStep >= seq.length || elapsed - atkStart >= 1850) {
+                  atkDone = true;
+                  if (typeof opts.onDone === 'function') opts.onDone();
+                }
+              }
+              frameIdx = seq[Math.min(atkStep, seq.length - 1)]?.[0] || 0;
+            } else {
+              atkDone = true;
+              if (typeof opts.onDone === 'function') opts.onDone();
+            }
+          } else if (atkDone) {
+            const breath = Math.sin(ts / 360);
+            drawY += breath > 0.35 ? -0.5 : 0;
+          }
+
+          let box = getFrameBox(bundle, frameIdx);
+          let isAfterimage = false;
+          if (!box) {
+            frameIdx = lastVisibleIdx || (anims?.idle?.[0]?.[0] || 0);
+            box = getFrameBox(bundle, frameIdx);
+            isAfterimage = true;
+          } else {
+            lastVisibleIdx = frameIdx;
+          }
+
+          // Clamp horizontally so even wide sword/mounted dash frames stay visibly centered on stage
+          if (box) {
+            const leftEdge = drawX - anchorX + box.minX;
+            const rightEdge = drawX - anchorX + box.maxX;
+            if (leftEdge < 26) drawX += 26 - leftEdge;
+            if (rightEdge > W - 26) drawX -= rightEdge - (W - 26);
+          }
+
+          g.save();
+          if (isAfterimage) g.globalAlpha = 0.55;
+          g.translate(Math.round(drawX), Math.round(drawY));
+          g.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+          if (!transformed && chargeRatio > 0.25) {
+            g.globalCompositeOperation = 'source-atop';
+            g.fillStyle = `rgba(255, 255, 255, ${Math.min(0.85, chargeRatio * 0.85).toFixed(2)})`;
+            g.fillRect(-anchorX, -anchorY, fw, fh);
+          }
+          g.restore();
+        }
+
+        // Radial sparks
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          const sp = sparks[i];
+          sp.x += sp.vx * (dt / 16);
+          sp.y += sp.vy * (dt / 16);
+          sp.vy += 0.04;
+          sp.life -= dt;
+          if (sp.life <= 0) {
+            sparks.splice(i, 1);
+            continue;
+          }
+          g.fillStyle = sp.col;
+          g.globalAlpha = Math.max(0, sp.life / sp.maxLife);
+          g.fillRect(Math.round(sp.x), Math.round(sp.y), 2.5, 2.5);
+          g.globalAlpha = 1;
+        }
+
+        // Whiteout Flash during transformation (1240..1620 ms)
+        if (!reduced && elapsed >= 1220 && elapsed <= 1650) {
+          const wAlpha = elapsed < 1350
+            ? (elapsed - 1220) / 130
+            : Math.max(0, 1 - (elapsed - 1350) / 300);
+          g.fillStyle = `rgba(255, 255, 255, ${Math.min(1, wAlpha).toFixed(2)})`;
+          g.fillRect(0, 0, W, H);
+        }
+
+        promoTheaterRaf = requestAnimationFrame(frame);
+      }
+
+      promoTheaterRaf = requestAnimationFrame(frame);
     });
   }
 
@@ -1209,9 +1484,10 @@
       addFloater(side === 'player' ? PLAYER_X : ENEMY_X, 38, text, color, 1.0);
     },
     triggerPromotionGlow() {
-      state.promoGlowMs = 900;
-      if (window.FEAudio) window.FEAudio.play('promote');
+      state.promoGlowMs = 1100;
     },
+    playPromotionTheater,
+    stopPromotionTheater,
     showDialogue,
     hideDialogue,
     renderChromaThumb(canvasEl, relPath) {
