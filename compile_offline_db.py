@@ -170,7 +170,9 @@ CLINIC_TAB_NAMES = [
   "5. Gastrointestinal", "6. Hematologic", "7. Immunologic", "8. Infectious diseases",
   "9. Neurologic", "10. Psychiatric", "11. Pulmonary", "12. Gynaecologic/Genitourinary",
   "13. Eye disorder", "14. Oncologic", "15. Renal", "16. Others & Toxic",
-  "17. Medicinal Chemistry", "18. Clinical Nutrition", "19. Herbal Medicine", "20. Toxicology & Poisoning"
+  "17. Medicinal Chemistry", "18. Clinical Nutrition", "19. Herbal Medicine", "20. Toxicology & Poisoning",
+  "21. Basic Pharm, ANS & PGx", "22. Antimicrobial Pharmacology", "23. ENT Disorders",
+  "24. Obstetrics & Pediatrics", "25. Critical Care & Emergency"
 ]
 
 PRODUCT_TAB_NAMES = [
@@ -634,7 +636,10 @@ for title, track in target_tabs:
         # Column I (index 8): Main Category / Multi-Category (comma/semicolon/pipe separated)
         colI = get_val(8).strip()
         if colI:
-            target_groups = [g.strip() for g in re.split(r'[,;|]', colI) if g.strip()]
+            if colI in CLINIC_TAB_NAMES or colI in PRODUCT_TAB_NAMES or colI in SAP_TAB_NAMES:
+                target_groups = [colI]
+            else:
+                target_groups = [g.strip() for g in re.split(r'[,;|]', colI) if g.strip()]
             if not target_groups:
                 target_groups = [title]
         else:
