@@ -1256,6 +1256,80 @@
     }
     .paper-color-dot:hover { transform: scale(1.25); }
 
+    /* Pattern Editing Bar & RAW Mode Toggle */
+    .paper-pattern-bar {
+      display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
+      background: #f8fafc; border: 1.5px solid #cbd5e1; border-bottom: none;
+      padding: 6px 10px;
+    }
+    .paper-pattern-btn {
+      height: 26px; padding: 2px 8px; border-radius: 6px;
+      border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
+      font-size: 11.5px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 4px;
+      transition: all 0.12s ease; font-family: inherit;
+    }
+    .paper-pattern-btn:hover {
+      background: #e0f2fe; border-color: #7dd3fc; color: #0369a1;
+    }
+    .paper-pattern-btn.split-btn {
+      background: #eef2ff; border-color: #c7d2fe; color: #4338ca;
+    }
+    .paper-pattern-btn.split-btn:hover {
+      background: #e0e7ff; border-color: #818cf8; color: #312e81;
+    }
+    .paper-pattern-btn.strip-btn {
+      background: #fff1f2; border-color: #fecdd3; color: #be123c;
+    }
+    .paper-pattern-btn.strip-btn:hover {
+      background: #ffe4e6; border-color: #fda4af; color: #9f1239;
+    }
+    .paper-raw-btn {
+      margin-left: auto; height: 26px; padding: 2px 9px; border-radius: 999px;
+      border: 1px solid #cbd5e1; background: #ffffff; color: #475569;
+      font-size: 11px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 4px;
+      transition: all 0.15s ease; font-family: inherit;
+    }
+    .paper-raw-btn:hover { background: #f1f5f9; border-color: #94a3b8; }
+    .paper-raw-btn.active {
+      background: #fef3c7; border-color: #f59e0b; color: #92400e;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.18);
+    }
+
+    /* Live Preview Panel in Admin Editor */
+    .paper-preview-section {
+      background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 12px;
+      padding: 12px 14px; margin-bottom: 18px;
+    }
+    .paper-preview-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; flex-wrap: wrap; margin-bottom: 10px;
+    }
+    .paper-preview-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;
+    }
+    .paper-preview-pane {
+      background: #fffcf5; border: 1px solid #e2e8f0; border-radius: 10px;
+      padding: 12px 14px; box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+    .paper-preview-pane-title {
+      font-size: 10.5px; font-weight: 800; color: #64748b; text-transform: uppercase;
+      letter-spacing: 0.4px; margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .paper-preview-body {
+      font-size: 13.5px; line-height: 1.72; color: #0f172a;
+      word-break: break-word;
+    }
+    .paper-preview-img {
+      max-width: 100%; max-height: 150px; border-radius: 8px; border: 1px solid #e2e8f0;
+      margin-top: 8px; display: none; object-fit: contain; background: #fff;
+    }
+    .fc-raw-block {
+      white-space: pre-wrap;
+      line-height: 1.72;
+    }
+
     .paper-paste-zone {
       border: 1.5px dashed #cbd5e1; border-radius: 9px; padding: 10px 14px;
       background: #f8fafc; text-align: center; cursor: pointer;
@@ -2278,8 +2352,21 @@
           <button type="button" class="paper-tool-btn" style="background:#fef08a; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peQuestionInput', 'highlight', '#fef08a')" title="ไฮไลต์เหลือง">เหลือง</button>
           <button type="button" class="paper-tool-btn" style="background:#e0f2fe; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peQuestionInput', 'highlight', '#e0f2fe')" title="ไฮไลต์ฟ้า">ฟ้า</button>
           <button type="button" class="paper-tool-btn" style="background:#dcfce7; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peQuestionInput', 'highlight', '#dcfce7')" title="ไฮไลต์เขียว">เขียว</button>
+          <button type="button" class="paper-raw-btn" id="peQuestionRawBtn" onclick="togglePaperRawMode('peQuestionInput')" title="เปิด/ปิดโหมด RAW (ไม่จับ Pattern อัตโนมัติ)">Auto Pattern</button>
         </div>
-        <textarea class="paper-textarea" id="peQuestionInput" rows="4" placeholder="พิมพ์โจทย์หรือคำถาม..." style="border-radius:0 0 10px 10px;"></textarea>
+        <!-- Question Pattern Toolbar -->
+        <div class="paper-pattern-bar">
+          <span style="font-size:10.5px; color:#64748b; font-weight:700;">Pattern:</span>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peQuestionInput', 'number')" title="จัดเป็นลำดับ 1) 2) 3) (คลุมบรรทัดหรือแทรกที่เคอร์เซอร์)">1) ลำดับ</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peQuestionInput', 'bullet')" title="จัดเป็น Bullet • (คลุมบรรทัดหรือแทรก)">• Bullet</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peQuestionInput', 'subitem')" title="จัดเป็นข้อย่อย ↳">↳ ข้อย่อย</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peQuestionInput', 'label')" title="ทำป้ายหัวข้อ (คำนำ: ...)">หัวข้อ:</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peQuestionInput', 'arrow')" title="แทรกลูกศร ->">→ ลูกศร</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peQuestionInput', 'tag')" title="ใส่ป้ายบริบท [Tag] ด้านบนสุด">[Tag]</button>
+          <button type="button" class="paper-pattern-btn split-btn" onclick="applyPatternFormat('peQuestionInput', 'autosplit')" title="รันตัวแยกบรรทัดอัตโนมัติ (• / 1) 2) / ;) ลงในกล่องข้อความเพื่อให้แก้ไขต่อได้">✂️ แยกบรรทัด</button>
+          <button type="button" class="paper-pattern-btn strip-btn" onclick="applyPatternFormat('peQuestionInput', 'strip')" title="ล้างสัญลักษณ์ Pattern / แท็ก HTML ในข้อความที่เลือก (หรือทั้งหมด)">🧹 ล้าง Pattern</button>
+        </div>
+        <textarea class="paper-textarea" id="peQuestionInput" rows="4" placeholder="พิมพ์โจทย์หรือคำถาม..." style="border-radius:0 0 10px 10px;" oninput="schedulePaperLivePreview()"></textarea>
 
         <!-- Question Image Input & Live Preview & Upload/Paste -->
         <div style="margin-top:10px;">
@@ -2318,11 +2405,13 @@
 
         <!-- Rule 3.6 Template Buttons -->
         <div class="paper-tmpl-bar">
-          <span style="font-size:11px; color:#475569; font-weight:700; align-self:center;">แทรกหัวข้อ:</span>
+          <span style="font-size:11px; color:#475569; font-weight:700; align-self:center;">แทรกแม่แบบ:</span>
+          <button type="button" class="paper-tmpl-chip" onclick="insertFlashcardTemplate('ctxtag')">+ [Tag บริบท]</button>
           <button type="button" class="paper-tmpl-chip" onclick="insertFlashcardTemplate('correct')">+ คำอธิบาย</button>
           <button type="button" class="paper-tmpl-chip" onclick="insertFlashcardTemplate('topic')">+ ▶ หัวข้อหลัก</button>
+          <button type="button" class="paper-tmpl-chip" onclick="insertFlashcardTemplate('numlist')">+ 1) รายการ 1-2</button>
           <button type="button" class="paper-tmpl-chip" onclick="insertFlashcardTemplate('subitem')">+ ↳ รายละเอียด</button>
-          <button type="button" class="paper-tmpl-chip" onclick="insertFlashcardTemplate('note')">+ ✦ หมายเหตุ</button>
+          <button type="button" class="paper-tmpl-chip" onclick="insertFlashcardTemplate('note')">+ หมายเหตุ:</button>
         </div>
 
         <!-- Answer Rich Toolbar -->
@@ -2342,8 +2431,21 @@
           <button type="button" class="paper-tool-btn" style="background:#fef08a; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peAnswerInput', 'highlight', '#fef08a')" title="ไฮไลต์เหลือง">เหลือง</button>
           <button type="button" class="paper-tool-btn" style="background:#e0f2fe; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peAnswerInput', 'highlight', '#e0f2fe')" title="ไฮไลต์ฟ้า">ฟ้า</button>
           <button type="button" class="paper-tool-btn" style="background:#dcfce7; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peAnswerInput', 'highlight', '#dcfce7')" title="ไฮไลต์เขียว">เขียว</button>
+          <button type="button" class="paper-raw-btn" id="peAnswerRawBtn" onclick="togglePaperRawMode('peAnswerInput')" title="เปิด/ปิดโหมด RAW (ไม่จับ Pattern อัตโนมัติ)">Auto Pattern</button>
         </div>
-        <textarea class="paper-textarea" id="peAnswerInput" rows="7" placeholder="พิมพ์เฉลยและคำอธิบาย..." style="border-radius:0 0 10px 10px;"></textarea>
+        <!-- Answer Pattern Toolbar -->
+        <div class="paper-pattern-bar">
+          <span style="font-size:10.5px; color:#64748b; font-weight:700;">Pattern:</span>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peAnswerInput', 'number')" title="จัดเป็นลำดับ 1) 2) 3) (คลุมบรรทัดหรือแทรกที่เคอร์เซอร์)">1) ลำดับ</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peAnswerInput', 'bullet')" title="จัดเป็น Bullet • (คลุมบรรทัดหรือแทรก)">• Bullet</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peAnswerInput', 'subitem')" title="จัดเป็นข้อย่อย ↳">↳ ข้อย่อย</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peAnswerInput', 'label')" title="ทำป้ายหัวข้อ (คำนำ: ...)">หัวข้อ:</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peAnswerInput', 'arrow')" title="แทรกลูกศร ->">→ ลูกศร</button>
+          <button type="button" class="paper-pattern-btn" onclick="applyPatternFormat('peAnswerInput', 'tag')" title="ใส่ป้ายบริบท [Tag] ด้านบนสุด">[Tag]</button>
+          <button type="button" class="paper-pattern-btn split-btn" onclick="applyPatternFormat('peAnswerInput', 'autosplit')" title="รันตัวแยกบรรทัดอัตโนมัติ (• / 1) 2) / ;) ลงในกล่องข้อความเพื่อให้แก้ไขต่อได้">✂️ แยกบรรทัด</button>
+          <button type="button" class="paper-pattern-btn strip-btn" onclick="applyPatternFormat('peAnswerInput', 'strip')" title="ล้างสัญลักษณ์ Pattern / แท็ก HTML ในข้อความที่เลือก (หรือทั้งหมด)">🧹 ล้าง Pattern</button>
+        </div>
+        <textarea class="paper-textarea" id="peAnswerInput" rows="7" placeholder="พิมพ์เฉลยและคำอธิบาย..." style="border-radius:0 0 10px 10px;" oninput="schedulePaperLivePreview()"></textarea>
 
         <!-- Answer Image Input & Live Preview & Upload/Paste -->
         <div style="margin-top:10px;">
@@ -2370,6 +2472,32 @@
               <div style="font-size:10.5px; color:#64748b;" id="peAnswerImgMetaText">พร้อมแสดงผล</div>
             </div>
             <button type="button" class="paper-tool-btn" onclick="clearPaperImage('answer')" style="color:#ef4444; border-color:#fecaca;" title="ลบภาพ">✕</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ②.5 LIVE RENDER PREVIEW (แสดงผลจริงตาม Pattern + KaTeX) -->
+      <div class="paper-preview-section" id="peLivePreviewSection">
+        <div class="paper-preview-head">
+          <span style="font-size:12.5px; font-weight:800; color:#0f172a;">👁️ พรีวิวการแสดงผลจริงบนการ์ด (Live Pattern + KaTeX)</span>
+          <span id="pePreviewStatusBadge" style="font-size:11px; font-weight:700; color:#0369a1; background:#e0f2fe; padding:2px 9px; border-radius:999px;">Auto Pattern Active</span>
+        </div>
+        <div class="paper-preview-grid">
+          <div class="paper-preview-pane">
+            <div class="paper-preview-pane-title">
+              <span>ด้านหน้า (โจทย์)</span>
+              <span id="pePreviewQModeTag" style="font-size:10px; color:#64748b;">Auto</span>
+            </div>
+            <div class="paper-preview-body" id="pePreviewQuestion">-</div>
+            <img class="paper-preview-img" id="pePreviewQuestionImg" src="" alt="พรีวิวรูปโจทย์">
+          </div>
+          <div class="paper-preview-pane">
+            <div class="paper-preview-pane-title">
+              <span>ด้านหลัง (เฉลย)</span>
+              <span id="pePreviewAModeTag" style="font-size:10px; color:#64748b;">Auto</span>
+            </div>
+            <div class="paper-preview-body" id="pePreviewAnswer">-</div>
+            <img class="paper-preview-img" id="pePreviewAnswerImg" src="" alt="พรีวิวรูปเฉลย">
           </div>
         </div>
       </div>
@@ -2538,15 +2666,42 @@ function splitInlineListsSafe(s) {
 
 function formatPlainTextToHtml(text) {
   if (!text) return '';
+  var rawStr = String(text);
   var katexSpans = [];
+  var safeInlineTags = [];
   var escHtml = function(v) {
     return String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   };
-  var masked = String(text).replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, function(m) {
-    var idx = katexSpans.length;
-    katexSpans.push(escHtml(m));
-    return '___KMATH_' + idx + '___';
-  });
+  var maskSafeTags = function(s) {
+    return s.replace(/<\/?(?:b|i|u)>|<span\s+style="[^"]*">|<\/span>|<br\s*\/?>/gi, function(m) {
+      var idx = safeInlineTags.length;
+      safeInlineTags.push(m);
+      return '___SAFETAG_' + idx + '___';
+    });
+  };
+  var maskKatex = function(s) {
+    return s.replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, function(m) {
+      var idx = katexSpans.length;
+      katexSpans.push(escHtml(m));
+      return '___KMATH_' + idx + '___';
+    });
+  };
+
+  // Optional [RAW] mode: keep manual lines/formatting verbatim without auto-list splitting or highlights
+  var mRaw = rawStr.match(/^\s*\[RAW\]\s*(?:\r?\n)?([\s\S]*)$/i);
+  if (mRaw) {
+    var rawMasked = maskSafeTags(maskKatex(mRaw[1]));
+    var rawEsc = escHtml(rawMasked).replace(/\r?\n/g, '<br>');
+    safeInlineTags.forEach(function(st, idx) {
+      rawEsc = rawEsc.replace('___SAFETAG_' + idx + '___', st);
+    });
+    katexSpans.forEach(function(km, idx) {
+      rawEsc = rawEsc.replace('___KMATH_' + idx + '___', km);
+    });
+    return '<div class="fc-raw-block">' + rawEsc + '</div>';
+  }
+
+  var masked = maskSafeTags(maskKatex(rawStr));
   var escaped = escHtml(masked);
   escaped = escaped.replace(/\s*-&gt;\s*/g, ' <span class="fc-arrow">→</span> ');
 
@@ -2673,7 +2828,7 @@ function formatPlainTextToHtml(text) {
   };
   var styleLeadLabel = function(bodyS) {
     var mLbl = bodyS.match(/^([^:\n<>]{2,44}:)\s+([\s\S]+)$/);
-    if (mLbl && !/^(http|https|___KMATH_|___HTMLTAG_)/.test(mLbl[1])) {
+    if (mLbl && !/^(http|https|___KMATH_|___HTMLTAG_|___SAFETAG_)/.test(mLbl[1])) {
       var plain = mLbl[1].replace(/___HL_PH_\d+___/g, function(k) {
         return (placeholders[k] || '').replace(/<[^>]+>/g, '');
       });
@@ -2706,6 +2861,9 @@ function formatPlainTextToHtml(text) {
   var outHtml = blocks.join('');
   for (var k in placeholders) outHtml = outHtml.replace(k, placeholders[k]);
   for (var tk in tagMasks) outHtml = outHtml.replace(tk, tagMasks[tk]);
+  safeInlineTags.forEach(function(st, idx) {
+    outHtml = outHtml.replace('___SAFETAG_' + idx + '___', st);
+  });
   katexSpans.forEach(function(km, idx) {
     outHtml = outHtml.replace('___KMATH_' + idx + '___', km);
   });
@@ -6198,6 +6356,9 @@ window.google.script.run = (function() {
       const paperSheet = modal.querySelector('.exam-paper-sheet');
       if (paperSheet) paperSheet.scrollTop = 0;
     }
+    syncPaperRawButtonState('peQuestionInput');
+    syncPaperRawButtonState('peAnswerInput');
+    updatePaperLivePreview();
   }
 
   function onPeSheetSelectChange() {
@@ -6257,31 +6418,16 @@ window.google.script.run = (function() {
       const itemInput = document.getElementById('peItemNoInput');
       if (itemInput) itemInput.value = card.itemNo || '';
 
-      // Clean HTML from text inputs for clear editing
-      const cleanHtmlForInput = (txt) => {
-        if (!txt) return '';
-        return String(txt)
-          .replace(/<br\s*\/?>/gi, '\n')
-          .replace(/<div[^>]*>/gi, '')
-          .replace(/<\/div>/gi, '\n')
-          .replace(/<span[^>]*>/gi, '')
-          .replace(/<\/span>/gi, '')
-          .replace(/<b[^>]*>/gi, '')
-          .replace(/<\/b>/gi, '')
-          .replace(/\*\*/g, '')
-          .trim();
-      };
-
-      // Question & Media
+      // Convert compiled .fc-* HTML back into clean editable plain-text pattern markers
       const qInput = document.getElementById('peQuestionInput');
-      if (qInput) qInput.value = cleanHtmlForInput(card.question);
+      if (qInput) qInput.value = htmlToEditablePlainText(card.question);
       const qImgInput = document.getElementById('peQuestionImgInput');
       if (qImgInput) qImgInput.value = card.questionImage || '';
       updatePaperImagePreview('question');
 
       // Answer & Media
       const aInput = document.getElementById('peAnswerInput');
-      if (aInput) aInput.value = cleanHtmlForInput(card.answer);
+      if (aInput) aInput.value = htmlToEditablePlainText(card.answer);
       const aImgInput = document.getElementById('peAnswerImgInput');
       if (aImgInput) aImgInput.value = card.answerImage || '';
       updatePaperImagePreview('answer');
@@ -6317,6 +6463,9 @@ window.google.script.run = (function() {
         const paperSheet = modal.querySelector('.exam-paper-sheet');
         if (paperSheet) paperSheet.scrollTop = 0;
       }
+      syncPaperRawButtonState('peQuestionInput');
+      syncPaperRawButtonState('peAnswerInput');
+      updatePaperLivePreview();
     } catch (err) {
       console.error('Error opening paper editor modal:', err);
       showToast('⚠️ เกิดข้อผิดพลาดในการเปิดหน้าต่างแก้ไข: ' + err.message);
@@ -6417,6 +6566,7 @@ window.google.script.run = (function() {
       imgElem.src = '';
       previewBox.style.display = 'none';
     }
+    updatePaperLivePreview();
   }
 
   function clearPaperImage(type) {
@@ -6425,6 +6575,403 @@ window.google.script.run = (function() {
     const metaText = document.getElementById(type === 'question' ? 'peQuestionImgMetaText' : 'peAnswerImgMetaText');
     if (metaText) metaText.textContent = type === 'question' ? 'รูปจะแสดงผลบนหน้าการ์ดทันที' : 'รูปจะแสดงผลบนหลังการ์ดทันที';
     updatePaperImagePreview(type);
+  }
+
+  // ─── HTML <-> EDITABLE PATTERN PLAIN TEXT ENGINE & LIVE PREVIEW ───
+  function htmlToEditablePlainText(html) {
+    if (!html) return '';
+    const rawStr = String(html);
+    if (!rawStr.includes('<')) {
+      return rawStr
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&amp;/g, '&')
+        .replace(/&quot;/g, '"')
+        .replace(/&#039;/g, "'")
+        .replace(/\*\*/g, '')
+        .trim();
+    }
+
+    const tmp = document.createElement('div');
+    tmp.innerHTML = rawStr;
+
+    const serializeChildren = (parent, insideAutoHl) => {
+      let buf = '';
+      parent.childNodes.forEach(ch => {
+        buf += serializeNode(ch, insideAutoHl);
+      });
+      return buf;
+    };
+
+    const serializeNode = (node, insideAutoHl) => {
+      if (node.nodeType === 3) return node.nodeValue || '';
+      if (node.nodeType !== 1) return '';
+
+      const tag = node.tagName.toUpperCase();
+      const cls = typeof node.className === 'string' ? node.className : '';
+
+      if (tag === 'BR') return '\n';
+
+      if (node.classList.contains('fc-raw-block')) {
+        const inner = serializeChildren(node, false).replace(/\r?\n/g, '\n').trim();
+        return inner ? `[RAW]\n${inner}` : '[RAW]';
+      }
+      if (node.classList.contains('fc-ctx-row')) {
+        const tags = Array.from(node.querySelectorAll('.fc-ctx-tag'))
+          .map(el => '[' + el.textContent.trim() + ']')
+          .filter(Boolean);
+        return tags.length ? tags.join(' ') + '\n' : '';
+      }
+      if (node.classList.contains('fc-ctx-tag')) {
+        return '[' + node.textContent.trim() + ']';
+      }
+      if (node.classList.contains('fc-badge-exam')) return '▶ [ข้อสอบจริง / Real Exam]:\n';
+      if (node.classList.contains('fc-badge-case')) return '▶ [Clinical Case Scenario]:\n';
+      if (node.classList.contains('fc-badge-ans')) return '▶ [เฉลย]:\n';
+      if (node.classList.contains('fc-badge-tip')) return '💡 [คำอธิบายและจุดเน้นข้อสอบ]:\n';
+      if (node.classList.contains('fc-sec-hdr')) return node.textContent.trim() + '\n';
+      if (node.classList.contains('fc-arrow')) return '->';
+
+      if (node.classList.contains('fc-li')) {
+        let numPill = null;
+        let dotEl = null;
+        let bodyEl = null;
+        Array.from(node.children).forEach(ch => {
+          if (ch.classList.contains('fc-num-pill')) numPill = ch;
+          else if (ch.classList.contains('fc-dot')) dotEl = ch;
+          else if (ch.classList.contains('fc-li-body')) bodyEl = ch;
+        });
+        const bodyTxt = (bodyEl ? serializeChildren(bodyEl, false) : serializeChildren(node, false)).trim();
+        if (numPill) {
+          const pt = numPill.textContent.trim();
+          const pref = /^[ก-ง]\.?$/.test(pt) ? (pt.endsWith('.') ? pt + ' ' : pt + '. ') : (pt + ') ');
+          return pref + bodyTxt + '\n';
+        }
+        if (dotEl) return '• ' + bodyTxt + '\n';
+        return bodyTxt + '\n';
+      }
+
+      if (node.classList.contains('fc-sub-li')) {
+        let bodyEl = null;
+        Array.from(node.children).forEach(ch => {
+          if (ch.classList.contains('fc-li-body')) bodyEl = ch;
+        });
+        const bodyTxt = (bodyEl ? serializeChildren(bodyEl, false) : serializeChildren(node, false).replace(/^↳\s*/, '')).trim();
+        return '  ↳ ' + bodyTxt + '\n';
+      }
+
+      if (node.classList.contains('fc-para')) {
+        return serializeChildren(node, false).trim() + '\n';
+      }
+
+      if (/\bfc-(kw|lbl)-/.test(cls)) {
+        return serializeChildren(node, true);
+      }
+
+      if (!insideAutoHl && (tag === 'B' || tag === 'I' || tag === 'U')) {
+        const ltag = tag.toLowerCase();
+        return `<${ltag}>${serializeChildren(node, false)}</${ltag}>`;
+      }
+      if (!insideAutoHl && tag === 'SPAN' && node.getAttribute('style') && !cls) {
+        return `<span style="${node.getAttribute('style')}">${serializeChildren(node, false)}</span>`;
+      }
+
+      if (tag === 'DIV' || tag === 'P') {
+        const inner = serializeChildren(node, insideAutoHl).trim();
+        return inner ? inner + '\n' : '';
+      }
+
+      return serializeChildren(node, insideAutoHl);
+    };
+
+    const result = serializeChildren(tmp, false)
+      .replace(/[ \t]+\n/g, '\n')
+      .replace(/\n{3,}/g, '\n\n')
+      .replace(/\*\*/g, '')
+      .trim();
+    return result;
+  }
+
+  function isPaperFieldRawMode(text) {
+    return /^\s*\[RAW\](?:\s|$)/i.test(text || '');
+  }
+
+  function syncPaperRawButtonState(targetId) {
+    const ta = document.getElementById(targetId);
+    const btnId = targetId === 'peQuestionInput' ? 'peQuestionRawBtn' : 'peAnswerRawBtn';
+    const btn = document.getElementById(btnId);
+    if (!ta || !btn) return;
+    const isRaw = isPaperFieldRawMode(ta.value);
+    btn.classList.toggle('active', isRaw);
+    btn.textContent = isRaw ? '🔒 RAW (ปิดจับ Pattern)' : '⚡ Auto Pattern';
+  }
+
+  function togglePaperRawMode(targetId) {
+    const ta = document.getElementById(targetId);
+    if (!ta) return;
+    const val = ta.value || '';
+    if (isPaperFieldRawMode(val)) {
+      ta.value = val.replace(/^\s*\[RAW\]\s*(?:\r?\n)?/i, '');
+      showToast('⚡ เปิด Auto Pattern แล้ว — ระบบจะจัดหัวข้อ/ลำดับ/ไฮไลต์อัตโนมัติ');
+    } else {
+      ta.value = val.trim() ? `[RAW]\n${val.replace(/^\s+/, '')}` : '[RAW]\n';
+      showToast('🔒 เปิดโหมด RAW — คงข้อความและบรรทัดตรงตามที่พิมพ์');
+    }
+    syncPaperRawButtonState(targetId);
+    updatePaperLivePreview();
+    ta.focus();
+  }
+
+  function applyPatternFormat(targetId, mode) {
+    const ta = document.getElementById(targetId);
+    if (!ta) return;
+
+    const val = ta.value || '';
+    const start = ta.selectionStart || 0;
+    const end = ta.selectionEnd || 0;
+    const selected = val.substring(start, end);
+    const stripLinePrefix = (ln) => ln.replace(/^\s*(?:[ก-ง]\.\s+|\d{1,2}[.)]\s+|•\s+|-\s+|↳\s*)/, '');
+
+    if (mode === 'arrow') {
+      const rep = selected ? selected.replace(/\s*→\s*/g, ' -> ') : ' -> ';
+      ta.value = val.substring(0, start) + rep + val.substring(end);
+      ta.selectionStart = ta.selectionEnd = start + rep.length;
+      ta.focus();
+      updatePaperLivePreview();
+      return;
+    }
+
+    if (mode === 'tag') {
+      const mRawPrefix = val.match(/^(\s*\[RAW\]\s*(?:\r?\n)?)/i);
+      const rawPrefix = mRawPrefix ? mRawPrefix[1] : '';
+      const rest = val.slice(rawPrefix.length);
+      const mExisting = rest.match(/^\[([^\n\]]{1,55})\](\s*)/);
+      if (selected && !selected.includes('\n')) {
+        const cleanSel = selected.replace(/^\[|\]$/g, '').trim() || 'Tag';
+        const tagRep = `[${cleanSel}] `;
+        ta.value = val.substring(0, start) + tagRep + val.substring(end);
+        ta.selectionStart = start + 1;
+        ta.selectionEnd = start + 1 + cleanSel.length;
+      } else if (mExisting) {
+        ta.focus();
+        ta.selectionStart = rawPrefix.length + 1;
+        ta.selectionEnd = rawPrefix.length + 1 + mExisting[1].length;
+        return;
+      } else {
+        const placeholderTag = 'Tag บริบท';
+        const insertStr = `[${placeholderTag}] `;
+        ta.value = rawPrefix + insertStr + rest;
+        ta.focus();
+        ta.selectionStart = rawPrefix.length + 1;
+        ta.selectionEnd = rawPrefix.length + 1 + placeholderTag.length;
+      }
+      syncPaperRawButtonState(targetId);
+      updatePaperLivePreview();
+      return;
+    }
+
+    if (mode === 'autosplit') {
+      const targetStr = (end > start) ? selected : val;
+      if (!targetStr.trim()) return;
+      const katexSpans = [];
+      const masked = targetStr.replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, (m) => {
+        const idx = katexSpans.length;
+        katexSpans.push(m);
+        return `___KMATH_${idx}___`;
+      });
+      let splitted = splitInlineListsSafe(masked);
+      katexSpans.forEach((km, idx) => {
+        splitted = splitted.replace(`___KMATH_${idx}___`, km);
+      });
+      if (end > start) {
+        ta.value = val.substring(0, start) + splitted + val.substring(end);
+        ta.selectionStart = start;
+        ta.selectionEnd = start + splitted.length;
+      } else {
+        ta.value = splitted;
+      }
+      showToast('✂️ แยกบรรทัดตาม Pattern แล้ว — แก้ไขบรรทัดที่ต้องการต่อได้เลย');
+      syncPaperRawButtonState(targetId);
+      updatePaperLivePreview();
+      ta.focus();
+      return;
+    }
+
+    if (mode === 'strip') {
+      const cleanChunk = (s) => {
+        const cleaned = htmlToEditablePlainText(s)
+          .replace(/^\s*\[RAW\]\s*(?:\r?\n)?/i, '')
+          .replace(/^\[([^\n\]]{1,55})\]\s+/, '')
+          .split(/\r?\n/)
+          .map(ln => ln.replace(/^\s*(?:▶\s*\[[^\]]+\]:?|💡\s*\[[^\]]+\]:?|▶\s*|[ก-ง]\.\s+|\d{1,2}[.)]\s+|•\s+|-\s+|↳\s*)/, '').trimEnd())
+          .join('\n');
+        return cleaned.trim();
+      };
+      if (end > start) {
+        const rep = cleanChunk(selected);
+        ta.value = val.substring(0, start) + rep + val.substring(end);
+        ta.selectionStart = start;
+        ta.selectionEnd = start + rep.length;
+      } else {
+        ta.value = cleanChunk(val);
+      }
+      showToast('🧹 ล้างสัญลักษณ์ Pattern แล้ว');
+      syncPaperRawButtonState(targetId);
+      updatePaperLivePreview();
+      ta.focus();
+      return;
+    }
+
+    if (mode === 'label') {
+      if (end > start && !selected.includes('\n')) {
+        const trimmedSel = selected.trim();
+        const rep = trimmedSel.endsWith(':') ? trimmedSel.slice(0, -1) : `${trimmedSel}: `;
+        ta.value = val.substring(0, start) + rep + val.substring(end);
+        ta.selectionStart = start;
+        ta.selectionEnd = start + rep.length;
+        ta.focus();
+        updatePaperLivePreview();
+        return;
+      }
+      const lineStart = val.lastIndexOf('\n', start - 1) + 1;
+      const lineEndIdx = val.indexOf('\n', start);
+      const lineEnd = lineEndIdx === -1 ? val.length : lineEndIdx;
+      const curLine = val.slice(lineStart, lineEnd);
+      const mPref = curLine.match(/^(\s*(?:[ก-ง]\.\s+|\d{1,2}[.)]\s+|•\s+|↳\s*)?)(.*)$/);
+      const prefix = mPref ? mPref[1] : '';
+      const restLine = mPref ? mPref[2] : curLine;
+      if (/^[^:\n]{2,40}:\s*/.test(restLine)) {
+        // Already has lead label; select the label text for quick edit
+        const mLbl = restLine.match(/^([^:\n]{2,40}):/);
+        ta.focus();
+        ta.selectionStart = lineStart + prefix.length;
+        ta.selectionEnd = lineStart + prefix.length + mLbl[1].length;
+        return;
+      }
+      const sample = 'หัวข้อสำคัญ';
+      const newLine = `${prefix}${sample}: ${restLine}`;
+      ta.value = val.slice(0, lineStart) + newLine + val.slice(lineEnd);
+      ta.focus();
+      ta.selectionStart = lineStart + prefix.length;
+      ta.selectionEnd = lineStart + prefix.length + sample.length;
+      updatePaperLivePreview();
+      return;
+    }
+
+    // Line-based list modes: 'number', 'bullet', 'subitem'
+    const lineStart = val.lastIndexOf('\n', start - 1) + 1;
+    const lineEndIdx = val.indexOf('\n', end);
+    const lineEnd = lineEndIdx === -1 ? val.length : lineEndIdx;
+    const block = val.slice(lineStart, lineEnd);
+    const lines = block.split('\n');
+    const nonEmpty = lines.filter(l => l.trim().length > 0);
+
+    if (nonEmpty.length === 0) {
+      let insertPrefix = '• ';
+      if (mode === 'subitem') insertPrefix = '  ↳ ';
+      else if (mode === 'number') {
+        const beforeLines = val.slice(0, lineStart).split('\n').reverse();
+        const prevNumLine = beforeLines.find(l => /^\s*(\d{1,2})[.)]\s+/.test(l));
+        const nextIdx = prevNumLine ? (parseInt(prevNumLine.match(/^\s*(\d{1,2})[.)]/)[1], 10) + 1) : 1;
+        insertPrefix = `${nextIdx}) `;
+      }
+      ta.value = val.slice(0, start) + insertPrefix + val.slice(end);
+      ta.focus();
+      ta.selectionStart = ta.selectionEnd = start + insertPrefix.length;
+      updatePaperLivePreview();
+      return;
+    }
+
+    let newLines = [];
+    if (mode === 'number') {
+      const allNumbered = nonEmpty.every(l => /^\s*\d{1,2}[.)]\s+/.test(l));
+      let n = 1;
+      newLines = lines.map(l => {
+        if (!l.trim()) return l;
+        const body = stripLinePrefix(l);
+        return allNumbered ? body : `${n++}) ${body}`;
+      });
+    } else if (mode === 'bullet') {
+      const allBullets = nonEmpty.every(l => /^\s*•\s+/.test(l));
+      newLines = lines.map(l => {
+        if (!l.trim()) return l;
+        const body = stripLinePrefix(l);
+        return allBullets ? body : `• ${body}`;
+      });
+    } else if (mode === 'subitem') {
+      const allSubs = nonEmpty.every(l => /^\s*↳\s*/.test(l));
+      newLines = lines.map(l => {
+        if (!l.trim()) return l;
+        const body = stripLinePrefix(l);
+        return allSubs ? body : `  ↳ ${body}`;
+      });
+    }
+
+    const replacedBlock = newLines.join('\n');
+    ta.value = val.slice(0, lineStart) + replacedBlock + val.slice(lineEnd);
+    ta.focus();
+    ta.selectionStart = lineStart;
+    ta.selectionEnd = lineStart + replacedBlock.length;
+    updatePaperLivePreview();
+  }
+
+  let _peLivePreviewTimer = null;
+  function schedulePaperLivePreview() {
+    syncPaperRawButtonState('peQuestionInput');
+    syncPaperRawButtonState('peAnswerInput');
+    if (_peLivePreviewTimer) clearTimeout(_peLivePreviewTimer);
+    _peLivePreviewTimer = setTimeout(updatePaperLivePreview, 70);
+  }
+
+  function updatePaperLivePreview() {
+    const qText = (document.getElementById('peQuestionInput')?.value || '').trim();
+    const aText = (document.getElementById('peAnswerInput')?.value || '').trim();
+    const qImg = (document.getElementById('peQuestionImgInput')?.value || '').trim();
+    const aImg = (document.getElementById('peAnswerImgInput')?.value || '').trim();
+
+    const qPreEl = document.getElementById('pePreviewQuestion');
+    const aPreEl = document.getElementById('pePreviewAnswer');
+    const qImgEl = document.getElementById('pePreviewQuestionImg');
+    const aImgEl = document.getElementById('pePreviewAnswerImg');
+    const qModeEl = document.getElementById('pePreviewQModeTag');
+    const aModeEl = document.getElementById('pePreviewAModeTag');
+    const statusBadge = document.getElementById('pePreviewStatusBadge');
+
+    syncPaperRawButtonState('peQuestionInput');
+    syncPaperRawButtonState('peAnswerInput');
+
+    const qRaw = isPaperFieldRawMode(qText);
+    const aRaw = isPaperFieldRawMode(aText);
+    if (qModeEl) qModeEl.textContent = qRaw ? '🔒 RAW' : '⚡ Auto';
+    if (aModeEl) aModeEl.textContent = aRaw ? '🔒 RAW' : '⚡ Auto';
+    if (statusBadge) {
+      if (qRaw || aRaw) {
+        statusBadge.textContent = 'RAW Mode Active';
+        statusBadge.style.background = '#fef3c7';
+        statusBadge.style.color = '#92400e';
+      } else {
+        statusBadge.textContent = 'Auto Pattern Active';
+        statusBadge.style.background = '#e0f2fe';
+        statusBadge.style.color = '#0369a1';
+      }
+    }
+
+    if (qPreEl) {
+      qPreEl.innerHTML = qText ? normalizeMathAndEntities(formatPlainTextToHtml(qText)) : '<span style="color:#94a3b8;">(ยังไม่มีข้อความโจทย์)</span>';
+      renderMathInContainer(qPreEl);
+    }
+    if (aPreEl) {
+      aPreEl.innerHTML = aText ? normalizeMathAndEntities(formatPlainTextToHtml(aText)) : '<span style="color:#94a3b8;">(ยังไม่มีข้อความเฉลย)</span>';
+      renderMathInContainer(aPreEl);
+    }
+    if (qImgEl) {
+      if (qImg) { qImgEl.src = qImg; qImgEl.style.display = 'block'; }
+      else { qImgEl.src = ''; qImgEl.style.display = 'none'; }
+    }
+    if (aImgEl) {
+      if (aImg) { aImgEl.src = aImg; aImgEl.style.display = 'block'; }
+      else { aImgEl.src = ''; aImgEl.style.display = 'none'; }
+    }
   }
 
   // ─── RICH TEXT FORMATTING ENGINE (Bold, Italic, Underline, Color, Highlight) ───
@@ -6454,6 +7001,7 @@ window.google.script.run = (function() {
     textarea.selectionStart = start;
     textarea.selectionEnd = start + formatted.length;
     textarea.focus();
+    updatePaperLivePreview();
   }
 
   // ─── IMAGE UPLOAD & CLIPBOARD PASTE (Ctrl+V) ENGINE ───
@@ -6608,11 +7156,17 @@ window.google.script.run = (function() {
     const aArea = document.getElementById('peAnswerInput');
     if (!aArea) return;
 
+    if (tmplKey === 'ctxtag') {
+      applyPatternFormat('peAnswerInput', 'tag');
+      return;
+    }
+
     const templates = {
-      correct: "💡 [คำอธิบายและจุดเน้นข้อสอบ]:\n\n",
-      topic: "\n▶ [หัวข้อย่อย]:\n",
-      subitem: "\n   ↳ [ประเด็นสำคัญ / กลไก / ข้อบ่งใช้]: \n",
-      note: "\n   ✦ หมายเหตุ / ข้อยกเว้น: \n"
+      correct: "💡 [คำอธิบายและจุดเน้นข้อสอบ]:\n",
+      topic: "\n▶ หัวข้อหลัก:\n",
+      numlist: "\n1) ประเด็นที่ 1: \n2) ประเด็นที่ 2: \n",
+      subitem: "\n  ↳ รายละเอียด / กลไก: \n",
+      note: "\nหมายเหตุ: \n"
     };
 
     const toInsert = templates[tmplKey] || '';
@@ -6624,6 +7178,7 @@ window.google.script.run = (function() {
     aArea.value = currentVal.substring(0, start) + toInsert + currentVal.substring(end);
     aArea.selectionStart = aArea.selectionEnd = start + toInsert.length;
     aArea.focus();
+    updatePaperLivePreview();
   }
 
   async function savePaperEditorData() {
@@ -6698,18 +7253,22 @@ window.google.script.run = (function() {
       editorName: currentUser?.displayName || 'Administrator'
     };
 
+    const renderedQuestion = formatPlainTextToHtml(questionText);
+    const renderedAnswer = formatPlainTextToHtml(answerText);
+
     // 1. Snappy Local State Update (0ms immediate render)
+    let newCardObj = null;
     if (isCreatingNewCard) {
       const tempId = `${targetSheetName}::temp_${Date.now()}`;
-      const newCardObj = {
+      newCardObj = {
         id: tempId,
         itemNo: itemNo || String((allCards ? allCards.length : 0) + 1),
         group: targetSheetName,
         subTopic: subtopic || targetSheetName,
         track: track,
-        question: questionText.replace(/\n/g, '<br>'),
+        question: renderedQuestion,
         questionImage: questionImg,
-        answer: answerText.replace(/\n/g, '<br>'),
+        answer: renderedAnswer,
         answerImage: answerImg,
         note: note
       };
@@ -6735,9 +7294,9 @@ window.google.script.run = (function() {
       const patchCardObj = (target) => {
         if (!target) return;
         target.itemNo = itemNo;
-        target.question = questionText.replace(/\n/g, '<br>');
+        target.question = renderedQuestion;
         target.questionImage = questionImg;
-        target.answer = answerText.replace(/\n/g, '<br>');
+        target.answer = renderedAnswer;
         target.answerImage = answerImg;
         target.subTopic = subtopic;
         target.track = track;
@@ -6778,9 +7337,9 @@ window.google.script.run = (function() {
           group: currentEditingCard?.group || (cardId.split('::')[0] || ''),
           subTopic: subtopic,
           track: track,
-          question: questionText.replace(/\n/g, '<br>'),
+          question: renderedQuestion,
           questionImage: questionImg,
-          answer: answerText.replace(/\n/g, '<br>'),
+          answer: renderedAnswer,
           answerImage: answerImg,
           note: note
         };

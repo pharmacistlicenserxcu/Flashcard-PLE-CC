@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pharmacu-flashcard-private-v19';
+const CACHE_NAME = 'pharmacu-flashcard-private-v20';
 const ASSETS = [
   './',
   './index.html',

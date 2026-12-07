@@ -1025,7 +1025,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "เกณฑ์การแปลผลความหนาแน่นมวลกระดูก (BMD) ตามค่า T-score ของ WHO มีอะไรบ้าง?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ปกติ:</span> T-score &gt;= -1.0, กระดูกบาง (Osteopenia): -2.5 &lt</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">T &lt; -1.0, กระดูกพรุน:</span> T &lt;= -2.5</div></div><div class=\"fc-para\">หาก T &lt;= -2.5 ร่วมกับมีกระดูกหักจากอุบัติเหตุไม่รุนแรง ถือเป็น Severe osteoporosis</div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ปกติ:</span> T-score &amp;gt;= -1.0,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">กระดูกบาง (Osteopenia):</span> -2.5 &amp;ltT &amp;lt; -1.0,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">กระดูกพรุน:</span> T &amp;lt;= -2.5</div><div class=\"fc-para\">หาก T &amp;lt;= -2.5 ร่วมกับมีกระดูกหักจากอุบัติเหตุไม่รุนแรง ถือเป็น Severe osteoporosis</div>",
       "answerImage": "",
       "note": ""
     },
@@ -12025,7 +12025,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">&lt;span style=&quot;color:#2563eb</div><div class=\"fc-para\">font-weight:600;&quot;&gt;PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&lt;/span&gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
+      "answer": "<div class=\"fc-para\"><span style=\"color:#2563eb; font-weight:600;\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)</span></div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
       "answerImage": "",
       "note": ""
     },
@@ -48631,7 +48631,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "เกณฑ์การแปลผลความหนาแน่นมวลกระดูก (BMD) ตามค่า T-score ของ WHO มีอะไรบ้าง?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ปกติ:</span> T-score &gt;= -1.0, กระดูกบาง (Osteopenia): -2.5 &lt</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">T &lt; -1.0, กระดูกพรุน:</span> T &lt;= -2.5</div></div><div class=\"fc-para\">หาก T &lt;= -2.5 ร่วมกับมีกระดูกหักจากอุบัติเหตุไม่รุนแรง ถือเป็น Severe osteoporosis</div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ปกติ:</span> T-score &amp;gt;= -1.0,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">กระดูกบาง (Osteopenia):</span> -2.5 &amp;ltT &amp;lt; -1.0,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">กระดูกพรุน:</span> T &amp;lt;= -2.5</div><div class=\"fc-para\">หาก T &amp;lt;= -2.5 ร่วมกับมีกระดูกหักจากอุบัติเหตุไม่รุนแรง ถือเป็น Severe osteoporosis</div>",
       "answerImage": "",
       "note": ""
     },
@@ -59623,7 +59623,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">&lt;span style=&quot;color:#2563eb</div><div class=\"fc-para\">font-weight:600;&quot;&gt;PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&lt;/span&gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
+      "answer": "<div class=\"fc-para\"><span style=\"color:#2563eb; font-weight:600;\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)</span></div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
       "answerImage": "",
       "note": ""
     },
@@ -96169,7 +96169,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "เกณฑ์การแปลผลความหนาแน่นมวลกระดูก (BMD) ตามค่า T-score ของ WHO มีอะไรบ้าง?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ปกติ:</span> T-score &gt;= -1.0, กระดูกบาง (Osteopenia): -2.5 &lt</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">T &lt; -1.0, กระดูกพรุน:</span> T &lt;= -2.5</div></div><div class=\"fc-para\">หาก T &lt;= -2.5 ร่วมกับมีกระดูกหักจากอุบัติเหตุไม่รุนแรง ถือเป็น Severe osteoporosis</div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ปกติ:</span> T-score &amp;gt;= -1.0,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">กระดูกบาง (Osteopenia):</span> -2.5 &amp;ltT &amp;lt; -1.0,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">กระดูกพรุน:</span> T &amp;lt;= -2.5</div><div class=\"fc-para\">หาก T &amp;lt;= -2.5 ร่วมกับมีกระดูกหักจากอุบัติเหตุไม่รุนแรง ถือเป็น Severe osteoporosis</div>",
       "answerImage": "",
       "note": ""
     },
@@ -107161,7 +107161,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">&lt;span style=&quot;color:#2563eb</div><div class=\"fc-para\">font-weight:600;&quot;&gt;PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&lt;/span&gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
+      "answer": "<div class=\"fc-para\"><span style=\"color:#2563eb; font-weight:600;\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)</span></div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
       "answerImage": "",
       "note": ""
     },

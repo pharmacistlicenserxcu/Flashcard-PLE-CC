@@ -332,6 +332,8 @@ def apply_clinical_highlighting(text):
     if not text:
         return ""
 
+    raw_str = str(text)
+
     # 0. Protect KaTeX blocks ($...$ and $$...$$) before any splitting/escaping-tag work
     katex_spans = []
     def _mask_katex(m):
@@ -339,8 +341,30 @@ def apply_clinical_highlighting(text):
         katex_spans.append(escape_html(m.group(0)))
         return f"___KMATH_{idx}___"
 
+    # Protect safe admin inline formatting tags (<b>, <i>, <u>, <span style="...">, <br>)
+    safe_inline_tags = []
+    def _mask_safe_tag(m):
+        idx = len(safe_inline_tags)
+        safe_inline_tags.append(m.group(0))
+        return f"___SAFETAG_{idx}___"
+
+    # Optional [RAW] mode: disable automatic list splitting, pills, and keyword highlights for manual layout
+    m_raw = re.match(r'^\s*\[RAW\]\s*(?:\r?\n)?([\s\S]*)$', raw_str, flags=re.I)
+    if m_raw:
+        raw_body = m_raw.group(1)
+        masked_raw = re.sub(r'\$\$.+?\$\$|\$[^$\n]+?\$', _mask_katex, raw_body, flags=re.S)
+        masked_raw = re.sub(r'</?(?:b|i|u)>|<span\s+style="[^"]*">|</span>|<br\s*/?>', _mask_safe_tag, masked_raw, flags=re.I)
+        esc_raw = escape_html(masked_raw)
+        esc_raw = re.sub(r'\r?\n', '<br>', esc_raw)
+        for idx, st in enumerate(safe_inline_tags):
+            esc_raw = esc_raw.replace(f"___SAFETAG_{idx}___", st)
+        for idx, km in enumerate(katex_spans):
+            esc_raw = esc_raw.replace(f"___KMATH_{idx}___", km)
+        return f'<div class="fc-raw-block">{esc_raw}</div>'
+
     # Match $$...$$ first, then balanced $...$
-    masked_raw = re.sub(r'\$\$.+?\$\$|\$[^$\n]+?\$', _mask_katex, str(text), flags=re.S)
+    masked_raw = re.sub(r'\$\$.+?\$\$|\$[^$\n]+?\$', _mask_katex, raw_str, flags=re.S)
+    masked_raw = re.sub(r'</?(?:b|i|u)>|<span\s+style="[^"]*">|</span>|<br\s*/?>', _mask_safe_tag, masked_raw, flags=re.I)
     escaped = escape_html(masked_raw)
 
     # Restore placeholders cleanly? No, keep ___KMATH_i___ until HTML tags are built!
@@ -514,7 +538,7 @@ def apply_clinical_highlighting(text):
     def _style_lead_label(body_s):
         # Highlight a short label like "First-line:" or "ADR เด่น:" at the start of a line/bullet
         m_lbl = re.match(r'^([^:\n<>]{2,44}:)\s+(.+)$', body_s)
-        if m_lbl and not m_lbl.group(1).startswith(('http', 'https', '___KMATH_', '___HTMLTAG_')):
+        if m_lbl and not m_lbl.group(1).startswith(('http', 'https', '___KMATH_', '___HTMLTAG_', '___SAFETAG_')):
             lbl = m_lbl.group(1)
             # Clean temporary HL/TAG tokens when inspecting label polarity
             lbl_plain = re.sub(r'<[^>]+>', '', lbl)
@@ -566,9 +590,11 @@ def apply_clinical_highlighting(text):
 
     final_html = "".join(blocks)
 
-    # Restore HL spans, HTML tags, and KaTeX spans cleanly
+    # Restore HL spans, safe inline tags, HTML tags, and KaTeX spans cleanly
     for key, span_html in placeholders.items():
         final_html = final_html.replace(key, span_html)
+    for idx, st in enumerate(safe_inline_tags):
+        final_html = final_html.replace(f"___SAFETAG_{idx}___", st)
     for k, tag_html in tag_masks.items():
         final_html = final_html.replace(k, tag_html)
     for idx, km in enumerate(katex_spans):
