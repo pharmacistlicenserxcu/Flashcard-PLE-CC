@@ -197,25 +197,28 @@
       const cleaned = removeChromaKeyToCanvas(im);
       let anchorX = Math.floor(cleaned.width / 2);
       let anchorY = cleaned.height - 6;
+      let contentH = cleaned.height;
       try {
         const g = cleaned.getContext('2d');
         const d = g.getImageData(0, 0, cleaned.width, cleaned.height).data;
-        let minX = cleaned.width, maxX = 0, maxY = 0;
+        let minX = cleaned.width, minY = cleaned.height, maxX = -1, maxY = -1;
         for (let y = 0; y < cleaned.height; y++) {
           for (let x = 0; x < cleaned.width; x++) {
             if (d[(y * cleaned.width + x) * 4 + 3] > 20) {
               if (x < minX) minX = x;
               if (x > maxX) maxX = x;
+              if (y < minY) minY = y;
               if (y > maxY) maxY = y;
             }
           }
         }
-        if (maxX >= minX) {
+        if (maxX >= minX && maxY >= minY) {
           anchorX = Math.round((minX + maxX) / 2);
           anchorY = maxY + 1;
+          contentH = maxY - minY + 1;
         }
       } catch (_) {}
-      repoIdleCache.set(key, { canvas: cleaned, anchorX, anchorY, gifRel: v?.[1] || '' });
+      repoIdleCache.set(key, { canvas: cleaned, anchorX, anchorY, contentH, gifRel: v?.[1] || '' });
     });
   }
 
@@ -919,7 +922,9 @@
       const step = Math.min(seq.length - 1, side === 'player' ? state.playerStep : state.enemyStep);
       const frameIdx = seq[step] ? seq[step][0] : 0;
       const { fw, fh, anchorX, anchorY } = bundle.meta;
-      const scale = fh > 92 ? 92 / fh : 1;
+      const idleIdx = bundle.meta.anims?.idle?.[0]?.[0] || 0;
+      const contentH = getIdleContentBounds(bundle, idleIdx).bh;
+      const scale = contentH > 88 ? 88 / contentH : 1;
 
       let offsetX = 0, offsetY = 0;
       if (animName === 'dodge' && bundle.meta.syntheticDodge) {
@@ -959,8 +964,8 @@
       const vIdx = side === 'player' ? state.playerVariantIdx : (state.enemyVariantIdx || 0);
       const repoBundle = repoIdleCache.get(`${classId}:${vIdx}`);
       if (repoBundle?.canvas) {
-        const ch = repoBundle.canvas.height;
-        const scale = ch > 105 ? 92 / ch : 1;
+        const contentH = repoBundle.contentH || repoBundle.canvas.height;
+        const scale = contentH > 88 ? 88 / contentH : 1;
         for (const tr of lunge.trails) {
           ctx.save();
           ctx.globalAlpha = tr.a;
