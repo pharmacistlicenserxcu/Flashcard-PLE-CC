@@ -169,7 +169,8 @@ CLINIC_TAB_NAMES = [
   "1. Musculoskeleton", "2. Cardiovascular", "3. Dermatologic", "4. Endocrine",
   "5. Gastrointestinal", "6. Hematologic", "7. Immunologic", "8. Infectious diseases",
   "9. Neurologic", "10. Psychiatric", "11. Pulmonary", "12. Gynaecologic/Genitourinary",
-  "13. Eye disorder", "14. Oncologic", "15. Renal", "16. Others & Toxic"
+  "13. Eye disorder", "14. Oncologic", "15. Renal", "16. Others & Toxic",
+  "17. Medicinal Chemistry", "18. Clinical Nutrition", "19. Herbal Medicine", "20. Toxicology & Poisoning"
 ]
 
 PRODUCT_TAB_NAMES = [
