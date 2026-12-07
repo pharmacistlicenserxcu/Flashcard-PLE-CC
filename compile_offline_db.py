@@ -184,9 +184,16 @@ existing_titles = [s['properties']['title'] for s in meta_resp.get('sheets', [])
 
 SYSTEM_SKIP_PREFIXES = ('log_', 'report_', 'eval_', 'evaluation_', 'users', 'progress', 'config', 'สารบัญ', 'index', 'template', 'sessions', 'history')
 
+SAP_EXPLICIT_TABS = [
+    "1.Law Ethics",
+    "2. Health Systems & Policy",
+    "3. Pharmacoeconomics",
+    "4. Research & Biostats",
+]
+
 SAP_TAB_NAMES = [
     t for t in existing_titles
-    if (t.startswith('SAP') or 'Social' in t or 'Admin' in t or 'Law' in t)
+    if (t in SAP_EXPLICIT_TABS or t.startswith('SAP') or 'Social' in t or 'Admin' in t or 'Law' in t)
     and t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES
 ]
 

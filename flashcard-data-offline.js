@@ -17,8 +17,9 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "2. Cardiovascular",
     "track": "Clinic",
-    "count": 223,
+    "count": 238,
     "subtopics": [
+      "Antiarrhythmics",
       "Coronary Artery Disease",
       "Dyslipidemia",
       "Heart Failure",
@@ -54,7 +55,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "5. Gastrointestinal",
     "track": "Clinic",
-    "count": 116,
+    "count": 115,
     "subtopics": [
       "Diarrhea & Constipation",
       "Gastroesophageal Reflux Disease",
@@ -79,31 +80,34 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "7. Immunologic",
     "track": "Clinic",
-    "count": 56,
+    "count": 64,
     "subtopics": [
       "7.1 Allergic rhinitis (ภูมิแพ้อากาศ)",
       "7.2 Hypersensitivity (การแพ้ยา)",
       "7.3 Systemic lupus (โรคพุ่มพวง SLE)",
-      "7.4 EPI Vaccines (วัคซีนสร้างภูมิคุ้มกัน)"
+      "7.4 EPI Vaccines (วัคซีนสร้างภูมิคุ้มกัน)",
+      "Transplant Immunosuppressants"
     ]
   },
   {
     "name": "8. Infectious diseases",
     "track": "Clinic",
-    "count": 90,
+    "count": 105,
     "subtopics": [
       "8.1 HIV infection (เอชไอวี)",
       "8.2 Parasitic infections (พยาธิ หิด เหา)",
       "8.4 Tuberculosis (วัณโรค)",
       "8.5 URTI (ติดเชื้อหายใจส่วนบน)",
       "8.6 Cystitis (กระเพาะปัสสาวะอักเสบ)",
-      "8.7 Pneumonia (ปอดบวม/ปอดอักเสบ)"
+      "8.7 Pneumonia (ปอดบวม/ปอดอักเสบ)",
+      "Severe Infections (Meningitis/IE/FN)",
+      "Systemic Antifungals"
     ]
   },
   {
     "name": "9. Neurologic",
     "track": "Clinic",
-    "count": 189,
+    "count": 193,
     "subtopics": [
       "Dementia & Alzheimer's Disease",
       "Epilepsy & Seizures",
@@ -152,7 +156,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "13. Eye disorder",
     "track": "Clinic",
-    "count": 43,
+    "count": 47,
     "subtopics": [
       "13.1 Conjunctivitis (ตาอักเสบ/ตาแดง)",
       "13.2 Hordeolum (ตากุ้งยิง)",
@@ -163,12 +167,13 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "14. Oncologic",
     "track": "Clinic",
-    "count": 135,
+    "count": 144,
     "subtopics": [
       "14.1 CINV & Supportive Care (การดูแลคนไข้มะเร็ง)",
       "Breast & Colorectal Cancer",
       "CINV & Supportive Care",
-      "Chemotherapy Principles & DLTs"
+      "Chemotherapy Principles & DLTs",
+      "Targeted & Immunotherapy"
     ]
   },
   {
@@ -184,7 +189,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "16. Others & Toxic",
     "track": "Clinic",
-    "count": 36,
+    "count": 40,
     "subtopics": [
       "Clinical Nutrition",
       "Herbal Medicine (Clinical)",
@@ -233,9 +238,10 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "4. Preformulation & GMP",
     "track": "Product",
-    "count": 110,
+    "count": 116,
     "subtopics": [
       "4.1 Excipients classification",
+      "4.3 Stability testing",
       "4.4 Good Manufacturing Practice",
       "4.5 Cross-contamination control",
       "CCS",
@@ -271,7 +277,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "7. Liquid & Semisolids",
     "track": "Product",
-    "count": 106,
+    "count": 119,
     "subtopics": [
       "7.1 Solutions, Syrups & Elixirs",
       "7.2 Suspensions",
@@ -311,7 +317,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "10. Biotech Products",
     "track": "Product",
-    "count": 59,
+    "count": 63,
     "subtopics": [
       "10.1 Recombinant DNA",
       "10.4 Pharmacokinetics of proteins",
@@ -348,11 +354,41 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "1.Law Ethics",
     "track": "SAP",
-    "count": 100,
+    "count": 113,
     "subtopics": [
+      "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
       "16.1 พ.ร.บ. ยา 2510 (กฎหมายควบคุมยา)",
       "16.2 พ.ร.บ. สารเสพติด & วัตถุออกฤทธิ์ (ยาเสพติดและวัตถุออกฤทธิ์)",
       "16.3 จริยธรรม & ระบบประกันสุขภาพ (จริยธรรมและสิทธิรักษา)"
+    ]
+  },
+  {
+    "name": "2. Health Systems & Policy",
+    "track": "SAP",
+    "count": 21,
+    "subtopics": [
+      "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "2.2 นโยบาย RDU & ASU"
+    ]
+  },
+  {
+    "name": "3. Pharmacoeconomics",
+    "track": "SAP",
+    "count": 17,
+    "subtopics": [
+      "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)"
+    ]
+  },
+  {
+    "name": "4. Research & Biostats",
+    "track": "SAP",
+    "count": 22,
+    "subtopics": [
+      "4.1 รูปแบบการวิจัยทางคลินิก",
+      "4.2 สถิติวิเคราะห์"
     ]
   }
 ];
@@ -2492,7 +2528,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "Hypertension",
       "track": "Clinic",
       "question": "เกณฑ์การวินิจฉัยโรคความดันโลหิตสูงจากการวัดในสถานพยาบาล (Office BP) คือเท่าใด?",
-      "questionImage": "images/extracted_2__Cardiovascular_r3_c2.png",
+      "questionImage": "",
       "answer": "SBP &amp;gt;= 140 mmHg หรือ DBP &gt;= 90 mmHg (&gt;= 140/90 mmHg)<br> วัดถูกต้องอย่างน้อย 2 ครั้งในการตรวจ และตรวจซ้ำ 2-3 ครั้งต่างวาระกัน (เว้นแต่ความดันสูงวิกฤต &gt;= 180/110)",
       "answerImage": "",
       "note": ""
@@ -5158,6 +5194,186 @@ window.OFFLINE_CARDS = {
       "question": "ข้อควรระวังในการติดตามค่าผลแล็บทางโลหิตวิทยาของผู้ป่วยที่ได้รับ Anticoagulants คืออะไร?",
       "questionImage": "",
       "answer": "ต้องตรวจระดับฮีโมโกลบิน (Hb) ฮีมาโทคริต (Hct) และเกล็ดเลือดเป็นระยะอย่างสม่ำเสมอ<br> หาก Hb ลดลงอย่างรวดเร็วแม้ไม่มีเลือดออกภายนอกให้เห็น ต้องสงสัยภาวะเลือดออกในอวัยวะภายในหรือทางเดินอาหารทันที",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::226",
+      "itemNo": "224",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Antiarrhythmics Class IA (Quinidine, Procainamide, Disopyramide) ออกฤทธิ์อย่างไรและเสี่ยงภาวะใด?",
+      "questionImage": "",
+      "answer": "บล็อก $Na^+$ channel + ยืด Repolarization (QT ยาว) $\\rightarrow$ เสี่ยง <b style=\"color:#dc2626;\">Torsades de Pointes</b> (<b style=\"color:#dc2626;\">TdP</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::227",
+      "itemNo": "225",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการข้างเคียงเฉพาะตัวของ Quinidine, Procainamide, และ Disopyramide (Class IA) คืออะไร?",
+      "questionImage": "",
+      "answer": "• Quinidine: Cinchonism (หูอื้อ ปวดหัว ตาพร่า) และเพิ่มระดับ Digoxin<br>• Procainamide: Drug-induced SLE (ใน Slow acetylator) และเมแทบอไลต์ NAPA เสี่ยง <b style=\"color:#dc2626;\">TdP</b><br>• Disopyramide: Anticholinergic สูงและกระตุ้น HF",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::228",
+      "itemNo": "226",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Class IB (Lidocaine, Mexiletine) ใช้รักษาภาวะหัวใจเต้นผิดจังหวะชนิดใด และต้องระวังพิษต่อระบบใด?",
+      "questionImage": "",
+      "answer": "ใช้ใน Ventricular arrhythmias (หลัง MI) — Lidocaine ให้ทาง IV (ต้องลดขนาดในโรคตับ/HF ระวังพิษต่อ CNS เช่น <b style=\"color:#dc2626;\">ชัก</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::229",
+      "itemNo": "227",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ข้อห้ามใช้เด็ดขาดของ Class IC (Flecainide, Propafenone) และเกณฑ์ QRS ที่ต้องหยุดยาคืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใช้ใน Ischemic heart disease (Post-MI) หรือ LVEF ลดลง (Structural heart disease) — หยุดยาหาก QRS กว้างขึ้น $&gt; 25\\%$ หรือ $&gt; 120\\text{ ms}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::230",
+      "itemNo": "228",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "Antiarrhythmics กลุ่มใดเพียงกลุ่มเดียวที่พิสูจน์แล้วว่า &#039;ลดอัตราการเสียชีวิตหลังเกิด MI&#039; ได้?",
+      "questionImage": "",
+      "answer": "Class II (Beta-blockers เช่น Metoprolol, Carvedilol, Bisoprolol)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::231",
+      "itemNo": "229",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Class III ตัวใดที่มีฤทธิ์ Non-selective beta-blocker ร่วมด้วยและเสี่ยง <b style=\"color:#dc2626;\">TdP</b> เมื่อไตเสื่อม?",
+      "questionImage": "",
+      "answer": "Sotalol",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::232",
+      "itemNo": "230",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ข้อดีและข้อห้ามใช้ของ Dronedarone เมื่อเทียบกับ Amiodarone คืออะไร?",
+      "questionImage": "",
+      "answer": "• ข้อดี: ไม่มีไอโอดีน จึงลดพิษต่อไทรอยด์และปอด (แต่เพิ่ม sCr 10–20% จากยับยั้ง Tubular secretion)<br>• <b style=\"color:#dc2626;\">ห้ามใช้</b>: NYHA III–IV / Decompensated HF, Permanent AF, ร่วมกับ Dabigatran",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::233",
+      "itemNo": "231",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "เภสัชจลนศาสตร์และ Drug Interaction สำคัญของ Amiodarone คืออะไร?",
+      "questionImage": "",
+      "answer": "ไม่ต้องปรับขนาดในโรคไต/ตับ แต่เป็น Potent CYP inhibitor (ต้องลดขนาด Warfarin และ Digoxin ลง 25–50% และระวัง Myopathy กับ Statin)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::234",
+      "itemNo": "232",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์รุนแรงของ Amiodarone ต่อ &#039;ปอด&#039; และ &#039;ต่อมไทรอยด์&#039; คืออะไร?",
+      "questionImage": "",
+      "answer": "• ปอด: Pulmonary fibrosis / Interstitial lung disease (อันตรายถึงชีวิต)<br>• ไทรอยด์: Hypo- หรือ Hyperthyroidism (ห้ามใช้ใน Manifest hyperthyroidism / แพ้ไอโอดีน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::235",
+      "itemNo": "233",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์ของ Amiodarone ต่อ &#039;ตา&#039; และ &#039;ผิวหนัง&#039; คืออะไร?",
+      "questionImage": "",
+      "answer": "• ตา: Corneal microdeposits (พบเกือบทุกราย มักไม่ต้องหยุดยา)<br>• ผิวหนัง: Photosensitivity และผิวสีเทาอมฟ้า (Blue-gray skin discoloration)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::236",
+      "itemNo": "234",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "การติดตาม (Monitoring) ผู้ป่วยที่ได้รับยา Amiodarone ต้องตรวจอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "ตรวจ LFTs, Pulmonary function/CXR, Thyroid function (TSH/FT4), และ ECG (หยุดยาหาก QT $&gt; 500\\text{ ms}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::237",
+      "itemNo": "235",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "การให้ IV Amiodarone ทางหลอดเลือดดำส่วนปลายต้องระวังภาวะแทรกซ้อนใด?",
+      "questionImage": "",
+      "answer": "Phlebitis (หลอดเลือดดำอักเสบ) — หลีกเลี่ยงให้ทาง Peripheral IV เกิน 24 ชม.",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::238",
+      "itemNo": "236",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ระดับยาเป้าหมายของ Digoxin ในเลือด และปัจจัยเกลือแร่ที่กระตุ้นให้เกิด Digoxin toxicity คืออะไร?",
+      "questionImage": "",
+      "answer": "• ระดับเป้าหมาย: $&lt; 1.2\\text{ ng/mL}$ (สำหรับ HF นิยม $0.5 - 0.9\\text{ ng/mL}$)<br>• ปัจจัยกระตุ้นพิษ: Hypokalemia, Hypomagnesemia, Hypercalcemia",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::239",
+      "itemNo": "237",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการเด่นของภาวะ Digoxin Toxicity และยาแก้พิษเฉพาะ (Antidote) คืออะไร?",
+      "questionImage": "",
+      "answer": "• อาการ: คลื่นไส้อาเจียน เบื่ออาหาร เห็นภาพสีเหลือง-เขียว (Yellow-green halos) หัวใจเต้นช้า/AV block<br>• Antidote: Digoxin Immune Fab (Digibind)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::240",
+      "itemNo": "238",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Adenosine ใช้รักษาภาวะใด บริหารยาอย่างไร และห้ามใช้ในผู้ป่วยกลุ่มใด?",
+      "questionImage": "",
+      "answer": "ใช้ใน PSVT ฉีด IV bolus เร็วมากตามด้วย NSS flush (t1/2 &lt; 10 วินาที) — ห้ามใช้ใน WPW syndrome ที่มี AF/AFL และ AV block",
       "answerImage": "",
       "note": ""
     }
@@ -8997,18 +9213,6 @@ window.OFFLINE_CARDS = {
     },
     {
       "id": "5. Gastrointestinal::7",
-      "itemNo": "5",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "สูตรยากำจัดเชื้อ H. pylori ชนิด Bismuth Quadruple Therapy 14 วันประกอบด้วยยาใดบ้าง?",
-      "questionImage": "",
-      "answer": "&lt;span style=&quot;color:#2563eb; font-weight:600;&quot;&gt;PPI (วันละ 2 ครั้ง) + <br>Bismuth subsalicylate + <br><b style=\"color:#0284c7;\">Metronidazole</b> + <br>Tetracycline นาน 14 วัน&lt;/span&gt;<br> เป็นสูตรทางเลือกแรกมาตรฐานในพื้นที่ที่มีอัตราเชื้อดื้อยา <b style=\"color:#0284c7;\">Clarithromycin</b> สูง",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::8",
       "itemNo": "6",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -9020,20 +9224,20 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::9",
-      "itemNo": "7",
+      "id": "5. Gastrointestinal::8",
+      "itemNo": "6",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
-      "question": "การตรวจยืนยันความสำเร็จในการกำจัดเชื้อ H. pylori หลังกินยาครบควรตรวจเมื่อใด?",
+      "question": "สูตรยากำจัดเชื้อ H. pylori ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "ตรวจด้วย Urea Breath Test (UBT) หรือ Stool Antigen Test หลังกินยาฆ่าเชื้อครบอย่างน้อย 4 สัปดาห์<br> และต้องหยุดยา PPIs ก่อนตรวจอย่างน้อย 2 สัปดาห์",
+      "answer": "PPI (วันละ 2 ครั้ง) + <br><b style=\"color:#0284c7;\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) + <br><b style=\"color:#0284c7;\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +<br> <b style=\"color:#0284c7;\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;<br> รับประทานต่อเนื่องนาน 14 วัน",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::10",
-      "itemNo": "8",
+      "id": "5. Gastrointestinal::9",
+      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9044,8 +9248,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::11",
-      "itemNo": "9",
+      "id": "5. Gastrointestinal::10",
+      "itemNo": "8",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9056,8 +9260,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::12",
-      "itemNo": "10",
+      "id": "5. Gastrointestinal::11",
+      "itemNo": "9",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9068,8 +9272,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::13",
-      "itemNo": "11",
+      "id": "5. Gastrointestinal::12",
+      "itemNo": "10",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9080,7 +9284,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::14",
+      "id": "5. Gastrointestinal::13",
       "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -9092,8 +9296,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::15",
-      "itemNo": "13",
+      "id": "5. Gastrointestinal::14",
+      "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9104,8 +9308,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::16",
-      "itemNo": "14",
+      "id": "5. Gastrointestinal::15",
+      "itemNo": "13",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9116,8 +9320,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::17",
-      "itemNo": "15",
+      "id": "5. Gastrointestinal::16",
+      "itemNo": "14",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9128,8 +9332,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::18",
-      "itemNo": "16",
+      "id": "5. Gastrointestinal::17",
+      "itemNo": "15",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9140,8 +9344,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::19",
-      "itemNo": "17",
+      "id": "5. Gastrointestinal::18",
+      "itemNo": "16",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9152,8 +9356,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::20",
-      "itemNo": "18",
+      "id": "5. Gastrointestinal::19",
+      "itemNo": "17",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9164,8 +9368,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::21",
-      "itemNo": "19",
+      "id": "5. Gastrointestinal::20",
+      "itemNo": "18",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9176,8 +9380,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::22",
-      "itemNo": "20",
+      "id": "5. Gastrointestinal::21",
+      "itemNo": "19",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9188,8 +9392,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::23",
-      "itemNo": "21",
+      "id": "5. Gastrointestinal::22",
+      "itemNo": "20",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9200,8 +9404,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::24",
-      "itemNo": "22",
+      "id": "5. Gastrointestinal::23",
+      "itemNo": "21",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9212,8 +9416,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::25",
-      "itemNo": "23",
+      "id": "5. Gastrointestinal::24",
+      "itemNo": "22",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9224,8 +9428,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::26",
-      "itemNo": "24",
+      "id": "5. Gastrointestinal::25",
+      "itemNo": "23",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -9236,7 +9440,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::27",
+      "id": "5. Gastrointestinal::26",
       "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -9248,8 +9452,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::28",
-      "itemNo": "26",
+      "id": "5. Gastrointestinal::27",
+      "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9260,7 +9464,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::29",
+      "id": "5. Gastrointestinal::28",
       "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
@@ -9272,8 +9476,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::30",
-      "itemNo": "28",
+      "id": "5. Gastrointestinal::29",
+      "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9284,8 +9488,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::31",
-      "itemNo": "29",
+      "id": "5. Gastrointestinal::30",
+      "itemNo": "28",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9296,8 +9500,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::32",
-      "itemNo": "30",
+      "id": "5. Gastrointestinal::31",
+      "itemNo": "29",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9308,8 +9512,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::33",
-      "itemNo": "31",
+      "id": "5. Gastrointestinal::32",
+      "itemNo": "30",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9320,8 +9524,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::34",
-      "itemNo": "32",
+      "id": "5. Gastrointestinal::33",
+      "itemNo": "31",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9332,8 +9536,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::35",
-      "itemNo": "33",
+      "id": "5. Gastrointestinal::34",
+      "itemNo": "32",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9344,8 +9548,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::36",
-      "itemNo": "34",
+      "id": "5. Gastrointestinal::35",
+      "itemNo": "33",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9356,8 +9560,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::37",
-      "itemNo": "35",
+      "id": "5. Gastrointestinal::36",
+      "itemNo": "34",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9368,8 +9572,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::38",
-      "itemNo": "36",
+      "id": "5. Gastrointestinal::37",
+      "itemNo": "35",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9380,8 +9584,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::39",
-      "itemNo": "37",
+      "id": "5. Gastrointestinal::38",
+      "itemNo": "36",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9392,8 +9596,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::40",
-      "itemNo": "38",
+      "id": "5. Gastrointestinal::39",
+      "itemNo": "37",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -9404,8 +9608,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::41",
-      "itemNo": "39",
+      "id": "5. Gastrointestinal::40",
+      "itemNo": "38",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9416,8 +9620,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::42",
-      "itemNo": "40",
+      "id": "5. Gastrointestinal::41",
+      "itemNo": "39",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9428,8 +9632,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::43",
-      "itemNo": "41",
+      "id": "5. Gastrointestinal::42",
+      "itemNo": "40",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9440,8 +9644,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::44",
-      "itemNo": "42",
+      "id": "5. Gastrointestinal::43",
+      "itemNo": "41",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9452,8 +9656,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::45",
-      "itemNo": "43",
+      "id": "5. Gastrointestinal::44",
+      "itemNo": "42",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9464,8 +9668,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::46",
-      "itemNo": "44",
+      "id": "5. Gastrointestinal::45",
+      "itemNo": "43",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9476,8 +9680,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::47",
-      "itemNo": "45",
+      "id": "5. Gastrointestinal::46",
+      "itemNo": "44",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9488,8 +9692,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::48",
-      "itemNo": "46",
+      "id": "5. Gastrointestinal::47",
+      "itemNo": "45",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9500,8 +9704,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::49",
-      "itemNo": "47",
+      "id": "5. Gastrointestinal::48",
+      "itemNo": "46",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9512,8 +9716,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::50",
-      "itemNo": "48",
+      "id": "5. Gastrointestinal::49",
+      "itemNo": "47",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9524,8 +9728,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::51",
-      "itemNo": "49",
+      "id": "5. Gastrointestinal::50",
+      "itemNo": "48",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9536,8 +9740,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::52",
-      "itemNo": "50",
+      "id": "5. Gastrointestinal::51",
+      "itemNo": "49",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9548,8 +9752,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::53",
-      "itemNo": "51",
+      "id": "5. Gastrointestinal::52",
+      "itemNo": "50",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9560,8 +9764,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::54",
-      "itemNo": "52",
+      "id": "5. Gastrointestinal::53",
+      "itemNo": "51",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9572,8 +9776,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::55",
-      "itemNo": "53",
+      "id": "5. Gastrointestinal::54",
+      "itemNo": "52",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -9584,8 +9788,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::56",
-      "itemNo": "54",
+      "id": "5. Gastrointestinal::55",
+      "itemNo": "53",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9596,8 +9800,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::57",
-      "itemNo": "55",
+      "id": "5. Gastrointestinal::56",
+      "itemNo": "54",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9608,8 +9812,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::58",
-      "itemNo": "56",
+      "id": "5. Gastrointestinal::57",
+      "itemNo": "55",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9620,8 +9824,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::59",
-      "itemNo": "57",
+      "id": "5. Gastrointestinal::58",
+      "itemNo": "56",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9632,8 +9836,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::60",
-      "itemNo": "58",
+      "id": "5. Gastrointestinal::59",
+      "itemNo": "57",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9644,8 +9848,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::61",
-      "itemNo": "59",
+      "id": "5. Gastrointestinal::60",
+      "itemNo": "58",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9656,8 +9860,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::62",
-      "itemNo": "60",
+      "id": "5. Gastrointestinal::61",
+      "itemNo": "59",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9668,8 +9872,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::63",
-      "itemNo": "61",
+      "id": "5. Gastrointestinal::62",
+      "itemNo": "60",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9680,8 +9884,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::64",
-      "itemNo": "62",
+      "id": "5. Gastrointestinal::63",
+      "itemNo": "61",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9692,8 +9896,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::65",
-      "itemNo": "63",
+      "id": "5. Gastrointestinal::64",
+      "itemNo": "62",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9704,8 +9908,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::66",
-      "itemNo": "64",
+      "id": "5. Gastrointestinal::65",
+      "itemNo": "63",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9716,8 +9920,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::67",
-      "itemNo": "65",
+      "id": "5. Gastrointestinal::66",
+      "itemNo": "64",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9728,8 +9932,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::68",
-      "itemNo": "66",
+      "id": "5. Gastrointestinal::67",
+      "itemNo": "65",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9740,8 +9944,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::69",
-      "itemNo": "67",
+      "id": "5. Gastrointestinal::68",
+      "itemNo": "66",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9752,8 +9956,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::70",
-      "itemNo": "68",
+      "id": "5. Gastrointestinal::69",
+      "itemNo": "67",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9764,8 +9968,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::71",
-      "itemNo": "69",
+      "id": "5. Gastrointestinal::70",
+      "itemNo": "68",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9776,8 +9980,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::72",
-      "itemNo": "70",
+      "id": "5. Gastrointestinal::71",
+      "itemNo": "69",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9788,8 +9992,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::73",
-      "itemNo": "71",
+      "id": "5. Gastrointestinal::72",
+      "itemNo": "70",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -9800,8 +10004,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::74",
-      "itemNo": "72",
+      "id": "5. Gastrointestinal::73",
+      "itemNo": "71",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9812,8 +10016,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::75",
-      "itemNo": "73",
+      "id": "5. Gastrointestinal::74",
+      "itemNo": "72",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9824,8 +10028,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::76",
-      "itemNo": "74",
+      "id": "5. Gastrointestinal::75",
+      "itemNo": "73",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9836,7 +10040,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::77",
+      "id": "5. Gastrointestinal::76",
       "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
@@ -9848,8 +10052,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::78",
-      "itemNo": "76",
+      "id": "5. Gastrointestinal::77",
+      "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9860,8 +10064,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::79",
-      "itemNo": "77",
+      "id": "5. Gastrointestinal::78",
+      "itemNo": "76",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9872,8 +10076,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::80",
-      "itemNo": "78",
+      "id": "5. Gastrointestinal::79",
+      "itemNo": "77",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9884,8 +10088,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::81",
-      "itemNo": "79",
+      "id": "5. Gastrointestinal::80",
+      "itemNo": "78",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9896,8 +10100,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::82",
-      "itemNo": "80",
+      "id": "5. Gastrointestinal::81",
+      "itemNo": "79",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9908,8 +10112,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::83",
-      "itemNo": "81",
+      "id": "5. Gastrointestinal::82",
+      "itemNo": "80",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9920,8 +10124,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::84",
-      "itemNo": "82",
+      "id": "5. Gastrointestinal::83",
+      "itemNo": "81",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9932,8 +10136,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::85",
-      "itemNo": "83",
+      "id": "5. Gastrointestinal::84",
+      "itemNo": "82",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9944,8 +10148,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::86",
-      "itemNo": "84",
+      "id": "5. Gastrointestinal::85",
+      "itemNo": "83",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -9956,8 +10160,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::87",
-      "itemNo": "85",
+      "id": "5. Gastrointestinal::86",
+      "itemNo": "84",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -9968,8 +10172,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::88",
-      "itemNo": "86",
+      "id": "5. Gastrointestinal::87",
+      "itemNo": "85",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -9980,8 +10184,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::89",
-      "itemNo": "87",
+      "id": "5. Gastrointestinal::88",
+      "itemNo": "86",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -9992,8 +10196,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::90",
-      "itemNo": "88",
+      "id": "5. Gastrointestinal::89",
+      "itemNo": "87",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10004,8 +10208,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::91",
-      "itemNo": "89",
+      "id": "5. Gastrointestinal::90",
+      "itemNo": "88",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10016,8 +10220,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::92",
-      "itemNo": "90",
+      "id": "5. Gastrointestinal::91",
+      "itemNo": "89",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10028,8 +10232,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::93",
-      "itemNo": "91",
+      "id": "5. Gastrointestinal::92",
+      "itemNo": "90",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10040,8 +10244,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::94",
-      "itemNo": "92",
+      "id": "5. Gastrointestinal::93",
+      "itemNo": "91",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10052,8 +10256,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::95",
-      "itemNo": "93",
+      "id": "5. Gastrointestinal::94",
+      "itemNo": "92",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10064,8 +10268,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::96",
-      "itemNo": "94",
+      "id": "5. Gastrointestinal::95",
+      "itemNo": "93",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10076,8 +10280,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::97",
-      "itemNo": "95",
+      "id": "5. Gastrointestinal::96",
+      "itemNo": "94",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10088,8 +10292,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::98",
-      "itemNo": "96",
+      "id": "5. Gastrointestinal::97",
+      "itemNo": "95",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10100,8 +10304,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::99",
-      "itemNo": "97",
+      "id": "5. Gastrointestinal::98",
+      "itemNo": "96",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10112,8 +10316,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::100",
-      "itemNo": "98",
+      "id": "5. Gastrointestinal::99",
+      "itemNo": "97",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10124,8 +10328,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::101",
-      "itemNo": "99",
+      "id": "5. Gastrointestinal::100",
+      "itemNo": "98",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10136,8 +10340,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::102",
-      "itemNo": "100",
+      "id": "5. Gastrointestinal::101",
+      "itemNo": "99",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -10148,8 +10352,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::103",
-      "itemNo": "101",
+      "id": "5. Gastrointestinal::102",
+      "itemNo": "100",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10160,8 +10364,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::104",
-      "itemNo": "102",
+      "id": "5. Gastrointestinal::103",
+      "itemNo": "101",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10172,8 +10376,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::105",
-      "itemNo": "103",
+      "id": "5. Gastrointestinal::104",
+      "itemNo": "102",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10184,8 +10388,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::106",
-      "itemNo": "104",
+      "id": "5. Gastrointestinal::105",
+      "itemNo": "103",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10196,8 +10400,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::107",
-      "itemNo": "105",
+      "id": "5. Gastrointestinal::106",
+      "itemNo": "104",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10208,8 +10412,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::108",
-      "itemNo": "106",
+      "id": "5. Gastrointestinal::107",
+      "itemNo": "105",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10220,8 +10424,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::109",
-      "itemNo": "107",
+      "id": "5. Gastrointestinal::108",
+      "itemNo": "106",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10232,8 +10436,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::110",
-      "itemNo": "108",
+      "id": "5. Gastrointestinal::109",
+      "itemNo": "107",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10244,8 +10448,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::111",
-      "itemNo": "109",
+      "id": "5. Gastrointestinal::110",
+      "itemNo": "108",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -10256,12 +10460,24 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
+      "id": "5. Gastrointestinal::111",
+      "itemNo": "109",
+      "group": "5. Gastrointestinal",
+      "subTopic": "Viral Hepatitis & Cirrhosis",
+      "track": "Clinic",
+      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
+      "questionImage": "",
+      "answer": "",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "5. Gastrointestinal::112",
       "itemNo": "110",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
+      "question": "อัตราส่วนของยาขับปัสสาวะ Spironolactone ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -10273,7 +10489,7 @@ window.OFFLINE_CARDS = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "อัตราส่วนของยาขับปัสสาวะ Spironolactone ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
+      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -10285,7 +10501,7 @@ window.OFFLINE_CARDS = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
+      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -10297,7 +10513,7 @@ window.OFFLINE_CARDS = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
+      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -10309,7 +10525,7 @@ window.OFFLINE_CARDS = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
+      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -10318,18 +10534,6 @@ window.OFFLINE_CARDS = {
     {
       "id": "5. Gastrointestinal::117",
       "itemNo": "115",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::118",
-      "itemNo": "116",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -11782,6 +11986,102 @@ window.OFFLINE_CARDS = {
       "answer": "การเกิดปฏิกิริยาแพ้รุนแรงซ้ำขึ้นมาใหม่หลังจากอาการรอบแรกสงบไปแล้วโดยไม่ได้รับสารก่อภูมิแพ้เพิ่ม<br> แพทย์จึงต้องเฝ้าสังเกตอาการผู้ป่วยที่ห้องฉุกเฉินอย่างน้อย 4 - 6 ชั่วโมงหลังฉีดยา Adrenaline",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "7. Immunologic::59",
+      "itemNo": "57",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "การตรวจวัดระดับยา (TDM) ของ Tacrolimus และ Cyclosporine ต้องส่งตรวจจากตัวอย่างเลือดชนิดใด?",
+      "questionImage": "",
+      "answer": "Whole blood (เพราะยาจับกับเม็ดเลือดแดงสูง — Tacrolimus วัด Trough $C_0$, Cyclosporine วัด $C_0$ หรือ $C_2$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::60",
+      "itemNo": "58",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ช่วงระดับเป้าหมาย (Trough $C_0$) ของ Tacrolimus ในระยะแรก (วัน 1–6) vs ระยะยาว (&gt; 6 เดือน) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "วัน 1–6: $15 - 20\\text{ ng/mL}$, เดือน 1–6: $5 - 12\\text{ ng/mL}$, $&gt; 6$ เดือน: $5 - 10\\text{ ng/mL}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::61",
+      "itemNo": "59",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์ร่วมกันที่รุนแรงของทั้ง Tacrolimus และ Cyclosporine คืออะไร?",
+      "questionImage": "",
+      "answer": "<b style=\"color:#dc2626;\">Nephrotoxicity</b> (<b style=\"color:#dc2626;\">พิษต่อไต</b>), TMA (Thrombotic microangiopathy), และ PRES (สมองบวม/<b style=\"color:#dc2626;\">ชัก</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::62",
+      "itemNo": "60",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "เปรียบเทียบ ADR ที่เด่นใน &#039;Tacrolimus&#039; vs &#039;Cyclosporine&#039;?",
+      "questionImage": "",
+      "answer": "• Tacrolimus เด่น: เบาหวาน/น้ำตาลสูง (NODAT), พิษต่อระบบประสาท (มือสั่น/<b style=\"color:#dc2626;\">ชัก</b>), ท้องเสีย, ผมร่วง<br>• Cyclosporine เด่น: ความดันสูง, ไขมันสูง, ขนดก (Hirsutism), เหงือกหนา (Gingival hyperplasia)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::63",
+      "itemNo": "61",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "เหตุใดระดับยา Tacrolimus/Cyclosporine จึงพุ่งสูงขึ้นเมื่อใช้ร่วมกับ Azoles, Macrolides (<b style=\"color:#0284c7;\">Clarithromycin</b>), หรือ Diltiazem?",
+      "questionImage": "",
+      "answer": "เพราะเป็น CYP3A4 และ P-gp substrates — ยาดังกล่าวเป็น Strong CYP3A4 inhibitors (ส่วน <b style=\"color:#0284c7;\">Rifampin</b>/Phenytoin จะลดระดับยาลงจนเสี่ยงสลัดอวัยวะ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::64",
+      "itemNo": "62",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "Mycophenolate Mofetil (MMF) ออกฤทธิ์อย่างไร และ ADR เด่น 2 อย่างที่ต้องแจ้งผู้ป่วยคืออะไร?",
+      "questionImage": "",
+      "answer": "ยับยั้ง IMPDH (ยับยั้งการสร้าง Purine ของ T และ B cell) — ADR เด่น: คลื่นไส้อาเจียน/ท้องเสีย และ <b style=\"color:#dc2626;\">กดไขกระดูก</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::65",
+      "itemNo": "63",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ข้อห้ามใช้เด็ดขาดของ Mycophenolate Mofetil (MMF) ในหญิงวัยเจริญพันธุ์คืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใช้ในหญิงตั้งครรภ์ (Teratogenic รุนแรง — ต้องคุมกำเนิด 2 วิธีร่วมกันทั้งก่อนและหลังหยุดยา 6 สัปดาห์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::66",
+      "itemNo": "64",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ปฏิกิริยาระหว่าง Cyclosporine กับ Mycophenolate (MPA) ส่งผลต่อระดับยา MPA อย่างไร?",
+      "questionImage": "",
+      "answer": "Cyclosporine ยับยั้ง MRP2 ทำให้ลด Enterohepatic recirculation ของ MPA ส่งผลให้ระดับ MPA ลดลง ~40%",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "8. Infectious diseases": [
@@ -12862,6 +13162,186 @@ window.OFFLINE_CARDS = {
       "question": "นิยามของยากลุ่ม Concentration-dependent killing เทียบกับ Time-dependent killing ในการบริหารยาปฏิชีวนะคืออะไร?",
       "questionImage": "",
       "answer": "Concentration-dependent (เช่น Aminoglycosides): ยิ่งความเข้มข้นสูงสุด (Peak/MIC) สูง ยิ่งฆ่าเชื้อดี นิยมให้วันละครั้ง<br> Time-dependent (เช่น Beta-lactams): ประสิทธิภาพขึ้นกับระยะเวลาที่ระดับยาเหนือค่า MIC (%T&gt;MIC) จึงต้องให้ยาวันละหลายมื้อหรือหยดช้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::93",
+      "itemNo": "91",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "Amphotericin B ออกฤทธิ์อย่างไร และ Dose-limiting ADR ที่สำคัญที่สุด 2 ข้อคืออะไร?",
+      "questionImage": "",
+      "answer": "จับกับ Ergosterol สร้างรูบนเยื่อหุ้มเซลล์เชื้อรา — ADR: <b style=\"color:#dc2626;\">Nephrotoxicity</b> และ Infusion-related reactions (ไข้ หนาวสั่น)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::94",
+      "itemNo": "92",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ข้อดีของ Liposomal Amphotericin B เมื่อเทียบกับ Conventional Amphotericin B deoxycholate คืออะไร?",
+      "questionImage": "",
+      "answer": "ลดพิษต่อไต (<b style=\"color:#dc2626;\">Nephrotoxicity</b>) และลดปฏิกิริยาขณะหยดยา (Infusion reactions) ได้ดีกว่ามาก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::95",
+      "itemNo": "93",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยากลุ่ม Azoles ทุกตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) มีผลต่อตับและหัวใจอย่างไร?",
+      "questionImage": "",
+      "answer": "เพิ่ม LFTs (Hepatotoxicity), ยับยั้ง CYP3A4 สูง, และทำให้ QTc prolongation",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::96",
+      "itemNo": "94",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "จุดเด่นของ Fluconazole ในแง่การกระจายตัวเข้าสู่ระบบประสาทและข้อจำกัดด้านเชื้อคืออะไร?",
+      "questionImage": "",
+      "answer": "กระจายเข้า CSF ได้ดีเยี่ยม (ใช้รักษา Cryptococcal meningitis) แต่ ไม่ครอบคลุมเชื้อราสาย (Aspergillus)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::97",
+      "itemNo": "95",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยา <b style=\"color:#16a34a;\">Drug of Choice</b> (<b style=\"color:#16a34a;\">DOC</b>) สำหรับ Invasive Aspergillosis และ ADR เฉพาะตัวของยานี้คืออะไร?",
+      "questionImage": "",
+      "answer": "Voriconazole — เด่นเรื่อง Visual disturbances (ตาพร่า แพ้แสง เห็นสีเปลี่ยน) และ CNS toxicity/Phototoxicity",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::98",
+      "itemNo": "96",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยาในกลุ่ม Azoles ตัวใดที่ครอบคลุมเชื้อ Mucorales (Mucormycosis) และตัวใดเสี่ยง Cardiomyopathy?",
+      "questionImage": "",
+      "answer": "• คุม Mucorales: Posaconazole (และ Isavuconazole)<br>• เสี่ยง Cardiomyopathy / Heart failure: Itraconazole",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::99",
+      "itemNo": "97",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยากลุ่ม Echinocandins (Caspofungin, Micafungin) ออกฤทธิ์ที่ใด คุมเชื้อใดได้/ไม่ได้ และจุดเด่นด้านไตคืออะไร?",
+      "questionImage": "",
+      "answer": "ยับยั้ง $\\beta$-1,3-glucan synthase (ผนังเซลล์) — คุม Candida และ Aspergillus (ไม่คุม Cryptococcus) และ ไม่เป็นพิษต่อไต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::100",
+      "itemNo": "98",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Antibiotics หลักสำหรับ Acute Bacterial Meningitis ในผู้ใหญ่/เด็ก &gt; 1 เดือน คือยาใด?",
+      "questionImage": "",
+      "answer": "IV <b style=\"color:#0284c7;\">Ceftriaxone</b> (หรือ Cefotaxime) + IV <b style=\"color:#0284c7;\">Vancomycin</b> (เพื่อคลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> ดื้อยา)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::101",
+      "itemNo": "99",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "เมื่อใดต้องเพิ่ม IV <b style=\"color:#0284c7;\">Ampicillin</b> เข้าไปในสูตร Bacterial Meningitis เพื่อคลุม <b style=\"color:#7c3aed;\"><i>Listeria monocytogenes</i></b>?",
+      "questionImage": "",
+      "answer": "เมื่อผู้ป่วยมี อายุ &gt; 50–60 ปี, ตั้งครรภ์, หรือภูมิคุ้มกันบกพร่อง (เช่น มะเร็ง กินสเตียรอยด์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::102",
+      "itemNo": "100",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "บทบาทของ IV <b style=\"color:#0284c7;\">Dexamethasone</b> ใน Bacterial Meningitis โดยเฉพาะเชื้อ <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> คืออะไร?",
+      "questionImage": "",
+      "answer": "ให้ก่อนหรือพร้อมยาปฏิชีวนะเข็มแรก เพื่อลดการอักเสบในสมองและลดความเสี่ยงสูญเสียการได้ยิน/ภาวะแทรกซ้อนทางระบบประสาท",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::103",
+      "itemNo": "101",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Antibiotics สำหรับ Native Valve Infective Endocarditis (IE) vs Prosthetic Valve IE?",
+      "questionImage": "",
+      "answer": "• Native valve: <b style=\"color:#0284c7;\">Ampicillin</b> + <b style=\"color:#0284c7;\">Cloxacillin</b> + <b style=\"color:#0284c7;\">Gentamicin</b> (หรือ <b style=\"color:#0284c7;\">Vancomycin</b> + <b style=\"color:#0284c7;\">Ceftriaxone</b>)<br>• Prosthetic valve: <b style=\"color:#0284c7;\">Vancomycin</b> + <b style=\"color:#0284c7;\">Gentamicin</b> + <b style=\"color:#0284c7;\">Rifampin</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::104",
+      "itemNo": "102",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "เหตุใดในการรักษา Enterococcal IE ด้วย <b style=\"color:#0284c7;\">Gentamicin</b> (Synergy) จึงนิยมแบ่งให้หลายครั้งต่อวัน (q8h) แทน OD?",
+      "questionImage": "",
+      "answer": "เพื่อรักษาระดับ Peak ต่ำ (~3 µg/mL, Trough &lt; 1 µg/mL) ลดพิษต่อไตและหูในสูตร Synergistic ระยะยาว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::105",
+      "itemNo": "103",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "นิยามของ Febrile Neutropenia (FN) คือค่า ANC และอุณหภูมิร่างกายเท่าใด?",
+      "questionImage": "",
+      "answer": "$\text{ANC} &lt; 500\\text{ cells/mm}^3$ (หรือ $&lt; 1,000$ และมีแนวโน้มลดต่ำกว่า 500 ใน 48 ชม.) ร่วมกับไข้ $\\geq 38.3^\\circ\\text{C}$ ครั้งเดียว (หรือ $\\geq 38.0^\\circ\\text{C}$ นาน $\\geq 1$ ชม.)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::106",
+      "itemNo": "104",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Monotherapy แรกเริ่มสำหรับ High-risk Febrile Neutropenia มี 4 ตัวใดบ้าง?",
+      "questionImage": "",
+      "answer": "Anti-pseudomonal $\\beta$-lactam: <b style=\"color:#0284c7;\">Cefepime</b>, <b style=\"color:#0284c7;\">Piperacillin/tazobactam</b>, <b style=\"color:#0284c7;\">Meropenem</b> (หรือ <b style=\"color:#0284c7;\">Imipenem</b>), หรือ <b style=\"color:#0284c7;\">Ceftazidime</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::107",
+      "itemNo": "105",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "ในผู้ป่วย Febrile Neutropenia เมื่อใดจึงต้องเพิ่ม <b style=\"color:#0284c7;\">Vancomycin</b> และเมื่อใดจึงพิจารณา Empiric Antifungal?",
+      "questionImage": "",
+      "answer": "• เพิ่ม <b style=\"color:#0284c7;\">Vancomycin</b>: สงสัยติดเชื้อกรัมบวก (เช่น Catheter-related, ผิวหนัง, ปอดอักเสบ, ความดันตก)<br>• เพิ่ม Antifungal (Caspofungin/Liposomal AmB): ไข้ไม่ลงหลังได้ ATB 4–7 วัน",
       "answerImage": "",
       "note": ""
     }
@@ -15132,6 +15612,54 @@ window.OFFLINE_CARDS = {
       "question": "การป้องกัน Secondary Prevention ในผู้ป่วย Ischemic Stroke ที่มีภาวะ Atrial Fibrillation (Cardioembolic stroke) ต้องใช้ยาใด?",
       "questionImage": "",
       "answer": "Oral Anticoagulants (DOACs หรือ Warfarin) แทนการใช้ Antiplatelet",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::192",
+      "itemNo": "190",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ข้อควรระวังของ Codeine ในผู้ป่วยที่เป็น CYP2D6 Ultrarapid Metabolizer vs Poor Metabolizer คืออะไร?",
+      "questionImage": "",
+      "answer": "• Ultrarapid: เปลี่ยนเป็น Morphine เร็วเกินไป เสี่ยงกดการหายใจถึงชีวิต (ห้ามใช้ในเด็ก &lt; 12 ปี)<br>• Poor: ไม่เปลี่ยนเป็น Morphine จึงไม่แก้ปวด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::193",
+      "itemNo": "191",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ยา Fentanyl แผ่นแปะผิวหนัง (Transdermal patch) เหมาะกับผู้ป่วยกลุ่มใดและห้ามใช้ในอาการปวดแบบใด?",
+      "questionImage": "",
+      "answer": "เหมาะกับ Chronic cancer pain ในผู้ป่วยที่ Opioid-tolerant อยู่แล้ว — ห้ามใช้ใน Acute pain / Opioid-naive",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::194",
+      "itemNo": "192",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ความเสี่ยงเฉพาะตัวของการใช้ NSAIDs (เช่น Ibuprofen, Celecoxib) ต่อระบบหัวใจ ไต และทางเดินอาหารคืออะไร?",
+      "questionImage": "",
+      "answer": "เพิ่มความเสี่ยง GI bleed (Naproxen เสี่ยง CV ต่ำสุด; Celecoxib เสี่ยง GI ต่ำสุดแต่ระวัง CV) และลดเลือดไปเลี้ยงไต (AKI)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::195",
+      "itemNo": "193",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ขนาดยาสูงสุดของ Paracetamol ต่อวันในผู้ใหญ่ทั่วไป vs ผู้ป่วยโรคตับ/ดื่มสุราเรื้อรังคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ผู้ใหญ่ทั่วไป: ไม่เกิน $4,000\\text{ mg/day}$ (นิยมจำกัด $3,000 - 3,250\\text{ mg/day}$)<br>• โรคตับ/ดื่มสุรา: ไม่เกิน $2,000\\text{ mg/day}$",
       "answerImage": "",
       "note": ""
     }
@@ -17890,6 +18418,54 @@ window.OFFLINE_CARDS = {
       "answer": "ประคบอุ่น (Warm compress) วันละ 3–4 ครั้ง ครั้งละ 10–15 นาที + ยาป้ายตาปฏิชีวนะ (เช่น <b style=\"color:#0284c7;\">Erythromycin</b>/Chloramphenicol) — ห้ามบีบหรือเจาะหนองเอง",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "13. Eye disorder::46",
+      "itemNo": "44",
+      "group": "13. Eye disorder",
+      "subTopic": "13.2 Hordeolum (ตากุ้งยิง)",
+      "track": "Clinic",
+      "question": "หากผู้ป่วยเป็นตากุ้งยิง (Hordeolum) ร่วมกับมีเปลือกตาอักเสบ (Blepharitis) ควรแนะนำการทำความสะอาดขอบตาอย่างไร?",
+      "questionImage": "",
+      "answer": "เช็ดทำความสะอาดขอบตา (Lid scrub) ด้วยแชมพูเด็กเจือจางหรือน้ำยาล้างขอบตาเฉพาะหลังประคบอุ่น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::47",
+      "itemNo": "45",
+      "group": "13. Eye disorder",
+      "subTopic": "13.2 Hordeolum (ตากุ้งยิง)",
+      "track": "Clinic",
+      "question": "ความแตกต่างระหว่าง Hordeolum (ตากุ้งยิง) กับ Chalazion (ตาเป็นเม็ด/ซีสต์เปลือกตา) คืออะไร?",
+      "questionImage": "",
+      "answer": "• Hordeolum: ติดเชื้อเฉียบพลัน (<b style=\"color:#7c3aed;\"><i>S. aureus</i></b>) กดเจ็บ แดง บวม<br>• Chalazion: การอุดตันของต่อม Meibomian แบบเรื้อรัง มักไม่เจ็บ ไม่แดง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::48",
+      "itemNo": "46",
+      "group": "13. Eye disorder",
+      "subTopic": "13.3 Contact Lens (เลนส์สัมผัส)",
+      "track": "Clinic",
+      "question": "หากผู้ใส่คอนแทคเลนส์มีอาการตาแห้ง แนะนำให้น้ำตาเทียมชนิดใด?",
+      "questionImage": "",
+      "answer": "น้ำตาเทียมปราศจากสารกันเสีย (Preservative-free artificial tears — Single-dose unit) เพื่อไม่ให้ BAK สะสมบนเลนส์",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::49",
+      "itemNo": "47",
+      "group": "13. Eye disorder",
+      "subTopic": "13.3 Contact Lens (เลนส์สัมผัส)",
+      "track": "Clinic",
+      "question": "ข้อห้ามสำคัญเกี่ยวกับการใส่คอนแทคเลนส์ขณะนอนหลับหรือว่ายน้ำคืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใส่นอน (เว้นรุ่น Extended-wear) และห้ามใส่ว่ายน้ำ เพราะเพิ่มความเสี่ยงกระจกตาอักเสบติดเชื้อ (Pseudomonas, Acanthamoeba)",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "14. Oncologic": [
@@ -19510,6 +20086,114 @@ window.OFFLINE_CARDS = {
       "question": "สรุปเป้าหมายเวลาวิกฤตในการรักษา Febrile Neutropenia และ Spinal Cord Compression?",
       "questionImage": "",
       "answer": "Febrile Neutropenia: ต้องเริ่มฉีดยาปฏิชีวนะ Antipseudomonal ภายใน 60 นาที (Golden Hour)<br> Spinal Cord Compression: ต้องฉีด IV <b style=\"color:#0284c7;\">Dexamethasone</b> ทันที และทำ MRI ภายใน 24 ชั่วโมง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::138",
+      "itemNo": "136",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Osimertinib (3rd-gen EGFR-TKI) ใช้ในผู้ป่วยมะเร็งปอดชนิดใดและมีการกลายพันธุ์แบบใด?",
+      "questionImage": "",
+      "answer": "NSCLC ที่มีการกลายพันธุ์ EGFR T790M (หรือ Exon 19 deletion / L858R)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::139",
+      "itemNo": "137",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "อาการข้างเคียงที่พบบ่อยของยา EGFR-TKIs (Osimertinib, Erlotinib, Gefitinib) ต่อผิวหนังและทางเดินอาหารคืออะไร?",
+      "questionImage": "",
+      "answer": "ผื่นสิว (Acneiform rash), ผิวแห้ง, เล็บอักเสบ (Paronychia), แผลในปาก, และท้องเสีย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::140",
+      "itemNo": "138",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "กลไกของ Immune Checkpoint Inhibitors: Anti-CTLA-4 (Ipilimumab) vs Anti-PD-1/PD-L1 (Pembrolizumab/Nivolumab)?",
+      "questionImage": "",
+      "answer": "• Anti-CTLA-4: บล็อกที่ Priming phase ในต่อมน้ำเหลือง<br>• Anti-PD-1/PD-L1: บล็อกที่ Effector phase ที่เนื้อเยื่อมะเร็ง (ตรวจ PD-L1 TPS)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::141",
+      "itemNo": "139",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "Immune-related Adverse Events (irAEs) ที่เด่นใน Anti-CTLA-4 (Ipilimumab) vs Anti-PD-1 (Pembrolizumab)?",
+      "questionImage": "",
+      "answer": "• Anti-CTLA-4: Colitis/ท้องเสีย และ Hypophysitis (ต่อมใต้สมองอักเสบ)<br>• Anti-PD-1/PD-L1: Pneumonitis และ Thyroid dysfunction",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::142",
+      "itemNo": "140",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ความผิดปกติของระดับน้ำตาลจาก Immune Checkpoint Inhibitors (ICI-induced autoimmune diabetes) มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "พบไม่บ่อย แต่มักมาด้วยภาวะ DKA เฉียบพลัน และต้องฉีด Insulin ตลอดชีวิต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::143",
+      "itemNo": "141",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยาแก้พิษเฉพาะสำหรับภาวะ Cytokine Release Syndrome (CRS) จาก CAR-T cell หรือ Bispecific antibodies คือยาใด?",
+      "questionImage": "",
+      "answer": "Tocilizumab (Anti-IL-6 receptor) ± Corticosteroids",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::144",
+      "itemNo": "142",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Mesna ใช้ป้องกันพิษจากยาเคมีบำบัดตัวใด และออกฤทธิ์ด้วยกลไกใด?",
+      "questionImage": "",
+      "answer": "ป้องกัน Hemorrhagic cystitis จาก Cyclophosphamide และ Ifosfamide โดยจับกับ Acrolein ในกระเพาะปัสสาวะ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::145",
+      "itemNo": "143",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "บทบาทของ Leucovorin (Folinic acid) 2 แบบที่ตรงข้ามกันเมื่อใช้ร่วมกับ High-dose Methotrexate vs 5-FU คืออะไร?",
+      "questionImage": "",
+      "answer": "• กับ High-dose MTX: ลดพิษ (Rescue therapy) โดยเริ่มให้หลัง MTX 24 ชม.<br>• กับ 5-FU (เช่น mFOLFOX6): เพิ่มฤทธิ์ 5-FU โดยคงความเสถียรของ 5-FU–Thymidylate synthase complex",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::146",
+      "itemNo": "144",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Dexrazoxane ใช้ป้องกันพิษต่ออวัยวะใดจากยา Doxorubicin และต้องตรวจอะไรก่อนให้ Doxorubicin เสมอ?",
+      "questionImage": "",
+      "answer": "ป้องกัน Cardiotoxicity (จาก Free radical) — ต้องประเมิน LVEF (Echocardiogram/MUGA) ก่อนให้ยาเสมอ",
       "answerImage": "",
       "note": ""
     }
@@ -21386,6 +22070,54 @@ window.OFFLINE_CARDS = {
       "question": "สาร Metformin มีหมู่ฟังก์ชันใดเป็นโครงสร้างหลัก และเหตุใดจึงมีโอกาสเกิด Lactic acidosis ในผู้ป่วยไตวาย?",
       "questionImage": "",
       "answer": "เป็นกลุ่ม Biguanide (ไม่มีการเปลี่ยนแปลงที่ตับ ขับออกทางไต 100% ในรูปเดิม)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::39",
+      "itemNo": "37",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
+      "questionImage": "",
+      "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::40",
+      "itemNo": "38",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
+      "questionImage": "",
+      "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::41",
+      "itemNo": "39",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
+      "questionImage": "",
+      "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::42",
+      "itemNo": "40",
+      "group": "16. Others & Toxic",
+      "subTopic": "Toxicology & Poisoning",
+      "track": "Clinic",
+      "question": "เกณฑ์การให้เซรุ่มแก้พิษงู (Antivenom) ในผู้ป่วยถูกงูพิษกัด (เช่น งูเห่า งูแมวเซา งูกะปะ) ดูจากอะไร?",
+      "questionImage": "",
+      "answer": "ให้เมื่อมีอาการพิษทั่วร่างกาย (Systemic toxicity) เช่น หนังตาตก กล้ามเนื้ออ่อนแรง (Neurotoxic) หรือเลือดไม่แข็งตัว VCT &gt; 20 นาที / <b style=\"color:#dc2626;\">เกล็ดเลือดต่ำ</b> (Hematotoxic)",
       "answerImage": "",
       "note": ""
     }
@@ -25644,6 +26376,78 @@ window.OFFLINE_CARDS = {
       "answer": "Sodium saccharin (เกิดความไม่เข้ากันทางเคมี/กายภาพ)",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::113",
+      "itemNo": "111",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะการทดสอบ Stability ตาม ASEAN Guideline (Climatic Zone IVb สำหรับประเทศไทย) แบบ Long-term และ Accelerated คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Long-term: $30 \\pm 2^\\circ\\text{C} / 75 \\pm 5\\%\\text{ RH}$ (ส่งข้อมูลอย่างน้อย 12 เดือน)<br>• Accelerated: $40 \\pm 2^\\circ\\text{C} / 75 \\pm 5\\%\\text{ RH}$ (เก็บตัวอย่าง 0, 3, 6 เดือน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::114",
+      "itemNo": "112",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะทดสอบ Stability สำหรับยาที่ต้องเก็บในตู้เย็น (Refrigerator) และช่องแช่แข็ง (Freezer) ตาม ASEAN / ICH Q1A คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ตู้เย็น: Long-term $5 \\pm 3^\\circ\\text{C}$ | Accelerated $25 \\pm 2^\\circ\\text{C} / 60\\%\\text{ RH}$<br>• ช่องแช่แข็ง: Long-term $-20 \\pm 5^\\circ\\text{C}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::115",
+      "itemNo": "113",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะทดสอบ Stability สำหรับผลิตภัณฑ์ยาน้ำในภาชนะกึ่งซึมผ่าน (Semi-permeable container เช่น ขวด LDPE) เพื่อตรวจการสูญเสียน้ำคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Long-term: $30 \\pm 2^\\circ\\text{C} / 35 \\pm 5\\%\\text{ RH}$<br>• Accelerated: $40 \\pm 2^\\circ\\text{C} / \\text{NMT } 25\\%\\text{ RH}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::116",
+      "itemNo": "114",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "จำนวนรุ่นผลิต (Batches) ขั้นต่ำที่ต้องใช้ยื่นข้อมูล Stability สำหรับ NCE vs Generic (Conventional) vs Generic (Critical DF) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• NCE: 3 primary batches<br>• Generic (Conventional): 2 pilot batches<br>• Generic (Critical DF): 3 primary batches (ขนาด $\\geq 10\\%$ ของ Production batch หรือ 100,000 เม็ด)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::117",
+      "itemNo": "115",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เหตุการณ์ประวัติศาสตร์ปี 1938 &#039;Elixir of Death&#039; (Elixir sulfanilamide) ที่เป็นจุดเริ่มต้นของกฎหมาย GMP เกิดจากสารพิษใดในตำรับ?",
+      "questionImage": "",
+      "answer": "ใช้ Diethylene glycol (DEG) เป็นตัวทำละลาย ทำให้ผู้ป่วยเสียชีวิตจากไตวายเฉียบพลันกว่า 100 ราย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::118",
+      "itemNo": "116",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "โครงสร้างมาตรฐาน PIC/S GMP (ซึ่ง อย. ไทยเข้าเป็นสมาชิกในปี 2016) แบ่งเป็น Part I และ Part II สำหรับผลิตภัณฑ์ใดบ้าง?",
+      "questionImage": "",
+      "answer": "• Part I (9 บท): Medicinal Products (ยาสำเร็จรูป)<br>• Part II (20 บท): Active Pharmaceutical Ingredients (APIs / ตัวยาสำคัญ)",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "5. Pharmaceutical Calc": [
@@ -26594,7 +27398,7 @@ window.OFFLINE_CARDS = {
       "question": "Chipped edge จากรูปทรงเม็ด แก้อย่างไร — และ punch แบบเดียวกันนี้เป็นสาเหตุของ defect ใด",
       "questionImage": "",
       "answer": "เม็ดขอบคม → ใช้ concave/beveled-edge punch; แต่ deep concave/beveled เป็นสาเหตุของ capping (แก้ด้วย flat punch)",
-      "answerImage": "images/prod_tablet_defects_punch.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -28876,6 +29680,162 @@ window.OFFLINE_CARDS = {
       "question": "การสอดยาเหน็บทวารหนักมีข้อดีด้านเภสัชจลนศาสตร์อย่างไรเกี่ยวกับ First-pass metabolism?",
       "questionImage": "",
       "answer": "ยาที่ดูดซึมทาง Middle และ Inferior hemorrhoidal veins จะเข้าสู่ Systemic circulation โดยตรง ไม่ผ่านตับ (ลด First-pass effect ได้ ~50%)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::124",
+      "itemNo": "122",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.1 Solutions, Syrups & Elixirs",
+      "track": "Product",
+      "question": "คำอธิบายความสามารถในการละลายตาม USP: &#039;Freely soluble&#039;, &#039;Soluble&#039;, &#039;Slightly soluble&#039;, และ &#039;Practically insoluble&#039; ใช้ตัวทำละลายกี่ส่วนต่อตัวถูกละลาย 1 ส่วน?",
+      "questionImage": "",
+      "answer": "• Freely soluble: 1–10 ส่วน<br>• Soluble: 10–30 ส่วน<br>• Slightly soluble: 100–1,000 ส่วน<br>• Practically insoluble: &gt; 10,000 ส่วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::125",
+      "itemNo": "123",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.1 Solutions, Syrups & Elixirs",
+      "track": "Product",
+      "question": "ความแตกต่างระหว่าง &#039;Salting out effect&#039; และ &#039;Blending effect&#039; เมื่อเติมสารที่ 3 ลงในของเหลวผสม 2 ชนิดคืออะไร?",
+      "questionImage": "",
+      "answer": "• Salting out: สารที่ 3 ละลายได้ในของเหลวเพียงชนิดเดียว ทำให้ของเหลวทั้งสองแยกชั้น<br>• Blending effect: สารที่ 3 ละลายได้ในของเหลวทั้งสองเท่าๆ กัน ช่วยให้ผสมเข้ากันได้ดีขึ้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::126",
+      "itemNo": "124",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.2 Suspensions",
+      "track": "Product",
+      "question": "ขนาดอนุภาคของแข็งใน Suspension ที่เหมาะสมสำหรับยารับประทาน, ยาตา, และยาฉีดคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ยารับประทานทั่วไป: $0.5 - 5\\ \\mu\\text{m}$ (Flocculated particle $50 - 100\\ \\mu\\text{m}$)<br>• ยาตา: $1 - 5\\ \\mu\\text{m}$<br>• ยาฉีด: $&lt; 5\\ \\mu\\text{m}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::127",
+      "itemNo": "125",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.2 Suspensions",
+      "track": "Product",
+      "question": "Reconstitutable Suspension (ผงแห้งสำหรับเตรียมยาน้ำแขวนตะกอน) มีอายุเก็บในสภาพผงแห้งและหลังผสมน้ำแล้วประมาณกี่วัน?",
+      "questionImage": "",
+      "answer": "• ผงแห้ง: ประมาณ 2 ปี<br>• หลังผสมน้ำกระสายยา: เก็บในตู้เย็นได้นาน 14 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::128",
+      "itemNo": "126",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.4 Gels",
+      "track": "Product",
+      "question": "กลไกการเกิดเจลของ Sodium Alginate เมื่อสัมผัสกับแคลเซียมไอออน ($Ca^{2+}$) เรียกว่าโมเดลอะไร?",
+      "questionImage": "",
+      "answer": "Egg-box model (หมู่ $\\alpha$-L-guluronic acid จับกับ $Ca^{2+}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::129",
+      "itemNo": "127",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.4 Gels",
+      "track": "Product",
+      "question": "Unna&#039;s Paste / Unna&#039;s Boot ที่ใช้พันแผลเรื้อรังและแผลหลอดเลือดดำที่ขาประกอบด้วยสารใดบ้าง?",
+      "questionImage": "",
+      "answer": "Zinc oxide + Calamine + Gelatin (Zinc gelatin jelly)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::130",
+      "itemNo": "128",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.5 Creams & Ointments",
+      "track": "Product",
+      "question": "ในการเตรียม Vanishing Cream (In-situ soap กับ Stearic acid XXX) ด่าง NaOH, KOH, และ Triethanolamine ให้เนื้อครีมต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• NaOH: ครีมแข็ง หยาบ ด้าน<br>• KOH: ครีมนุ่ม ข้นปานกลาง เป็นประกายเงา<br>• Triethanolamine (TEA): ครีมนุ่มความหนืดต่ำ เป็นประกายมุกสวย ระคายเคืองน้อย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::131",
+      "itemNo": "129",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.5 Creams & Ointments",
+      "track": "Product",
+      "question": "เกณฑ์การตรวจสอบคุณภาพตาม USP สำหรับ Semisolid Dosage Forms (Assay และ Microbial limits) กำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "• Assay: 90–115% ของปริมาณที่ระบุบนฉลาก<br>• Microbial limits: ต้องไม่พบ <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ <b style=\"color:#7c3aed;\"><i>S. aureus</i></b> (ถ้ายาเหน็บ/ช่องคลอดต้องตรวจ Yeasts &amp; Molds ด้วย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::132",
+      "itemNo": "130",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "น้ำหนักมาตรฐานของยาเหน็บทวารหนัก (Rectal), ช่องคลอด (Vaginal pessaries), และท่อปัสสาวะ (Urethral bougies) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Rectal: 1–2 g<br>• Vaginal: 2–5 g<br>• Urethral: 2–4 g",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::133",
+      "itemNo": "131",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "หลักการเลือก Suppository Base ให้ปลดปล่อยยาได้ดีที่สุด (Fatty base vs Water-miscible base) คืออย่างไร?",
+      "questionImage": "",
+      "answer": "เลือกตรงข้ามกับคุณสมบัติของยา: ยาชอบไขมัน (Lipophilic) $\\rightarrow$ ใช้ Water-miscible base; ยาชอบน้ำ (Hydrophilic) $\\rightarrow$ ใช้ Fatty base",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::134",
+      "itemNo": "132",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "Water-dispersible Suppository Bases (เช่น Tween 61, Tween 60, Myrj 52) ปลดปล่อยยาด้วยกลไกใด?",
+      "questionImage": "",
+      "answer": "Nonionic surfactant ดูดซับน้ำแล้วพองตัวแตกกระจาย (Swell &amp; disintegrate) หรือหลอมละลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::135",
+      "itemNo": "133",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "ในการเตรียมยาเหน็บด้วยวิธีหลอมเท (Fusion) เหตุใดต้องเทลง Mold ตอนใกล้แข็งตัว (Congeal) และเทให้เกินพิมพ์เล็กน้อย?",
+      "questionImage": "",
+      "answer": "1. คนจนใกล้ Congeal เพื่อป้องกันผงยาตกตะกอนก้นแท่งและลดการหดตัวเป็นรู<br>2. เทเป็นสายให้เต็ม/เกินพิมพ์เพื่อป้องกันรอยชั้น (Layering) และฟองอากาศ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::136",
+      "itemNo": "134",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "โดยทั่วไปหากตัวยาสำคัญในยาเหน็บ 2 g มีปริมาณไม่เกินกี่มิลลิกรัมต่อแท่งจึงสามารถอนุโลมไม่ต้องคิด Displacement Value?",
+      "questionImage": "",
+      "answer": "$\\leq 100\\text{ mg}$ ต่อแท่ง (2 g)",
       "answerImage": "",
       "note": ""
     }
@@ -31392,6 +32352,54 @@ window.OFFLINE_CARDS = {
       "answer": "น้ำตาล (เช่น Sucrose, Trehalose), กรดอะมิโน (เช่น Glycine, Histidine), และ Surfactant ความเข้มข้นต่ำ (Polysorbate 20/80)",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "10. Biotech Products::62",
+      "itemNo": "60",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "แนวทาง ICH Q6B กำหนดหัวข้อ Specification หลักของยาชีววัตถุ (Biologics) กี่ด้านหลัก?",
+      "questionImage": "",
+      "answer": "1. Appearance<br>2. Identity (Peptide mapping, HOS)<br>3. Purity &amp; Impurities (HMW aggregates, LMW fragments, HCP/DNA)<br>4. Potency (Bioassay)<br>5. Quantity (Protein content)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::63",
+      "itemNo": "61",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Charge Variants ของโปรตีนในยาชีววัตถุนิยมใช้เทคนิคใด 2 เทคนิค?",
+      "questionImage": "",
+      "answer": "1. Ion-Exchange Chromatography (IEX-UV)<br>2. Capillary Isoelectric Focusing (CIEF / IEF — แยกตามค่า $pI$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::64",
+      "itemNo": "62",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การเกิด Deamidation หรือการมี Sialic acid เพิ่มขึ้นบนโปรตีน จะทำให้เกิด Charge variant ชนิดใดและค่า $pI$ เปลี่ยนอย่างไร?",
+      "questionImage": "",
+      "answer": "เกิด Acidic variants (ประจุลบเพิ่มขึ้น) ทำให้ค่า $pI$ ลดลง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::65",
+      "itemNo": "63",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Size Variants (เช่น Aggregates / HMW และ Fragments / LMW) ของยาชีววัตถุนิยมใช้เทคนิคใด?",
+      "questionImage": "",
+      "answer": "Size-Exclusion Chromatography (SEC-HPLC) และ Capillary Electrophoresis-SDS (CE-SDS)",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "11. Herbal Products": [
@@ -33750,6 +34758,888 @@ window.OFFLINE_CARDS = {
       "answer": "จะใช้ความรู้ความสามารถเพื่อประโยชน์และความปลอดภัยด้านสุขภาพของเพื่อนมนุษย์<br> ด้วยความซื่อสัตย์สุจริต มีคุณธรรม และรักษาเกียรติแห่งวิชาชีพเภสัชกรรมตลอดไป",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "1.Law Ethics::103",
+      "itemNo": "101",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "ตาม พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 ใบรับจดแจ้งเครื่องสำอางมีอายุกี่ปี และขอผ่อนผันหลังสิ้นอายุได้ไม่เกินกี่เดือน?",
+      "questionImage": "",
+      "answer": "มีอายุ 3 ปี นับแต่วันที่ออก (มาตรา 15) — ขอผ่อนผันต่ออายุได้กรณีสิ้นอายุไม่เกิน 1 เดือน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::104",
+      "itemNo": "102",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "การขายเครื่องสำอางปลีกในร้านค้า/ร้านยา ต้องขอ &#039;ใบอนุญาตขายเครื่องสำอาง&#039; ตาม พ.ร.บ. เครื่องสำอาง 2558 หรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ต้องขอใบอนุญาตขาย แต่ห้ามขายเครื่องสำอางที่ไม่ได้จดแจ้ง ไม่มีฉลาก/ฉลากไม่ถูกต้อง หรือหมดอายุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::105",
+      "itemNo": "103",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "การโฆษณาเครื่องสำอางตาม พ.ร.บ. เครื่องสำอาง 2558 ต้องขออนุญาตโฆษณาล่วงหน้าหรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ต้องขออนุญาตโฆษณาล่วงหน้า แต่ห้ามใช้ข้อความเท็จ เกินความจริง ก่อความเข้าใจผิด หรืออ้างสรรพคุณรักษาโรค (มาตรา 41)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::106",
+      "itemNo": "104",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "เครื่องสำอางนำเข้าต้องมีฉลากภาษาไทยตั้งแต่ตอนนำเข้าที่ด่านศุลกากรหรือไม่?",
+      "questionImage": "",
+      "answer": "ยกเว้นไม่ต้องติดฉลากไทยขณะนำเข้าที่ด่าน แต่ต้องจัดทำฉลากภาษาไทยให้ครบถ้วนก่อนนำออกขาย (มาตรา 22)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::107",
+      "itemNo": "105",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "กรณีใดบ้างที่ได้รับยกเว้นไม่ต้องจดแจ้งเครื่องสำอางตามมาตรา 16?",
+      "questionImage": "",
+      "answer": "ผลิตหรือนำเข้าเพื่อเป็นตัวอย่าง จัดนิทรรศการ หรือเพื่อการศึกษาวิจัยทางวิชาการ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::108",
+      "itemNo": "106",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "โทษกรณีผลิต/นำเข้าเครื่องสำอางที่ถูกเพิกถอนการจดแจ้ง (ม.82) vs ฉลากไม่ถูกต้อง (ม.22) ต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• ถูกเพิกถอน (ม.82): ผลิต/นำเข้า จำคุกไม่เกิน 5 ปี และปรับไม่เกิน 500,000 บาท (ขาย: 3 ปี / 300,000 บาท)<br>• ฉลากผิด (ม.22): ผลิต/นำเข้า จำคุกไม่เกิน 6 เดือน หรือปรับไม่เกิน 50,000 บาท (ขาย: 3 เดือน / 30,000 บาท)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::109",
+      "itemNo": "107",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "ใบอนุญาตประกอบวิชาชีพเภสัชกรรมมีอายุกี่ปี และยื่นขอต่ออายุล่วงหน้าได้ภายในกี่วันก่อนหมดอายุ?",
+      "questionImage": "",
+      "answer": "มีอายุ 5 ปี นับแต่วันที่ออกใบอนุญาต (มาตรา 31) และยื่นขอต่ออายุล่วงหน้าได้ภายใน 180 วันก่อนหมดอายุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::110",
+      "itemNo": "108",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "เกณฑ์หน่วยกิตการศึกษาต่อเนื่องทางเภสัชศาสตร์ (CPE) สำหรับต่ออายุใบอนุญาตคือเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องเก็บไม่น้อยกว่า 10 หน่วยกิต/ปี (หากขาดปรับ 2 เท่าของจำนวนที่ขาด) และรวมไม่น้อยกว่า 100 หน่วยกิตในรอบ 5 ปี",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::111",
+      "itemNo": "109",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "เมื่อผู้ประกอบวิชาชีพขาดจากสมาชิกภาพสภาเภสัชกรรม ต้องส่งคืนใบอนุญาตต่อเลขาธิการภายในกี่วัน?",
+      "questionImage": "",
+      "answer": "ภายใน 15 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::112",
+      "itemNo": "110",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "บทลงโทษทางจรรยาบรรณของสภาเภสัชกรรม 5 ระดับ เรียงจากเบาไปหนักมีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ยกข้อกล่าวหา<br>2. ว่ากล่าวตักเตือน<br>3. ภาคทัณฑ์<br>4. พักใช้ใบอนุญาต (ไม่เกิน 2 ปี)<br>5. เพิกถอนใบอนุญาต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::113",
+      "itemNo": "111",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "สภาเภสัชกรรมมีอำนาจสั่งพักใช้ใบอนุญาตประกอบวิชาชีพได้นานสูงสุดกี่ปี และหากฝ่าฝืนขณะถูกพักใช้จะได้รับโทษใด?",
+      "questionImage": "",
+      "answer": "สั่งพักใช้ได้ไม่เกิน 2 ปี — หากฝ่าฝืนประกอบวิชาชีพขณะถูกพักใช้ จะถูกสั่งเพิกถอนใบอนุญาต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::114",
+      "itemNo": "112",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "ผู้ที่ถูกสั่ง &#039;เพิกถอนใบอนุญาต&#039; ประกอบวิชาชีพเภสัชกรรม สามารถยื่นขอรับใบอนุญาตใหม่อีกได้เมื่อพ้นกี่ปี?",
+      "questionImage": "",
+      "answer": "เมื่อพ้น 2 ปี นับแต่วันที่ถูกสั่งเพิกถอน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::115",
+      "itemNo": "113",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "คำสั่งพักใช้หรือเพิกถอนใบอนุญาตของคณะกรรมการสภาเภสัชกรรมต้องได้รับความเห็นชอบจากใคร และผู้ถูกกล่าวหาอุทธรณ์ต่อศาลใด?",
+      "questionImage": "",
+      "answer": "ต้องได้รับความเห็นชอบจาก สภานายกพิเศษ และสามารถอุทธรณ์คำสั่งต่อ ศาลปกครอง ได้",
+      "answerImage": "",
+      "note": ""
+    }
+  ],
+  "2. Health Systems & Policy": [
+    {
+      "id": "2. Health Systems & Policy::3",
+      "itemNo": "1",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "หน่วยงานที่ดูแลและสายด่วนของ 3 กองทุนสุขภาพหลัก (UC, ประกันสังคม, ข้าราชการ) คือหน่วยงานใดบ้าง?",
+      "questionImage": "",
+      "answer": "• บัตรทอง (UC): สปสช. (สายด่วน 1330)<br>• ประกันสังคม (SSS): สปส. กระทรวงแรงงาน (สายด่วน 1506)<br>• ข้าราชการ (CSMBS): กรมบัญชีกลาง กระทรวงการคลัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::4",
+      "itemNo": "2",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บุตรของข้าราชการได้รับสิทธิสวัสดิการข้าราชการ (CSMBS) กี่คน และอายุไม่เกินกี่ปี (ถ้าเกินจะย้ายไปสิทธิใด)?",
+      "questionImage": "",
+      "answer": "คุ้มครองบุตรไม่เกิน 3 คน และอายุต่ำกว่า 20 ปี — บุตรคนที่ 4 ขึ้นไปหรืออายุ 20 ปีขึ้นไปจะใช้สิทธิบัตรทอง (UC)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::5",
+      "itemNo": "3",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "กองทุนสุขภาพใดที่มีค่าใช้จ่ายต่อหัวสูงสุดในระบบ (ประมาณ 18,000 บาท/คน/ปี) และใช้หน่วยบริการหลักแบบใด?",
+      "questionImage": "",
+      "answer": "สิทธิสวัสดิการข้าราชการ (CSMBS) — ใช้โรงพยาบาลของรัฐ (UC ~4,900 บ./ปี, SSS ~3,800 บ./ปี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::6",
+      "itemNo": "4",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "เกณฑ์โรงพยาบาลคู่สัญญาของสิทธิประกันสังคม (SSS) ต้องมีขนาดกี่เตียงขึ้นไป และหากเจ็บป่วยจากการทำงานใช้กฎหมายใด?",
+      "questionImage": "",
+      "answer": "โรงพยาบาลขนาด &gt; 100 เตียงขึ้นไป — หากเจ็บป่วย/บาดเจ็บจากการทำงานใช้ พ.ร.บ.กองทุนเงินทดแทน พ.ศ. 2537",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::7",
+      "itemNo": "5",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "อัตราเงินสมทบประกันสังคม มาตรา 33 (ลูกจ้าง, นายจ้าง, รัฐบาล) คิดกี่เปอร์เซ็นต์ และจากฐานเงินเดือนสูงสุดเท่าใด?",
+      "questionImage": "",
+      "answer": "ลูกจ้าง 5%, นายจ้าง 5%, รัฐบาล 2.75% (คำนวณจากฐานเงินเดือนไม่เกิน 15,000 บาท)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::8",
+      "itemNo": "6",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "ในโครงการ &#039;30 บาทรักษาทุกที่&#039; ร้านยาคุณภาพให้บริการดูแลเจ็บป่วยเล็กน้อย (Common illnesses) ครอบคลุมกี่กลุ่มอาการ?",
+      "questionImage": "",
+      "answer": "32 กลุ่มอาการ (เช่น ไข้ ไอ เจ็บคอ ท้องเสีย ปวดข้อ ผื่นคัน) และสิทธิ Cancer Anywhere ไม่ต้องใช้ใบส่งตัว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::9",
+      "itemNo": "7",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "สิทธิประโยชน์ค่าคลอดบุตรเหมาจ่ายของประกันสังคม (SSS) ปัจจุบันจ่ายครั้งละกี่บาท และจำกัดจำนวนครั้งหรือไม่?",
+      "questionImage": "",
+      "answer": "เหมาจ่าย 13,000 บาทต่อครั้ง โดยไม่จำกัดจำนวนครั้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::10",
+      "itemNo": "8",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ (NLEM) บัญชี ก และ บัญชี ข แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี ก: ยามาตรฐานที่ควรเลือกใช้เป็นอันดับแรก (<b style=\"color:#16a34a;\">First-line</b>)<br>• บัญชี ข: ใช้เมื่อใช้ยาในบัญชี ก ไม่ได้, ไม่ได้ผล, หรือใช้แทนตามความจำเป็น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::11",
+      "itemNo": "9",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ บัญชี ค และ บัญชี ง แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี ค: ยาใช้เฉพาะทางโดยผู้ชำนาญ มีมาตรการกำกับการใช้เพื่อลดพิษ/เชื้อดื้อยา<br>• บัญชี ง: ยามีหลายข้อบ่งใช้หรือราคาแพง จึงต้องระบุข้อบ่งใช้และเงื่อนไขการสั่งใช้กำกับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::12",
+      "itemNo": "10",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ บัญชี จ(1) และ บัญชี จ(2) แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี จ(1): ยาภายใต้โครงการพิเศษที่มีหน่วยงานติดตามประเมินผล<br>• บัญชี จ(2): ยาจำเป็นเฉพาะผู้ป่วยที่มีกลไกกลางพิเศษกำกับการใช้ร่วมกันทั้ง 3 กองทุน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::13",
+      "itemNo": "11",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "รหัสบัญชียา &#039;บัญชี น&#039; และ &#039;บัญชี ส&#039; ในระบบโรงพยาบาลหมายถึงยาใด?",
+      "questionImage": "",
+      "answer": "• บัญชี น: ยานอกบัญชียาหลักแห่งชาติ<br>• บัญชี ส: ยาสมุนไพรในบัญชียาหลักแห่งชาติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::14",
+      "itemNo": "12",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กุญแจสำคัญ 6 ประการของ RDU Hospital (&#039;PLEASE&#039;) ตัวอักษร P, L, E ย่อมาจากอะไร?",
+      "questionImage": "",
+      "answer": "• P: PTC strengthening (คณะกรรมการเภสัชกรรมและการบำบัด)<br>• L: Labeling &amp; leaflet (ฉลากยา/ฉลากเสริม 13 กลุ่มยา)<br>• E: Essential RDU tools (แนวทางรักษา/เภสัชตำรับ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::15",
+      "itemNo": "13",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กุญแจสำคัญ 6 ประการของ RDU Hospital (&#039;PLEASE&#039;) ตัวอักษร A, S, E ย่อมาจากอะไร?",
+      "questionImage": "",
+      "answer": "• A: Awareness for RDU<br>• S: Special population care (ผู้สูงอายุ เด็ก ตั้งครรภ์ ให้นมบุตร ตับ ไต)<br>• E: Ethics in prescription",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::16",
+      "itemNo": "14",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กลุ่มประชากรพิเศษ 6 กลุ่มในกุญแจ &#039;S&#039; (Special population care) ของ RDU Hospital มีกลุ่มใดบ้าง?",
+      "questionImage": "",
+      "answer": "1. ผู้สูงอายุ 2. เด็ก 3. หญิงมีครรภ์ 4. หญิงให้นมบุตร 5. ผู้ป่วยโรคตับ 6. ผู้ป่วยโรคไตเรื้อรัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::17",
+      "itemNo": "15",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ตัวชี้วัด RDU Hospital Manual กำหนดอัตราการใช้ยาปฏิชีวนะในโรคติดเชื้อทางเดินหายใจ (URI) ไม่เกินร้อยละเท่าใด?",
+      "questionImage": "",
+      "answer": "ไม่เกินร้อยละ 20 (≤ 20%)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::18",
+      "itemNo": "16",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "โครงการ Antibiotics Smart Use (ASU) มุ่งลดการใช้ยาปฏิชีวนะใน 3 กลุ่มโรคใด?",
+      "questionImage": "",
+      "answer": "1. โรคติดเชื้อทางเดินหายใจส่วนบน (URI / หวัด-เจ็บคอ)<br>2. โรคอุจจาระร่วงเฉียบพลัน (Acute diarrhea)<br>3. บาดแผลสดจากอุบัติเหตุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::19",
+      "itemNo": "17",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "เกณฑ์ Centor Criteria 4 ข้อสำหรับประเมินคออักเสบจาก Group A Strep (GAS) มีอะไรบ้าง และจ่ายยาปฏิชีวนะที่กี่คะแนน?",
+      "questionImage": "",
+      "answer": "1. ไข้ &gt; 38°C 2. ไม่ไอ 3. ต่อมน้ำเหลืองที่คอโต/กดเจ็บ 4. ทอนซิลบวมแดง/มีจุดหนอง — จ่ายยาเมื่อได้ ≥ 3 คะแนน (0–2 คะแนนไม่จ่าย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::20",
+      "itemNo": "18",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "หากสงสัยคออักเสบจากเชื้อ GAS สามารถชะลอการเริ่มยาปฏิชีวนะได้นานที่สุดกี่วันหลังเริ่มมีอาการเพื่อป้องกันไข้รูมาติก?",
+      "questionImage": "",
+      "answer": "ชะลอได้ถึง 9 วัน หลังเริ่มอาการ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::21",
+      "itemNo": "19",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ผู้ป่วยอุจจาระร่วงเฉียบพลัน (Acute diarrhea) กี่เปอร์เซ็นต์หายเองได้โดยไม่ต้องใช้ยาปฏิชีวนะ และกรณีใดจึงพิจารณาให้ยา?",
+      "questionImage": "",
+      "answer": "&gt; 90% หายเองใน 3–4 วัน (เน้น ORS) — ให้ยาเฉพาะรายรุนแรง ถ่ายเป็นมูกเลือด ไข้สูง หรือภูมิคุ้มกันต่ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::22",
+      "itemNo": "20",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "บาดแผลสดจากอุบัติเหตุลักษณะใดบ้างที่ &#039;เสี่ยงสูง&#039; และควรพิจารณาให้ยาปฏิชีวนะป้องกัน?",
+      "questionImage": "",
+      "answer": "แผลสกปรก/มีเนื้อตาย, ยาว &gt; 5 ซม., แผลที่เท้า, ถูกทิ่มตำเป็นรู, รักษาช้ากว่า 6 ชม., แผลบดอัด, หรือภูมิคุ้มกันต่ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::23",
+      "itemNo": "21",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ความแตกต่างระหว่าง High-Alert Drugs (HAD) กับ LASA (Look-Alike Sound-Alike) คืออะไร?",
+      "questionImage": "",
+      "answer": "• HAD: ยาที่มีความเสี่ยงสูงต่อการเกิดอันตรายรุนแรงหากใช้ผิดพลาด (เช่น Warfarin, Insulin, KCl, Chemotherapy)<br>• LASA: ยาที่ชื่อพ้องหรือรูปลักษณ์คล้ายกัน (ใช้ Tall Man Lettering ลดความคลาดเคลื่อน)",
+      "answerImage": "",
+      "note": ""
+    }
+  ],
+  "3. Pharmacoeconomics": [
+    {
+      "id": "3. Pharmacoeconomics::3",
+      "itemNo": "1",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "ต้นทุนทางเศรษฐศาสตร์ 4 ประเภท มีอะไรบ้าง (เช่น ค่ายา, ค่าเดินทาง, การขาดงาน, ความเจ็บปวด)?",
+      "questionImage": "",
+      "answer": "1. Direct medical (ค่ายา/แล็บ/ห้อง)<br>2. Direct non-medical (ค่าเดินทาง/อาหาร/ผู้ดูแล)<br>3. Indirect (สูญเสียผลิตภาพ/ขาดงาน)<br>4. Intangible (ความเจ็บปวด/ทุกข์ทรมาน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::4",
+      "itemNo": "2",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "มุมมอง &#039;Payer&#039; (ผู้จ่ายเงิน/กองทุน) vs &#039;Societal&#039; (สังคม) คิดต้นทุนประเภทใดบ้าง?",
+      "questionImage": "",
+      "answer": "• Payer: คิดเฉพาะ Direct medical cost เท่านั้น<br>• Societal / Patient: รวมต้นทุนทั้ง 4 ประเภท (ครอบคลุมกว้างที่สุด)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::5",
+      "itemNo": "3",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Minimization Analysis (CMA) ใช้เมื่อใด และมีเกณฑ์ตัดสินใจอย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้เมื่อผลลัพธ์ทางคลินิกของทั้งสองทางเลือก &#039;เท่าเทียมกันทุกด้าน&#039; — เลือกทางเลือกที่ต้นทุนต่ำที่สุด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::6",
+      "itemNo": "4",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Effectiveness Analysis (CEA) วัดผลลัพธ์ (Outcome) ในหน่วยใด?",
+      "questionImage": "",
+      "answer": "หน่วยธรรมชาติ (Natural units) เช่น mmHg ที่ลดลง, จำนวนรายที่หายจากโรค, ปีชีวิตที่เพิ่มขึ้น (LYG)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::7",
+      "itemNo": "5",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Utility Analysis (CUA) วัดผลลัพธ์ในหน่วยใด?",
+      "questionImage": "",
+      "answer": "QALYs (Quality-Adjusted Life Years / ปีสุขภาวะ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::8",
+      "itemNo": "6",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Benefit Analysis (CBA) วัดผลลัพธ์ในหน่วยใด และใช้เกณฑ์ใดตัดสินว่าคุ้มค่า?",
+      "questionImage": "",
+      "answer": "แปลงผลลัพธ์เป็น &#039;หน่วยเงิน&#039; — คุ้มค่าเมื่อ B/C ratio &gt; 1 หรือ Net Benefit (Benefit - Cost) &gt; 0",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::9",
+      "itemNo": "7",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "ความแตกต่างหลักระหว่าง CUA และ CBA ในการเปรียบเทียบโครงการต่างโรคกันคืออะไร?",
+      "questionImage": "",
+      "answer": "CBA แปลงผลลัพธ์เป็นเงินจึงเปรียบเทียบโครงการนอกสาธารณสุขได้ด้วย ส่วน CUA ใช้ QALYs เปรียบเทียบข้ามโรคในระบบสุขภาพได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::10",
+      "itemNo": "8",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "สูตรคำนวณ Incremental Cost-Effectiveness Ratio (ICER) คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\text{ICER} = \\frac{\\text{Cost}_{\\text{new}} - \\text{Cost}_{\\text{old}}}{\\text{Effect}_{\\text{new}} - \\text{Effect}_{\\text{old}}} = \\frac{\\Delta C}{\\Delta E}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::11",
+      "itemNo": "9",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "ใน Cost-Effectiveness Plane หากยาใหม่มี &#039;ต้นทุนลดลง และประสิทธิผลเพิ่มขึ้น&#039; (ICER ติดลบ) เรียกว่าอะไร?",
+      "questionImage": "",
+      "answer": "Dominance (Dominant) — คุ้มค่าแน่นอน ไม่ต้องเทียบกับเกณฑ์ WTP",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::12",
+      "itemNo": "10",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "ใน Cost-Effectiveness Plane หากยาใหม่มี &#039;ต้นทุนเพิ่มขึ้น แต่ประสิทธิผลลดลง&#039; เรียกว่าอะไร?",
+      "questionImage": "",
+      "answer": "Dominated — ไม่คุ้มค่าแน่นอน ควรตัดทิ้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::13",
+      "itemNo": "11",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "เกณฑ์ความเต็มใจจ่ายสูงสุด (Willingness to Pay: WTP) ของประเทศไทยสำหรับการพิจารณายาเข้าบัญชียาหลักแห่งชาติคือเท่าใด?",
+      "questionImage": "",
+      "answer": "160,000 บาท/QALY (หาก ICER &lt; 160,000 บาท/QALY ถือว่าคุ้มค่า)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::14",
+      "itemNo": "12",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "สูตรคำนวณ QALY คืออะไร และค่า Utility มีช่วงตั้งแต่เท่าใดถึงเท่าใด?",
+      "questionImage": "",
+      "answer": "$\\text{QALY} = \\text{Utility} \\times \\text{Life years}$ โดย Utility มีค่า 0 (เสียชีวิต) ถึง 1 (สุขภาพสมบูรณ์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::15",
+      "itemNo": "13",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "โจทย์: ผู้ป่วยมีชีวิตอยู่ 8.4 เดือน ด้วยค่า Utility = 0.8 จะได้ค่า QALY เท่ากับเท่าใด?",
+      "questionImage": "",
+      "answer": "แปลงเป็นปี: $\\frac{8.4}{12} = 0.7\\text{ ปี} \\implies \\text{QALY} = 0.7 \\times 0.8 = 0.56$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::16",
+      "itemNo": "14",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "วิธีวัดค่า Utility แบบทางตรง (Direct) vs ทางอ้อม (Indirect) มีเครื่องมือใดบ้าง?",
+      "questionImage": "",
+      "answer": "• ทางตรง: Visual Analog Scale (VAS), Time Trade-Off (TTO), Standard Gamble (SG)<br>• ทางอ้อม: EQ-5D (นิยมในไทย), SF-6D, HUI",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::17",
+      "itemNo": "15",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "เหตุใดต้นทุนและผลลัพธ์ทางสุขภาพที่เกิดขึ้นตั้งแต่ปีที่ 2 เป็นต้นไปจึงต้องทำการ &#039;Discounting&#039;?",
+      "questionImage": "",
+      "answer": "เพื่อปรับมูลค่าในอนาคตให้เป็นมูลค่าปัจจุบัน (Present Value) เพราะคนนิยมรับประโยชน์วันนี้มากกว่าอนาคต (ไทยนิยมใช้ 3% ต่อปี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::18",
+      "itemNo": "16",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "Sensitivity Analysis ในงานวิจัยทางเภสัชเศรษฐศาสตร์ทำไปเพื่ออะไร?",
+      "questionImage": "",
+      "answer": "ทดสอบความมั่นคงของผลลัพธ์ (ICER) เมื่อเปลี่ยนค่าตัวแปรสำคัญที่มีความไม่แน่นอน (เช่น ราคายา ค่า Utility)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::19",
+      "itemNo": "17",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "Budget Impact Analysis (BIA) แตกต่างจาก Cost-Effectiveness Analysis (CUA) อย่างไร?",
+      "questionImage": "",
+      "answer": "CUA ดู &#039;ความคุ้มค่า&#039; (ICER เทียบ 160,000 บ./QALY) ส่วน BIA ดู &#039;ความสามารถในการจ่าย/ภาระงบประมาณรวม&#039; ของกองทุนในระยะ 1–5 ปี",
+      "answerImage": "",
+      "note": ""
+    }
+  ],
+  "4. Research & Biostats": [
+    {
+      "id": "4. Research & Biostats::3",
+      "itemNo": "1",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การวิจัยแบบใดเป็น Gold Standard (หลักฐานน่าเชื่อถือสูงสุดแบบเดี่ยว) สำหรับคำถามด้านการรักษา (Therapy)?",
+      "questionImage": "",
+      "answer": "Randomized Controlled Trial (RCT) เพราะการสุ่มช่วยลด Selection bias และทำให้น้ำหนักตัวแปรพื้นฐานสมดุล",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::4",
+      "itemNo": "2",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การวิเคราะห์แบบ Intention-to-Treat (ITT) กับ Per-Protocol (PP) ใน RCT ต่างกันอย่างไร และใช้กับ Trial แบบใด?",
+      "questionImage": "",
+      "answer": "• ITT: วิเคราะห์ทุกคนที่ถูกสุ่ม (คง Randomization) — เหมาะกับ Superiority trial (เกณฑ์ Dropout $\\leq 20\\%$)<br>• PP: วิเคราะห์เฉพาะผู้ทำตามแผนครบ — เหมาะกับ Non-inferiority trial",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::5",
+      "itemNo": "3",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบ Cohort Study แบ่งกลุ่มเริ่มต้นอย่างไร และใช้ค่าสถิติความสัมพันธ์ใด?",
+      "questionImage": "",
+      "answer": "แบ่งตามการสัมผัสปัจจัยเสี่ยง (Exposure vs No Exposure) แล้วติดตามไปข้างหน้า — ใช้ค่า Relative Risk (RR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::6",
+      "itemNo": "4",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบ Case-Control Study แบ่งกลุ่มเริ่มต้นอย่างไร และใช้ค่าสถิติความสัมพันธ์ใด?",
+      "questionImage": "",
+      "answer": "แบ่งตามการเกิดโรค (Cases vs Controls) แล้วย้อนหลังดูประวัติสัมผัสปัจจัยเสี่ยง — ใช้ค่า Odds Ratio (OR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::7",
+      "itemNo": "5",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบใดเหมาะที่สุดสำหรับ &#039;โรคที่พบน้อย (Rare disease)&#039; หรือโรคที่มีระยะฟักตัวยาวนาน?",
+      "questionImage": "",
+      "answer": "Case-Control Study (ประหยัดเวลาและค่าใช้จ่าย แต่ระวัง Recall bias)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::8",
+      "itemNo": "6",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "Cross-Sectional Study (การศึกษา ณ จุดเวลาเดียว) สามารถบอกค่าความชุกหรืออุบัติการณ์ของโรคได้ และบอกเหตุ-ผลได้หรือไม่?",
+      "questionImage": "",
+      "answer": "บอกได้เฉพาะความชุก (Prevalence) — ไม่สามารถสรุปความเป็นเหตุเป็นผล (Temporal relationship) ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::9",
+      "itemNo": "7",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "ใน Meta-analysis ค่า Heterogeneity ($I^2$) &gt; 50% และ &gt; 75% บ่งชี้ว่าอย่างไร?",
+      "questionImage": "",
+      "answer": "• $I^2 &gt; 50\\%$: มีความแตกต่างระหว่างการศึกษาอย่างมีนัยสำคัญ (ใช้ Random-effects model)<br>• $I^2 &gt; 75\\%$: แตกต่างสูงมาก ไม่ควรรวมค่าประมาณการ (Summary estimate)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::10",
+      "itemNo": "8",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สูตรคำนวณ Relative Risk (RR), Absolute Risk Reduction (ARR), และ NNT คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\text{RR} = \\frac{\\text{EER}}{\\text{CER}}$, $\\quad \\text{ARR} = \\text{CER} - \\text{EER}$, $\\quad \\text{NNT} = \\frac{1}{\\text{ARR}}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::11",
+      "itemNo": "9",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "โจทย์: กลุ่มควบคุมเกิดโรค (CER) = 20%, กลุ่มยาใหม่เกิดโรค (EER) = 15% จงหาค่า ARR และ NNT?",
+      "questionImage": "",
+      "answer": "$\\text{ARR} = 0.20 - 0.15 = 0.05$ (5%) $\\implies \\text{NNT} = \\frac{1}{0.05} = 20$ คน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::12",
+      "itemNo": "10",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "ค่า Hazard Ratio (HR) ใช้ในการวิเคราะห์ข้อมูลแบบใด และถ้า HR = 0.80 (95% CI 0.68–0.94) แปลผลอย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้ใน Survival analysis (Time-to-event) — ลดความเสี่ยงการเกิดเหตุการณ์ได้ 20% อย่างมีนัยสำคัญทางสถิติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::13",
+      "itemNo": "11",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "หลักการดูนัยสำคัญทางสถิติจาก 95% Confidence Interval (CI) ของ Ratio (RR, OR, HR) vs Difference (ARR, Mean diff)?",
+      "questionImage": "",
+      "answer": "• Ratio (RR, OR, HR): ไม่คร่อม 1 = มีนัยสำคัญ ($p &lt; 0.05$)<br>• Difference: ไม่คร่อม 0 = มีนัยสำคัญ ($p &lt; 0.05$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::14",
+      "itemNo": "12",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Type I error ($\\alpha$) กับ Type II error ($\\beta$) แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• Type I ($\\alpha$): False positive (สรุปว่ายาได้ผล ทั้งที่จริงไม่ได้ผล)<br>• Type II ($\\beta$): False negative (สรุปว่ายาไม่ได้ผล ทั้งที่จริงได้ผล)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::15",
+      "itemNo": "13",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Power ของงานวิจัย ($1 - \\beta$) หมายถึงอะไร และวิธีเพิ่ม Power ที่ทำได้โดยตรงคืออะไร?",
+      "questionImage": "",
+      "answer": "ความสามารถในการตรวจจับความแตกต่างที่มีอยู่จริง (เกณฑ์ทั่วไป $\\geq 80\\% - 90\\%$) — เพิ่มได้โดย เพิ่มขนาดตัวอย่าง (Sample size)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::16",
+      "itemNo": "14",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;2 กลุ่มอิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric (Normal): Independent $t$-test<br>• Non-parametric: Mann-Whitney U test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::17",
+      "itemNo": "15",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;2 กลุ่มจับคู่/ไม่อิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: Paired $t$-test<br>• Non-parametric: Wilcoxon signed-rank test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::18",
+      "itemNo": "16",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;$\\geq 3$ กลุ่มอิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: One-way ANOVA<br>• Non-parametric: Kruskal-Wallis test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::19",
+      "itemNo": "17",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;$\\geq 3$ กลุ่มวัดซ้ำ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: Repeated-measures ANOVA<br>• Non-parametric: Friedman test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::20",
+      "itemNo": "18",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลเชิงคุณภาพ/สัดส่วน (Categorical data) กลุ่มอิสระ vs กลุ่มจับคู่ ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• กลุ่มอิสระ: Chi-square test (หรือ Fisher&#039;s exact test เมื่อความถี่คาดหวังต่ำ)<br>• กลุ่มจับคู่: McNemar&#039;s test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::21",
+      "itemNo": "19",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Linear Regression กับ Logistic Regression ใช้เมื่อตัวแปรตาม (Y) เป็นข้อมูลชนิดใด?",
+      "questionImage": "",
+      "answer": "• Linear regression: Y เป็นข้อมูลต่อเนื่อง (Continuous)<br>• Logistic regression: Y เป็น Categorical (เช่น เกิดโรค/ไม่เกิด — ให้ค่า Adjusted OR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::22",
+      "itemNo": "20",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Sensitivity (ความไว) vs Specificity (ความจำเพาะ) ของชุดตรวจคัดกรองโรคต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• Sensitivity = $\\frac{\\text{TP}}{\\text{TP + FN}}$ (ตรวจพบในคนป่วยจริง — ยิ่งสูงยิ่งดีสำหรับ Screening &#039;SnNout&#039;)<br>• Specificity = $\\frac{\\text{TN}}{\\text{TN + FP}}$ (ผลลบในคนปกติ — ยิ่งสูงยิ่งดีสำหรับ Confirm &#039;SpPin&#039;)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::23",
+      "itemNo": "21",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "ค่า Positive Predictive Value (PPV) กับ Negative Predictive Value (NPV) ขึ้นอยู่กับปัจจัยใดของประชากร?",
+      "questionImage": "",
+      "answer": "ขึ้นอยู่กับ ความชุกของโรค (Prevalence) — หากความชุกสูง ค่า PPV จะสูงขึ้น (แม้ Sensitivity/Specificity เท่าเดิม)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::24",
+      "itemNo": "22",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "โจทย์: พบผู้ป่วย sCr &gt; 1.5 เท่า จำนวน 200 คน โดยชุดตรวจมี PPV = 40% จะมีผู้ป่วยที่เป็น AKI จริงกี่คน?",
+      "questionImage": "",
+      "answer": "$\\text{True Positive} = \\text{PPV} \\times \\text{ผลบวกทั้งหมด} = 40\\% \\times 200 = 80\\text{ คน}$",
+      "answerImage": "",
+      "note": ""
     }
   ]
 };
@@ -35887,7 +37777,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Hypertension",
       "track": "Clinic",
       "question": "เกณฑ์การวินิจฉัยโรคความดันโลหิตสูงจากการวัดในสถานพยาบาล (Office BP) คือเท่าใด?",
-      "questionImage": "images/extracted_2__Cardiovascular_r3_c2.png",
+      "questionImage": "",
       "answer": "SBP &amp;gt;= 140 mmHg หรือ DBP &gt;= 90 mmHg (&gt;= 140/90 mmHg)<br> วัดถูกต้องอย่างน้อย 2 ครั้งในการตรวจ และตรวจซ้ำ 2-3 ครั้งต่างวาระกัน (เว้นแต่ความดันสูงวิกฤต &gt;= 180/110)",
       "answerImage": "",
       "note": ""
@@ -38553,6 +40443,186 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังในการติดตามค่าผลแล็บทางโลหิตวิทยาของผู้ป่วยที่ได้รับ Anticoagulants คืออะไร?",
       "questionImage": "",
       "answer": "ต้องตรวจระดับฮีโมโกลบิน (Hb) ฮีมาโทคริต (Hct) และเกล็ดเลือดเป็นระยะอย่างสม่ำเสมอ<br> หาก Hb ลดลงอย่างรวดเร็วแม้ไม่มีเลือดออกภายนอกให้เห็น ต้องสงสัยภาวะเลือดออกในอวัยวะภายในหรือทางเดินอาหารทันที",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::226",
+      "itemNo": "224",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Antiarrhythmics Class IA (Quinidine, Procainamide, Disopyramide) ออกฤทธิ์อย่างไรและเสี่ยงภาวะใด?",
+      "questionImage": "",
+      "answer": "บล็อก $Na^+$ channel + ยืด Repolarization (QT ยาว) $\\rightarrow$ เสี่ยง <b style=\"color:#dc2626;\">Torsades de Pointes</b> (<b style=\"color:#dc2626;\">TdP</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::227",
+      "itemNo": "225",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการข้างเคียงเฉพาะตัวของ Quinidine, Procainamide, และ Disopyramide (Class IA) คืออะไร?",
+      "questionImage": "",
+      "answer": "• Quinidine: Cinchonism (หูอื้อ ปวดหัว ตาพร่า) และเพิ่มระดับ Digoxin<br>• Procainamide: Drug-induced SLE (ใน Slow acetylator) และเมแทบอไลต์ NAPA เสี่ยง <b style=\"color:#dc2626;\">TdP</b><br>• Disopyramide: Anticholinergic สูงและกระตุ้น HF",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::228",
+      "itemNo": "226",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Class IB (Lidocaine, Mexiletine) ใช้รักษาภาวะหัวใจเต้นผิดจังหวะชนิดใด และต้องระวังพิษต่อระบบใด?",
+      "questionImage": "",
+      "answer": "ใช้ใน Ventricular arrhythmias (หลัง MI) — Lidocaine ให้ทาง IV (ต้องลดขนาดในโรคตับ/HF ระวังพิษต่อ CNS เช่น <b style=\"color:#dc2626;\">ชัก</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::229",
+      "itemNo": "227",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ข้อห้ามใช้เด็ดขาดของ Class IC (Flecainide, Propafenone) และเกณฑ์ QRS ที่ต้องหยุดยาคืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใช้ใน Ischemic heart disease (Post-MI) หรือ LVEF ลดลง (Structural heart disease) — หยุดยาหาก QRS กว้างขึ้น $&gt; 25\\%$ หรือ $&gt; 120\\text{ ms}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::230",
+      "itemNo": "228",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "Antiarrhythmics กลุ่มใดเพียงกลุ่มเดียวที่พิสูจน์แล้วว่า &#039;ลดอัตราการเสียชีวิตหลังเกิด MI&#039; ได้?",
+      "questionImage": "",
+      "answer": "Class II (Beta-blockers เช่น Metoprolol, Carvedilol, Bisoprolol)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::231",
+      "itemNo": "229",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Class III ตัวใดที่มีฤทธิ์ Non-selective beta-blocker ร่วมด้วยและเสี่ยง <b style=\"color:#dc2626;\">TdP</b> เมื่อไตเสื่อม?",
+      "questionImage": "",
+      "answer": "Sotalol",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::232",
+      "itemNo": "230",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ข้อดีและข้อห้ามใช้ของ Dronedarone เมื่อเทียบกับ Amiodarone คืออะไร?",
+      "questionImage": "",
+      "answer": "• ข้อดี: ไม่มีไอโอดีน จึงลดพิษต่อไทรอยด์และปอด (แต่เพิ่ม sCr 10–20% จากยับยั้ง Tubular secretion)<br>• <b style=\"color:#dc2626;\">ห้ามใช้</b>: NYHA III–IV / Decompensated HF, Permanent AF, ร่วมกับ Dabigatran",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::233",
+      "itemNo": "231",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "เภสัชจลนศาสตร์และ Drug Interaction สำคัญของ Amiodarone คืออะไร?",
+      "questionImage": "",
+      "answer": "ไม่ต้องปรับขนาดในโรคไต/ตับ แต่เป็น Potent CYP inhibitor (ต้องลดขนาด Warfarin และ Digoxin ลง 25–50% และระวัง Myopathy กับ Statin)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::234",
+      "itemNo": "232",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์รุนแรงของ Amiodarone ต่อ &#039;ปอด&#039; และ &#039;ต่อมไทรอยด์&#039; คืออะไร?",
+      "questionImage": "",
+      "answer": "• ปอด: Pulmonary fibrosis / Interstitial lung disease (อันตรายถึงชีวิต)<br>• ไทรอยด์: Hypo- หรือ Hyperthyroidism (ห้ามใช้ใน Manifest hyperthyroidism / แพ้ไอโอดีน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::235",
+      "itemNo": "233",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์ของ Amiodarone ต่อ &#039;ตา&#039; และ &#039;ผิวหนัง&#039; คืออะไร?",
+      "questionImage": "",
+      "answer": "• ตา: Corneal microdeposits (พบเกือบทุกราย มักไม่ต้องหยุดยา)<br>• ผิวหนัง: Photosensitivity และผิวสีเทาอมฟ้า (Blue-gray skin discoloration)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::236",
+      "itemNo": "234",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "การติดตาม (Monitoring) ผู้ป่วยที่ได้รับยา Amiodarone ต้องตรวจอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "ตรวจ LFTs, Pulmonary function/CXR, Thyroid function (TSH/FT4), และ ECG (หยุดยาหาก QT $&gt; 500\\text{ ms}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::237",
+      "itemNo": "235",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "การให้ IV Amiodarone ทางหลอดเลือดดำส่วนปลายต้องระวังภาวะแทรกซ้อนใด?",
+      "questionImage": "",
+      "answer": "Phlebitis (หลอดเลือดดำอักเสบ) — หลีกเลี่ยงให้ทาง Peripheral IV เกิน 24 ชม.",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::238",
+      "itemNo": "236",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ระดับยาเป้าหมายของ Digoxin ในเลือด และปัจจัยเกลือแร่ที่กระตุ้นให้เกิด Digoxin toxicity คืออะไร?",
+      "questionImage": "",
+      "answer": "• ระดับเป้าหมาย: $&lt; 1.2\\text{ ng/mL}$ (สำหรับ HF นิยม $0.5 - 0.9\\text{ ng/mL}$)<br>• ปัจจัยกระตุ้นพิษ: Hypokalemia, Hypomagnesemia, Hypercalcemia",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::239",
+      "itemNo": "237",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการเด่นของภาวะ Digoxin Toxicity และยาแก้พิษเฉพาะ (Antidote) คืออะไร?",
+      "questionImage": "",
+      "answer": "• อาการ: คลื่นไส้อาเจียน เบื่ออาหาร เห็นภาพสีเหลือง-เขียว (Yellow-green halos) หัวใจเต้นช้า/AV block<br>• Antidote: Digoxin Immune Fab (Digibind)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::240",
+      "itemNo": "238",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Adenosine ใช้รักษาภาวะใด บริหารยาอย่างไร และห้ามใช้ในผู้ป่วยกลุ่มใด?",
+      "questionImage": "",
+      "answer": "ใช้ใน PSVT ฉีด IV bolus เร็วมากตามด้วย NSS flush (t1/2 &lt; 10 วินาที) — ห้ามใช้ใน WPW syndrome ที่มี AF/AFL และ AV block",
       "answerImage": "",
       "note": ""
     },
@@ -42386,18 +44456,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "5. Gastrointestinal::7",
-      "itemNo": "5",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "สูตรยากำจัดเชื้อ H. pylori ชนิด Bismuth Quadruple Therapy 14 วันประกอบด้วยยาใดบ้าง?",
-      "questionImage": "",
-      "answer": "&lt;span style=&quot;color:#2563eb; font-weight:600;&quot;&gt;PPI (วันละ 2 ครั้ง) + <br>Bismuth subsalicylate + <br><b style=\"color:#0284c7;\">Metronidazole</b> + <br>Tetracycline นาน 14 วัน&lt;/span&gt;<br> เป็นสูตรทางเลือกแรกมาตรฐานในพื้นที่ที่มีอัตราเชื้อดื้อยา <b style=\"color:#0284c7;\">Clarithromycin</b> สูง",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::8",
       "itemNo": "6",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -42409,20 +44467,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::9",
-      "itemNo": "7",
+      "id": "5. Gastrointestinal::8",
+      "itemNo": "6",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
-      "question": "การตรวจยืนยันความสำเร็จในการกำจัดเชื้อ H. pylori หลังกินยาครบควรตรวจเมื่อใด?",
+      "question": "สูตรยากำจัดเชื้อ H. pylori ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "ตรวจด้วย Urea Breath Test (UBT) หรือ Stool Antigen Test หลังกินยาฆ่าเชื้อครบอย่างน้อย 4 สัปดาห์<br> และต้องหยุดยา PPIs ก่อนตรวจอย่างน้อย 2 สัปดาห์",
+      "answer": "PPI (วันละ 2 ครั้ง) + <br><b style=\"color:#0284c7;\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) + <br><b style=\"color:#0284c7;\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +<br> <b style=\"color:#0284c7;\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;<br> รับประทานต่อเนื่องนาน 14 วัน",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::10",
-      "itemNo": "8",
+      "id": "5. Gastrointestinal::9",
+      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42433,8 +44491,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::11",
-      "itemNo": "9",
+      "id": "5. Gastrointestinal::10",
+      "itemNo": "8",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42445,8 +44503,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::12",
-      "itemNo": "10",
+      "id": "5. Gastrointestinal::11",
+      "itemNo": "9",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42457,8 +44515,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::13",
-      "itemNo": "11",
+      "id": "5. Gastrointestinal::12",
+      "itemNo": "10",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42469,7 +44527,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::14",
+      "id": "5. Gastrointestinal::13",
       "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -42481,8 +44539,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::15",
-      "itemNo": "13",
+      "id": "5. Gastrointestinal::14",
+      "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42493,8 +44551,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::16",
-      "itemNo": "14",
+      "id": "5. Gastrointestinal::15",
+      "itemNo": "13",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42505,8 +44563,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::17",
-      "itemNo": "15",
+      "id": "5. Gastrointestinal::16",
+      "itemNo": "14",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42517,8 +44575,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::18",
-      "itemNo": "16",
+      "id": "5. Gastrointestinal::17",
+      "itemNo": "15",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42529,8 +44587,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::19",
-      "itemNo": "17",
+      "id": "5. Gastrointestinal::18",
+      "itemNo": "16",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42541,8 +44599,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::20",
-      "itemNo": "18",
+      "id": "5. Gastrointestinal::19",
+      "itemNo": "17",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42553,8 +44611,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::21",
-      "itemNo": "19",
+      "id": "5. Gastrointestinal::20",
+      "itemNo": "18",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42565,8 +44623,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::22",
-      "itemNo": "20",
+      "id": "5. Gastrointestinal::21",
+      "itemNo": "19",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42577,8 +44635,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::23",
-      "itemNo": "21",
+      "id": "5. Gastrointestinal::22",
+      "itemNo": "20",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42589,8 +44647,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::24",
-      "itemNo": "22",
+      "id": "5. Gastrointestinal::23",
+      "itemNo": "21",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42601,8 +44659,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::25",
-      "itemNo": "23",
+      "id": "5. Gastrointestinal::24",
+      "itemNo": "22",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42613,8 +44671,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::26",
-      "itemNo": "24",
+      "id": "5. Gastrointestinal::25",
+      "itemNo": "23",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -42625,7 +44683,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::27",
+      "id": "5. Gastrointestinal::26",
       "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -42637,8 +44695,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::28",
-      "itemNo": "26",
+      "id": "5. Gastrointestinal::27",
+      "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42649,7 +44707,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::29",
+      "id": "5. Gastrointestinal::28",
       "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
@@ -42661,8 +44719,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::30",
-      "itemNo": "28",
+      "id": "5. Gastrointestinal::29",
+      "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42673,8 +44731,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::31",
-      "itemNo": "29",
+      "id": "5. Gastrointestinal::30",
+      "itemNo": "28",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42685,8 +44743,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::32",
-      "itemNo": "30",
+      "id": "5. Gastrointestinal::31",
+      "itemNo": "29",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42697,8 +44755,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::33",
-      "itemNo": "31",
+      "id": "5. Gastrointestinal::32",
+      "itemNo": "30",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42709,8 +44767,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::34",
-      "itemNo": "32",
+      "id": "5. Gastrointestinal::33",
+      "itemNo": "31",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42721,8 +44779,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::35",
-      "itemNo": "33",
+      "id": "5. Gastrointestinal::34",
+      "itemNo": "32",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42733,8 +44791,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::36",
-      "itemNo": "34",
+      "id": "5. Gastrointestinal::35",
+      "itemNo": "33",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42745,8 +44803,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::37",
-      "itemNo": "35",
+      "id": "5. Gastrointestinal::36",
+      "itemNo": "34",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42757,8 +44815,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::38",
-      "itemNo": "36",
+      "id": "5. Gastrointestinal::37",
+      "itemNo": "35",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42769,8 +44827,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::39",
-      "itemNo": "37",
+      "id": "5. Gastrointestinal::38",
+      "itemNo": "36",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42781,8 +44839,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::40",
-      "itemNo": "38",
+      "id": "5. Gastrointestinal::39",
+      "itemNo": "37",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -42793,8 +44851,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::41",
-      "itemNo": "39",
+      "id": "5. Gastrointestinal::40",
+      "itemNo": "38",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42805,8 +44863,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::42",
-      "itemNo": "40",
+      "id": "5. Gastrointestinal::41",
+      "itemNo": "39",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42817,8 +44875,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::43",
-      "itemNo": "41",
+      "id": "5. Gastrointestinal::42",
+      "itemNo": "40",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42829,8 +44887,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::44",
-      "itemNo": "42",
+      "id": "5. Gastrointestinal::43",
+      "itemNo": "41",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42841,8 +44899,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::45",
-      "itemNo": "43",
+      "id": "5. Gastrointestinal::44",
+      "itemNo": "42",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42853,8 +44911,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::46",
-      "itemNo": "44",
+      "id": "5. Gastrointestinal::45",
+      "itemNo": "43",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42865,8 +44923,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::47",
-      "itemNo": "45",
+      "id": "5. Gastrointestinal::46",
+      "itemNo": "44",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42877,8 +44935,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::48",
-      "itemNo": "46",
+      "id": "5. Gastrointestinal::47",
+      "itemNo": "45",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42889,8 +44947,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::49",
-      "itemNo": "47",
+      "id": "5. Gastrointestinal::48",
+      "itemNo": "46",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42901,8 +44959,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::50",
-      "itemNo": "48",
+      "id": "5. Gastrointestinal::49",
+      "itemNo": "47",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42913,8 +44971,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::51",
-      "itemNo": "49",
+      "id": "5. Gastrointestinal::50",
+      "itemNo": "48",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42925,8 +44983,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::52",
-      "itemNo": "50",
+      "id": "5. Gastrointestinal::51",
+      "itemNo": "49",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42937,8 +44995,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::53",
-      "itemNo": "51",
+      "id": "5. Gastrointestinal::52",
+      "itemNo": "50",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42949,8 +45007,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::54",
-      "itemNo": "52",
+      "id": "5. Gastrointestinal::53",
+      "itemNo": "51",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42961,8 +45019,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::55",
-      "itemNo": "53",
+      "id": "5. Gastrointestinal::54",
+      "itemNo": "52",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -42973,8 +45031,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::56",
-      "itemNo": "54",
+      "id": "5. Gastrointestinal::55",
+      "itemNo": "53",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -42985,8 +45043,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::57",
-      "itemNo": "55",
+      "id": "5. Gastrointestinal::56",
+      "itemNo": "54",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -42997,8 +45055,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::58",
-      "itemNo": "56",
+      "id": "5. Gastrointestinal::57",
+      "itemNo": "55",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43009,8 +45067,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::59",
-      "itemNo": "57",
+      "id": "5. Gastrointestinal::58",
+      "itemNo": "56",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43021,8 +45079,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::60",
-      "itemNo": "58",
+      "id": "5. Gastrointestinal::59",
+      "itemNo": "57",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43033,8 +45091,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::61",
-      "itemNo": "59",
+      "id": "5. Gastrointestinal::60",
+      "itemNo": "58",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43045,8 +45103,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::62",
-      "itemNo": "60",
+      "id": "5. Gastrointestinal::61",
+      "itemNo": "59",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43057,8 +45115,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::63",
-      "itemNo": "61",
+      "id": "5. Gastrointestinal::62",
+      "itemNo": "60",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43069,8 +45127,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::64",
-      "itemNo": "62",
+      "id": "5. Gastrointestinal::63",
+      "itemNo": "61",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43081,8 +45139,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::65",
-      "itemNo": "63",
+      "id": "5. Gastrointestinal::64",
+      "itemNo": "62",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43093,8 +45151,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::66",
-      "itemNo": "64",
+      "id": "5. Gastrointestinal::65",
+      "itemNo": "63",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43105,8 +45163,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::67",
-      "itemNo": "65",
+      "id": "5. Gastrointestinal::66",
+      "itemNo": "64",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43117,8 +45175,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::68",
-      "itemNo": "66",
+      "id": "5. Gastrointestinal::67",
+      "itemNo": "65",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43129,8 +45187,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::69",
-      "itemNo": "67",
+      "id": "5. Gastrointestinal::68",
+      "itemNo": "66",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43141,8 +45199,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::70",
-      "itemNo": "68",
+      "id": "5. Gastrointestinal::69",
+      "itemNo": "67",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43153,8 +45211,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::71",
-      "itemNo": "69",
+      "id": "5. Gastrointestinal::70",
+      "itemNo": "68",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43165,8 +45223,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::72",
-      "itemNo": "70",
+      "id": "5. Gastrointestinal::71",
+      "itemNo": "69",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43177,8 +45235,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::73",
-      "itemNo": "71",
+      "id": "5. Gastrointestinal::72",
+      "itemNo": "70",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -43189,8 +45247,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::74",
-      "itemNo": "72",
+      "id": "5. Gastrointestinal::73",
+      "itemNo": "71",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43201,8 +45259,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::75",
-      "itemNo": "73",
+      "id": "5. Gastrointestinal::74",
+      "itemNo": "72",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43213,8 +45271,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::76",
-      "itemNo": "74",
+      "id": "5. Gastrointestinal::75",
+      "itemNo": "73",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43225,7 +45283,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::77",
+      "id": "5. Gastrointestinal::76",
       "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
@@ -43237,8 +45295,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::78",
-      "itemNo": "76",
+      "id": "5. Gastrointestinal::77",
+      "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43249,8 +45307,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::79",
-      "itemNo": "77",
+      "id": "5. Gastrointestinal::78",
+      "itemNo": "76",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43261,8 +45319,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::80",
-      "itemNo": "78",
+      "id": "5. Gastrointestinal::79",
+      "itemNo": "77",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43273,8 +45331,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::81",
-      "itemNo": "79",
+      "id": "5. Gastrointestinal::80",
+      "itemNo": "78",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43285,8 +45343,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::82",
-      "itemNo": "80",
+      "id": "5. Gastrointestinal::81",
+      "itemNo": "79",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43297,8 +45355,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::83",
-      "itemNo": "81",
+      "id": "5. Gastrointestinal::82",
+      "itemNo": "80",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43309,8 +45367,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::84",
-      "itemNo": "82",
+      "id": "5. Gastrointestinal::83",
+      "itemNo": "81",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43321,8 +45379,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::85",
-      "itemNo": "83",
+      "id": "5. Gastrointestinal::84",
+      "itemNo": "82",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43333,8 +45391,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::86",
-      "itemNo": "84",
+      "id": "5. Gastrointestinal::85",
+      "itemNo": "83",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -43345,8 +45403,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::87",
-      "itemNo": "85",
+      "id": "5. Gastrointestinal::86",
+      "itemNo": "84",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43357,8 +45415,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::88",
-      "itemNo": "86",
+      "id": "5. Gastrointestinal::87",
+      "itemNo": "85",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43369,8 +45427,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::89",
-      "itemNo": "87",
+      "id": "5. Gastrointestinal::88",
+      "itemNo": "86",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43381,8 +45439,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::90",
-      "itemNo": "88",
+      "id": "5. Gastrointestinal::89",
+      "itemNo": "87",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43393,8 +45451,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::91",
-      "itemNo": "89",
+      "id": "5. Gastrointestinal::90",
+      "itemNo": "88",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43405,8 +45463,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::92",
-      "itemNo": "90",
+      "id": "5. Gastrointestinal::91",
+      "itemNo": "89",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43417,8 +45475,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::93",
-      "itemNo": "91",
+      "id": "5. Gastrointestinal::92",
+      "itemNo": "90",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43429,8 +45487,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::94",
-      "itemNo": "92",
+      "id": "5. Gastrointestinal::93",
+      "itemNo": "91",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43441,8 +45499,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::95",
-      "itemNo": "93",
+      "id": "5. Gastrointestinal::94",
+      "itemNo": "92",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43453,8 +45511,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::96",
-      "itemNo": "94",
+      "id": "5. Gastrointestinal::95",
+      "itemNo": "93",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43465,8 +45523,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::97",
-      "itemNo": "95",
+      "id": "5. Gastrointestinal::96",
+      "itemNo": "94",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43477,8 +45535,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::98",
-      "itemNo": "96",
+      "id": "5. Gastrointestinal::97",
+      "itemNo": "95",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43489,8 +45547,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::99",
-      "itemNo": "97",
+      "id": "5. Gastrointestinal::98",
+      "itemNo": "96",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43501,8 +45559,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::100",
-      "itemNo": "98",
+      "id": "5. Gastrointestinal::99",
+      "itemNo": "97",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43513,8 +45571,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::101",
-      "itemNo": "99",
+      "id": "5. Gastrointestinal::100",
+      "itemNo": "98",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43525,8 +45583,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::102",
-      "itemNo": "100",
+      "id": "5. Gastrointestinal::101",
+      "itemNo": "99",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -43537,8 +45595,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::103",
-      "itemNo": "101",
+      "id": "5. Gastrointestinal::102",
+      "itemNo": "100",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43549,8 +45607,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::104",
-      "itemNo": "102",
+      "id": "5. Gastrointestinal::103",
+      "itemNo": "101",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43561,8 +45619,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::105",
-      "itemNo": "103",
+      "id": "5. Gastrointestinal::104",
+      "itemNo": "102",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43573,8 +45631,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::106",
-      "itemNo": "104",
+      "id": "5. Gastrointestinal::105",
+      "itemNo": "103",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43585,8 +45643,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::107",
-      "itemNo": "105",
+      "id": "5. Gastrointestinal::106",
+      "itemNo": "104",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43597,8 +45655,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::108",
-      "itemNo": "106",
+      "id": "5. Gastrointestinal::107",
+      "itemNo": "105",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43609,8 +45667,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::109",
-      "itemNo": "107",
+      "id": "5. Gastrointestinal::108",
+      "itemNo": "106",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43621,8 +45679,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::110",
-      "itemNo": "108",
+      "id": "5. Gastrointestinal::109",
+      "itemNo": "107",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43633,8 +45691,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::111",
-      "itemNo": "109",
+      "id": "5. Gastrointestinal::110",
+      "itemNo": "108",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -43645,12 +45703,24 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "5. Gastrointestinal::111",
+      "itemNo": "109",
+      "group": "5. Gastrointestinal",
+      "subTopic": "Viral Hepatitis & Cirrhosis",
+      "track": "Clinic",
+      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
+      "questionImage": "",
+      "answer": "",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "5. Gastrointestinal::112",
       "itemNo": "110",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
+      "question": "อัตราส่วนของยาขับปัสสาวะ Spironolactone ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -43662,7 +45732,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "อัตราส่วนของยาขับปัสสาวะ Spironolactone ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
+      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -43674,7 +45744,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
+      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -43686,7 +45756,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
+      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -43698,7 +45768,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
+      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -43707,18 +45777,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     {
       "id": "5. Gastrointestinal::117",
       "itemNo": "115",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::118",
-      "itemNo": "116",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -45169,6 +47227,102 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "7. Immunologic::59",
+      "itemNo": "57",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "การตรวจวัดระดับยา (TDM) ของ Tacrolimus และ Cyclosporine ต้องส่งตรวจจากตัวอย่างเลือดชนิดใด?",
+      "questionImage": "",
+      "answer": "Whole blood (เพราะยาจับกับเม็ดเลือดแดงสูง — Tacrolimus วัด Trough $C_0$, Cyclosporine วัด $C_0$ หรือ $C_2$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::60",
+      "itemNo": "58",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ช่วงระดับเป้าหมาย (Trough $C_0$) ของ Tacrolimus ในระยะแรก (วัน 1–6) vs ระยะยาว (&gt; 6 เดือน) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "วัน 1–6: $15 - 20\\text{ ng/mL}$, เดือน 1–6: $5 - 12\\text{ ng/mL}$, $&gt; 6$ เดือน: $5 - 10\\text{ ng/mL}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::61",
+      "itemNo": "59",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์ร่วมกันที่รุนแรงของทั้ง Tacrolimus และ Cyclosporine คืออะไร?",
+      "questionImage": "",
+      "answer": "<b style=\"color:#dc2626;\">Nephrotoxicity</b> (<b style=\"color:#dc2626;\">พิษต่อไต</b>), TMA (Thrombotic microangiopathy), และ PRES (สมองบวม/<b style=\"color:#dc2626;\">ชัก</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::62",
+      "itemNo": "60",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "เปรียบเทียบ ADR ที่เด่นใน &#039;Tacrolimus&#039; vs &#039;Cyclosporine&#039;?",
+      "questionImage": "",
+      "answer": "• Tacrolimus เด่น: เบาหวาน/น้ำตาลสูง (NODAT), พิษต่อระบบประสาท (มือสั่น/<b style=\"color:#dc2626;\">ชัก</b>), ท้องเสีย, ผมร่วง<br>• Cyclosporine เด่น: ความดันสูง, ไขมันสูง, ขนดก (Hirsutism), เหงือกหนา (Gingival hyperplasia)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::63",
+      "itemNo": "61",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "เหตุใดระดับยา Tacrolimus/Cyclosporine จึงพุ่งสูงขึ้นเมื่อใช้ร่วมกับ Azoles, Macrolides (<b style=\"color:#0284c7;\">Clarithromycin</b>), หรือ Diltiazem?",
+      "questionImage": "",
+      "answer": "เพราะเป็น CYP3A4 และ P-gp substrates — ยาดังกล่าวเป็น Strong CYP3A4 inhibitors (ส่วน <b style=\"color:#0284c7;\">Rifampin</b>/Phenytoin จะลดระดับยาลงจนเสี่ยงสลัดอวัยวะ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::64",
+      "itemNo": "62",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "Mycophenolate Mofetil (MMF) ออกฤทธิ์อย่างไร และ ADR เด่น 2 อย่างที่ต้องแจ้งผู้ป่วยคืออะไร?",
+      "questionImage": "",
+      "answer": "ยับยั้ง IMPDH (ยับยั้งการสร้าง Purine ของ T และ B cell) — ADR เด่น: คลื่นไส้อาเจียน/ท้องเสีย และ <b style=\"color:#dc2626;\">กดไขกระดูก</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::65",
+      "itemNo": "63",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ข้อห้ามใช้เด็ดขาดของ Mycophenolate Mofetil (MMF) ในหญิงวัยเจริญพันธุ์คืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใช้ในหญิงตั้งครรภ์ (Teratogenic รุนแรง — ต้องคุมกำเนิด 2 วิธีร่วมกันทั้งก่อนและหลังหยุดยา 6 สัปดาห์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::66",
+      "itemNo": "64",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ปฏิกิริยาระหว่าง Cyclosporine กับ Mycophenolate (MPA) ส่งผลต่อระดับยา MPA อย่างไร?",
+      "questionImage": "",
+      "answer": "Cyclosporine ยับยั้ง MRP2 ทำให้ลด Enterohepatic recirculation ของ MPA ส่งผลให้ระดับ MPA ลดลง ~40%",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "8. Infectious diseases::3",
       "itemNo": "1",
       "group": "8. Infectious diseases",
@@ -46245,6 +48399,186 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "นิยามของยากลุ่ม Concentration-dependent killing เทียบกับ Time-dependent killing ในการบริหารยาปฏิชีวนะคืออะไร?",
       "questionImage": "",
       "answer": "Concentration-dependent (เช่น Aminoglycosides): ยิ่งความเข้มข้นสูงสุด (Peak/MIC) สูง ยิ่งฆ่าเชื้อดี นิยมให้วันละครั้ง<br> Time-dependent (เช่น Beta-lactams): ประสิทธิภาพขึ้นกับระยะเวลาที่ระดับยาเหนือค่า MIC (%T&gt;MIC) จึงต้องให้ยาวันละหลายมื้อหรือหยดช้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::93",
+      "itemNo": "91",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "Amphotericin B ออกฤทธิ์อย่างไร และ Dose-limiting ADR ที่สำคัญที่สุด 2 ข้อคืออะไร?",
+      "questionImage": "",
+      "answer": "จับกับ Ergosterol สร้างรูบนเยื่อหุ้มเซลล์เชื้อรา — ADR: <b style=\"color:#dc2626;\">Nephrotoxicity</b> และ Infusion-related reactions (ไข้ หนาวสั่น)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::94",
+      "itemNo": "92",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ข้อดีของ Liposomal Amphotericin B เมื่อเทียบกับ Conventional Amphotericin B deoxycholate คืออะไร?",
+      "questionImage": "",
+      "answer": "ลดพิษต่อไต (<b style=\"color:#dc2626;\">Nephrotoxicity</b>) และลดปฏิกิริยาขณะหยดยา (Infusion reactions) ได้ดีกว่ามาก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::95",
+      "itemNo": "93",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยากลุ่ม Azoles ทุกตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) มีผลต่อตับและหัวใจอย่างไร?",
+      "questionImage": "",
+      "answer": "เพิ่ม LFTs (Hepatotoxicity), ยับยั้ง CYP3A4 สูง, และทำให้ QTc prolongation",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::96",
+      "itemNo": "94",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "จุดเด่นของ Fluconazole ในแง่การกระจายตัวเข้าสู่ระบบประสาทและข้อจำกัดด้านเชื้อคืออะไร?",
+      "questionImage": "",
+      "answer": "กระจายเข้า CSF ได้ดีเยี่ยม (ใช้รักษา Cryptococcal meningitis) แต่ ไม่ครอบคลุมเชื้อราสาย (Aspergillus)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::97",
+      "itemNo": "95",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยา <b style=\"color:#16a34a;\">Drug of Choice</b> (<b style=\"color:#16a34a;\">DOC</b>) สำหรับ Invasive Aspergillosis และ ADR เฉพาะตัวของยานี้คืออะไร?",
+      "questionImage": "",
+      "answer": "Voriconazole — เด่นเรื่อง Visual disturbances (ตาพร่า แพ้แสง เห็นสีเปลี่ยน) และ CNS toxicity/Phototoxicity",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::98",
+      "itemNo": "96",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยาในกลุ่ม Azoles ตัวใดที่ครอบคลุมเชื้อ Mucorales (Mucormycosis) และตัวใดเสี่ยง Cardiomyopathy?",
+      "questionImage": "",
+      "answer": "• คุม Mucorales: Posaconazole (และ Isavuconazole)<br>• เสี่ยง Cardiomyopathy / Heart failure: Itraconazole",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::99",
+      "itemNo": "97",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยากลุ่ม Echinocandins (Caspofungin, Micafungin) ออกฤทธิ์ที่ใด คุมเชื้อใดได้/ไม่ได้ และจุดเด่นด้านไตคืออะไร?",
+      "questionImage": "",
+      "answer": "ยับยั้ง $\\beta$-1,3-glucan synthase (ผนังเซลล์) — คุม Candida และ Aspergillus (ไม่คุม Cryptococcus) และ ไม่เป็นพิษต่อไต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::100",
+      "itemNo": "98",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Antibiotics หลักสำหรับ Acute Bacterial Meningitis ในผู้ใหญ่/เด็ก &gt; 1 เดือน คือยาใด?",
+      "questionImage": "",
+      "answer": "IV <b style=\"color:#0284c7;\">Ceftriaxone</b> (หรือ Cefotaxime) + IV <b style=\"color:#0284c7;\">Vancomycin</b> (เพื่อคลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> ดื้อยา)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::101",
+      "itemNo": "99",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "เมื่อใดต้องเพิ่ม IV <b style=\"color:#0284c7;\">Ampicillin</b> เข้าไปในสูตร Bacterial Meningitis เพื่อคลุม <b style=\"color:#7c3aed;\"><i>Listeria monocytogenes</i></b>?",
+      "questionImage": "",
+      "answer": "เมื่อผู้ป่วยมี อายุ &gt; 50–60 ปี, ตั้งครรภ์, หรือภูมิคุ้มกันบกพร่อง (เช่น มะเร็ง กินสเตียรอยด์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::102",
+      "itemNo": "100",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "บทบาทของ IV <b style=\"color:#0284c7;\">Dexamethasone</b> ใน Bacterial Meningitis โดยเฉพาะเชื้อ <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> คืออะไร?",
+      "questionImage": "",
+      "answer": "ให้ก่อนหรือพร้อมยาปฏิชีวนะเข็มแรก เพื่อลดการอักเสบในสมองและลดความเสี่ยงสูญเสียการได้ยิน/ภาวะแทรกซ้อนทางระบบประสาท",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::103",
+      "itemNo": "101",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Antibiotics สำหรับ Native Valve Infective Endocarditis (IE) vs Prosthetic Valve IE?",
+      "questionImage": "",
+      "answer": "• Native valve: <b style=\"color:#0284c7;\">Ampicillin</b> + <b style=\"color:#0284c7;\">Cloxacillin</b> + <b style=\"color:#0284c7;\">Gentamicin</b> (หรือ <b style=\"color:#0284c7;\">Vancomycin</b> + <b style=\"color:#0284c7;\">Ceftriaxone</b>)<br>• Prosthetic valve: <b style=\"color:#0284c7;\">Vancomycin</b> + <b style=\"color:#0284c7;\">Gentamicin</b> + <b style=\"color:#0284c7;\">Rifampin</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::104",
+      "itemNo": "102",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "เหตุใดในการรักษา Enterococcal IE ด้วย <b style=\"color:#0284c7;\">Gentamicin</b> (Synergy) จึงนิยมแบ่งให้หลายครั้งต่อวัน (q8h) แทน OD?",
+      "questionImage": "",
+      "answer": "เพื่อรักษาระดับ Peak ต่ำ (~3 µg/mL, Trough &lt; 1 µg/mL) ลดพิษต่อไตและหูในสูตร Synergistic ระยะยาว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::105",
+      "itemNo": "103",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "นิยามของ Febrile Neutropenia (FN) คือค่า ANC และอุณหภูมิร่างกายเท่าใด?",
+      "questionImage": "",
+      "answer": "$\text{ANC} &lt; 500\\text{ cells/mm}^3$ (หรือ $&lt; 1,000$ และมีแนวโน้มลดต่ำกว่า 500 ใน 48 ชม.) ร่วมกับไข้ $\\geq 38.3^\\circ\\text{C}$ ครั้งเดียว (หรือ $\\geq 38.0^\\circ\\text{C}$ นาน $\\geq 1$ ชม.)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::106",
+      "itemNo": "104",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Monotherapy แรกเริ่มสำหรับ High-risk Febrile Neutropenia มี 4 ตัวใดบ้าง?",
+      "questionImage": "",
+      "answer": "Anti-pseudomonal $\\beta$-lactam: <b style=\"color:#0284c7;\">Cefepime</b>, <b style=\"color:#0284c7;\">Piperacillin/tazobactam</b>, <b style=\"color:#0284c7;\">Meropenem</b> (หรือ <b style=\"color:#0284c7;\">Imipenem</b>), หรือ <b style=\"color:#0284c7;\">Ceftazidime</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::107",
+      "itemNo": "105",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "ในผู้ป่วย Febrile Neutropenia เมื่อใดจึงต้องเพิ่ม <b style=\"color:#0284c7;\">Vancomycin</b> และเมื่อใดจึงพิจารณา Empiric Antifungal?",
+      "questionImage": "",
+      "answer": "• เพิ่ม <b style=\"color:#0284c7;\">Vancomycin</b>: สงสัยติดเชื้อกรัมบวก (เช่น Catheter-related, ผิวหนัง, ปอดอักเสบ, ความดันตก)<br>• เพิ่ม Antifungal (Caspofungin/Liposomal AmB): ไข้ไม่ลงหลังได้ ATB 4–7 วัน",
       "answerImage": "",
       "note": ""
     },
@@ -48513,6 +50847,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การป้องกัน Secondary Prevention ในผู้ป่วย Ischemic Stroke ที่มีภาวะ Atrial Fibrillation (Cardioembolic stroke) ต้องใช้ยาใด?",
       "questionImage": "",
       "answer": "Oral Anticoagulants (DOACs หรือ Warfarin) แทนการใช้ Antiplatelet",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::192",
+      "itemNo": "190",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ข้อควรระวังของ Codeine ในผู้ป่วยที่เป็น CYP2D6 Ultrarapid Metabolizer vs Poor Metabolizer คืออะไร?",
+      "questionImage": "",
+      "answer": "• Ultrarapid: เปลี่ยนเป็น Morphine เร็วเกินไป เสี่ยงกดการหายใจถึงชีวิต (ห้ามใช้ในเด็ก &lt; 12 ปี)<br>• Poor: ไม่เปลี่ยนเป็น Morphine จึงไม่แก้ปวด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::193",
+      "itemNo": "191",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ยา Fentanyl แผ่นแปะผิวหนัง (Transdermal patch) เหมาะกับผู้ป่วยกลุ่มใดและห้ามใช้ในอาการปวดแบบใด?",
+      "questionImage": "",
+      "answer": "เหมาะกับ Chronic cancer pain ในผู้ป่วยที่ Opioid-tolerant อยู่แล้ว — ห้ามใช้ใน Acute pain / Opioid-naive",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::194",
+      "itemNo": "192",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ความเสี่ยงเฉพาะตัวของการใช้ NSAIDs (เช่น Ibuprofen, Celecoxib) ต่อระบบหัวใจ ไต และทางเดินอาหารคืออะไร?",
+      "questionImage": "",
+      "answer": "เพิ่มความเสี่ยง GI bleed (Naproxen เสี่ยง CV ต่ำสุด; Celecoxib เสี่ยง GI ต่ำสุดแต่ระวัง CV) และลดเลือดไปเลี้ยงไต (AKI)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::195",
+      "itemNo": "193",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ขนาดยาสูงสุดของ Paracetamol ต่อวันในผู้ใหญ่ทั่วไป vs ผู้ป่วยโรคตับ/ดื่มสุราเรื้อรังคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ผู้ใหญ่ทั่วไป: ไม่เกิน $4,000\\text{ mg/day}$ (นิยมจำกัด $3,000 - 3,250\\text{ mg/day}$)<br>• โรคตับ/ดื่มสุรา: ไม่เกิน $2,000\\text{ mg/day}$",
       "answerImage": "",
       "note": ""
     },
@@ -51265,6 +53647,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "13. Eye disorder::46",
+      "itemNo": "44",
+      "group": "13. Eye disorder",
+      "subTopic": "13.2 Hordeolum (ตากุ้งยิง)",
+      "track": "Clinic",
+      "question": "หากผู้ป่วยเป็นตากุ้งยิง (Hordeolum) ร่วมกับมีเปลือกตาอักเสบ (Blepharitis) ควรแนะนำการทำความสะอาดขอบตาอย่างไร?",
+      "questionImage": "",
+      "answer": "เช็ดทำความสะอาดขอบตา (Lid scrub) ด้วยแชมพูเด็กเจือจางหรือน้ำยาล้างขอบตาเฉพาะหลังประคบอุ่น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::47",
+      "itemNo": "45",
+      "group": "13. Eye disorder",
+      "subTopic": "13.2 Hordeolum (ตากุ้งยิง)",
+      "track": "Clinic",
+      "question": "ความแตกต่างระหว่าง Hordeolum (ตากุ้งยิง) กับ Chalazion (ตาเป็นเม็ด/ซีสต์เปลือกตา) คืออะไร?",
+      "questionImage": "",
+      "answer": "• Hordeolum: ติดเชื้อเฉียบพลัน (<b style=\"color:#7c3aed;\"><i>S. aureus</i></b>) กดเจ็บ แดง บวม<br>• Chalazion: การอุดตันของต่อม Meibomian แบบเรื้อรัง มักไม่เจ็บ ไม่แดง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::48",
+      "itemNo": "46",
+      "group": "13. Eye disorder",
+      "subTopic": "13.3 Contact Lens (เลนส์สัมผัส)",
+      "track": "Clinic",
+      "question": "หากผู้ใส่คอนแทคเลนส์มีอาการตาแห้ง แนะนำให้น้ำตาเทียมชนิดใด?",
+      "questionImage": "",
+      "answer": "น้ำตาเทียมปราศจากสารกันเสีย (Preservative-free artificial tears — Single-dose unit) เพื่อไม่ให้ BAK สะสมบนเลนส์",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::49",
+      "itemNo": "47",
+      "group": "13. Eye disorder",
+      "subTopic": "13.3 Contact Lens (เลนส์สัมผัส)",
+      "track": "Clinic",
+      "question": "ข้อห้ามสำคัญเกี่ยวกับการใส่คอนแทคเลนส์ขณะนอนหลับหรือว่ายน้ำคืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใส่นอน (เว้นรุ่น Extended-wear) และห้ามใส่ว่ายน้ำ เพราะเพิ่มความเสี่ยงกระจกตาอักเสบติดเชื้อ (Pseudomonas, Acanthamoeba)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "14. Oncologic::3",
       "itemNo": "1",
       "group": "14. Oncologic",
@@ -52881,6 +55311,114 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สรุปเป้าหมายเวลาวิกฤตในการรักษา Febrile Neutropenia และ Spinal Cord Compression?",
       "questionImage": "",
       "answer": "Febrile Neutropenia: ต้องเริ่มฉีดยาปฏิชีวนะ Antipseudomonal ภายใน 60 นาที (Golden Hour)<br> Spinal Cord Compression: ต้องฉีด IV <b style=\"color:#0284c7;\">Dexamethasone</b> ทันที และทำ MRI ภายใน 24 ชั่วโมง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::138",
+      "itemNo": "136",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Osimertinib (3rd-gen EGFR-TKI) ใช้ในผู้ป่วยมะเร็งปอดชนิดใดและมีการกลายพันธุ์แบบใด?",
+      "questionImage": "",
+      "answer": "NSCLC ที่มีการกลายพันธุ์ EGFR T790M (หรือ Exon 19 deletion / L858R)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::139",
+      "itemNo": "137",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "อาการข้างเคียงที่พบบ่อยของยา EGFR-TKIs (Osimertinib, Erlotinib, Gefitinib) ต่อผิวหนังและทางเดินอาหารคืออะไร?",
+      "questionImage": "",
+      "answer": "ผื่นสิว (Acneiform rash), ผิวแห้ง, เล็บอักเสบ (Paronychia), แผลในปาก, และท้องเสีย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::140",
+      "itemNo": "138",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "กลไกของ Immune Checkpoint Inhibitors: Anti-CTLA-4 (Ipilimumab) vs Anti-PD-1/PD-L1 (Pembrolizumab/Nivolumab)?",
+      "questionImage": "",
+      "answer": "• Anti-CTLA-4: บล็อกที่ Priming phase ในต่อมน้ำเหลือง<br>• Anti-PD-1/PD-L1: บล็อกที่ Effector phase ที่เนื้อเยื่อมะเร็ง (ตรวจ PD-L1 TPS)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::141",
+      "itemNo": "139",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "Immune-related Adverse Events (irAEs) ที่เด่นใน Anti-CTLA-4 (Ipilimumab) vs Anti-PD-1 (Pembrolizumab)?",
+      "questionImage": "",
+      "answer": "• Anti-CTLA-4: Colitis/ท้องเสีย และ Hypophysitis (ต่อมใต้สมองอักเสบ)<br>• Anti-PD-1/PD-L1: Pneumonitis และ Thyroid dysfunction",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::142",
+      "itemNo": "140",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ความผิดปกติของระดับน้ำตาลจาก Immune Checkpoint Inhibitors (ICI-induced autoimmune diabetes) มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "พบไม่บ่อย แต่มักมาด้วยภาวะ DKA เฉียบพลัน และต้องฉีด Insulin ตลอดชีวิต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::143",
+      "itemNo": "141",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยาแก้พิษเฉพาะสำหรับภาวะ Cytokine Release Syndrome (CRS) จาก CAR-T cell หรือ Bispecific antibodies คือยาใด?",
+      "questionImage": "",
+      "answer": "Tocilizumab (Anti-IL-6 receptor) ± Corticosteroids",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::144",
+      "itemNo": "142",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Mesna ใช้ป้องกันพิษจากยาเคมีบำบัดตัวใด และออกฤทธิ์ด้วยกลไกใด?",
+      "questionImage": "",
+      "answer": "ป้องกัน Hemorrhagic cystitis จาก Cyclophosphamide และ Ifosfamide โดยจับกับ Acrolein ในกระเพาะปัสสาวะ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::145",
+      "itemNo": "143",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "บทบาทของ Leucovorin (Folinic acid) 2 แบบที่ตรงข้ามกันเมื่อใช้ร่วมกับ High-dose Methotrexate vs 5-FU คืออะไร?",
+      "questionImage": "",
+      "answer": "• กับ High-dose MTX: ลดพิษ (Rescue therapy) โดยเริ่มให้หลัง MTX 24 ชม.<br>• กับ 5-FU (เช่น mFOLFOX6): เพิ่มฤทธิ์ 5-FU โดยคงความเสถียรของ 5-FU–Thymidylate synthase complex",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::146",
+      "itemNo": "144",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Dexrazoxane ใช้ป้องกันพิษต่ออวัยวะใดจากยา Doxorubicin และต้องตรวจอะไรก่อนให้ Doxorubicin เสมอ?",
+      "questionImage": "",
+      "answer": "ป้องกัน Cardiotoxicity (จาก Free radical) — ต้องประเมิน LVEF (Echocardiogram/MUGA) ก่อนให้ยาเสมอ",
       "answerImage": "",
       "note": ""
     },
@@ -54753,6 +57291,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สาร Metformin มีหมู่ฟังก์ชันใดเป็นโครงสร้างหลัก และเหตุใดจึงมีโอกาสเกิด Lactic acidosis ในผู้ป่วยไตวาย?",
       "questionImage": "",
       "answer": "เป็นกลุ่ม Biguanide (ไม่มีการเปลี่ยนแปลงที่ตับ ขับออกทางไต 100% ในรูปเดิม)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::39",
+      "itemNo": "37",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
+      "questionImage": "",
+      "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::40",
+      "itemNo": "38",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
+      "questionImage": "",
+      "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::41",
+      "itemNo": "39",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
+      "questionImage": "",
+      "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::42",
+      "itemNo": "40",
+      "group": "16. Others & Toxic",
+      "subTopic": "Toxicology & Poisoning",
+      "track": "Clinic",
+      "question": "เกณฑ์การให้เซรุ่มแก้พิษงู (Antivenom) ในผู้ป่วยถูกงูพิษกัด (เช่น งูเห่า งูแมวเซา งูกะปะ) ดูจากอะไร?",
+      "questionImage": "",
+      "answer": "ให้เมื่อมีอาการพิษทั่วร่างกาย (Systemic toxicity) เช่น หนังตาตก กล้ามเนื้ออ่อนแรง (Neurotoxic) หรือเลือดไม่แข็งตัว VCT &gt; 20 นาที / <b style=\"color:#dc2626;\">เกล็ดเลือดต่ำ</b> (Hematotoxic)",
       "answerImage": "",
       "note": ""
     }
@@ -59007,6 +61593,78 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "4. Preformulation & GMP::113",
+      "itemNo": "111",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะการทดสอบ Stability ตาม ASEAN Guideline (Climatic Zone IVb สำหรับประเทศไทย) แบบ Long-term และ Accelerated คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Long-term: $30 \\pm 2^\\circ\\text{C} / 75 \\pm 5\\%\\text{ RH}$ (ส่งข้อมูลอย่างน้อย 12 เดือน)<br>• Accelerated: $40 \\pm 2^\\circ\\text{C} / 75 \\pm 5\\%\\text{ RH}$ (เก็บตัวอย่าง 0, 3, 6 เดือน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::114",
+      "itemNo": "112",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะทดสอบ Stability สำหรับยาที่ต้องเก็บในตู้เย็น (Refrigerator) และช่องแช่แข็ง (Freezer) ตาม ASEAN / ICH Q1A คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ตู้เย็น: Long-term $5 \\pm 3^\\circ\\text{C}$ | Accelerated $25 \\pm 2^\\circ\\text{C} / 60\\%\\text{ RH}$<br>• ช่องแช่แข็ง: Long-term $-20 \\pm 5^\\circ\\text{C}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::115",
+      "itemNo": "113",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะทดสอบ Stability สำหรับผลิตภัณฑ์ยาน้ำในภาชนะกึ่งซึมผ่าน (Semi-permeable container เช่น ขวด LDPE) เพื่อตรวจการสูญเสียน้ำคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Long-term: $30 \\pm 2^\\circ\\text{C} / 35 \\pm 5\\%\\text{ RH}$<br>• Accelerated: $40 \\pm 2^\\circ\\text{C} / \\text{NMT } 25\\%\\text{ RH}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::116",
+      "itemNo": "114",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "จำนวนรุ่นผลิต (Batches) ขั้นต่ำที่ต้องใช้ยื่นข้อมูล Stability สำหรับ NCE vs Generic (Conventional) vs Generic (Critical DF) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• NCE: 3 primary batches<br>• Generic (Conventional): 2 pilot batches<br>• Generic (Critical DF): 3 primary batches (ขนาด $\\geq 10\\%$ ของ Production batch หรือ 100,000 เม็ด)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::117",
+      "itemNo": "115",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เหตุการณ์ประวัติศาสตร์ปี 1938 &#039;Elixir of Death&#039; (Elixir sulfanilamide) ที่เป็นจุดเริ่มต้นของกฎหมาย GMP เกิดจากสารพิษใดในตำรับ?",
+      "questionImage": "",
+      "answer": "ใช้ Diethylene glycol (DEG) เป็นตัวทำละลาย ทำให้ผู้ป่วยเสียชีวิตจากไตวายเฉียบพลันกว่า 100 ราย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::118",
+      "itemNo": "116",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "โครงสร้างมาตรฐาน PIC/S GMP (ซึ่ง อย. ไทยเข้าเป็นสมาชิกในปี 2016) แบ่งเป็น Part I และ Part II สำหรับผลิตภัณฑ์ใดบ้าง?",
+      "questionImage": "",
+      "answer": "• Part I (9 บท): Medicinal Products (ยาสำเร็จรูป)<br>• Part II (20 บท): Active Pharmaceutical Ingredients (APIs / ตัวยาสำคัญ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "5. Pharmaceutical Calc::3",
       "itemNo": "1",
       "group": "5. Pharmaceutical Calc",
@@ -59951,7 +62609,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Chipped edge จากรูปทรงเม็ด แก้อย่างไร — และ punch แบบเดียวกันนี้เป็นสาเหตุของ defect ใด",
       "questionImage": "",
       "answer": "เม็ดขอบคม → ใช้ concave/beveled-edge punch; แต่ deep concave/beveled เป็นสาเหตุของ capping (แก้ด้วย flat punch)",
-      "answerImage": "images/prod_tablet_defects_punch.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -62231,6 +64889,162 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การสอดยาเหน็บทวารหนักมีข้อดีด้านเภสัชจลนศาสตร์อย่างไรเกี่ยวกับ First-pass metabolism?",
       "questionImage": "",
       "answer": "ยาที่ดูดซึมทาง Middle และ Inferior hemorrhoidal veins จะเข้าสู่ Systemic circulation โดยตรง ไม่ผ่านตับ (ลด First-pass effect ได้ ~50%)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::124",
+      "itemNo": "122",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.1 Solutions, Syrups & Elixirs",
+      "track": "Product",
+      "question": "คำอธิบายความสามารถในการละลายตาม USP: &#039;Freely soluble&#039;, &#039;Soluble&#039;, &#039;Slightly soluble&#039;, และ &#039;Practically insoluble&#039; ใช้ตัวทำละลายกี่ส่วนต่อตัวถูกละลาย 1 ส่วน?",
+      "questionImage": "",
+      "answer": "• Freely soluble: 1–10 ส่วน<br>• Soluble: 10–30 ส่วน<br>• Slightly soluble: 100–1,000 ส่วน<br>• Practically insoluble: &gt; 10,000 ส่วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::125",
+      "itemNo": "123",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.1 Solutions, Syrups & Elixirs",
+      "track": "Product",
+      "question": "ความแตกต่างระหว่าง &#039;Salting out effect&#039; และ &#039;Blending effect&#039; เมื่อเติมสารที่ 3 ลงในของเหลวผสม 2 ชนิดคืออะไร?",
+      "questionImage": "",
+      "answer": "• Salting out: สารที่ 3 ละลายได้ในของเหลวเพียงชนิดเดียว ทำให้ของเหลวทั้งสองแยกชั้น<br>• Blending effect: สารที่ 3 ละลายได้ในของเหลวทั้งสองเท่าๆ กัน ช่วยให้ผสมเข้ากันได้ดีขึ้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::126",
+      "itemNo": "124",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.2 Suspensions",
+      "track": "Product",
+      "question": "ขนาดอนุภาคของแข็งใน Suspension ที่เหมาะสมสำหรับยารับประทาน, ยาตา, และยาฉีดคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ยารับประทานทั่วไป: $0.5 - 5\\ \\mu\\text{m}$ (Flocculated particle $50 - 100\\ \\mu\\text{m}$)<br>• ยาตา: $1 - 5\\ \\mu\\text{m}$<br>• ยาฉีด: $&lt; 5\\ \\mu\\text{m}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::127",
+      "itemNo": "125",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.2 Suspensions",
+      "track": "Product",
+      "question": "Reconstitutable Suspension (ผงแห้งสำหรับเตรียมยาน้ำแขวนตะกอน) มีอายุเก็บในสภาพผงแห้งและหลังผสมน้ำแล้วประมาณกี่วัน?",
+      "questionImage": "",
+      "answer": "• ผงแห้ง: ประมาณ 2 ปี<br>• หลังผสมน้ำกระสายยา: เก็บในตู้เย็นได้นาน 14 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::128",
+      "itemNo": "126",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.4 Gels",
+      "track": "Product",
+      "question": "กลไกการเกิดเจลของ Sodium Alginate เมื่อสัมผัสกับแคลเซียมไอออน ($Ca^{2+}$) เรียกว่าโมเดลอะไร?",
+      "questionImage": "",
+      "answer": "Egg-box model (หมู่ $\\alpha$-L-guluronic acid จับกับ $Ca^{2+}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::129",
+      "itemNo": "127",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.4 Gels",
+      "track": "Product",
+      "question": "Unna&#039;s Paste / Unna&#039;s Boot ที่ใช้พันแผลเรื้อรังและแผลหลอดเลือดดำที่ขาประกอบด้วยสารใดบ้าง?",
+      "questionImage": "",
+      "answer": "Zinc oxide + Calamine + Gelatin (Zinc gelatin jelly)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::130",
+      "itemNo": "128",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.5 Creams & Ointments",
+      "track": "Product",
+      "question": "ในการเตรียม Vanishing Cream (In-situ soap กับ Stearic acid XXX) ด่าง NaOH, KOH, และ Triethanolamine ให้เนื้อครีมต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• NaOH: ครีมแข็ง หยาบ ด้าน<br>• KOH: ครีมนุ่ม ข้นปานกลาง เป็นประกายเงา<br>• Triethanolamine (TEA): ครีมนุ่มความหนืดต่ำ เป็นประกายมุกสวย ระคายเคืองน้อย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::131",
+      "itemNo": "129",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.5 Creams & Ointments",
+      "track": "Product",
+      "question": "เกณฑ์การตรวจสอบคุณภาพตาม USP สำหรับ Semisolid Dosage Forms (Assay และ Microbial limits) กำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "• Assay: 90–115% ของปริมาณที่ระบุบนฉลาก<br>• Microbial limits: ต้องไม่พบ <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ <b style=\"color:#7c3aed;\"><i>S. aureus</i></b> (ถ้ายาเหน็บ/ช่องคลอดต้องตรวจ Yeasts &amp; Molds ด้วย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::132",
+      "itemNo": "130",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "น้ำหนักมาตรฐานของยาเหน็บทวารหนัก (Rectal), ช่องคลอด (Vaginal pessaries), และท่อปัสสาวะ (Urethral bougies) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Rectal: 1–2 g<br>• Vaginal: 2–5 g<br>• Urethral: 2–4 g",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::133",
+      "itemNo": "131",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "หลักการเลือก Suppository Base ให้ปลดปล่อยยาได้ดีที่สุด (Fatty base vs Water-miscible base) คืออย่างไร?",
+      "questionImage": "",
+      "answer": "เลือกตรงข้ามกับคุณสมบัติของยา: ยาชอบไขมัน (Lipophilic) $\\rightarrow$ ใช้ Water-miscible base; ยาชอบน้ำ (Hydrophilic) $\\rightarrow$ ใช้ Fatty base",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::134",
+      "itemNo": "132",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "Water-dispersible Suppository Bases (เช่น Tween 61, Tween 60, Myrj 52) ปลดปล่อยยาด้วยกลไกใด?",
+      "questionImage": "",
+      "answer": "Nonionic surfactant ดูดซับน้ำแล้วพองตัวแตกกระจาย (Swell &amp; disintegrate) หรือหลอมละลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::135",
+      "itemNo": "133",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "ในการเตรียมยาเหน็บด้วยวิธีหลอมเท (Fusion) เหตุใดต้องเทลง Mold ตอนใกล้แข็งตัว (Congeal) และเทให้เกินพิมพ์เล็กน้อย?",
+      "questionImage": "",
+      "answer": "1. คนจนใกล้ Congeal เพื่อป้องกันผงยาตกตะกอนก้นแท่งและลดการหดตัวเป็นรู<br>2. เทเป็นสายให้เต็ม/เกินพิมพ์เพื่อป้องกันรอยชั้น (Layering) และฟองอากาศ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::136",
+      "itemNo": "134",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "โดยทั่วไปหากตัวยาสำคัญในยาเหน็บ 2 g มีปริมาณไม่เกินกี่มิลลิกรัมต่อแท่งจึงสามารถอนุโลมไม่ต้องคิด Displacement Value?",
+      "questionImage": "",
+      "answer": "$\\leq 100\\text{ mg}$ ต่อแท่ง (2 g)",
       "answerImage": "",
       "note": ""
     },
@@ -64743,6 +67557,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "10. Biotech Products::62",
+      "itemNo": "60",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "แนวทาง ICH Q6B กำหนดหัวข้อ Specification หลักของยาชีววัตถุ (Biologics) กี่ด้านหลัก?",
+      "questionImage": "",
+      "answer": "1. Appearance<br>2. Identity (Peptide mapping, HOS)<br>3. Purity &amp; Impurities (HMW aggregates, LMW fragments, HCP/DNA)<br>4. Potency (Bioassay)<br>5. Quantity (Protein content)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::63",
+      "itemNo": "61",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Charge Variants ของโปรตีนในยาชีววัตถุนิยมใช้เทคนิคใด 2 เทคนิค?",
+      "questionImage": "",
+      "answer": "1. Ion-Exchange Chromatography (IEX-UV)<br>2. Capillary Isoelectric Focusing (CIEF / IEF — แยกตามค่า $pI$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::64",
+      "itemNo": "62",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การเกิด Deamidation หรือการมี Sialic acid เพิ่มขึ้นบนโปรตีน จะทำให้เกิด Charge variant ชนิดใดและค่า $pI$ เปลี่ยนอย่างไร?",
+      "questionImage": "",
+      "answer": "เกิด Acidic variants (ประจุลบเพิ่มขึ้น) ทำให้ค่า $pI$ ลดลง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::65",
+      "itemNo": "63",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Size Variants (เช่น Aggregates / HMW และ Fragments / LMW) ของยาชีววัตถุนิยมใช้เทคนิคใด?",
+      "questionImage": "",
+      "answer": "Size-Exclusion Chromatography (SEC-HPLC) และ Capillary Electrophoresis-SDS (CE-SDS)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "11. Herbal Products::3",
       "itemNo": "1",
       "group": "11. Herbal Products",
@@ -67095,6 +69957,882 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "answer": "จะใช้ความรู้ความสามารถเพื่อประโยชน์และความปลอดภัยด้านสุขภาพของเพื่อนมนุษย์<br> ด้วยความซื่อสัตย์สุจริต มีคุณธรรม และรักษาเกียรติแห่งวิชาชีพเภสัชกรรมตลอดไป",
       "answerImage": "",
       "note": ""
+    },
+    {
+      "id": "1.Law Ethics::103",
+      "itemNo": "101",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "ตาม พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 ใบรับจดแจ้งเครื่องสำอางมีอายุกี่ปี และขอผ่อนผันหลังสิ้นอายุได้ไม่เกินกี่เดือน?",
+      "questionImage": "",
+      "answer": "มีอายุ 3 ปี นับแต่วันที่ออก (มาตรา 15) — ขอผ่อนผันต่ออายุได้กรณีสิ้นอายุไม่เกิน 1 เดือน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::104",
+      "itemNo": "102",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "การขายเครื่องสำอางปลีกในร้านค้า/ร้านยา ต้องขอ &#039;ใบอนุญาตขายเครื่องสำอาง&#039; ตาม พ.ร.บ. เครื่องสำอาง 2558 หรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ต้องขอใบอนุญาตขาย แต่ห้ามขายเครื่องสำอางที่ไม่ได้จดแจ้ง ไม่มีฉลาก/ฉลากไม่ถูกต้อง หรือหมดอายุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::105",
+      "itemNo": "103",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "การโฆษณาเครื่องสำอางตาม พ.ร.บ. เครื่องสำอาง 2558 ต้องขออนุญาตโฆษณาล่วงหน้าหรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ต้องขออนุญาตโฆษณาล่วงหน้า แต่ห้ามใช้ข้อความเท็จ เกินความจริง ก่อความเข้าใจผิด หรืออ้างสรรพคุณรักษาโรค (มาตรา 41)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::106",
+      "itemNo": "104",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "เครื่องสำอางนำเข้าต้องมีฉลากภาษาไทยตั้งแต่ตอนนำเข้าที่ด่านศุลกากรหรือไม่?",
+      "questionImage": "",
+      "answer": "ยกเว้นไม่ต้องติดฉลากไทยขณะนำเข้าที่ด่าน แต่ต้องจัดทำฉลากภาษาไทยให้ครบถ้วนก่อนนำออกขาย (มาตรา 22)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::107",
+      "itemNo": "105",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "กรณีใดบ้างที่ได้รับยกเว้นไม่ต้องจดแจ้งเครื่องสำอางตามมาตรา 16?",
+      "questionImage": "",
+      "answer": "ผลิตหรือนำเข้าเพื่อเป็นตัวอย่าง จัดนิทรรศการ หรือเพื่อการศึกษาวิจัยทางวิชาการ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::108",
+      "itemNo": "106",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "โทษกรณีผลิต/นำเข้าเครื่องสำอางที่ถูกเพิกถอนการจดแจ้ง (ม.82) vs ฉลากไม่ถูกต้อง (ม.22) ต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• ถูกเพิกถอน (ม.82): ผลิต/นำเข้า จำคุกไม่เกิน 5 ปี และปรับไม่เกิน 500,000 บาท (ขาย: 3 ปี / 300,000 บาท)<br>• ฉลากผิด (ม.22): ผลิต/นำเข้า จำคุกไม่เกิน 6 เดือน หรือปรับไม่เกิน 50,000 บาท (ขาย: 3 เดือน / 30,000 บาท)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::109",
+      "itemNo": "107",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "ใบอนุญาตประกอบวิชาชีพเภสัชกรรมมีอายุกี่ปี และยื่นขอต่ออายุล่วงหน้าได้ภายในกี่วันก่อนหมดอายุ?",
+      "questionImage": "",
+      "answer": "มีอายุ 5 ปี นับแต่วันที่ออกใบอนุญาต (มาตรา 31) และยื่นขอต่ออายุล่วงหน้าได้ภายใน 180 วันก่อนหมดอายุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::110",
+      "itemNo": "108",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "เกณฑ์หน่วยกิตการศึกษาต่อเนื่องทางเภสัชศาสตร์ (CPE) สำหรับต่ออายุใบอนุญาตคือเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องเก็บไม่น้อยกว่า 10 หน่วยกิต/ปี (หากขาดปรับ 2 เท่าของจำนวนที่ขาด) และรวมไม่น้อยกว่า 100 หน่วยกิตในรอบ 5 ปี",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::111",
+      "itemNo": "109",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "เมื่อผู้ประกอบวิชาชีพขาดจากสมาชิกภาพสภาเภสัชกรรม ต้องส่งคืนใบอนุญาตต่อเลขาธิการภายในกี่วัน?",
+      "questionImage": "",
+      "answer": "ภายใน 15 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::112",
+      "itemNo": "110",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "บทลงโทษทางจรรยาบรรณของสภาเภสัชกรรม 5 ระดับ เรียงจากเบาไปหนักมีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ยกข้อกล่าวหา<br>2. ว่ากล่าวตักเตือน<br>3. ภาคทัณฑ์<br>4. พักใช้ใบอนุญาต (ไม่เกิน 2 ปี)<br>5. เพิกถอนใบอนุญาต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::113",
+      "itemNo": "111",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "สภาเภสัชกรรมมีอำนาจสั่งพักใช้ใบอนุญาตประกอบวิชาชีพได้นานสูงสุดกี่ปี และหากฝ่าฝืนขณะถูกพักใช้จะได้รับโทษใด?",
+      "questionImage": "",
+      "answer": "สั่งพักใช้ได้ไม่เกิน 2 ปี — หากฝ่าฝืนประกอบวิชาชีพขณะถูกพักใช้ จะถูกสั่งเพิกถอนใบอนุญาต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::114",
+      "itemNo": "112",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "ผู้ที่ถูกสั่ง &#039;เพิกถอนใบอนุญาต&#039; ประกอบวิชาชีพเภสัชกรรม สามารถยื่นขอรับใบอนุญาตใหม่อีกได้เมื่อพ้นกี่ปี?",
+      "questionImage": "",
+      "answer": "เมื่อพ้น 2 ปี นับแต่วันที่ถูกสั่งเพิกถอน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::115",
+      "itemNo": "113",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "คำสั่งพักใช้หรือเพิกถอนใบอนุญาตของคณะกรรมการสภาเภสัชกรรมต้องได้รับความเห็นชอบจากใคร และผู้ถูกกล่าวหาอุทธรณ์ต่อศาลใด?",
+      "questionImage": "",
+      "answer": "ต้องได้รับความเห็นชอบจาก สภานายกพิเศษ และสามารถอุทธรณ์คำสั่งต่อ ศาลปกครอง ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::3",
+      "itemNo": "1",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "หน่วยงานที่ดูแลและสายด่วนของ 3 กองทุนสุขภาพหลัก (UC, ประกันสังคม, ข้าราชการ) คือหน่วยงานใดบ้าง?",
+      "questionImage": "",
+      "answer": "• บัตรทอง (UC): สปสช. (สายด่วน 1330)<br>• ประกันสังคม (SSS): สปส. กระทรวงแรงงาน (สายด่วน 1506)<br>• ข้าราชการ (CSMBS): กรมบัญชีกลาง กระทรวงการคลัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::4",
+      "itemNo": "2",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บุตรของข้าราชการได้รับสิทธิสวัสดิการข้าราชการ (CSMBS) กี่คน และอายุไม่เกินกี่ปี (ถ้าเกินจะย้ายไปสิทธิใด)?",
+      "questionImage": "",
+      "answer": "คุ้มครองบุตรไม่เกิน 3 คน และอายุต่ำกว่า 20 ปี — บุตรคนที่ 4 ขึ้นไปหรืออายุ 20 ปีขึ้นไปจะใช้สิทธิบัตรทอง (UC)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::5",
+      "itemNo": "3",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "กองทุนสุขภาพใดที่มีค่าใช้จ่ายต่อหัวสูงสุดในระบบ (ประมาณ 18,000 บาท/คน/ปี) และใช้หน่วยบริการหลักแบบใด?",
+      "questionImage": "",
+      "answer": "สิทธิสวัสดิการข้าราชการ (CSMBS) — ใช้โรงพยาบาลของรัฐ (UC ~4,900 บ./ปี, SSS ~3,800 บ./ปี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::6",
+      "itemNo": "4",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "เกณฑ์โรงพยาบาลคู่สัญญาของสิทธิประกันสังคม (SSS) ต้องมีขนาดกี่เตียงขึ้นไป และหากเจ็บป่วยจากการทำงานใช้กฎหมายใด?",
+      "questionImage": "",
+      "answer": "โรงพยาบาลขนาด &gt; 100 เตียงขึ้นไป — หากเจ็บป่วย/บาดเจ็บจากการทำงานใช้ พ.ร.บ.กองทุนเงินทดแทน พ.ศ. 2537",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::7",
+      "itemNo": "5",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "อัตราเงินสมทบประกันสังคม มาตรา 33 (ลูกจ้าง, นายจ้าง, รัฐบาล) คิดกี่เปอร์เซ็นต์ และจากฐานเงินเดือนสูงสุดเท่าใด?",
+      "questionImage": "",
+      "answer": "ลูกจ้าง 5%, นายจ้าง 5%, รัฐบาล 2.75% (คำนวณจากฐานเงินเดือนไม่เกิน 15,000 บาท)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::8",
+      "itemNo": "6",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "ในโครงการ &#039;30 บาทรักษาทุกที่&#039; ร้านยาคุณภาพให้บริการดูแลเจ็บป่วยเล็กน้อย (Common illnesses) ครอบคลุมกี่กลุ่มอาการ?",
+      "questionImage": "",
+      "answer": "32 กลุ่มอาการ (เช่น ไข้ ไอ เจ็บคอ ท้องเสีย ปวดข้อ ผื่นคัน) และสิทธิ Cancer Anywhere ไม่ต้องใช้ใบส่งตัว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::9",
+      "itemNo": "7",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "สิทธิประโยชน์ค่าคลอดบุตรเหมาจ่ายของประกันสังคม (SSS) ปัจจุบันจ่ายครั้งละกี่บาท และจำกัดจำนวนครั้งหรือไม่?",
+      "questionImage": "",
+      "answer": "เหมาจ่าย 13,000 บาทต่อครั้ง โดยไม่จำกัดจำนวนครั้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::10",
+      "itemNo": "8",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ (NLEM) บัญชี ก และ บัญชี ข แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี ก: ยามาตรฐานที่ควรเลือกใช้เป็นอันดับแรก (<b style=\"color:#16a34a;\">First-line</b>)<br>• บัญชี ข: ใช้เมื่อใช้ยาในบัญชี ก ไม่ได้, ไม่ได้ผล, หรือใช้แทนตามความจำเป็น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::11",
+      "itemNo": "9",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ บัญชี ค และ บัญชี ง แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี ค: ยาใช้เฉพาะทางโดยผู้ชำนาญ มีมาตรการกำกับการใช้เพื่อลดพิษ/เชื้อดื้อยา<br>• บัญชี ง: ยามีหลายข้อบ่งใช้หรือราคาแพง จึงต้องระบุข้อบ่งใช้และเงื่อนไขการสั่งใช้กำกับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::12",
+      "itemNo": "10",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ บัญชี จ(1) และ บัญชี จ(2) แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี จ(1): ยาภายใต้โครงการพิเศษที่มีหน่วยงานติดตามประเมินผล<br>• บัญชี จ(2): ยาจำเป็นเฉพาะผู้ป่วยที่มีกลไกกลางพิเศษกำกับการใช้ร่วมกันทั้ง 3 กองทุน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::13",
+      "itemNo": "11",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "รหัสบัญชียา &#039;บัญชี น&#039; และ &#039;บัญชี ส&#039; ในระบบโรงพยาบาลหมายถึงยาใด?",
+      "questionImage": "",
+      "answer": "• บัญชี น: ยานอกบัญชียาหลักแห่งชาติ<br>• บัญชี ส: ยาสมุนไพรในบัญชียาหลักแห่งชาติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::14",
+      "itemNo": "12",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กุญแจสำคัญ 6 ประการของ RDU Hospital (&#039;PLEASE&#039;) ตัวอักษร P, L, E ย่อมาจากอะไร?",
+      "questionImage": "",
+      "answer": "• P: PTC strengthening (คณะกรรมการเภสัชกรรมและการบำบัด)<br>• L: Labeling &amp; leaflet (ฉลากยา/ฉลากเสริม 13 กลุ่มยา)<br>• E: Essential RDU tools (แนวทางรักษา/เภสัชตำรับ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::15",
+      "itemNo": "13",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กุญแจสำคัญ 6 ประการของ RDU Hospital (&#039;PLEASE&#039;) ตัวอักษร A, S, E ย่อมาจากอะไร?",
+      "questionImage": "",
+      "answer": "• A: Awareness for RDU<br>• S: Special population care (ผู้สูงอายุ เด็ก ตั้งครรภ์ ให้นมบุตร ตับ ไต)<br>• E: Ethics in prescription",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::16",
+      "itemNo": "14",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กลุ่มประชากรพิเศษ 6 กลุ่มในกุญแจ &#039;S&#039; (Special population care) ของ RDU Hospital มีกลุ่มใดบ้าง?",
+      "questionImage": "",
+      "answer": "1. ผู้สูงอายุ 2. เด็ก 3. หญิงมีครรภ์ 4. หญิงให้นมบุตร 5. ผู้ป่วยโรคตับ 6. ผู้ป่วยโรคไตเรื้อรัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::17",
+      "itemNo": "15",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ตัวชี้วัด RDU Hospital Manual กำหนดอัตราการใช้ยาปฏิชีวนะในโรคติดเชื้อทางเดินหายใจ (URI) ไม่เกินร้อยละเท่าใด?",
+      "questionImage": "",
+      "answer": "ไม่เกินร้อยละ 20 (≤ 20%)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::18",
+      "itemNo": "16",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "โครงการ Antibiotics Smart Use (ASU) มุ่งลดการใช้ยาปฏิชีวนะใน 3 กลุ่มโรคใด?",
+      "questionImage": "",
+      "answer": "1. โรคติดเชื้อทางเดินหายใจส่วนบน (URI / หวัด-เจ็บคอ)<br>2. โรคอุจจาระร่วงเฉียบพลัน (Acute diarrhea)<br>3. บาดแผลสดจากอุบัติเหตุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::19",
+      "itemNo": "17",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "เกณฑ์ Centor Criteria 4 ข้อสำหรับประเมินคออักเสบจาก Group A Strep (GAS) มีอะไรบ้าง และจ่ายยาปฏิชีวนะที่กี่คะแนน?",
+      "questionImage": "",
+      "answer": "1. ไข้ &gt; 38°C 2. ไม่ไอ 3. ต่อมน้ำเหลืองที่คอโต/กดเจ็บ 4. ทอนซิลบวมแดง/มีจุดหนอง — จ่ายยาเมื่อได้ ≥ 3 คะแนน (0–2 คะแนนไม่จ่าย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::20",
+      "itemNo": "18",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "หากสงสัยคออักเสบจากเชื้อ GAS สามารถชะลอการเริ่มยาปฏิชีวนะได้นานที่สุดกี่วันหลังเริ่มมีอาการเพื่อป้องกันไข้รูมาติก?",
+      "questionImage": "",
+      "answer": "ชะลอได้ถึง 9 วัน หลังเริ่มอาการ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::21",
+      "itemNo": "19",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ผู้ป่วยอุจจาระร่วงเฉียบพลัน (Acute diarrhea) กี่เปอร์เซ็นต์หายเองได้โดยไม่ต้องใช้ยาปฏิชีวนะ และกรณีใดจึงพิจารณาให้ยา?",
+      "questionImage": "",
+      "answer": "&gt; 90% หายเองใน 3–4 วัน (เน้น ORS) — ให้ยาเฉพาะรายรุนแรง ถ่ายเป็นมูกเลือด ไข้สูง หรือภูมิคุ้มกันต่ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::22",
+      "itemNo": "20",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "บาดแผลสดจากอุบัติเหตุลักษณะใดบ้างที่ &#039;เสี่ยงสูง&#039; และควรพิจารณาให้ยาปฏิชีวนะป้องกัน?",
+      "questionImage": "",
+      "answer": "แผลสกปรก/มีเนื้อตาย, ยาว &gt; 5 ซม., แผลที่เท้า, ถูกทิ่มตำเป็นรู, รักษาช้ากว่า 6 ชม., แผลบดอัด, หรือภูมิคุ้มกันต่ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::23",
+      "itemNo": "21",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ความแตกต่างระหว่าง High-Alert Drugs (HAD) กับ LASA (Look-Alike Sound-Alike) คืออะไร?",
+      "questionImage": "",
+      "answer": "• HAD: ยาที่มีความเสี่ยงสูงต่อการเกิดอันตรายรุนแรงหากใช้ผิดพลาด (เช่น Warfarin, Insulin, KCl, Chemotherapy)<br>• LASA: ยาที่ชื่อพ้องหรือรูปลักษณ์คล้ายกัน (ใช้ Tall Man Lettering ลดความคลาดเคลื่อน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::3",
+      "itemNo": "1",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "ต้นทุนทางเศรษฐศาสตร์ 4 ประเภท มีอะไรบ้าง (เช่น ค่ายา, ค่าเดินทาง, การขาดงาน, ความเจ็บปวด)?",
+      "questionImage": "",
+      "answer": "1. Direct medical (ค่ายา/แล็บ/ห้อง)<br>2. Direct non-medical (ค่าเดินทาง/อาหาร/ผู้ดูแล)<br>3. Indirect (สูญเสียผลิตภาพ/ขาดงาน)<br>4. Intangible (ความเจ็บปวด/ทุกข์ทรมาน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::4",
+      "itemNo": "2",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "มุมมอง &#039;Payer&#039; (ผู้จ่ายเงิน/กองทุน) vs &#039;Societal&#039; (สังคม) คิดต้นทุนประเภทใดบ้าง?",
+      "questionImage": "",
+      "answer": "• Payer: คิดเฉพาะ Direct medical cost เท่านั้น<br>• Societal / Patient: รวมต้นทุนทั้ง 4 ประเภท (ครอบคลุมกว้างที่สุด)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::5",
+      "itemNo": "3",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Minimization Analysis (CMA) ใช้เมื่อใด และมีเกณฑ์ตัดสินใจอย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้เมื่อผลลัพธ์ทางคลินิกของทั้งสองทางเลือก &#039;เท่าเทียมกันทุกด้าน&#039; — เลือกทางเลือกที่ต้นทุนต่ำที่สุด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::6",
+      "itemNo": "4",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Effectiveness Analysis (CEA) วัดผลลัพธ์ (Outcome) ในหน่วยใด?",
+      "questionImage": "",
+      "answer": "หน่วยธรรมชาติ (Natural units) เช่น mmHg ที่ลดลง, จำนวนรายที่หายจากโรค, ปีชีวิตที่เพิ่มขึ้น (LYG)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::7",
+      "itemNo": "5",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Utility Analysis (CUA) วัดผลลัพธ์ในหน่วยใด?",
+      "questionImage": "",
+      "answer": "QALYs (Quality-Adjusted Life Years / ปีสุขภาวะ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::8",
+      "itemNo": "6",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Benefit Analysis (CBA) วัดผลลัพธ์ในหน่วยใด และใช้เกณฑ์ใดตัดสินว่าคุ้มค่า?",
+      "questionImage": "",
+      "answer": "แปลงผลลัพธ์เป็น &#039;หน่วยเงิน&#039; — คุ้มค่าเมื่อ B/C ratio &gt; 1 หรือ Net Benefit (Benefit - Cost) &gt; 0",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::9",
+      "itemNo": "7",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "ความแตกต่างหลักระหว่าง CUA และ CBA ในการเปรียบเทียบโครงการต่างโรคกันคืออะไร?",
+      "questionImage": "",
+      "answer": "CBA แปลงผลลัพธ์เป็นเงินจึงเปรียบเทียบโครงการนอกสาธารณสุขได้ด้วย ส่วน CUA ใช้ QALYs เปรียบเทียบข้ามโรคในระบบสุขภาพได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::10",
+      "itemNo": "8",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "สูตรคำนวณ Incremental Cost-Effectiveness Ratio (ICER) คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\text{ICER} = \\frac{\\text{Cost}_{\\text{new}} - \\text{Cost}_{\\text{old}}}{\\text{Effect}_{\\text{new}} - \\text{Effect}_{\\text{old}}} = \\frac{\\Delta C}{\\Delta E}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::11",
+      "itemNo": "9",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "ใน Cost-Effectiveness Plane หากยาใหม่มี &#039;ต้นทุนลดลง และประสิทธิผลเพิ่มขึ้น&#039; (ICER ติดลบ) เรียกว่าอะไร?",
+      "questionImage": "",
+      "answer": "Dominance (Dominant) — คุ้มค่าแน่นอน ไม่ต้องเทียบกับเกณฑ์ WTP",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::12",
+      "itemNo": "10",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "ใน Cost-Effectiveness Plane หากยาใหม่มี &#039;ต้นทุนเพิ่มขึ้น แต่ประสิทธิผลลดลง&#039; เรียกว่าอะไร?",
+      "questionImage": "",
+      "answer": "Dominated — ไม่คุ้มค่าแน่นอน ควรตัดทิ้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::13",
+      "itemNo": "11",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "เกณฑ์ความเต็มใจจ่ายสูงสุด (Willingness to Pay: WTP) ของประเทศไทยสำหรับการพิจารณายาเข้าบัญชียาหลักแห่งชาติคือเท่าใด?",
+      "questionImage": "",
+      "answer": "160,000 บาท/QALY (หาก ICER &lt; 160,000 บาท/QALY ถือว่าคุ้มค่า)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::14",
+      "itemNo": "12",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "สูตรคำนวณ QALY คืออะไร และค่า Utility มีช่วงตั้งแต่เท่าใดถึงเท่าใด?",
+      "questionImage": "",
+      "answer": "$\\text{QALY} = \\text{Utility} \\times \\text{Life years}$ โดย Utility มีค่า 0 (เสียชีวิต) ถึง 1 (สุขภาพสมบูรณ์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::15",
+      "itemNo": "13",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "โจทย์: ผู้ป่วยมีชีวิตอยู่ 8.4 เดือน ด้วยค่า Utility = 0.8 จะได้ค่า QALY เท่ากับเท่าใด?",
+      "questionImage": "",
+      "answer": "แปลงเป็นปี: $\\frac{8.4}{12} = 0.7\\text{ ปี} \\implies \\text{QALY} = 0.7 \\times 0.8 = 0.56$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::16",
+      "itemNo": "14",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "วิธีวัดค่า Utility แบบทางตรง (Direct) vs ทางอ้อม (Indirect) มีเครื่องมือใดบ้าง?",
+      "questionImage": "",
+      "answer": "• ทางตรง: Visual Analog Scale (VAS), Time Trade-Off (TTO), Standard Gamble (SG)<br>• ทางอ้อม: EQ-5D (นิยมในไทย), SF-6D, HUI",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::17",
+      "itemNo": "15",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "เหตุใดต้นทุนและผลลัพธ์ทางสุขภาพที่เกิดขึ้นตั้งแต่ปีที่ 2 เป็นต้นไปจึงต้องทำการ &#039;Discounting&#039;?",
+      "questionImage": "",
+      "answer": "เพื่อปรับมูลค่าในอนาคตให้เป็นมูลค่าปัจจุบัน (Present Value) เพราะคนนิยมรับประโยชน์วันนี้มากกว่าอนาคต (ไทยนิยมใช้ 3% ต่อปี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::18",
+      "itemNo": "16",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "Sensitivity Analysis ในงานวิจัยทางเภสัชเศรษฐศาสตร์ทำไปเพื่ออะไร?",
+      "questionImage": "",
+      "answer": "ทดสอบความมั่นคงของผลลัพธ์ (ICER) เมื่อเปลี่ยนค่าตัวแปรสำคัญที่มีความไม่แน่นอน (เช่น ราคายา ค่า Utility)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::19",
+      "itemNo": "17",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "Budget Impact Analysis (BIA) แตกต่างจาก Cost-Effectiveness Analysis (CUA) อย่างไร?",
+      "questionImage": "",
+      "answer": "CUA ดู &#039;ความคุ้มค่า&#039; (ICER เทียบ 160,000 บ./QALY) ส่วน BIA ดู &#039;ความสามารถในการจ่าย/ภาระงบประมาณรวม&#039; ของกองทุนในระยะ 1–5 ปี",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::3",
+      "itemNo": "1",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การวิจัยแบบใดเป็น Gold Standard (หลักฐานน่าเชื่อถือสูงสุดแบบเดี่ยว) สำหรับคำถามด้านการรักษา (Therapy)?",
+      "questionImage": "",
+      "answer": "Randomized Controlled Trial (RCT) เพราะการสุ่มช่วยลด Selection bias และทำให้น้ำหนักตัวแปรพื้นฐานสมดุล",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::4",
+      "itemNo": "2",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การวิเคราะห์แบบ Intention-to-Treat (ITT) กับ Per-Protocol (PP) ใน RCT ต่างกันอย่างไร และใช้กับ Trial แบบใด?",
+      "questionImage": "",
+      "answer": "• ITT: วิเคราะห์ทุกคนที่ถูกสุ่ม (คง Randomization) — เหมาะกับ Superiority trial (เกณฑ์ Dropout $\\leq 20\\%$)<br>• PP: วิเคราะห์เฉพาะผู้ทำตามแผนครบ — เหมาะกับ Non-inferiority trial",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::5",
+      "itemNo": "3",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบ Cohort Study แบ่งกลุ่มเริ่มต้นอย่างไร และใช้ค่าสถิติความสัมพันธ์ใด?",
+      "questionImage": "",
+      "answer": "แบ่งตามการสัมผัสปัจจัยเสี่ยง (Exposure vs No Exposure) แล้วติดตามไปข้างหน้า — ใช้ค่า Relative Risk (RR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::6",
+      "itemNo": "4",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบ Case-Control Study แบ่งกลุ่มเริ่มต้นอย่างไร และใช้ค่าสถิติความสัมพันธ์ใด?",
+      "questionImage": "",
+      "answer": "แบ่งตามการเกิดโรค (Cases vs Controls) แล้วย้อนหลังดูประวัติสัมผัสปัจจัยเสี่ยง — ใช้ค่า Odds Ratio (OR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::7",
+      "itemNo": "5",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบใดเหมาะที่สุดสำหรับ &#039;โรคที่พบน้อย (Rare disease)&#039; หรือโรคที่มีระยะฟักตัวยาวนาน?",
+      "questionImage": "",
+      "answer": "Case-Control Study (ประหยัดเวลาและค่าใช้จ่าย แต่ระวัง Recall bias)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::8",
+      "itemNo": "6",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "Cross-Sectional Study (การศึกษา ณ จุดเวลาเดียว) สามารถบอกค่าความชุกหรืออุบัติการณ์ของโรคได้ และบอกเหตุ-ผลได้หรือไม่?",
+      "questionImage": "",
+      "answer": "บอกได้เฉพาะความชุก (Prevalence) — ไม่สามารถสรุปความเป็นเหตุเป็นผล (Temporal relationship) ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::9",
+      "itemNo": "7",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "ใน Meta-analysis ค่า Heterogeneity ($I^2$) &gt; 50% และ &gt; 75% บ่งชี้ว่าอย่างไร?",
+      "questionImage": "",
+      "answer": "• $I^2 &gt; 50\\%$: มีความแตกต่างระหว่างการศึกษาอย่างมีนัยสำคัญ (ใช้ Random-effects model)<br>• $I^2 &gt; 75\\%$: แตกต่างสูงมาก ไม่ควรรวมค่าประมาณการ (Summary estimate)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::10",
+      "itemNo": "8",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สูตรคำนวณ Relative Risk (RR), Absolute Risk Reduction (ARR), และ NNT คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\text{RR} = \\frac{\\text{EER}}{\\text{CER}}$, $\\quad \\text{ARR} = \\text{CER} - \\text{EER}$, $\\quad \\text{NNT} = \\frac{1}{\\text{ARR}}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::11",
+      "itemNo": "9",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "โจทย์: กลุ่มควบคุมเกิดโรค (CER) = 20%, กลุ่มยาใหม่เกิดโรค (EER) = 15% จงหาค่า ARR และ NNT?",
+      "questionImage": "",
+      "answer": "$\\text{ARR} = 0.20 - 0.15 = 0.05$ (5%) $\\implies \\text{NNT} = \\frac{1}{0.05} = 20$ คน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::12",
+      "itemNo": "10",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "ค่า Hazard Ratio (HR) ใช้ในการวิเคราะห์ข้อมูลแบบใด และถ้า HR = 0.80 (95% CI 0.68–0.94) แปลผลอย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้ใน Survival analysis (Time-to-event) — ลดความเสี่ยงการเกิดเหตุการณ์ได้ 20% อย่างมีนัยสำคัญทางสถิติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::13",
+      "itemNo": "11",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "หลักการดูนัยสำคัญทางสถิติจาก 95% Confidence Interval (CI) ของ Ratio (RR, OR, HR) vs Difference (ARR, Mean diff)?",
+      "questionImage": "",
+      "answer": "• Ratio (RR, OR, HR): ไม่คร่อม 1 = มีนัยสำคัญ ($p &lt; 0.05$)<br>• Difference: ไม่คร่อม 0 = มีนัยสำคัญ ($p &lt; 0.05$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::14",
+      "itemNo": "12",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Type I error ($\\alpha$) กับ Type II error ($\\beta$) แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• Type I ($\\alpha$): False positive (สรุปว่ายาได้ผล ทั้งที่จริงไม่ได้ผล)<br>• Type II ($\\beta$): False negative (สรุปว่ายาไม่ได้ผล ทั้งที่จริงได้ผล)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::15",
+      "itemNo": "13",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Power ของงานวิจัย ($1 - \\beta$) หมายถึงอะไร และวิธีเพิ่ม Power ที่ทำได้โดยตรงคืออะไร?",
+      "questionImage": "",
+      "answer": "ความสามารถในการตรวจจับความแตกต่างที่มีอยู่จริง (เกณฑ์ทั่วไป $\\geq 80\\% - 90\\%$) — เพิ่มได้โดย เพิ่มขนาดตัวอย่าง (Sample size)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::16",
+      "itemNo": "14",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;2 กลุ่มอิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric (Normal): Independent $t$-test<br>• Non-parametric: Mann-Whitney U test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::17",
+      "itemNo": "15",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;2 กลุ่มจับคู่/ไม่อิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: Paired $t$-test<br>• Non-parametric: Wilcoxon signed-rank test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::18",
+      "itemNo": "16",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;$\\geq 3$ กลุ่มอิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: One-way ANOVA<br>• Non-parametric: Kruskal-Wallis test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::19",
+      "itemNo": "17",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;$\\geq 3$ กลุ่มวัดซ้ำ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: Repeated-measures ANOVA<br>• Non-parametric: Friedman test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::20",
+      "itemNo": "18",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลเชิงคุณภาพ/สัดส่วน (Categorical data) กลุ่มอิสระ vs กลุ่มจับคู่ ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• กลุ่มอิสระ: Chi-square test (หรือ Fisher&#039;s exact test เมื่อความถี่คาดหวังต่ำ)<br>• กลุ่มจับคู่: McNemar&#039;s test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::21",
+      "itemNo": "19",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Linear Regression กับ Logistic Regression ใช้เมื่อตัวแปรตาม (Y) เป็นข้อมูลชนิดใด?",
+      "questionImage": "",
+      "answer": "• Linear regression: Y เป็นข้อมูลต่อเนื่อง (Continuous)<br>• Logistic regression: Y เป็น Categorical (เช่น เกิดโรค/ไม่เกิด — ให้ค่า Adjusted OR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::22",
+      "itemNo": "20",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Sensitivity (ความไว) vs Specificity (ความจำเพาะ) ของชุดตรวจคัดกรองโรคต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• Sensitivity = $\\frac{\\text{TP}}{\\text{TP + FN}}$ (ตรวจพบในคนป่วยจริง — ยิ่งสูงยิ่งดีสำหรับ Screening &#039;SnNout&#039;)<br>• Specificity = $\\frac{\\text{TN}}{\\text{TN + FP}}$ (ผลลบในคนปกติ — ยิ่งสูงยิ่งดีสำหรับ Confirm &#039;SpPin&#039;)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::23",
+      "itemNo": "21",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "ค่า Positive Predictive Value (PPV) กับ Negative Predictive Value (NPV) ขึ้นอยู่กับปัจจัยใดของประชากร?",
+      "questionImage": "",
+      "answer": "ขึ้นอยู่กับ ความชุกของโรค (Prevalence) — หากความชุกสูง ค่า PPV จะสูงขึ้น (แม้ Sensitivity/Specificity เท่าเดิม)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::24",
+      "itemNo": "22",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "โจทย์: พบผู้ป่วย sCr &gt; 1.5 เท่า จำนวน 200 คน โดยชุดตรวจมี PPV = 40% จะมีผู้ป่วยที่เป็น AKI จริงกี่คน?",
+      "questionImage": "",
+      "answer": "$\\text{True Positive} = \\text{PPV} \\times \\text{ผลบวกทั้งหมด} = 40\\% \\times 200 = 80\\text{ คน}$",
+      "answerImage": "",
+      "note": ""
     }
   ],
   "all": [
@@ -69229,7 +72967,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Hypertension",
       "track": "Clinic",
       "question": "เกณฑ์การวินิจฉัยโรคความดันโลหิตสูงจากการวัดในสถานพยาบาล (Office BP) คือเท่าใด?",
-      "questionImage": "images/extracted_2__Cardiovascular_r3_c2.png",
+      "questionImage": "",
       "answer": "SBP &amp;gt;= 140 mmHg หรือ DBP &gt;= 90 mmHg (&gt;= 140/90 mmHg)<br> วัดถูกต้องอย่างน้อย 2 ครั้งในการตรวจ และตรวจซ้ำ 2-3 ครั้งต่างวาระกัน (เว้นแต่ความดันสูงวิกฤต &gt;= 180/110)",
       "answerImage": "",
       "note": ""
@@ -71895,6 +75633,186 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังในการติดตามค่าผลแล็บทางโลหิตวิทยาของผู้ป่วยที่ได้รับ Anticoagulants คืออะไร?",
       "questionImage": "",
       "answer": "ต้องตรวจระดับฮีโมโกลบิน (Hb) ฮีมาโทคริต (Hct) และเกล็ดเลือดเป็นระยะอย่างสม่ำเสมอ<br> หาก Hb ลดลงอย่างรวดเร็วแม้ไม่มีเลือดออกภายนอกให้เห็น ต้องสงสัยภาวะเลือดออกในอวัยวะภายในหรือทางเดินอาหารทันที",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::226",
+      "itemNo": "224",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Antiarrhythmics Class IA (Quinidine, Procainamide, Disopyramide) ออกฤทธิ์อย่างไรและเสี่ยงภาวะใด?",
+      "questionImage": "",
+      "answer": "บล็อก $Na^+$ channel + ยืด Repolarization (QT ยาว) $\\rightarrow$ เสี่ยง <b style=\"color:#dc2626;\">Torsades de Pointes</b> (<b style=\"color:#dc2626;\">TdP</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::227",
+      "itemNo": "225",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการข้างเคียงเฉพาะตัวของ Quinidine, Procainamide, และ Disopyramide (Class IA) คืออะไร?",
+      "questionImage": "",
+      "answer": "• Quinidine: Cinchonism (หูอื้อ ปวดหัว ตาพร่า) และเพิ่มระดับ Digoxin<br>• Procainamide: Drug-induced SLE (ใน Slow acetylator) และเมแทบอไลต์ NAPA เสี่ยง <b style=\"color:#dc2626;\">TdP</b><br>• Disopyramide: Anticholinergic สูงและกระตุ้น HF",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::228",
+      "itemNo": "226",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Class IB (Lidocaine, Mexiletine) ใช้รักษาภาวะหัวใจเต้นผิดจังหวะชนิดใด และต้องระวังพิษต่อระบบใด?",
+      "questionImage": "",
+      "answer": "ใช้ใน Ventricular arrhythmias (หลัง MI) — Lidocaine ให้ทาง IV (ต้องลดขนาดในโรคตับ/HF ระวังพิษต่อ CNS เช่น <b style=\"color:#dc2626;\">ชัก</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::229",
+      "itemNo": "227",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ข้อห้ามใช้เด็ดขาดของ Class IC (Flecainide, Propafenone) และเกณฑ์ QRS ที่ต้องหยุดยาคืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใช้ใน Ischemic heart disease (Post-MI) หรือ LVEF ลดลง (Structural heart disease) — หยุดยาหาก QRS กว้างขึ้น $&gt; 25\\%$ หรือ $&gt; 120\\text{ ms}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::230",
+      "itemNo": "228",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "Antiarrhythmics กลุ่มใดเพียงกลุ่มเดียวที่พิสูจน์แล้วว่า &#039;ลดอัตราการเสียชีวิตหลังเกิด MI&#039; ได้?",
+      "questionImage": "",
+      "answer": "Class II (Beta-blockers เช่น Metoprolol, Carvedilol, Bisoprolol)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::231",
+      "itemNo": "229",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Class III ตัวใดที่มีฤทธิ์ Non-selective beta-blocker ร่วมด้วยและเสี่ยง <b style=\"color:#dc2626;\">TdP</b> เมื่อไตเสื่อม?",
+      "questionImage": "",
+      "answer": "Sotalol",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::232",
+      "itemNo": "230",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ข้อดีและข้อห้ามใช้ของ Dronedarone เมื่อเทียบกับ Amiodarone คืออะไร?",
+      "questionImage": "",
+      "answer": "• ข้อดี: ไม่มีไอโอดีน จึงลดพิษต่อไทรอยด์และปอด (แต่เพิ่ม sCr 10–20% จากยับยั้ง Tubular secretion)<br>• <b style=\"color:#dc2626;\">ห้ามใช้</b>: NYHA III–IV / Decompensated HF, Permanent AF, ร่วมกับ Dabigatran",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::233",
+      "itemNo": "231",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "เภสัชจลนศาสตร์และ Drug Interaction สำคัญของ Amiodarone คืออะไร?",
+      "questionImage": "",
+      "answer": "ไม่ต้องปรับขนาดในโรคไต/ตับ แต่เป็น Potent CYP inhibitor (ต้องลดขนาด Warfarin และ Digoxin ลง 25–50% และระวัง Myopathy กับ Statin)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::234",
+      "itemNo": "232",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์รุนแรงของ Amiodarone ต่อ &#039;ปอด&#039; และ &#039;ต่อมไทรอยด์&#039; คืออะไร?",
+      "questionImage": "",
+      "answer": "• ปอด: Pulmonary fibrosis / Interstitial lung disease (อันตรายถึงชีวิต)<br>• ไทรอยด์: Hypo- หรือ Hyperthyroidism (ห้ามใช้ใน Manifest hyperthyroidism / แพ้ไอโอดีน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::235",
+      "itemNo": "233",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์ของ Amiodarone ต่อ &#039;ตา&#039; และ &#039;ผิวหนัง&#039; คืออะไร?",
+      "questionImage": "",
+      "answer": "• ตา: Corneal microdeposits (พบเกือบทุกราย มักไม่ต้องหยุดยา)<br>• ผิวหนัง: Photosensitivity และผิวสีเทาอมฟ้า (Blue-gray skin discoloration)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::236",
+      "itemNo": "234",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "การติดตาม (Monitoring) ผู้ป่วยที่ได้รับยา Amiodarone ต้องตรวจอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "ตรวจ LFTs, Pulmonary function/CXR, Thyroid function (TSH/FT4), และ ECG (หยุดยาหาก QT $&gt; 500\\text{ ms}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::237",
+      "itemNo": "235",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "การให้ IV Amiodarone ทางหลอดเลือดดำส่วนปลายต้องระวังภาวะแทรกซ้อนใด?",
+      "questionImage": "",
+      "answer": "Phlebitis (หลอดเลือดดำอักเสบ) — หลีกเลี่ยงให้ทาง Peripheral IV เกิน 24 ชม.",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::238",
+      "itemNo": "236",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ระดับยาเป้าหมายของ Digoxin ในเลือด และปัจจัยเกลือแร่ที่กระตุ้นให้เกิด Digoxin toxicity คืออะไร?",
+      "questionImage": "",
+      "answer": "• ระดับเป้าหมาย: $&lt; 1.2\\text{ ng/mL}$ (สำหรับ HF นิยม $0.5 - 0.9\\text{ ng/mL}$)<br>• ปัจจัยกระตุ้นพิษ: Hypokalemia, Hypomagnesemia, Hypercalcemia",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::239",
+      "itemNo": "237",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "อาการเด่นของภาวะ Digoxin Toxicity และยาแก้พิษเฉพาะ (Antidote) คืออะไร?",
+      "questionImage": "",
+      "answer": "• อาการ: คลื่นไส้อาเจียน เบื่ออาหาร เห็นภาพสีเหลือง-เขียว (Yellow-green halos) หัวใจเต้นช้า/AV block<br>• Antidote: Digoxin Immune Fab (Digibind)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Cardiovascular::240",
+      "itemNo": "238",
+      "group": "2. Cardiovascular",
+      "subTopic": "Antiarrhythmics",
+      "track": "Clinic",
+      "question": "ยา Adenosine ใช้รักษาภาวะใด บริหารยาอย่างไร และห้ามใช้ในผู้ป่วยกลุ่มใด?",
+      "questionImage": "",
+      "answer": "ใช้ใน PSVT ฉีด IV bolus เร็วมากตามด้วย NSS flush (t1/2 &lt; 10 วินาที) — ห้ามใช้ใน WPW syndrome ที่มี AF/AFL และ AV block",
       "answerImage": "",
       "note": ""
     },
@@ -75728,18 +79646,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "5. Gastrointestinal::7",
-      "itemNo": "5",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "สูตรยากำจัดเชื้อ H. pylori ชนิด Bismuth Quadruple Therapy 14 วันประกอบด้วยยาใดบ้าง?",
-      "questionImage": "",
-      "answer": "&lt;span style=&quot;color:#2563eb; font-weight:600;&quot;&gt;PPI (วันละ 2 ครั้ง) + <br>Bismuth subsalicylate + <br><b style=\"color:#0284c7;\">Metronidazole</b> + <br>Tetracycline นาน 14 วัน&lt;/span&gt;<br> เป็นสูตรทางเลือกแรกมาตรฐานในพื้นที่ที่มีอัตราเชื้อดื้อยา <b style=\"color:#0284c7;\">Clarithromycin</b> สูง",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::8",
       "itemNo": "6",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -75751,20 +79657,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::9",
-      "itemNo": "7",
+      "id": "5. Gastrointestinal::8",
+      "itemNo": "6",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
-      "question": "การตรวจยืนยันความสำเร็จในการกำจัดเชื้อ H. pylori หลังกินยาครบควรตรวจเมื่อใด?",
+      "question": "สูตรยากำจัดเชื้อ H. pylori ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "ตรวจด้วย Urea Breath Test (UBT) หรือ Stool Antigen Test หลังกินยาฆ่าเชื้อครบอย่างน้อย 4 สัปดาห์<br> และต้องหยุดยา PPIs ก่อนตรวจอย่างน้อย 2 สัปดาห์",
+      "answer": "PPI (วันละ 2 ครั้ง) + <br><b style=\"color:#0284c7;\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) + <br><b style=\"color:#0284c7;\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +<br> <b style=\"color:#0284c7;\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;<br> รับประทานต่อเนื่องนาน 14 วัน",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::10",
-      "itemNo": "8",
+      "id": "5. Gastrointestinal::9",
+      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75775,8 +79681,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::11",
-      "itemNo": "9",
+      "id": "5. Gastrointestinal::10",
+      "itemNo": "8",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75787,8 +79693,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::12",
-      "itemNo": "10",
+      "id": "5. Gastrointestinal::11",
+      "itemNo": "9",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75799,8 +79705,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::13",
-      "itemNo": "11",
+      "id": "5. Gastrointestinal::12",
+      "itemNo": "10",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75811,7 +79717,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::14",
+      "id": "5. Gastrointestinal::13",
       "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -75823,8 +79729,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::15",
-      "itemNo": "13",
+      "id": "5. Gastrointestinal::14",
+      "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75835,8 +79741,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::16",
-      "itemNo": "14",
+      "id": "5. Gastrointestinal::15",
+      "itemNo": "13",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75847,8 +79753,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::17",
-      "itemNo": "15",
+      "id": "5. Gastrointestinal::16",
+      "itemNo": "14",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75859,8 +79765,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::18",
-      "itemNo": "16",
+      "id": "5. Gastrointestinal::17",
+      "itemNo": "15",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75871,8 +79777,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::19",
-      "itemNo": "17",
+      "id": "5. Gastrointestinal::18",
+      "itemNo": "16",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75883,8 +79789,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::20",
-      "itemNo": "18",
+      "id": "5. Gastrointestinal::19",
+      "itemNo": "17",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75895,8 +79801,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::21",
-      "itemNo": "19",
+      "id": "5. Gastrointestinal::20",
+      "itemNo": "18",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75907,8 +79813,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::22",
-      "itemNo": "20",
+      "id": "5. Gastrointestinal::21",
+      "itemNo": "19",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75919,8 +79825,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::23",
-      "itemNo": "21",
+      "id": "5. Gastrointestinal::22",
+      "itemNo": "20",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75931,8 +79837,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::24",
-      "itemNo": "22",
+      "id": "5. Gastrointestinal::23",
+      "itemNo": "21",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75943,8 +79849,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::25",
-      "itemNo": "23",
+      "id": "5. Gastrointestinal::24",
+      "itemNo": "22",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75955,8 +79861,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::26",
-      "itemNo": "24",
+      "id": "5. Gastrointestinal::25",
+      "itemNo": "23",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -75967,7 +79873,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::27",
+      "id": "5. Gastrointestinal::26",
       "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -75979,8 +79885,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::28",
-      "itemNo": "26",
+      "id": "5. Gastrointestinal::27",
+      "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -75991,7 +79897,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::29",
+      "id": "5. Gastrointestinal::28",
       "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
@@ -76003,8 +79909,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::30",
-      "itemNo": "28",
+      "id": "5. Gastrointestinal::29",
+      "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76015,8 +79921,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::31",
-      "itemNo": "29",
+      "id": "5. Gastrointestinal::30",
+      "itemNo": "28",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76027,8 +79933,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::32",
-      "itemNo": "30",
+      "id": "5. Gastrointestinal::31",
+      "itemNo": "29",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76039,8 +79945,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::33",
-      "itemNo": "31",
+      "id": "5. Gastrointestinal::32",
+      "itemNo": "30",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76051,8 +79957,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::34",
-      "itemNo": "32",
+      "id": "5. Gastrointestinal::33",
+      "itemNo": "31",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76063,8 +79969,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::35",
-      "itemNo": "33",
+      "id": "5. Gastrointestinal::34",
+      "itemNo": "32",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76075,8 +79981,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::36",
-      "itemNo": "34",
+      "id": "5. Gastrointestinal::35",
+      "itemNo": "33",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76087,8 +79993,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::37",
-      "itemNo": "35",
+      "id": "5. Gastrointestinal::36",
+      "itemNo": "34",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76099,8 +80005,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::38",
-      "itemNo": "36",
+      "id": "5. Gastrointestinal::37",
+      "itemNo": "35",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76111,8 +80017,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::39",
-      "itemNo": "37",
+      "id": "5. Gastrointestinal::38",
+      "itemNo": "36",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76123,8 +80029,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::40",
-      "itemNo": "38",
+      "id": "5. Gastrointestinal::39",
+      "itemNo": "37",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -76135,8 +80041,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::41",
-      "itemNo": "39",
+      "id": "5. Gastrointestinal::40",
+      "itemNo": "38",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76147,8 +80053,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::42",
-      "itemNo": "40",
+      "id": "5. Gastrointestinal::41",
+      "itemNo": "39",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76159,8 +80065,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::43",
-      "itemNo": "41",
+      "id": "5. Gastrointestinal::42",
+      "itemNo": "40",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76171,8 +80077,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::44",
-      "itemNo": "42",
+      "id": "5. Gastrointestinal::43",
+      "itemNo": "41",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76183,8 +80089,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::45",
-      "itemNo": "43",
+      "id": "5. Gastrointestinal::44",
+      "itemNo": "42",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76195,8 +80101,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::46",
-      "itemNo": "44",
+      "id": "5. Gastrointestinal::45",
+      "itemNo": "43",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76207,8 +80113,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::47",
-      "itemNo": "45",
+      "id": "5. Gastrointestinal::46",
+      "itemNo": "44",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76219,8 +80125,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::48",
-      "itemNo": "46",
+      "id": "5. Gastrointestinal::47",
+      "itemNo": "45",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76231,8 +80137,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::49",
-      "itemNo": "47",
+      "id": "5. Gastrointestinal::48",
+      "itemNo": "46",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76243,8 +80149,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::50",
-      "itemNo": "48",
+      "id": "5. Gastrointestinal::49",
+      "itemNo": "47",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76255,8 +80161,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::51",
-      "itemNo": "49",
+      "id": "5. Gastrointestinal::50",
+      "itemNo": "48",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76267,8 +80173,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::52",
-      "itemNo": "50",
+      "id": "5. Gastrointestinal::51",
+      "itemNo": "49",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76279,8 +80185,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::53",
-      "itemNo": "51",
+      "id": "5. Gastrointestinal::52",
+      "itemNo": "50",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76291,8 +80197,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::54",
-      "itemNo": "52",
+      "id": "5. Gastrointestinal::53",
+      "itemNo": "51",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76303,8 +80209,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::55",
-      "itemNo": "53",
+      "id": "5. Gastrointestinal::54",
+      "itemNo": "52",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -76315,8 +80221,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::56",
-      "itemNo": "54",
+      "id": "5. Gastrointestinal::55",
+      "itemNo": "53",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76327,8 +80233,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::57",
-      "itemNo": "55",
+      "id": "5. Gastrointestinal::56",
+      "itemNo": "54",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76339,8 +80245,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::58",
-      "itemNo": "56",
+      "id": "5. Gastrointestinal::57",
+      "itemNo": "55",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76351,8 +80257,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::59",
-      "itemNo": "57",
+      "id": "5. Gastrointestinal::58",
+      "itemNo": "56",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76363,8 +80269,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::60",
-      "itemNo": "58",
+      "id": "5. Gastrointestinal::59",
+      "itemNo": "57",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76375,8 +80281,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::61",
-      "itemNo": "59",
+      "id": "5. Gastrointestinal::60",
+      "itemNo": "58",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76387,8 +80293,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::62",
-      "itemNo": "60",
+      "id": "5. Gastrointestinal::61",
+      "itemNo": "59",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76399,8 +80305,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::63",
-      "itemNo": "61",
+      "id": "5. Gastrointestinal::62",
+      "itemNo": "60",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76411,8 +80317,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::64",
-      "itemNo": "62",
+      "id": "5. Gastrointestinal::63",
+      "itemNo": "61",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76423,8 +80329,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::65",
-      "itemNo": "63",
+      "id": "5. Gastrointestinal::64",
+      "itemNo": "62",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76435,8 +80341,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::66",
-      "itemNo": "64",
+      "id": "5. Gastrointestinal::65",
+      "itemNo": "63",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76447,8 +80353,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::67",
-      "itemNo": "65",
+      "id": "5. Gastrointestinal::66",
+      "itemNo": "64",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76459,8 +80365,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::68",
-      "itemNo": "66",
+      "id": "5. Gastrointestinal::67",
+      "itemNo": "65",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76471,8 +80377,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::69",
-      "itemNo": "67",
+      "id": "5. Gastrointestinal::68",
+      "itemNo": "66",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76483,8 +80389,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::70",
-      "itemNo": "68",
+      "id": "5. Gastrointestinal::69",
+      "itemNo": "67",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76495,8 +80401,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::71",
-      "itemNo": "69",
+      "id": "5. Gastrointestinal::70",
+      "itemNo": "68",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76507,8 +80413,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::72",
-      "itemNo": "70",
+      "id": "5. Gastrointestinal::71",
+      "itemNo": "69",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76519,8 +80425,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::73",
-      "itemNo": "71",
+      "id": "5. Gastrointestinal::72",
+      "itemNo": "70",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -76531,8 +80437,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::74",
-      "itemNo": "72",
+      "id": "5. Gastrointestinal::73",
+      "itemNo": "71",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76543,8 +80449,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::75",
-      "itemNo": "73",
+      "id": "5. Gastrointestinal::74",
+      "itemNo": "72",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76555,8 +80461,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::76",
-      "itemNo": "74",
+      "id": "5. Gastrointestinal::75",
+      "itemNo": "73",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76567,7 +80473,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::77",
+      "id": "5. Gastrointestinal::76",
       "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
@@ -76579,8 +80485,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::78",
-      "itemNo": "76",
+      "id": "5. Gastrointestinal::77",
+      "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76591,8 +80497,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::79",
-      "itemNo": "77",
+      "id": "5. Gastrointestinal::78",
+      "itemNo": "76",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76603,8 +80509,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::80",
-      "itemNo": "78",
+      "id": "5. Gastrointestinal::79",
+      "itemNo": "77",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76615,8 +80521,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::81",
-      "itemNo": "79",
+      "id": "5. Gastrointestinal::80",
+      "itemNo": "78",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76627,8 +80533,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::82",
-      "itemNo": "80",
+      "id": "5. Gastrointestinal::81",
+      "itemNo": "79",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76639,8 +80545,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::83",
-      "itemNo": "81",
+      "id": "5. Gastrointestinal::82",
+      "itemNo": "80",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76651,8 +80557,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::84",
-      "itemNo": "82",
+      "id": "5. Gastrointestinal::83",
+      "itemNo": "81",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76663,8 +80569,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::85",
-      "itemNo": "83",
+      "id": "5. Gastrointestinal::84",
+      "itemNo": "82",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76675,8 +80581,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::86",
-      "itemNo": "84",
+      "id": "5. Gastrointestinal::85",
+      "itemNo": "83",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -76687,8 +80593,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::87",
-      "itemNo": "85",
+      "id": "5. Gastrointestinal::86",
+      "itemNo": "84",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76699,8 +80605,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::88",
-      "itemNo": "86",
+      "id": "5. Gastrointestinal::87",
+      "itemNo": "85",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76711,8 +80617,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::89",
-      "itemNo": "87",
+      "id": "5. Gastrointestinal::88",
+      "itemNo": "86",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76723,8 +80629,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::90",
-      "itemNo": "88",
+      "id": "5. Gastrointestinal::89",
+      "itemNo": "87",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76735,8 +80641,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::91",
-      "itemNo": "89",
+      "id": "5. Gastrointestinal::90",
+      "itemNo": "88",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76747,8 +80653,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::92",
-      "itemNo": "90",
+      "id": "5. Gastrointestinal::91",
+      "itemNo": "89",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76759,8 +80665,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::93",
-      "itemNo": "91",
+      "id": "5. Gastrointestinal::92",
+      "itemNo": "90",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76771,8 +80677,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::94",
-      "itemNo": "92",
+      "id": "5. Gastrointestinal::93",
+      "itemNo": "91",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76783,8 +80689,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::95",
-      "itemNo": "93",
+      "id": "5. Gastrointestinal::94",
+      "itemNo": "92",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76795,8 +80701,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::96",
-      "itemNo": "94",
+      "id": "5. Gastrointestinal::95",
+      "itemNo": "93",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76807,8 +80713,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::97",
-      "itemNo": "95",
+      "id": "5. Gastrointestinal::96",
+      "itemNo": "94",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76819,8 +80725,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::98",
-      "itemNo": "96",
+      "id": "5. Gastrointestinal::97",
+      "itemNo": "95",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76831,8 +80737,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::99",
-      "itemNo": "97",
+      "id": "5. Gastrointestinal::98",
+      "itemNo": "96",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76843,8 +80749,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::100",
-      "itemNo": "98",
+      "id": "5. Gastrointestinal::99",
+      "itemNo": "97",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76855,8 +80761,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::101",
-      "itemNo": "99",
+      "id": "5. Gastrointestinal::100",
+      "itemNo": "98",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76867,8 +80773,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::102",
-      "itemNo": "100",
+      "id": "5. Gastrointestinal::101",
+      "itemNo": "99",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -76879,8 +80785,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::103",
-      "itemNo": "101",
+      "id": "5. Gastrointestinal::102",
+      "itemNo": "100",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76891,8 +80797,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::104",
-      "itemNo": "102",
+      "id": "5. Gastrointestinal::103",
+      "itemNo": "101",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76903,8 +80809,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::105",
-      "itemNo": "103",
+      "id": "5. Gastrointestinal::104",
+      "itemNo": "102",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76915,8 +80821,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::106",
-      "itemNo": "104",
+      "id": "5. Gastrointestinal::105",
+      "itemNo": "103",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76927,8 +80833,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::107",
-      "itemNo": "105",
+      "id": "5. Gastrointestinal::106",
+      "itemNo": "104",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76939,8 +80845,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::108",
-      "itemNo": "106",
+      "id": "5. Gastrointestinal::107",
+      "itemNo": "105",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76951,8 +80857,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::109",
-      "itemNo": "107",
+      "id": "5. Gastrointestinal::108",
+      "itemNo": "106",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76963,8 +80869,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::110",
-      "itemNo": "108",
+      "id": "5. Gastrointestinal::109",
+      "itemNo": "107",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76975,8 +80881,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::111",
-      "itemNo": "109",
+      "id": "5. Gastrointestinal::110",
+      "itemNo": "108",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -76987,12 +80893,24 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "5. Gastrointestinal::111",
+      "itemNo": "109",
+      "group": "5. Gastrointestinal",
+      "subTopic": "Viral Hepatitis & Cirrhosis",
+      "track": "Clinic",
+      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
+      "questionImage": "",
+      "answer": "",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "5. Gastrointestinal::112",
       "itemNo": "110",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
+      "question": "อัตราส่วนของยาขับปัสสาวะ Spironolactone ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -77004,7 +80922,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "อัตราส่วนของยาขับปัสสาวะ Spironolactone ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
+      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -77016,7 +80934,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
+      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -77028,7 +80946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
+      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -77040,7 +80958,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
-      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
+      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
       "questionImage": "",
       "answer": "",
       "answerImage": "",
@@ -77049,18 +80967,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     {
       "id": "5. Gastrointestinal::117",
       "itemNo": "115",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::118",
-      "itemNo": "116",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -78511,6 +82417,102 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "7. Immunologic::59",
+      "itemNo": "57",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "การตรวจวัดระดับยา (TDM) ของ Tacrolimus และ Cyclosporine ต้องส่งตรวจจากตัวอย่างเลือดชนิดใด?",
+      "questionImage": "",
+      "answer": "Whole blood (เพราะยาจับกับเม็ดเลือดแดงสูง — Tacrolimus วัด Trough $C_0$, Cyclosporine วัด $C_0$ หรือ $C_2$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::60",
+      "itemNo": "58",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ช่วงระดับเป้าหมาย (Trough $C_0$) ของ Tacrolimus ในระยะแรก (วัน 1–6) vs ระยะยาว (&gt; 6 เดือน) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "วัน 1–6: $15 - 20\\text{ ng/mL}$, เดือน 1–6: $5 - 12\\text{ ng/mL}$, $&gt; 6$ เดือน: $5 - 10\\text{ ng/mL}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::61",
+      "itemNo": "59",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "อาการไม่พึงประสงค์ร่วมกันที่รุนแรงของทั้ง Tacrolimus และ Cyclosporine คืออะไร?",
+      "questionImage": "",
+      "answer": "<b style=\"color:#dc2626;\">Nephrotoxicity</b> (<b style=\"color:#dc2626;\">พิษต่อไต</b>), TMA (Thrombotic microangiopathy), และ PRES (สมองบวม/<b style=\"color:#dc2626;\">ชัก</b>)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::62",
+      "itemNo": "60",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "เปรียบเทียบ ADR ที่เด่นใน &#039;Tacrolimus&#039; vs &#039;Cyclosporine&#039;?",
+      "questionImage": "",
+      "answer": "• Tacrolimus เด่น: เบาหวาน/น้ำตาลสูง (NODAT), พิษต่อระบบประสาท (มือสั่น/<b style=\"color:#dc2626;\">ชัก</b>), ท้องเสีย, ผมร่วง<br>• Cyclosporine เด่น: ความดันสูง, ไขมันสูง, ขนดก (Hirsutism), เหงือกหนา (Gingival hyperplasia)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::63",
+      "itemNo": "61",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "เหตุใดระดับยา Tacrolimus/Cyclosporine จึงพุ่งสูงขึ้นเมื่อใช้ร่วมกับ Azoles, Macrolides (<b style=\"color:#0284c7;\">Clarithromycin</b>), หรือ Diltiazem?",
+      "questionImage": "",
+      "answer": "เพราะเป็น CYP3A4 และ P-gp substrates — ยาดังกล่าวเป็น Strong CYP3A4 inhibitors (ส่วน <b style=\"color:#0284c7;\">Rifampin</b>/Phenytoin จะลดระดับยาลงจนเสี่ยงสลัดอวัยวะ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::64",
+      "itemNo": "62",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "Mycophenolate Mofetil (MMF) ออกฤทธิ์อย่างไร และ ADR เด่น 2 อย่างที่ต้องแจ้งผู้ป่วยคืออะไร?",
+      "questionImage": "",
+      "answer": "ยับยั้ง IMPDH (ยับยั้งการสร้าง Purine ของ T และ B cell) — ADR เด่น: คลื่นไส้อาเจียน/ท้องเสีย และ <b style=\"color:#dc2626;\">กดไขกระดูก</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::65",
+      "itemNo": "63",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ข้อห้ามใช้เด็ดขาดของ Mycophenolate Mofetil (MMF) ในหญิงวัยเจริญพันธุ์คืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใช้ในหญิงตั้งครรภ์ (Teratogenic รุนแรง — ต้องคุมกำเนิด 2 วิธีร่วมกันทั้งก่อนและหลังหยุดยา 6 สัปดาห์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Immunologic::66",
+      "itemNo": "64",
+      "group": "7. Immunologic",
+      "subTopic": "Transplant Immunosuppressants",
+      "track": "Clinic",
+      "question": "ปฏิกิริยาระหว่าง Cyclosporine กับ Mycophenolate (MPA) ส่งผลต่อระดับยา MPA อย่างไร?",
+      "questionImage": "",
+      "answer": "Cyclosporine ยับยั้ง MRP2 ทำให้ลด Enterohepatic recirculation ของ MPA ส่งผลให้ระดับ MPA ลดลง ~40%",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "8. Infectious diseases::3",
       "itemNo": "1",
       "group": "8. Infectious diseases",
@@ -79587,6 +83589,186 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "นิยามของยากลุ่ม Concentration-dependent killing เทียบกับ Time-dependent killing ในการบริหารยาปฏิชีวนะคืออะไร?",
       "questionImage": "",
       "answer": "Concentration-dependent (เช่น Aminoglycosides): ยิ่งความเข้มข้นสูงสุด (Peak/MIC) สูง ยิ่งฆ่าเชื้อดี นิยมให้วันละครั้ง<br> Time-dependent (เช่น Beta-lactams): ประสิทธิภาพขึ้นกับระยะเวลาที่ระดับยาเหนือค่า MIC (%T&gt;MIC) จึงต้องให้ยาวันละหลายมื้อหรือหยดช้า",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::93",
+      "itemNo": "91",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "Amphotericin B ออกฤทธิ์อย่างไร และ Dose-limiting ADR ที่สำคัญที่สุด 2 ข้อคืออะไร?",
+      "questionImage": "",
+      "answer": "จับกับ Ergosterol สร้างรูบนเยื่อหุ้มเซลล์เชื้อรา — ADR: <b style=\"color:#dc2626;\">Nephrotoxicity</b> และ Infusion-related reactions (ไข้ หนาวสั่น)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::94",
+      "itemNo": "92",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ข้อดีของ Liposomal Amphotericin B เมื่อเทียบกับ Conventional Amphotericin B deoxycholate คืออะไร?",
+      "questionImage": "",
+      "answer": "ลดพิษต่อไต (<b style=\"color:#dc2626;\">Nephrotoxicity</b>) และลดปฏิกิริยาขณะหยดยา (Infusion reactions) ได้ดีกว่ามาก",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::95",
+      "itemNo": "93",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยากลุ่ม Azoles ทุกตัว (Fluconazole, Itraconazole, Voriconazole, Posaconazole) มีผลต่อตับและหัวใจอย่างไร?",
+      "questionImage": "",
+      "answer": "เพิ่ม LFTs (Hepatotoxicity), ยับยั้ง CYP3A4 สูง, และทำให้ QTc prolongation",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::96",
+      "itemNo": "94",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "จุดเด่นของ Fluconazole ในแง่การกระจายตัวเข้าสู่ระบบประสาทและข้อจำกัดด้านเชื้อคืออะไร?",
+      "questionImage": "",
+      "answer": "กระจายเข้า CSF ได้ดีเยี่ยม (ใช้รักษา Cryptococcal meningitis) แต่ ไม่ครอบคลุมเชื้อราสาย (Aspergillus)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::97",
+      "itemNo": "95",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยา <b style=\"color:#16a34a;\">Drug of Choice</b> (<b style=\"color:#16a34a;\">DOC</b>) สำหรับ Invasive Aspergillosis และ ADR เฉพาะตัวของยานี้คืออะไร?",
+      "questionImage": "",
+      "answer": "Voriconazole — เด่นเรื่อง Visual disturbances (ตาพร่า แพ้แสง เห็นสีเปลี่ยน) และ CNS toxicity/Phototoxicity",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::98",
+      "itemNo": "96",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยาในกลุ่ม Azoles ตัวใดที่ครอบคลุมเชื้อ Mucorales (Mucormycosis) และตัวใดเสี่ยง Cardiomyopathy?",
+      "questionImage": "",
+      "answer": "• คุม Mucorales: Posaconazole (และ Isavuconazole)<br>• เสี่ยง Cardiomyopathy / Heart failure: Itraconazole",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::99",
+      "itemNo": "97",
+      "group": "8. Infectious diseases",
+      "subTopic": "Systemic Antifungals",
+      "track": "Clinic",
+      "question": "ยากลุ่ม Echinocandins (Caspofungin, Micafungin) ออกฤทธิ์ที่ใด คุมเชื้อใดได้/ไม่ได้ และจุดเด่นด้านไตคืออะไร?",
+      "questionImage": "",
+      "answer": "ยับยั้ง $\\beta$-1,3-glucan synthase (ผนังเซลล์) — คุม Candida และ Aspergillus (ไม่คุม Cryptococcus) และ ไม่เป็นพิษต่อไต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::100",
+      "itemNo": "98",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Antibiotics หลักสำหรับ Acute Bacterial Meningitis ในผู้ใหญ่/เด็ก &gt; 1 เดือน คือยาใด?",
+      "questionImage": "",
+      "answer": "IV <b style=\"color:#0284c7;\">Ceftriaxone</b> (หรือ Cefotaxime) + IV <b style=\"color:#0284c7;\">Vancomycin</b> (เพื่อคลุม <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> ดื้อยา)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::101",
+      "itemNo": "99",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "เมื่อใดต้องเพิ่ม IV <b style=\"color:#0284c7;\">Ampicillin</b> เข้าไปในสูตร Bacterial Meningitis เพื่อคลุม <b style=\"color:#7c3aed;\"><i>Listeria monocytogenes</i></b>?",
+      "questionImage": "",
+      "answer": "เมื่อผู้ป่วยมี อายุ &gt; 50–60 ปี, ตั้งครรภ์, หรือภูมิคุ้มกันบกพร่อง (เช่น มะเร็ง กินสเตียรอยด์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::102",
+      "itemNo": "100",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "บทบาทของ IV <b style=\"color:#0284c7;\">Dexamethasone</b> ใน Bacterial Meningitis โดยเฉพาะเชื้อ <b style=\"color:#7c3aed;\"><i>S. pneumoniae</i></b> คืออะไร?",
+      "questionImage": "",
+      "answer": "ให้ก่อนหรือพร้อมยาปฏิชีวนะเข็มแรก เพื่อลดการอักเสบในสมองและลดความเสี่ยงสูญเสียการได้ยิน/ภาวะแทรกซ้อนทางระบบประสาท",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::103",
+      "itemNo": "101",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Antibiotics สำหรับ Native Valve Infective Endocarditis (IE) vs Prosthetic Valve IE?",
+      "questionImage": "",
+      "answer": "• Native valve: <b style=\"color:#0284c7;\">Ampicillin</b> + <b style=\"color:#0284c7;\">Cloxacillin</b> + <b style=\"color:#0284c7;\">Gentamicin</b> (หรือ <b style=\"color:#0284c7;\">Vancomycin</b> + <b style=\"color:#0284c7;\">Ceftriaxone</b>)<br>• Prosthetic valve: <b style=\"color:#0284c7;\">Vancomycin</b> + <b style=\"color:#0284c7;\">Gentamicin</b> + <b style=\"color:#0284c7;\">Rifampin</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::104",
+      "itemNo": "102",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "เหตุใดในการรักษา Enterococcal IE ด้วย <b style=\"color:#0284c7;\">Gentamicin</b> (Synergy) จึงนิยมแบ่งให้หลายครั้งต่อวัน (q8h) แทน OD?",
+      "questionImage": "",
+      "answer": "เพื่อรักษาระดับ Peak ต่ำ (~3 µg/mL, Trough &lt; 1 µg/mL) ลดพิษต่อไตและหูในสูตร Synergistic ระยะยาว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::105",
+      "itemNo": "103",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "นิยามของ Febrile Neutropenia (FN) คือค่า ANC และอุณหภูมิร่างกายเท่าใด?",
+      "questionImage": "",
+      "answer": "$\text{ANC} &lt; 500\\text{ cells/mm}^3$ (หรือ $&lt; 1,000$ และมีแนวโน้มลดต่ำกว่า 500 ใน 48 ชม.) ร่วมกับไข้ $\\geq 38.3^\\circ\\text{C}$ ครั้งเดียว (หรือ $\\geq 38.0^\\circ\\text{C}$ นาน $\\geq 1$ ชม.)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::106",
+      "itemNo": "104",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "สูตร Empiric Monotherapy แรกเริ่มสำหรับ High-risk Febrile Neutropenia มี 4 ตัวใดบ้าง?",
+      "questionImage": "",
+      "answer": "Anti-pseudomonal $\\beta$-lactam: <b style=\"color:#0284c7;\">Cefepime</b>, <b style=\"color:#0284c7;\">Piperacillin/tazobactam</b>, <b style=\"color:#0284c7;\">Meropenem</b> (หรือ <b style=\"color:#0284c7;\">Imipenem</b>), หรือ <b style=\"color:#0284c7;\">Ceftazidime</b>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "8. Infectious diseases::107",
+      "itemNo": "105",
+      "group": "8. Infectious diseases",
+      "subTopic": "Severe Infections (Meningitis/IE/FN)",
+      "track": "Clinic",
+      "question": "ในผู้ป่วย Febrile Neutropenia เมื่อใดจึงต้องเพิ่ม <b style=\"color:#0284c7;\">Vancomycin</b> และเมื่อใดจึงพิจารณา Empiric Antifungal?",
+      "questionImage": "",
+      "answer": "• เพิ่ม <b style=\"color:#0284c7;\">Vancomycin</b>: สงสัยติดเชื้อกรัมบวก (เช่น Catheter-related, ผิวหนัง, ปอดอักเสบ, ความดันตก)<br>• เพิ่ม Antifungal (Caspofungin/Liposomal AmB): ไข้ไม่ลงหลังได้ ATB 4–7 วัน",
       "answerImage": "",
       "note": ""
     },
@@ -81855,6 +86037,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การป้องกัน Secondary Prevention ในผู้ป่วย Ischemic Stroke ที่มีภาวะ Atrial Fibrillation (Cardioembolic stroke) ต้องใช้ยาใด?",
       "questionImage": "",
       "answer": "Oral Anticoagulants (DOACs หรือ Warfarin) แทนการใช้ Antiplatelet",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::192",
+      "itemNo": "190",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ข้อควรระวังของ Codeine ในผู้ป่วยที่เป็น CYP2D6 Ultrarapid Metabolizer vs Poor Metabolizer คืออะไร?",
+      "questionImage": "",
+      "answer": "• Ultrarapid: เปลี่ยนเป็น Morphine เร็วเกินไป เสี่ยงกดการหายใจถึงชีวิต (ห้ามใช้ในเด็ก &lt; 12 ปี)<br>• Poor: ไม่เปลี่ยนเป็น Morphine จึงไม่แก้ปวด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::193",
+      "itemNo": "191",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ยา Fentanyl แผ่นแปะผิวหนัง (Transdermal patch) เหมาะกับผู้ป่วยกลุ่มใดและห้ามใช้ในอาการปวดแบบใด?",
+      "questionImage": "",
+      "answer": "เหมาะกับ Chronic cancer pain ในผู้ป่วยที่ Opioid-tolerant อยู่แล้ว — ห้ามใช้ใน Acute pain / Opioid-naive",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::194",
+      "itemNo": "192",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ความเสี่ยงเฉพาะตัวของการใช้ NSAIDs (เช่น Ibuprofen, Celecoxib) ต่อระบบหัวใจ ไต และทางเดินอาหารคืออะไร?",
+      "questionImage": "",
+      "answer": "เพิ่มความเสี่ยง GI bleed (Naproxen เสี่ยง CV ต่ำสุด; Celecoxib เสี่ยง GI ต่ำสุดแต่ระวัง CV) และลดเลือดไปเลี้ยงไต (AKI)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "9. Neurologic::195",
+      "itemNo": "193",
+      "group": "9. Neurologic",
+      "subTopic": "Pain Management",
+      "track": "Clinic",
+      "question": "ขนาดยาสูงสุดของ Paracetamol ต่อวันในผู้ใหญ่ทั่วไป vs ผู้ป่วยโรคตับ/ดื่มสุราเรื้อรังคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ผู้ใหญ่ทั่วไป: ไม่เกิน $4,000\\text{ mg/day}$ (นิยมจำกัด $3,000 - 3,250\\text{ mg/day}$)<br>• โรคตับ/ดื่มสุรา: ไม่เกิน $2,000\\text{ mg/day}$",
       "answerImage": "",
       "note": ""
     },
@@ -84607,6 +88837,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "13. Eye disorder::46",
+      "itemNo": "44",
+      "group": "13. Eye disorder",
+      "subTopic": "13.2 Hordeolum (ตากุ้งยิง)",
+      "track": "Clinic",
+      "question": "หากผู้ป่วยเป็นตากุ้งยิง (Hordeolum) ร่วมกับมีเปลือกตาอักเสบ (Blepharitis) ควรแนะนำการทำความสะอาดขอบตาอย่างไร?",
+      "questionImage": "",
+      "answer": "เช็ดทำความสะอาดขอบตา (Lid scrub) ด้วยแชมพูเด็กเจือจางหรือน้ำยาล้างขอบตาเฉพาะหลังประคบอุ่น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::47",
+      "itemNo": "45",
+      "group": "13. Eye disorder",
+      "subTopic": "13.2 Hordeolum (ตากุ้งยิง)",
+      "track": "Clinic",
+      "question": "ความแตกต่างระหว่าง Hordeolum (ตากุ้งยิง) กับ Chalazion (ตาเป็นเม็ด/ซีสต์เปลือกตา) คืออะไร?",
+      "questionImage": "",
+      "answer": "• Hordeolum: ติดเชื้อเฉียบพลัน (<b style=\"color:#7c3aed;\"><i>S. aureus</i></b>) กดเจ็บ แดง บวม<br>• Chalazion: การอุดตันของต่อม Meibomian แบบเรื้อรัง มักไม่เจ็บ ไม่แดง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::48",
+      "itemNo": "46",
+      "group": "13. Eye disorder",
+      "subTopic": "13.3 Contact Lens (เลนส์สัมผัส)",
+      "track": "Clinic",
+      "question": "หากผู้ใส่คอนแทคเลนส์มีอาการตาแห้ง แนะนำให้น้ำตาเทียมชนิดใด?",
+      "questionImage": "",
+      "answer": "น้ำตาเทียมปราศจากสารกันเสีย (Preservative-free artificial tears — Single-dose unit) เพื่อไม่ให้ BAK สะสมบนเลนส์",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "13. Eye disorder::49",
+      "itemNo": "47",
+      "group": "13. Eye disorder",
+      "subTopic": "13.3 Contact Lens (เลนส์สัมผัส)",
+      "track": "Clinic",
+      "question": "ข้อห้ามสำคัญเกี่ยวกับการใส่คอนแทคเลนส์ขณะนอนหลับหรือว่ายน้ำคืออะไร?",
+      "questionImage": "",
+      "answer": "ห้ามใส่นอน (เว้นรุ่น Extended-wear) และห้ามใส่ว่ายน้ำ เพราะเพิ่มความเสี่ยงกระจกตาอักเสบติดเชื้อ (Pseudomonas, Acanthamoeba)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "14. Oncologic::3",
       "itemNo": "1",
       "group": "14. Oncologic",
@@ -86223,6 +90501,114 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สรุปเป้าหมายเวลาวิกฤตในการรักษา Febrile Neutropenia และ Spinal Cord Compression?",
       "questionImage": "",
       "answer": "Febrile Neutropenia: ต้องเริ่มฉีดยาปฏิชีวนะ Antipseudomonal ภายใน 60 นาที (Golden Hour)<br> Spinal Cord Compression: ต้องฉีด IV <b style=\"color:#0284c7;\">Dexamethasone</b> ทันที และทำ MRI ภายใน 24 ชั่วโมง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::138",
+      "itemNo": "136",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Osimertinib (3rd-gen EGFR-TKI) ใช้ในผู้ป่วยมะเร็งปอดชนิดใดและมีการกลายพันธุ์แบบใด?",
+      "questionImage": "",
+      "answer": "NSCLC ที่มีการกลายพันธุ์ EGFR T790M (หรือ Exon 19 deletion / L858R)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::139",
+      "itemNo": "137",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "อาการข้างเคียงที่พบบ่อยของยา EGFR-TKIs (Osimertinib, Erlotinib, Gefitinib) ต่อผิวหนังและทางเดินอาหารคืออะไร?",
+      "questionImage": "",
+      "answer": "ผื่นสิว (Acneiform rash), ผิวแห้ง, เล็บอักเสบ (Paronychia), แผลในปาก, และท้องเสีย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::140",
+      "itemNo": "138",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "กลไกของ Immune Checkpoint Inhibitors: Anti-CTLA-4 (Ipilimumab) vs Anti-PD-1/PD-L1 (Pembrolizumab/Nivolumab)?",
+      "questionImage": "",
+      "answer": "• Anti-CTLA-4: บล็อกที่ Priming phase ในต่อมน้ำเหลือง<br>• Anti-PD-1/PD-L1: บล็อกที่ Effector phase ที่เนื้อเยื่อมะเร็ง (ตรวจ PD-L1 TPS)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::141",
+      "itemNo": "139",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "Immune-related Adverse Events (irAEs) ที่เด่นใน Anti-CTLA-4 (Ipilimumab) vs Anti-PD-1 (Pembrolizumab)?",
+      "questionImage": "",
+      "answer": "• Anti-CTLA-4: Colitis/ท้องเสีย และ Hypophysitis (ต่อมใต้สมองอักเสบ)<br>• Anti-PD-1/PD-L1: Pneumonitis และ Thyroid dysfunction",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::142",
+      "itemNo": "140",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ความผิดปกติของระดับน้ำตาลจาก Immune Checkpoint Inhibitors (ICI-induced autoimmune diabetes) มีลักษณะอย่างไร?",
+      "questionImage": "",
+      "answer": "พบไม่บ่อย แต่มักมาด้วยภาวะ DKA เฉียบพลัน และต้องฉีด Insulin ตลอดชีวิต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::143",
+      "itemNo": "141",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยาแก้พิษเฉพาะสำหรับภาวะ Cytokine Release Syndrome (CRS) จาก CAR-T cell หรือ Bispecific antibodies คือยาใด?",
+      "questionImage": "",
+      "answer": "Tocilizumab (Anti-IL-6 receptor) ± Corticosteroids",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::144",
+      "itemNo": "142",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Mesna ใช้ป้องกันพิษจากยาเคมีบำบัดตัวใด และออกฤทธิ์ด้วยกลไกใด?",
+      "questionImage": "",
+      "answer": "ป้องกัน Hemorrhagic cystitis จาก Cyclophosphamide และ Ifosfamide โดยจับกับ Acrolein ในกระเพาะปัสสาวะ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::145",
+      "itemNo": "143",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "บทบาทของ Leucovorin (Folinic acid) 2 แบบที่ตรงข้ามกันเมื่อใช้ร่วมกับ High-dose Methotrexate vs 5-FU คืออะไร?",
+      "questionImage": "",
+      "answer": "• กับ High-dose MTX: ลดพิษ (Rescue therapy) โดยเริ่มให้หลัง MTX 24 ชม.<br>• กับ 5-FU (เช่น mFOLFOX6): เพิ่มฤทธิ์ 5-FU โดยคงความเสถียรของ 5-FU–Thymidylate synthase complex",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "14. Oncologic::146",
+      "itemNo": "144",
+      "group": "14. Oncologic",
+      "subTopic": "Targeted & Immunotherapy",
+      "track": "Clinic",
+      "question": "ยา Dexrazoxane ใช้ป้องกันพิษต่ออวัยวะใดจากยา Doxorubicin และต้องตรวจอะไรก่อนให้ Doxorubicin เสมอ?",
+      "questionImage": "",
+      "answer": "ป้องกัน Cardiotoxicity (จาก Free radical) — ต้องประเมิน LVEF (Echocardiogram/MUGA) ก่อนให้ยาเสมอ",
       "answerImage": "",
       "note": ""
     },
@@ -88095,6 +92481,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สาร Metformin มีหมู่ฟังก์ชันใดเป็นโครงสร้างหลัก และเหตุใดจึงมีโอกาสเกิด Lactic acidosis ในผู้ป่วยไตวาย?",
       "questionImage": "",
       "answer": "เป็นกลุ่ม Biguanide (ไม่มีการเปลี่ยนแปลงที่ตับ ขับออกทางไต 100% ในรูปเดิม)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::39",
+      "itemNo": "37",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "การเติมหมู่ $\\beta$-lactamase inhibitors (Clavulanic acid, <b style=\"color:#0284c7;\">Sulbactam</b>, <b style=\"color:#0284c7;\">Tazobactam</b>) มีประโยชน์ต่อยาปฏิชีวนะอย่างไร?",
+      "questionImage": "",
+      "answer": "เข้าจับแบบถาวร (Suicide inhibitor) กับเอนไซม์ $\\beta$-lactamase ของแบคทีเรีย ช่วยปกป้อง <b style=\"color:#0284c7;\">Amoxicillin</b>/<b style=\"color:#0284c7;\">Ampicillin</b>/<b style=\"color:#0284c7;\">Piperacillin</b> ไม่ให้ถูกทำลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::40",
+      "itemNo": "38",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "เหตุใดยาต้านจุลชีพกลุ่ม Fluoroquinolones (เช่น <b style=\"color:#0284c7;\">Ciprofloxacin</b>) จึงห้ามกินพร้อมนม ยาลดกรด หรือธาตุเหล็ก?",
+      "questionImage": "",
+      "answer": "หมู่ Ketone และ Carboxylic acid ที่ตำแหน่ง C3–C4 เกิด Chelation กับประจุบวก $Ca^{2+}, Mg^{2+}, Al^{3+}, Fe^{2+}$ ทำให้ไม่ดูดซึม",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::41",
+      "itemNo": "39",
+      "group": "16. Others & Toxic",
+      "subTopic": "Medicinal Chemistry",
+      "track": "Clinic",
+      "question": "เหตุใดยา Statins รูป Lactone (Simvastatin, Lovastatin) จึงเป็น Prodrug แต่ Atorvastatin/Rosuvastatin ออกฤทธิ์ได้ทันที?",
+      "questionImage": "",
+      "answer": "Simvastatin/Lovastatin อยู่ในรูป Lactone ปิดวง ต้องถูก Hydrolyze เปิดวงเป็น $\\beta$-hydroxy acid ก่อน จึงจะจับเอนไซม์ HMG-CoA reductase ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "16. Others & Toxic::42",
+      "itemNo": "40",
+      "group": "16. Others & Toxic",
+      "subTopic": "Toxicology & Poisoning",
+      "track": "Clinic",
+      "question": "เกณฑ์การให้เซรุ่มแก้พิษงู (Antivenom) ในผู้ป่วยถูกงูพิษกัด (เช่น งูเห่า งูแมวเซา งูกะปะ) ดูจากอะไร?",
+      "questionImage": "",
+      "answer": "ให้เมื่อมีอาการพิษทั่วร่างกาย (Systemic toxicity) เช่น หนังตาตก กล้ามเนื้ออ่อนแรง (Neurotoxic) หรือเลือดไม่แข็งตัว VCT &gt; 20 นาที / <b style=\"color:#dc2626;\">เกล็ดเลือดต่ำ</b> (Hematotoxic)",
       "answerImage": "",
       "note": ""
     },
@@ -92347,6 +96781,78 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "4. Preformulation & GMP::113",
+      "itemNo": "111",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะการทดสอบ Stability ตาม ASEAN Guideline (Climatic Zone IVb สำหรับประเทศไทย) แบบ Long-term และ Accelerated คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Long-term: $30 \\pm 2^\\circ\\text{C} / 75 \\pm 5\\%\\text{ RH}$ (ส่งข้อมูลอย่างน้อย 12 เดือน)<br>• Accelerated: $40 \\pm 2^\\circ\\text{C} / 75 \\pm 5\\%\\text{ RH}$ (เก็บตัวอย่าง 0, 3, 6 เดือน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::114",
+      "itemNo": "112",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะทดสอบ Stability สำหรับยาที่ต้องเก็บในตู้เย็น (Refrigerator) และช่องแช่แข็ง (Freezer) ตาม ASEAN / ICH Q1A คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ตู้เย็น: Long-term $5 \\pm 3^\\circ\\text{C}$ | Accelerated $25 \\pm 2^\\circ\\text{C} / 60\\%\\text{ RH}$<br>• ช่องแช่แข็ง: Long-term $-20 \\pm 5^\\circ\\text{C}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::115",
+      "itemNo": "113",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "สภาวะทดสอบ Stability สำหรับผลิตภัณฑ์ยาน้ำในภาชนะกึ่งซึมผ่าน (Semi-permeable container เช่น ขวด LDPE) เพื่อตรวจการสูญเสียน้ำคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Long-term: $30 \\pm 2^\\circ\\text{C} / 35 \\pm 5\\%\\text{ RH}$<br>• Accelerated: $40 \\pm 2^\\circ\\text{C} / \\text{NMT } 25\\%\\text{ RH}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::116",
+      "itemNo": "114",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.3 Stability testing",
+      "track": "Product",
+      "question": "จำนวนรุ่นผลิต (Batches) ขั้นต่ำที่ต้องใช้ยื่นข้อมูล Stability สำหรับ NCE vs Generic (Conventional) vs Generic (Critical DF) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• NCE: 3 primary batches<br>• Generic (Conventional): 2 pilot batches<br>• Generic (Critical DF): 3 primary batches (ขนาด $\\geq 10\\%$ ของ Production batch หรือ 100,000 เม็ด)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::117",
+      "itemNo": "115",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "เหตุการณ์ประวัติศาสตร์ปี 1938 &#039;Elixir of Death&#039; (Elixir sulfanilamide) ที่เป็นจุดเริ่มต้นของกฎหมาย GMP เกิดจากสารพิษใดในตำรับ?",
+      "questionImage": "",
+      "answer": "ใช้ Diethylene glycol (DEG) เป็นตัวทำละลาย ทำให้ผู้ป่วยเสียชีวิตจากไตวายเฉียบพลันกว่า 100 ราย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Preformulation & GMP::118",
+      "itemNo": "116",
+      "group": "4. Preformulation & GMP",
+      "subTopic": "4.4 Good Manufacturing Practice",
+      "track": "Product",
+      "question": "โครงสร้างมาตรฐาน PIC/S GMP (ซึ่ง อย. ไทยเข้าเป็นสมาชิกในปี 2016) แบ่งเป็น Part I และ Part II สำหรับผลิตภัณฑ์ใดบ้าง?",
+      "questionImage": "",
+      "answer": "• Part I (9 บท): Medicinal Products (ยาสำเร็จรูป)<br>• Part II (20 บท): Active Pharmaceutical Ingredients (APIs / ตัวยาสำคัญ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "5. Pharmaceutical Calc::3",
       "itemNo": "1",
       "group": "5. Pharmaceutical Calc",
@@ -93291,7 +97797,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Chipped edge จากรูปทรงเม็ด แก้อย่างไร — และ punch แบบเดียวกันนี้เป็นสาเหตุของ defect ใด",
       "questionImage": "",
       "answer": "เม็ดขอบคม → ใช้ concave/beveled-edge punch; แต่ deep concave/beveled เป็นสาเหตุของ capping (แก้ด้วย flat punch)",
-      "answerImage": "images/prod_tablet_defects_punch.png",
+      "answerImage": "",
       "note": ""
     },
     {
@@ -95571,6 +100077,162 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การสอดยาเหน็บทวารหนักมีข้อดีด้านเภสัชจลนศาสตร์อย่างไรเกี่ยวกับ First-pass metabolism?",
       "questionImage": "",
       "answer": "ยาที่ดูดซึมทาง Middle และ Inferior hemorrhoidal veins จะเข้าสู่ Systemic circulation โดยตรง ไม่ผ่านตับ (ลด First-pass effect ได้ ~50%)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::124",
+      "itemNo": "122",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.1 Solutions, Syrups & Elixirs",
+      "track": "Product",
+      "question": "คำอธิบายความสามารถในการละลายตาม USP: &#039;Freely soluble&#039;, &#039;Soluble&#039;, &#039;Slightly soluble&#039;, และ &#039;Practically insoluble&#039; ใช้ตัวทำละลายกี่ส่วนต่อตัวถูกละลาย 1 ส่วน?",
+      "questionImage": "",
+      "answer": "• Freely soluble: 1–10 ส่วน<br>• Soluble: 10–30 ส่วน<br>• Slightly soluble: 100–1,000 ส่วน<br>• Practically insoluble: &gt; 10,000 ส่วน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::125",
+      "itemNo": "123",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.1 Solutions, Syrups & Elixirs",
+      "track": "Product",
+      "question": "ความแตกต่างระหว่าง &#039;Salting out effect&#039; และ &#039;Blending effect&#039; เมื่อเติมสารที่ 3 ลงในของเหลวผสม 2 ชนิดคืออะไร?",
+      "questionImage": "",
+      "answer": "• Salting out: สารที่ 3 ละลายได้ในของเหลวเพียงชนิดเดียว ทำให้ของเหลวทั้งสองแยกชั้น<br>• Blending effect: สารที่ 3 ละลายได้ในของเหลวทั้งสองเท่าๆ กัน ช่วยให้ผสมเข้ากันได้ดีขึ้น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::126",
+      "itemNo": "124",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.2 Suspensions",
+      "track": "Product",
+      "question": "ขนาดอนุภาคของแข็งใน Suspension ที่เหมาะสมสำหรับยารับประทาน, ยาตา, และยาฉีดคือเท่าใด?",
+      "questionImage": "",
+      "answer": "• ยารับประทานทั่วไป: $0.5 - 5\\ \\mu\\text{m}$ (Flocculated particle $50 - 100\\ \\mu\\text{m}$)<br>• ยาตา: $1 - 5\\ \\mu\\text{m}$<br>• ยาฉีด: $&lt; 5\\ \\mu\\text{m}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::127",
+      "itemNo": "125",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.2 Suspensions",
+      "track": "Product",
+      "question": "Reconstitutable Suspension (ผงแห้งสำหรับเตรียมยาน้ำแขวนตะกอน) มีอายุเก็บในสภาพผงแห้งและหลังผสมน้ำแล้วประมาณกี่วัน?",
+      "questionImage": "",
+      "answer": "• ผงแห้ง: ประมาณ 2 ปี<br>• หลังผสมน้ำกระสายยา: เก็บในตู้เย็นได้นาน 14 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::128",
+      "itemNo": "126",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.4 Gels",
+      "track": "Product",
+      "question": "กลไกการเกิดเจลของ Sodium Alginate เมื่อสัมผัสกับแคลเซียมไอออน ($Ca^{2+}$) เรียกว่าโมเดลอะไร?",
+      "questionImage": "",
+      "answer": "Egg-box model (หมู่ $\\alpha$-L-guluronic acid จับกับ $Ca^{2+}$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::129",
+      "itemNo": "127",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.4 Gels",
+      "track": "Product",
+      "question": "Unna&#039;s Paste / Unna&#039;s Boot ที่ใช้พันแผลเรื้อรังและแผลหลอดเลือดดำที่ขาประกอบด้วยสารใดบ้าง?",
+      "questionImage": "",
+      "answer": "Zinc oxide + Calamine + Gelatin (Zinc gelatin jelly)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::130",
+      "itemNo": "128",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.5 Creams & Ointments",
+      "track": "Product",
+      "question": "ในการเตรียม Vanishing Cream (In-situ soap กับ Stearic acid XXX) ด่าง NaOH, KOH, และ Triethanolamine ให้เนื้อครีมต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• NaOH: ครีมแข็ง หยาบ ด้าน<br>• KOH: ครีมนุ่ม ข้นปานกลาง เป็นประกายเงา<br>• Triethanolamine (TEA): ครีมนุ่มความหนืดต่ำ เป็นประกายมุกสวย ระคายเคืองน้อย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::131",
+      "itemNo": "129",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.5 Creams & Ointments",
+      "track": "Product",
+      "question": "เกณฑ์การตรวจสอบคุณภาพตาม USP สำหรับ Semisolid Dosage Forms (Assay และ Microbial limits) กำหนดไว้อย่างไร?",
+      "questionImage": "",
+      "answer": "• Assay: 90–115% ของปริมาณที่ระบุบนฉลาก<br>• Microbial limits: ต้องไม่พบ <b style=\"color:#7c3aed;\"><i>P. aeruginosa</i></b> และ <b style=\"color:#7c3aed;\"><i>S. aureus</i></b> (ถ้ายาเหน็บ/ช่องคลอดต้องตรวจ Yeasts &amp; Molds ด้วย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::132",
+      "itemNo": "130",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "น้ำหนักมาตรฐานของยาเหน็บทวารหนัก (Rectal), ช่องคลอด (Vaginal pessaries), และท่อปัสสาวะ (Urethral bougies) คือเท่าใด?",
+      "questionImage": "",
+      "answer": "• Rectal: 1–2 g<br>• Vaginal: 2–5 g<br>• Urethral: 2–4 g",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::133",
+      "itemNo": "131",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "หลักการเลือก Suppository Base ให้ปลดปล่อยยาได้ดีที่สุด (Fatty base vs Water-miscible base) คืออย่างไร?",
+      "questionImage": "",
+      "answer": "เลือกตรงข้ามกับคุณสมบัติของยา: ยาชอบไขมัน (Lipophilic) $\\rightarrow$ ใช้ Water-miscible base; ยาชอบน้ำ (Hydrophilic) $\\rightarrow$ ใช้ Fatty base",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::134",
+      "itemNo": "132",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "Water-dispersible Suppository Bases (เช่น Tween 61, Tween 60, Myrj 52) ปลดปล่อยยาด้วยกลไกใด?",
+      "questionImage": "",
+      "answer": "Nonionic surfactant ดูดซับน้ำแล้วพองตัวแตกกระจาย (Swell &amp; disintegrate) หรือหลอมละลาย",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::135",
+      "itemNo": "133",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "ในการเตรียมยาเหน็บด้วยวิธีหลอมเท (Fusion) เหตุใดต้องเทลง Mold ตอนใกล้แข็งตัว (Congeal) และเทให้เกินพิมพ์เล็กน้อย?",
+      "questionImage": "",
+      "answer": "1. คนจนใกล้ Congeal เพื่อป้องกันผงยาตกตะกอนก้นแท่งและลดการหดตัวเป็นรู<br>2. เทเป็นสายให้เต็ม/เกินพิมพ์เพื่อป้องกันรอยชั้น (Layering) และฟองอากาศ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::136",
+      "itemNo": "134",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "7.6 Suppositories",
+      "track": "Product",
+      "question": "โดยทั่วไปหากตัวยาสำคัญในยาเหน็บ 2 g มีปริมาณไม่เกินกี่มิลลิกรัมต่อแท่งจึงสามารถอนุโลมไม่ต้องคิด Displacement Value?",
+      "questionImage": "",
+      "answer": "$\\leq 100\\text{ mg}$ ต่อแท่ง (2 g)",
       "answerImage": "",
       "note": ""
     },
@@ -98083,6 +102745,54 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
+      "id": "10. Biotech Products::62",
+      "itemNo": "60",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "แนวทาง ICH Q6B กำหนดหัวข้อ Specification หลักของยาชีววัตถุ (Biologics) กี่ด้านหลัก?",
+      "questionImage": "",
+      "answer": "1. Appearance<br>2. Identity (Peptide mapping, HOS)<br>3. Purity &amp; Impurities (HMW aggregates, LMW fragments, HCP/DNA)<br>4. Potency (Bioassay)<br>5. Quantity (Protein content)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::63",
+      "itemNo": "61",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Charge Variants ของโปรตีนในยาชีววัตถุนิยมใช้เทคนิคใด 2 เทคนิค?",
+      "questionImage": "",
+      "answer": "1. Ion-Exchange Chromatography (IEX-UV)<br>2. Capillary Isoelectric Focusing (CIEF / IEF — แยกตามค่า $pI$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::64",
+      "itemNo": "62",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การเกิด Deamidation หรือการมี Sialic acid เพิ่มขึ้นบนโปรตีน จะทำให้เกิด Charge variant ชนิดใดและค่า $pI$ เปลี่ยนอย่างไร?",
+      "questionImage": "",
+      "answer": "เกิด Acidic variants (ประจุลบเพิ่มขึ้น) ทำให้ค่า $pI$ ลดลง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "10. Biotech Products::65",
+      "itemNo": "63",
+      "group": "10. Biotech Products",
+      "subTopic": "10.5 Biosimilars & QC",
+      "track": "Product",
+      "question": "การวิเคราะห์ Size Variants (เช่น Aggregates / HMW และ Fragments / LMW) ของยาชีววัตถุนิยมใช้เทคนิคใด?",
+      "questionImage": "",
+      "answer": "Size-Exclusion Chromatography (SEC-HPLC) และ Capillary Electrophoresis-SDS (CE-SDS)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
       "id": "11. Herbal Products::3",
       "itemNo": "1",
       "group": "11. Herbal Products",
@@ -100431,6 +105141,882 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สรุปคำปฏิญาณตนของเภสัชกรในการประกอบวิชาชีพเพื่อสังคม?",
       "questionImage": "",
       "answer": "จะใช้ความรู้ความสามารถเพื่อประโยชน์และความปลอดภัยด้านสุขภาพของเพื่อนมนุษย์<br> ด้วยความซื่อสัตย์สุจริต มีคุณธรรม และรักษาเกียรติแห่งวิชาชีพเภสัชกรรมตลอดไป",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::103",
+      "itemNo": "101",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "ตาม พ.ร.บ. เครื่องสำอาง พ.ศ. 2558 ใบรับจดแจ้งเครื่องสำอางมีอายุกี่ปี และขอผ่อนผันหลังสิ้นอายุได้ไม่เกินกี่เดือน?",
+      "questionImage": "",
+      "answer": "มีอายุ 3 ปี นับแต่วันที่ออก (มาตรา 15) — ขอผ่อนผันต่ออายุได้กรณีสิ้นอายุไม่เกิน 1 เดือน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::104",
+      "itemNo": "102",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "การขายเครื่องสำอางปลีกในร้านค้า/ร้านยา ต้องขอ &#039;ใบอนุญาตขายเครื่องสำอาง&#039; ตาม พ.ร.บ. เครื่องสำอาง 2558 หรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ต้องขอใบอนุญาตขาย แต่ห้ามขายเครื่องสำอางที่ไม่ได้จดแจ้ง ไม่มีฉลาก/ฉลากไม่ถูกต้อง หรือหมดอายุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::105",
+      "itemNo": "103",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "การโฆษณาเครื่องสำอางตาม พ.ร.บ. เครื่องสำอาง 2558 ต้องขออนุญาตโฆษณาล่วงหน้าหรือไม่?",
+      "questionImage": "",
+      "answer": "ไม่ต้องขออนุญาตโฆษณาล่วงหน้า แต่ห้ามใช้ข้อความเท็จ เกินความจริง ก่อความเข้าใจผิด หรืออ้างสรรพคุณรักษาโรค (มาตรา 41)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::106",
+      "itemNo": "104",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "เครื่องสำอางนำเข้าต้องมีฉลากภาษาไทยตั้งแต่ตอนนำเข้าที่ด่านศุลกากรหรือไม่?",
+      "questionImage": "",
+      "answer": "ยกเว้นไม่ต้องติดฉลากไทยขณะนำเข้าที่ด่าน แต่ต้องจัดทำฉลากภาษาไทยให้ครบถ้วนก่อนนำออกขาย (มาตรา 22)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::107",
+      "itemNo": "105",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "กรณีใดบ้างที่ได้รับยกเว้นไม่ต้องจดแจ้งเครื่องสำอางตามมาตรา 16?",
+      "questionImage": "",
+      "answer": "ผลิตหรือนำเข้าเพื่อเป็นตัวอย่าง จัดนิทรรศการ หรือเพื่อการศึกษาวิจัยทางวิชาการ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::108",
+      "itemNo": "106",
+      "group": "1.Law Ethics",
+      "subTopic": "1.3 พ.ร.บ. ผลิตภัณฑ์สมุนไพร & เครื่องสำอาง",
+      "track": "SAP",
+      "question": "โทษกรณีผลิต/นำเข้าเครื่องสำอางที่ถูกเพิกถอนการจดแจ้ง (ม.82) vs ฉลากไม่ถูกต้อง (ม.22) ต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• ถูกเพิกถอน (ม.82): ผลิต/นำเข้า จำคุกไม่เกิน 5 ปี และปรับไม่เกิน 500,000 บาท (ขาย: 3 ปี / 300,000 บาท)<br>• ฉลากผิด (ม.22): ผลิต/นำเข้า จำคุกไม่เกิน 6 เดือน หรือปรับไม่เกิน 50,000 บาท (ขาย: 3 เดือน / 30,000 บาท)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::109",
+      "itemNo": "107",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "ใบอนุญาตประกอบวิชาชีพเภสัชกรรมมีอายุกี่ปี และยื่นขอต่ออายุล่วงหน้าได้ภายในกี่วันก่อนหมดอายุ?",
+      "questionImage": "",
+      "answer": "มีอายุ 5 ปี นับแต่วันที่ออกใบอนุญาต (มาตรา 31) และยื่นขอต่ออายุล่วงหน้าได้ภายใน 180 วันก่อนหมดอายุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::110",
+      "itemNo": "108",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "เกณฑ์หน่วยกิตการศึกษาต่อเนื่องทางเภสัชศาสตร์ (CPE) สำหรับต่ออายุใบอนุญาตคือเท่าใด?",
+      "questionImage": "",
+      "answer": "ต้องเก็บไม่น้อยกว่า 10 หน่วยกิต/ปี (หากขาดปรับ 2 เท่าของจำนวนที่ขาด) และรวมไม่น้อยกว่า 100 หน่วยกิตในรอบ 5 ปี",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::111",
+      "itemNo": "109",
+      "group": "1.Law Ethics",
+      "subTopic": "1.4 พ.ร.บ. วิชาชีพเภสัชกรรม 2537",
+      "track": "SAP",
+      "question": "เมื่อผู้ประกอบวิชาชีพขาดจากสมาชิกภาพสภาเภสัชกรรม ต้องส่งคืนใบอนุญาตต่อเลขาธิการภายในกี่วัน?",
+      "questionImage": "",
+      "answer": "ภายใน 15 วัน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::112",
+      "itemNo": "110",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "บทลงโทษทางจรรยาบรรณของสภาเภสัชกรรม 5 ระดับ เรียงจากเบาไปหนักมีอะไรบ้าง?",
+      "questionImage": "",
+      "answer": "1. ยกข้อกล่าวหา<br>2. ว่ากล่าวตักเตือน<br>3. ภาคทัณฑ์<br>4. พักใช้ใบอนุญาต (ไม่เกิน 2 ปี)<br>5. เพิกถอนใบอนุญาต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::113",
+      "itemNo": "111",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "สภาเภสัชกรรมมีอำนาจสั่งพักใช้ใบอนุญาตประกอบวิชาชีพได้นานสูงสุดกี่ปี และหากฝ่าฝืนขณะถูกพักใช้จะได้รับโทษใด?",
+      "questionImage": "",
+      "answer": "สั่งพักใช้ได้ไม่เกิน 2 ปี — หากฝ่าฝืนประกอบวิชาชีพขณะถูกพักใช้ จะถูกสั่งเพิกถอนใบอนุญาต",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::114",
+      "itemNo": "112",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "ผู้ที่ถูกสั่ง &#039;เพิกถอนใบอนุญาต&#039; ประกอบวิชาชีพเภสัชกรรม สามารถยื่นขอรับใบอนุญาตใหม่อีกได้เมื่อพ้นกี่ปี?",
+      "questionImage": "",
+      "answer": "เมื่อพ้น 2 ปี นับแต่วันที่ถูกสั่งเพิกถอน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "1.Law Ethics::115",
+      "itemNo": "113",
+      "group": "1.Law Ethics",
+      "subTopic": "1.5 ข้อบังคับสภาเภสัชกรรม (จรรยาบรรณ)",
+      "track": "SAP",
+      "question": "คำสั่งพักใช้หรือเพิกถอนใบอนุญาตของคณะกรรมการสภาเภสัชกรรมต้องได้รับความเห็นชอบจากใคร และผู้ถูกกล่าวหาอุทธรณ์ต่อศาลใด?",
+      "questionImage": "",
+      "answer": "ต้องได้รับความเห็นชอบจาก สภานายกพิเศษ และสามารถอุทธรณ์คำสั่งต่อ ศาลปกครอง ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::3",
+      "itemNo": "1",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "หน่วยงานที่ดูแลและสายด่วนของ 3 กองทุนสุขภาพหลัก (UC, ประกันสังคม, ข้าราชการ) คือหน่วยงานใดบ้าง?",
+      "questionImage": "",
+      "answer": "• บัตรทอง (UC): สปสช. (สายด่วน 1330)<br>• ประกันสังคม (SSS): สปส. กระทรวงแรงงาน (สายด่วน 1506)<br>• ข้าราชการ (CSMBS): กรมบัญชีกลาง กระทรวงการคลัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::4",
+      "itemNo": "2",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บุตรของข้าราชการได้รับสิทธิสวัสดิการข้าราชการ (CSMBS) กี่คน และอายุไม่เกินกี่ปี (ถ้าเกินจะย้ายไปสิทธิใด)?",
+      "questionImage": "",
+      "answer": "คุ้มครองบุตรไม่เกิน 3 คน และอายุต่ำกว่า 20 ปี — บุตรคนที่ 4 ขึ้นไปหรืออายุ 20 ปีขึ้นไปจะใช้สิทธิบัตรทอง (UC)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::5",
+      "itemNo": "3",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "กองทุนสุขภาพใดที่มีค่าใช้จ่ายต่อหัวสูงสุดในระบบ (ประมาณ 18,000 บาท/คน/ปี) และใช้หน่วยบริการหลักแบบใด?",
+      "questionImage": "",
+      "answer": "สิทธิสวัสดิการข้าราชการ (CSMBS) — ใช้โรงพยาบาลของรัฐ (UC ~4,900 บ./ปี, SSS ~3,800 บ./ปี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::6",
+      "itemNo": "4",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "เกณฑ์โรงพยาบาลคู่สัญญาของสิทธิประกันสังคม (SSS) ต้องมีขนาดกี่เตียงขึ้นไป และหากเจ็บป่วยจากการทำงานใช้กฎหมายใด?",
+      "questionImage": "",
+      "answer": "โรงพยาบาลขนาด &gt; 100 เตียงขึ้นไป — หากเจ็บป่วย/บาดเจ็บจากการทำงานใช้ พ.ร.บ.กองทุนเงินทดแทน พ.ศ. 2537",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::7",
+      "itemNo": "5",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "อัตราเงินสมทบประกันสังคม มาตรา 33 (ลูกจ้าง, นายจ้าง, รัฐบาล) คิดกี่เปอร์เซ็นต์ และจากฐานเงินเดือนสูงสุดเท่าใด?",
+      "questionImage": "",
+      "answer": "ลูกจ้าง 5%, นายจ้าง 5%, รัฐบาล 2.75% (คำนวณจากฐานเงินเดือนไม่เกิน 15,000 บาท)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::8",
+      "itemNo": "6",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "ในโครงการ &#039;30 บาทรักษาทุกที่&#039; ร้านยาคุณภาพให้บริการดูแลเจ็บป่วยเล็กน้อย (Common illnesses) ครอบคลุมกี่กลุ่มอาการ?",
+      "questionImage": "",
+      "answer": "32 กลุ่มอาการ (เช่น ไข้ ไอ เจ็บคอ ท้องเสีย ปวดข้อ ผื่นคัน) และสิทธิ Cancer Anywhere ไม่ต้องใช้ใบส่งตัว",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::9",
+      "itemNo": "7",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "สิทธิประโยชน์ค่าคลอดบุตรเหมาจ่ายของประกันสังคม (SSS) ปัจจุบันจ่ายครั้งละกี่บาท และจำกัดจำนวนครั้งหรือไม่?",
+      "questionImage": "",
+      "answer": "เหมาจ่าย 13,000 บาทต่อครั้ง โดยไม่จำกัดจำนวนครั้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::10",
+      "itemNo": "8",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ (NLEM) บัญชี ก และ บัญชี ข แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี ก: ยามาตรฐานที่ควรเลือกใช้เป็นอันดับแรก (<b style=\"color:#16a34a;\">First-line</b>)<br>• บัญชี ข: ใช้เมื่อใช้ยาในบัญชี ก ไม่ได้, ไม่ได้ผล, หรือใช้แทนตามความจำเป็น",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::11",
+      "itemNo": "9",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ บัญชี ค และ บัญชี ง แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี ค: ยาใช้เฉพาะทางโดยผู้ชำนาญ มีมาตรการกำกับการใช้เพื่อลดพิษ/เชื้อดื้อยา<br>• บัญชี ง: ยามีหลายข้อบ่งใช้หรือราคาแพง จึงต้องระบุข้อบ่งใช้และเงื่อนไขการสั่งใช้กำกับ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::12",
+      "itemNo": "10",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "บัญชียาหลักแห่งชาติ บัญชี จ(1) และ บัญชี จ(2) แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• บัญชี จ(1): ยาภายใต้โครงการพิเศษที่มีหน่วยงานติดตามประเมินผล<br>• บัญชี จ(2): ยาจำเป็นเฉพาะผู้ป่วยที่มีกลไกกลางพิเศษกำกับการใช้ร่วมกันทั้ง 3 กองทุน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::13",
+      "itemNo": "11",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.1 ระบบประกันสุขภาพ (UC/SSS/CSMBS)",
+      "track": "SAP",
+      "question": "รหัสบัญชียา &#039;บัญชี น&#039; และ &#039;บัญชี ส&#039; ในระบบโรงพยาบาลหมายถึงยาใด?",
+      "questionImage": "",
+      "answer": "• บัญชี น: ยานอกบัญชียาหลักแห่งชาติ<br>• บัญชี ส: ยาสมุนไพรในบัญชียาหลักแห่งชาติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::14",
+      "itemNo": "12",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กุญแจสำคัญ 6 ประการของ RDU Hospital (&#039;PLEASE&#039;) ตัวอักษร P, L, E ย่อมาจากอะไร?",
+      "questionImage": "",
+      "answer": "• P: PTC strengthening (คณะกรรมการเภสัชกรรมและการบำบัด)<br>• L: Labeling &amp; leaflet (ฉลากยา/ฉลากเสริม 13 กลุ่มยา)<br>• E: Essential RDU tools (แนวทางรักษา/เภสัชตำรับ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::15",
+      "itemNo": "13",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กุญแจสำคัญ 6 ประการของ RDU Hospital (&#039;PLEASE&#039;) ตัวอักษร A, S, E ย่อมาจากอะไร?",
+      "questionImage": "",
+      "answer": "• A: Awareness for RDU<br>• S: Special population care (ผู้สูงอายุ เด็ก ตั้งครรภ์ ให้นมบุตร ตับ ไต)<br>• E: Ethics in prescription",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::16",
+      "itemNo": "14",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "กลุ่มประชากรพิเศษ 6 กลุ่มในกุญแจ &#039;S&#039; (Special population care) ของ RDU Hospital มีกลุ่มใดบ้าง?",
+      "questionImage": "",
+      "answer": "1. ผู้สูงอายุ 2. เด็ก 3. หญิงมีครรภ์ 4. หญิงให้นมบุตร 5. ผู้ป่วยโรคตับ 6. ผู้ป่วยโรคไตเรื้อรัง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::17",
+      "itemNo": "15",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ตัวชี้วัด RDU Hospital Manual กำหนดอัตราการใช้ยาปฏิชีวนะในโรคติดเชื้อทางเดินหายใจ (URI) ไม่เกินร้อยละเท่าใด?",
+      "questionImage": "",
+      "answer": "ไม่เกินร้อยละ 20 (≤ 20%)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::18",
+      "itemNo": "16",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "โครงการ Antibiotics Smart Use (ASU) มุ่งลดการใช้ยาปฏิชีวนะใน 3 กลุ่มโรคใด?",
+      "questionImage": "",
+      "answer": "1. โรคติดเชื้อทางเดินหายใจส่วนบน (URI / หวัด-เจ็บคอ)<br>2. โรคอุจจาระร่วงเฉียบพลัน (Acute diarrhea)<br>3. บาดแผลสดจากอุบัติเหตุ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::19",
+      "itemNo": "17",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "เกณฑ์ Centor Criteria 4 ข้อสำหรับประเมินคออักเสบจาก Group A Strep (GAS) มีอะไรบ้าง และจ่ายยาปฏิชีวนะที่กี่คะแนน?",
+      "questionImage": "",
+      "answer": "1. ไข้ &gt; 38°C 2. ไม่ไอ 3. ต่อมน้ำเหลืองที่คอโต/กดเจ็บ 4. ทอนซิลบวมแดง/มีจุดหนอง — จ่ายยาเมื่อได้ ≥ 3 คะแนน (0–2 คะแนนไม่จ่าย)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::20",
+      "itemNo": "18",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "หากสงสัยคออักเสบจากเชื้อ GAS สามารถชะลอการเริ่มยาปฏิชีวนะได้นานที่สุดกี่วันหลังเริ่มมีอาการเพื่อป้องกันไข้รูมาติก?",
+      "questionImage": "",
+      "answer": "ชะลอได้ถึง 9 วัน หลังเริ่มอาการ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::21",
+      "itemNo": "19",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ผู้ป่วยอุจจาระร่วงเฉียบพลัน (Acute diarrhea) กี่เปอร์เซ็นต์หายเองได้โดยไม่ต้องใช้ยาปฏิชีวนะ และกรณีใดจึงพิจารณาให้ยา?",
+      "questionImage": "",
+      "answer": "&gt; 90% หายเองใน 3–4 วัน (เน้น ORS) — ให้ยาเฉพาะรายรุนแรง ถ่ายเป็นมูกเลือด ไข้สูง หรือภูมิคุ้มกันต่ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::22",
+      "itemNo": "20",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "บาดแผลสดจากอุบัติเหตุลักษณะใดบ้างที่ &#039;เสี่ยงสูง&#039; และควรพิจารณาให้ยาปฏิชีวนะป้องกัน?",
+      "questionImage": "",
+      "answer": "แผลสกปรก/มีเนื้อตาย, ยาว &gt; 5 ซม., แผลที่เท้า, ถูกทิ่มตำเป็นรู, รักษาช้ากว่า 6 ชม., แผลบดอัด, หรือภูมิคุ้มกันต่ำ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "2. Health Systems & Policy::23",
+      "itemNo": "21",
+      "group": "2. Health Systems & Policy",
+      "subTopic": "2.2 นโยบาย RDU & ASU",
+      "track": "SAP",
+      "question": "ความแตกต่างระหว่าง High-Alert Drugs (HAD) กับ LASA (Look-Alike Sound-Alike) คืออะไร?",
+      "questionImage": "",
+      "answer": "• HAD: ยาที่มีความเสี่ยงสูงต่อการเกิดอันตรายรุนแรงหากใช้ผิดพลาด (เช่น Warfarin, Insulin, KCl, Chemotherapy)<br>• LASA: ยาที่ชื่อพ้องหรือรูปลักษณ์คล้ายกัน (ใช้ Tall Man Lettering ลดความคลาดเคลื่อน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::3",
+      "itemNo": "1",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "ต้นทุนทางเศรษฐศาสตร์ 4 ประเภท มีอะไรบ้าง (เช่น ค่ายา, ค่าเดินทาง, การขาดงาน, ความเจ็บปวด)?",
+      "questionImage": "",
+      "answer": "1. Direct medical (ค่ายา/แล็บ/ห้อง)<br>2. Direct non-medical (ค่าเดินทาง/อาหาร/ผู้ดูแล)<br>3. Indirect (สูญเสียผลิตภาพ/ขาดงาน)<br>4. Intangible (ความเจ็บปวด/ทุกข์ทรมาน)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::4",
+      "itemNo": "2",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "มุมมอง &#039;Payer&#039; (ผู้จ่ายเงิน/กองทุน) vs &#039;Societal&#039; (สังคม) คิดต้นทุนประเภทใดบ้าง?",
+      "questionImage": "",
+      "answer": "• Payer: คิดเฉพาะ Direct medical cost เท่านั้น<br>• Societal / Patient: รวมต้นทุนทั้ง 4 ประเภท (ครอบคลุมกว้างที่สุด)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::5",
+      "itemNo": "3",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Minimization Analysis (CMA) ใช้เมื่อใด และมีเกณฑ์ตัดสินใจอย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้เมื่อผลลัพธ์ทางคลินิกของทั้งสองทางเลือก &#039;เท่าเทียมกันทุกด้าน&#039; — เลือกทางเลือกที่ต้นทุนต่ำที่สุด",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::6",
+      "itemNo": "4",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Effectiveness Analysis (CEA) วัดผลลัพธ์ (Outcome) ในหน่วยใด?",
+      "questionImage": "",
+      "answer": "หน่วยธรรมชาติ (Natural units) เช่น mmHg ที่ลดลง, จำนวนรายที่หายจากโรค, ปีชีวิตที่เพิ่มขึ้น (LYG)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::7",
+      "itemNo": "5",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Utility Analysis (CUA) วัดผลลัพธ์ในหน่วยใด?",
+      "questionImage": "",
+      "answer": "QALYs (Quality-Adjusted Life Years / ปีสุขภาวะ)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::8",
+      "itemNo": "6",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "Cost-Benefit Analysis (CBA) วัดผลลัพธ์ในหน่วยใด และใช้เกณฑ์ใดตัดสินว่าคุ้มค่า?",
+      "questionImage": "",
+      "answer": "แปลงผลลัพธ์เป็น &#039;หน่วยเงิน&#039; — คุ้มค่าเมื่อ B/C ratio &gt; 1 หรือ Net Benefit (Benefit - Cost) &gt; 0",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::9",
+      "itemNo": "7",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.1 วิธีประเมินต้นทุนและประสิทธิผล",
+      "track": "SAP",
+      "question": "ความแตกต่างหลักระหว่าง CUA และ CBA ในการเปรียบเทียบโครงการต่างโรคกันคืออะไร?",
+      "questionImage": "",
+      "answer": "CBA แปลงผลลัพธ์เป็นเงินจึงเปรียบเทียบโครงการนอกสาธารณสุขได้ด้วย ส่วน CUA ใช้ QALYs เปรียบเทียบข้ามโรคในระบบสุขภาพได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::10",
+      "itemNo": "8",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "สูตรคำนวณ Incremental Cost-Effectiveness Ratio (ICER) คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\text{ICER} = \\frac{\\text{Cost}_{\\text{new}} - \\text{Cost}_{\\text{old}}}{\\text{Effect}_{\\text{new}} - \\text{Effect}_{\\text{old}}} = \\frac{\\Delta C}{\\Delta E}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::11",
+      "itemNo": "9",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "ใน Cost-Effectiveness Plane หากยาใหม่มี &#039;ต้นทุนลดลง และประสิทธิผลเพิ่มขึ้น&#039; (ICER ติดลบ) เรียกว่าอะไร?",
+      "questionImage": "",
+      "answer": "Dominance (Dominant) — คุ้มค่าแน่นอน ไม่ต้องเทียบกับเกณฑ์ WTP",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::12",
+      "itemNo": "10",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "ใน Cost-Effectiveness Plane หากยาใหม่มี &#039;ต้นทุนเพิ่มขึ้น แต่ประสิทธิผลลดลง&#039; เรียกว่าอะไร?",
+      "questionImage": "",
+      "answer": "Dominated — ไม่คุ้มค่าแน่นอน ควรตัดทิ้ง",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::13",
+      "itemNo": "11",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "เกณฑ์ความเต็มใจจ่ายสูงสุด (Willingness to Pay: WTP) ของประเทศไทยสำหรับการพิจารณายาเข้าบัญชียาหลักแห่งชาติคือเท่าใด?",
+      "questionImage": "",
+      "answer": "160,000 บาท/QALY (หาก ICER &lt; 160,000 บาท/QALY ถือว่าคุ้มค่า)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::14",
+      "itemNo": "12",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "สูตรคำนวณ QALY คืออะไร และค่า Utility มีช่วงตั้งแต่เท่าใดถึงเท่าใด?",
+      "questionImage": "",
+      "answer": "$\\text{QALY} = \\text{Utility} \\times \\text{Life years}$ โดย Utility มีค่า 0 (เสียชีวิต) ถึง 1 (สุขภาพสมบูรณ์)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::15",
+      "itemNo": "13",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "โจทย์: ผู้ป่วยมีชีวิตอยู่ 8.4 เดือน ด้วยค่า Utility = 0.8 จะได้ค่า QALY เท่ากับเท่าใด?",
+      "questionImage": "",
+      "answer": "แปลงเป็นปี: $\\frac{8.4}{12} = 0.7\\text{ ปี} \\implies \\text{QALY} = 0.7 \\times 0.8 = 0.56$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::16",
+      "itemNo": "14",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "วิธีวัดค่า Utility แบบทางตรง (Direct) vs ทางอ้อม (Indirect) มีเครื่องมือใดบ้าง?",
+      "questionImage": "",
+      "answer": "• ทางตรง: Visual Analog Scale (VAS), Time Trade-Off (TTO), Standard Gamble (SG)<br>• ทางอ้อม: EQ-5D (นิยมในไทย), SF-6D, HUI",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::17",
+      "itemNo": "15",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "เหตุใดต้นทุนและผลลัพธ์ทางสุขภาพที่เกิดขึ้นตั้งแต่ปีที่ 2 เป็นต้นไปจึงต้องทำการ &#039;Discounting&#039;?",
+      "questionImage": "",
+      "answer": "เพื่อปรับมูลค่าในอนาคตให้เป็นมูลค่าปัจจุบัน (Present Value) เพราะคนนิยมรับประโยชน์วันนี้มากกว่าอนาคต (ไทยนิยมใช้ 3% ต่อปี)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::18",
+      "itemNo": "16",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "Sensitivity Analysis ในงานวิจัยทางเภสัชเศรษฐศาสตร์ทำไปเพื่ออะไร?",
+      "questionImage": "",
+      "answer": "ทดสอบความมั่นคงของผลลัพธ์ (ICER) เมื่อเปลี่ยนค่าตัวแปรสำคัญที่มีความไม่แน่นอน (เช่น ราคายา ค่า Utility)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "3. Pharmacoeconomics::19",
+      "itemNo": "17",
+      "group": "3. Pharmacoeconomics",
+      "subTopic": "3.2 การคำนวณคุณค่า (ICER, QALY, NLEM)",
+      "track": "SAP",
+      "question": "Budget Impact Analysis (BIA) แตกต่างจาก Cost-Effectiveness Analysis (CUA) อย่างไร?",
+      "questionImage": "",
+      "answer": "CUA ดู &#039;ความคุ้มค่า&#039; (ICER เทียบ 160,000 บ./QALY) ส่วน BIA ดู &#039;ความสามารถในการจ่าย/ภาระงบประมาณรวม&#039; ของกองทุนในระยะ 1–5 ปี",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::3",
+      "itemNo": "1",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การวิจัยแบบใดเป็น Gold Standard (หลักฐานน่าเชื่อถือสูงสุดแบบเดี่ยว) สำหรับคำถามด้านการรักษา (Therapy)?",
+      "questionImage": "",
+      "answer": "Randomized Controlled Trial (RCT) เพราะการสุ่มช่วยลด Selection bias และทำให้น้ำหนักตัวแปรพื้นฐานสมดุล",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::4",
+      "itemNo": "2",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การวิเคราะห์แบบ Intention-to-Treat (ITT) กับ Per-Protocol (PP) ใน RCT ต่างกันอย่างไร และใช้กับ Trial แบบใด?",
+      "questionImage": "",
+      "answer": "• ITT: วิเคราะห์ทุกคนที่ถูกสุ่ม (คง Randomization) — เหมาะกับ Superiority trial (เกณฑ์ Dropout $\\leq 20\\%$)<br>• PP: วิเคราะห์เฉพาะผู้ทำตามแผนครบ — เหมาะกับ Non-inferiority trial",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::5",
+      "itemNo": "3",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบ Cohort Study แบ่งกลุ่มเริ่มต้นอย่างไร และใช้ค่าสถิติความสัมพันธ์ใด?",
+      "questionImage": "",
+      "answer": "แบ่งตามการสัมผัสปัจจัยเสี่ยง (Exposure vs No Exposure) แล้วติดตามไปข้างหน้า — ใช้ค่า Relative Risk (RR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::6",
+      "itemNo": "4",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบ Case-Control Study แบ่งกลุ่มเริ่มต้นอย่างไร และใช้ค่าสถิติความสัมพันธ์ใด?",
+      "questionImage": "",
+      "answer": "แบ่งตามการเกิดโรค (Cases vs Controls) แล้วย้อนหลังดูประวัติสัมผัสปัจจัยเสี่ยง — ใช้ค่า Odds Ratio (OR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::7",
+      "itemNo": "5",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "การศึกษาแบบใดเหมาะที่สุดสำหรับ &#039;โรคที่พบน้อย (Rare disease)&#039; หรือโรคที่มีระยะฟักตัวยาวนาน?",
+      "questionImage": "",
+      "answer": "Case-Control Study (ประหยัดเวลาและค่าใช้จ่าย แต่ระวัง Recall bias)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::8",
+      "itemNo": "6",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "Cross-Sectional Study (การศึกษา ณ จุดเวลาเดียว) สามารถบอกค่าความชุกหรืออุบัติการณ์ของโรคได้ และบอกเหตุ-ผลได้หรือไม่?",
+      "questionImage": "",
+      "answer": "บอกได้เฉพาะความชุก (Prevalence) — ไม่สามารถสรุปความเป็นเหตุเป็นผล (Temporal relationship) ได้",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::9",
+      "itemNo": "7",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.1 รูปแบบการวิจัยทางคลินิก",
+      "track": "SAP",
+      "question": "ใน Meta-analysis ค่า Heterogeneity ($I^2$) &gt; 50% และ &gt; 75% บ่งชี้ว่าอย่างไร?",
+      "questionImage": "",
+      "answer": "• $I^2 &gt; 50\\%$: มีความแตกต่างระหว่างการศึกษาอย่างมีนัยสำคัญ (ใช้ Random-effects model)<br>• $I^2 &gt; 75\\%$: แตกต่างสูงมาก ไม่ควรรวมค่าประมาณการ (Summary estimate)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::10",
+      "itemNo": "8",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สูตรคำนวณ Relative Risk (RR), Absolute Risk Reduction (ARR), และ NNT คืออะไร?",
+      "questionImage": "",
+      "answer": "$\\text{RR} = \\frac{\\text{EER}}{\\text{CER}}$, $\\quad \\text{ARR} = \\text{CER} - \\text{EER}$, $\\quad \\text{NNT} = \\frac{1}{\\text{ARR}}$",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::11",
+      "itemNo": "9",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "โจทย์: กลุ่มควบคุมเกิดโรค (CER) = 20%, กลุ่มยาใหม่เกิดโรค (EER) = 15% จงหาค่า ARR และ NNT?",
+      "questionImage": "",
+      "answer": "$\\text{ARR} = 0.20 - 0.15 = 0.05$ (5%) $\\implies \\text{NNT} = \\frac{1}{0.05} = 20$ คน",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::12",
+      "itemNo": "10",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "ค่า Hazard Ratio (HR) ใช้ในการวิเคราะห์ข้อมูลแบบใด และถ้า HR = 0.80 (95% CI 0.68–0.94) แปลผลอย่างไร?",
+      "questionImage": "",
+      "answer": "ใช้ใน Survival analysis (Time-to-event) — ลดความเสี่ยงการเกิดเหตุการณ์ได้ 20% อย่างมีนัยสำคัญทางสถิติ",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::13",
+      "itemNo": "11",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "หลักการดูนัยสำคัญทางสถิติจาก 95% Confidence Interval (CI) ของ Ratio (RR, OR, HR) vs Difference (ARR, Mean diff)?",
+      "questionImage": "",
+      "answer": "• Ratio (RR, OR, HR): ไม่คร่อม 1 = มีนัยสำคัญ ($p &lt; 0.05$)<br>• Difference: ไม่คร่อม 0 = มีนัยสำคัญ ($p &lt; 0.05$)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::14",
+      "itemNo": "12",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Type I error ($\\alpha$) กับ Type II error ($\\beta$) แตกต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• Type I ($\\alpha$): False positive (สรุปว่ายาได้ผล ทั้งที่จริงไม่ได้ผล)<br>• Type II ($\\beta$): False negative (สรุปว่ายาไม่ได้ผล ทั้งที่จริงได้ผล)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::15",
+      "itemNo": "13",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Power ของงานวิจัย ($1 - \\beta$) หมายถึงอะไร และวิธีเพิ่ม Power ที่ทำได้โดยตรงคืออะไร?",
+      "questionImage": "",
+      "answer": "ความสามารถในการตรวจจับความแตกต่างที่มีอยู่จริง (เกณฑ์ทั่วไป $\\geq 80\\% - 90\\%$) — เพิ่มได้โดย เพิ่มขนาดตัวอย่าง (Sample size)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::16",
+      "itemNo": "14",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;2 กลุ่มอิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric (Normal): Independent $t$-test<br>• Non-parametric: Mann-Whitney U test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::17",
+      "itemNo": "15",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;2 กลุ่มจับคู่/ไม่อิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: Paired $t$-test<br>• Non-parametric: Wilcoxon signed-rank test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::18",
+      "itemNo": "16",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;$\\geq 3$ กลุ่มอิสระ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: One-way ANOVA<br>• Non-parametric: Kruskal-Wallis test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::19",
+      "itemNo": "17",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลต่อเนื่อง &#039;$\\geq 3$ กลุ่มวัดซ้ำ&#039; แบบ Parametric vs Non-parametric ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• Parametric: Repeated-measures ANOVA<br>• Non-parametric: Friedman test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::20",
+      "itemNo": "18",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "สถิติเปรียบเทียบข้อมูลเชิงคุณภาพ/สัดส่วน (Categorical data) กลุ่มอิสระ vs กลุ่มจับคู่ ใช้ตัวใด?",
+      "questionImage": "",
+      "answer": "• กลุ่มอิสระ: Chi-square test (หรือ Fisher&#039;s exact test เมื่อความถี่คาดหวังต่ำ)<br>• กลุ่มจับคู่: McNemar&#039;s test",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::21",
+      "itemNo": "19",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Linear Regression กับ Logistic Regression ใช้เมื่อตัวแปรตาม (Y) เป็นข้อมูลชนิดใด?",
+      "questionImage": "",
+      "answer": "• Linear regression: Y เป็นข้อมูลต่อเนื่อง (Continuous)<br>• Logistic regression: Y เป็น Categorical (เช่น เกิดโรค/ไม่เกิด — ให้ค่า Adjusted OR)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::22",
+      "itemNo": "20",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "Sensitivity (ความไว) vs Specificity (ความจำเพาะ) ของชุดตรวจคัดกรองโรคต่างกันอย่างไร?",
+      "questionImage": "",
+      "answer": "• Sensitivity = $\\frac{\\text{TP}}{\\text{TP + FN}}$ (ตรวจพบในคนป่วยจริง — ยิ่งสูงยิ่งดีสำหรับ Screening &#039;SnNout&#039;)<br>• Specificity = $\\frac{\\text{TN}}{\\text{TN + FP}}$ (ผลลบในคนปกติ — ยิ่งสูงยิ่งดีสำหรับ Confirm &#039;SpPin&#039;)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::23",
+      "itemNo": "21",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "ค่า Positive Predictive Value (PPV) กับ Negative Predictive Value (NPV) ขึ้นอยู่กับปัจจัยใดของประชากร?",
+      "questionImage": "",
+      "answer": "ขึ้นอยู่กับ ความชุกของโรค (Prevalence) — หากความชุกสูง ค่า PPV จะสูงขึ้น (แม้ Sensitivity/Specificity เท่าเดิม)",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "4. Research & Biostats::24",
+      "itemNo": "22",
+      "group": "4. Research & Biostats",
+      "subTopic": "4.2 สถิติวิเคราะห์",
+      "track": "SAP",
+      "question": "โจทย์: พบผู้ป่วย sCr &gt; 1.5 เท่า จำนวน 200 คน โดยชุดตรวจมี PPV = 40% จะมีผู้ป่วยที่เป็น AKI จริงกี่คน?",
+      "questionImage": "",
+      "answer": "$\\text{True Positive} = \\text{PPV} \\times \\text{ผลบวกทั้งหมด} = 40\\% \\times 200 = 80\\text{ คน}$",
       "answerImage": "",
       "note": ""
     }
