@@ -642,12 +642,93 @@
     .answer-label { display: none; }
     .answer-text {
       font-size: clamp(15.5px, 1.45vw, 17.5px);
-      line-height: 1.68;
+      line-height: 1.72;
       color: var(--ink);
       font-weight: 500;
       overflow-wrap: break-word;
       word-break: normal;
     }
+    /* ══ Structured Flashcard Readability & Clinical Highlights ══ */
+    .fc-ctx-row { margin-bottom: 6px; text-align: inherit; }
+    .fc-ctx-tag {
+      display: inline-block;
+      font-size: 0.76em;
+      font-weight: 700;
+      color: #0369A1;
+      background: #E0F2FE;
+      border: 1px solid #BAE6FD;
+      padding: 2px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.15px;
+    }
+    .fc-para { margin: 6px 0; line-height: 1.72; }
+    .fc-para:first-child { margin-top: 0; }
+    .fc-li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      margin: 7px 0;
+      text-align: left;
+      line-height: 1.68;
+    }
+    .fc-sub-li {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      margin: 4px 0 5px 22px;
+      text-align: left;
+      line-height: 1.64;
+      font-size: 0.96em;
+    }
+    .fc-li-body { flex: 1 1 auto; min-width: 0; }
+    .fc-num-pill {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      margin-top: 2px;
+      border-radius: 6px;
+      background: #E0F2FE;
+      color: #0369A1;
+      border: 1px solid #BAE6FD;
+      font-size: 0.8em;
+      font-weight: 800;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+    .fc-dot {
+      flex: 0 0 auto;
+      width: 7px;
+      height: 7px;
+      margin-top: 9px;
+      border-radius: 50%;
+      background: #0284C7;
+    }
+    .fc-sub-mark { flex: 0 0 auto; color: #64748B; font-weight: 700; margin-top: 1px; }
+    .fc-arrow { color: #0284C7; font-weight: 800; padding: 0 2px; }
+    .fc-lbl-red, .fc-lbl-green, .fc-lbl-blue, .fc-lbl-slate {
+      display: inline-block;
+      font-weight: 700;
+      padding: 0 6px;
+      border-radius: 5px;
+      margin-right: 3px;
+    }
+    .fc-lbl-red { background: #FEF2F2; color: #B91C1C; border: 1px solid #FECACA; }
+    .fc-lbl-green { background: #F0FDF4; color: #15803D; border: 1px solid #BBF7D0; }
+    .fc-lbl-blue { background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; }
+    .fc-lbl-slate { background: #F1F5F9; color: #0F172A; border: 1px solid #E2E8F0; }
+    .fc-kw-green { color: #15803D; font-weight: 700; background: rgba(22, 163, 74, 0.08); padding: 0 3px; border-radius: 3px; }
+    .fc-kw-red { color: #B91C1C; font-weight: 700; background: rgba(220, 38, 38, 0.08); padding: 0 3px; border-radius: 3px; }
+    .fc-kw-amber { color: #B45309; font-weight: 700; background: rgba(217, 119, 6, 0.10); padding: 0 3px; border-radius: 3px; }
+    .fc-kw-purple { color: #6D28D9; font-weight: 700; }
+    .fc-kw-blue { color: #0369A1; font-weight: 700; }
+    .fc-badge-exam { display:inline-flex; align-items:center; gap:5px; background:#fef2f2; color:#b91c1c; border:1px solid #fecaca; padding:3px 10px; border-radius:6px; font-weight:700; font-size:0.88em; margin-bottom:8px; }
+    .fc-badge-case { display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1d4ed8; border:1px solid #bfdbfe; padding:3px 10px; border-radius:6px; font-weight:700; font-size:0.88em; margin-bottom:8px; }
+    .fc-badge-ans { display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#15803d; border:1px solid #bbf7d0; padding:2px 8px; border-radius:5px; font-weight:700; font-size:0.9em; margin-bottom:6px; }
+    .fc-badge-tip { background:#fffbeb; color:#92400e; border-left:3px solid #f59e0b; padding:6px 12px; border-radius:0 6px 6px 0; font-weight:600; margin:10px 0; }
+    .fc-sec-hdr { color:#0f172a; font-weight:700; font-size:0.96em; margin:10px 0 4px 0; border-bottom:1.5px dashed #cbd5e1; padding-bottom:3px; }
     .flip-hint {
       flex-shrink: 0;
       display: flex;
@@ -2413,75 +2494,113 @@ function saveLocalUsers(users) {
   try { localStorage.setItem(USERS_STORAGE_KEY, JSON.stringify(users)); } catch(e) {}
 }
 
+function splitInlineListsSafe(s) {
+  s = s.replace(/\\n/g, '\n');
+  s = s.replace(/[ \t]+•[ \t]+/g, '\n• ');
+  var out = [];
+  var depth = 0;
+  var i = 0;
+  var n = s.length;
+  while (i < n) {
+    var ch = s[i];
+    if (ch === '(') { depth++; out.push(ch); i++; continue; }
+    if (ch === ')') { if (depth > 0) depth--; out.push(ch); i++; continue; }
+    if (depth === 0) {
+      var mNum = s.slice(i).match(/^([ \t]+)([1-9]\)|[1-9]\.)\s+(?=[A-Za-z0-9\u0E00-\u0E7F_\(<])/);
+      if (mNum && out.length) {
+        var tok = mNum[2];
+        var tail = out.slice(-3).join('');
+        if (/[\n:;.!?]$/.test(tail) || (tok !== '1)' && tok !== '1.')) {
+          out.push('\n' + tok + ' ');
+          i += mNum[0].length;
+          continue;
+        }
+      }
+      if (ch === ';' && i + 1 < n && (s[i + 1] === ' ' || s[i + 1] === '\t')) {
+        var rest = s.slice(i + 1).replace(/^[ \t]+/, '');
+        var nl = rest.indexOf('\n');
+        var seg = nl === -1 ? rest : rest.slice(0, nl);
+        var hasLabel = /^(?:[A-Za-z0-9\u0E00-\u0E7F\-\+\*\/\s\(\)]{2,36}:|\d+[.)]\s|•\s)/.test(seg);
+        var prevLine = out.join('').split('\n').pop();
+        if (hasLabel || (prevLine.length >= 28 && seg.length >= 28 && !/^(และ|หรือ|แต่)/.test(seg))) {
+          out.push((!hasLabel && !/^(\d+[.)]|•|-)/.test(seg)) ? '\n• ' : '\n');
+          i++;
+          while (i < n && (s[i] === ' ' || s[i] === '\t')) i++;
+          continue;
+        }
+      }
+    }
+    out.push(ch);
+    i++;
+  }
+  return out.join('');
+}
+
 function formatPlainTextToHtml(text) {
   if (!text) return '';
-  var escaped = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  var katexSpans = [];
+  var escHtml = function(v) {
+    return String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  };
+  var masked = String(text).replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, function(m) {
+    var idx = katexSpans.length;
+    katexSpans.push(escHtml(m));
+    return '___KMATH_' + idx + '___';
+  });
+  var escaped = escHtml(masked);
+  escaped = escaped.replace(/\s*-&gt;\s*/g, ' <span class="fc-arrow">→</span> ');
 
-  // 1. Badges & Callout Formatting
   if (escaped.indexOf('▶ [ข้อสอบจริง') !== -1 || escaped.indexOf('▶ [Real Exam') !== -1) {
-    escaped = escaped.replace(/▶\s*\[(ข้อสอบจริง[^\n\]]*|Real Exam[^\n\]]*)\]:?/gi, '<div style="display:inline-flex; align-items:center; gap:5px; background:#fef2f2; color:#b91c1c; border:1px solid #fecaca; padding:3px 10px; border-radius:6px; font-weight:700; font-size:0.88em; margin-bottom:8px; box-shadow:0 1px 2px rgba(0,0,0,0.05);">🎯 ข้อสอบจริง / Real Exam</div><br>');
+    escaped = escaped.replace(/▶\s*\[(ข้อสอบจริง[^\n\]]*|Real Exam[^\n\]]*)\]:?/gi, '<div class="fc-badge-exam">🎯 ข้อสอบจริง / Real Exam</div>\n');
   }
   if (escaped.indexOf('▶ [Clinical Case') !== -1 || escaped.indexOf('Case [') !== -1) {
-    escaped = escaped.replace(/(▶\s*\[Clinical Case[^\n\]]*\]:?|Case\s*\[[^\n\]]*\]:?)/gi, '<div style="display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1d4ed8; border:1px solid #bfdbfe; padding:3px 10px; border-radius:6px; font-weight:700; font-size:0.88em; margin-bottom:8px; box-shadow:0 1px 2px rgba(0,0,0,0.05);">📋 Clinical Case Scenario</div><br>');
+    escaped = escaped.replace(/(▶\s*\[Clinical Case[^\n\]]*\]:?|Case\s*\[[^\n\]]*\]:?)/gi, '<div class="fc-badge-case">📋 Clinical Case Scenario</div>\n');
   }
   if (escaped.indexOf('▶ [เฉลย') !== -1) {
-    escaped = escaped.replace(/▶\s*\[เฉลย\]:?/gi, '<div style="display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#15803d; border:1px solid #bbf7d0; padding:2px 8px; border-radius:5px; font-weight:700; font-size:0.9em; margin-bottom:6px;">✅ เฉลย:</div>');
+    escaped = escaped.replace(/▶\s*\[เฉลย\]:?/gi, '<div class="fc-badge-ans">✅ เฉลย</div>\n');
   }
   if (escaped.indexOf('💡 [คำอธิบาย') !== -1) {
-    escaped = escaped.replace(/💡\s*\[คำอธิบาย[^\n\]]*\]:?/gi, '<div style="background:#fffbeb; color:#92400e; border-left:3px solid #f59e0b; padding:6px 12px; border-radius:0 6px 6px 0; font-weight:600; margin:10px 0;">💡 คำอธิบายและจุดเน้นข้อสอบ:</div>');
+    escaped = escaped.replace(/💡\s*\[คำอธิบาย[^\n\]]*\]:?/gi, '<div class="fc-badge-tip">💡 คำอธิบายและจุดเน้นข้อสอบ</div>\n');
   }
-  // Major Topic Headers (with or without brackets)
-  escaped = escaped.replace(/(^|[\r\n])▶\s*([^\r\n:]+:?)/g, function(match, prefix, content) {
-    var c = '#1e40af'; // Royal Blue default
-    if (content.indexOf('ดื้อ') !== -1 || content.indexOf('Resistance') !== -1 || content.indexOf('เตือน') !== -1) c = '#dc2626';
-    else if (content.indexOf('ไว') !== -1 || content.indexOf('Susceptible') !== -1 || content.indexOf('ยาหลัก') !== -1 || content.indexOf('Choice') !== -1) c = '#16a34a';
-    return prefix + '<div style="color:' + c + '; font-weight:700; font-size:0.98em; margin:10px 0 4px 0; border-bottom:1.5px solid ' + c + '33; padding-bottom:3px;">▶ ' + content + '</div>';
-  });
+  escaped = escaped.replace(/(^|[\r\n])▶\s*([^\r\n:]+:?)/g, '$1<div class="fc-sec-hdr">▶ $2</div>\n');
 
-  escaped = escaped.replace(/(^|[\r\n])✦\s*([^\r\n:]+:?)/g, function(match, prefix, content) {
-    return prefix + '<div style="color:#d97706; font-weight:700; font-size:0.95em; margin:8px 0 4px 0; background:#fffbeb; padding:3px 8px; border-radius:4px; border-left:3px solid #d97706;">✦ ' + content + '</div>';
-  });
+  var ctxHtml = '';
+  var mCtx = escaped.match(/^\[([^\n\]]{3,55})\]\s+([\s\S]+)$/);
+  if (mCtx && !/^(ข้อสอบจริง|Clinical Case|เฉลย|คำอธิบาย)/.test(mCtx[1])) {
+    ctxHtml = '<div class="fc-ctx-row"><span class="fc-ctx-tag">' + mCtx[1] + '</span></div>';
+    escaped = mCtx[2];
+  }
 
-  escaped = escaped.replace(/(^|[\r\n])([ก-ง]\.)\s+/g, '$1<div style="margin:4px 0 4px 8px;"><b style="color:#1e293b; background:#f1f5f9; padding:1px 6px; border-radius:4px; margin-right:4px;">$2</b> ');
-  escaped = escaped.replace(/↳\s+/g, '<span style="color:#64748b; font-weight:bold; margin-right:4px;">↳</span>');
-
-  var C_GREEN  = '#16a34a'; // DOC & Regimens
-  var C_RED    = '#dc2626'; // Warnings, Contraindications, Severe ADRs
-  var C_AMBER  = '#d97706'; // Criteria, Scores, Cutoffs
-  var C_PURPLE = '#7c3aed'; // Pathogens, Resistance Genes, Enzymes
-  var C_BLUE   = '#0284c7'; // Drug Names & Classes
+  escaped = splitInlineListsSafe(escaped);
 
   var regGreen = [
-    'Drug of Choice', 'First-line DOC', 'First-line', 'DOC',
-    'ยาขนานแรก', 'ยาทางเลือกอันดับ 1', 'ยาหลัก', 'สูตรมาตรฐาน',
-    'BPaLM Regimen', 'BPaLM', 'BPaL Regimen', 'BPaL',
-    '2HRZE / 4HR', '2HRZE', '4HR', '6 R-Z-E-Lfx',
+    'Drug of Choice', 'First-line DOC', 'First-line', '1st-line', 'DOC', 'Gold standard',
+    'ยาขนานแรก', 'ยาทางเลือกอันดับ 1', 'ยาทางเลือกแรก', 'ยาหลัก', 'สูตรมาตรฐาน', 'ปลอดภัยที่สุด', 'ลดอัตราการตาย',
+    'BPaLM Regimen', 'BPaLM', 'BPaL Regimen', 'BPaL', '2HRZE / 4HR', '2HRZE', '4HR', '6 R-Z-E-Lfx',
     'Empirical therapy', 'Empiric therapy', 'Empiric DOC'
   ];
-
   var regRed = [
-    'QT Prolongation', 'QTc > 500 ms', 'Torsades de Pointes', 'TdP',
-    'TB-DILI', 'DILI', 'ตับอักเสบรุนแรง', 'ตับวาย', 'มะเร็งตับวาย',
-    'Myelosuppression', 'กดไขกระดูก', 'Aplastic anemia', 'Thrombocytopenia',
+    'Black Box Warning', 'FDA Boxed Warning', 'QTc prolongation', 'QT Prolongation', 'QTc > 500 ms',
+    'Torsades de Pointes', 'TdP', 'Serotonin syndrome', 'Neuroleptic Malignant Syndrome',
+    'TB-DILI', 'DILI', 'ตับอักเสบรุนแรง', 'ตับวาย', 'SJS/TEN', 'DRESS', 'AGEP', 'Anaphylaxis',
+    'Myelosuppression', 'Agranulocytosis', 'กดไขกระดูก', 'Aplastic anemia', 'Thrombocytopenia',
     'เกล็ดเลือดต่ำ', 'เม็ดเลือดขาวต่ำ', 'Optic Neuropathy', 'ตาบอดสีแดง-เขียว',
     'Peripheral Neuropathy', 'ปลายประสาทอักเสบ', 'Ototoxicity', 'พิษต่อหู',
-    'Nephrotoxicity', 'พิษต่อไต', 'ไตวายเฉียบพลัน', 'Red Man Syndrome',
+    'Nephrotoxicity', 'Hepatotoxicity', 'Hemorrhagic cystitis', 'Lactic acidosis',
+    'พิษต่อไต', 'ไตวายเฉียบพลัน', 'Red Man Syndrome', 'Hyperkalemia', 'Hypocalcemia',
     'Hypothyroidism', 'ภาวะไทรอยด์ทำงานต่ำ', 'Psychosis', 'อาการทางจิตเวช',
-    'Suicidal ideation', 'Seizure', 'ชัก', 'ห้ามใช้เด็ดขาด', 'ข้อห้ามใช้เด็ดขาด',
-    'ข้อห้ามใช้', 'Contraindicated', 'ห้ามใช้', 'อันตราย', 'Dead Zone'
+    'Suicidal ideation', 'Seizure', 'ชัก', 'Teratogenic', 'Teratogen',
+    'ห้ามใช้เด็ดขาด', 'ข้อห้ามใช้เด็ดขาด', 'ข้อห้ามใช้', 'Contraindicated',
+    'ห้ามใช้', 'หลีกเลี่ยงเด็ดขาด', 'อันตราย', 'Dead Zone', 'ถึงชีวิต'
   ];
-
   var regAmber = [
     'Modified Duke Criteria', 'Duke Criteria', 'Definite IE', 'Possible IE',
     'Major criteria', 'Minor criteria', 'Major Criteria', 'Minor Criteria',
-    'CURB-65 >= 2', 'CURB-65 >= 3', 'CURB-65', 'CURB65',
-    'PEDIS Grade 1', 'PEDIS Grade', 'CrCl < 30 mL/min', 'CrCl < 50 mL/min',
-    'CrCl < 30', 'CrCl < 50', 'ALT > 3x ULN', 'ALT > 5x ULN',
-    'Total Bilirubin > 2.0 mg/dL', 'Hb < 8.0 g/dL', 'Hb < 8 g/dL',
-    'Platelets < 50,000 /mcL', 'PMN > 75%', 'CSF opening pressure',
-    'GeneXpert MTB/RIF', 'GeneXpert', 'Line Probe Assay', 'LPA'
+    'CURB-65 >= 2', 'CURB-65 >= 3', 'CURB-65', 'CURB65', 'PEDIS Grade',
+    'CHA2DS2-VASc', 'SOFA score', 'CrCl < 30 mL/min', 'CrCl < 50 mL/min',
+    'CrCl < 30', 'CrCl < 50', 'eGFR < 30', 'eGFR < 20', 'ALT > 3x ULN', 'ALT > 5x ULN',
+    'GeneXpert MTB/RIF', 'GeneXpert', 'Line Probe Assay', 'LPA', 'Beers Criteria'
   ];
-
   var regPurple = [
     'Streptococcus pneumoniae', 'S. pneumoniae', 'Streptococcus pyogenes', 'S. pyogenes',
     'Staphylococcus aureus', 'S. aureus', 'MSSA', 'MRSA', 'VISA', 'VRSA',
@@ -2490,65 +2609,107 @@ function formatPlainTextToHtml(text) {
     'Klebsiella pneumoniae', 'K. pneumoniae', 'Escherichia coli', 'E. coli',
     'Neisseria meningitidis', 'N. meningitidis', 'Neisseria gonorrhoeae', 'N. gonorrhoeae',
     'Listeria monocytogenes', 'L. monocytogenes', 'Haemophilus influenzae', 'H. influenzae',
-    'Mycobacterium tuberculosis', 'M. tuberculosis', 'Mycobacterium bovis', 'M. bovis',
-    'Pasteurella multocida', 'Pasteurella spp.', 'Pasteurella',
-    'Eikenella corrodens', 'Eikenella spp.', 'Eikenella',
-    'Viridans Streptococci', 'Viridans Group Streptococci', 'Viridans strep',
-    'Streptococcus gallolyticus', 'Streptococcus bovis', 'S. bovis',
-    'MDR-TB', 'Pre-XDR-TB', 'Pre-XDR', 'XDR-TB', 'RR-TB',
-    'ESBL', 'AmpC', 'CRE', 'CRAB', 'CRPA',
-    'mecA', 'PBP2a', 'PBP', 'vanA', 'vanB', 'blaCTX-M', 'blaSHV', 'blaTEM',
-    'blaKPC', 'blaNDM', 'blaOXA', 'katG', 'inhA', 'rpoB', 'pncA', 'embB',
-    'atpE', 'gyrA', 'gyrB', 'rrs', '23S rRNA', 'OprD', 'MexAB-OprM', 'Efflux pump',
-    'DNA Gyrase', 'Topoisomerase IV', 'ATP Synthase', 'RNA Polymerase'
+    'Mycobacterium tuberculosis', 'M. tuberculosis', 'Helicobacter pylori', 'H. pylori',
+    'Clostridioides difficile', 'C. difficile', 'MDR-TB', 'Pre-XDR-TB', 'XDR-TB', 'RR-TB',
+    'ESBL', 'AmpC', 'CRE', 'CRAB', 'CRPA', 'mecA', 'PBP2a', 'PBP', 'vanA', 'vanB',
+    'HLA-B*15:02', 'HLA-B*58:01', 'HLA-B*57:01', 'HLA-B27',
+    'CYP2C19', 'CYP2D6', 'CYP3A4', 'CYP1A2', 'CYP2C9', 'UGT1A1', 'TPMT', 'NUDT15', 'G6PD', 'DPYD', 'BRCA1/2'
   ];
-
   var regBlue = [
-    'Penicillin G', 'Penicillin', 'Ampicillin', 'Amoxicillin-Clavulanate', 'Amoxicillin/Clavulanate',
+    'Penicillin G', 'Penicillin V', 'Penicillin', 'Ampicillin', 'Amoxicillin-Clavulanate', 'Amoxicillin/Clavulanate',
     'Amoxicillin', 'Augmentin', 'Cloxacillin', 'Oxacillin', 'Nafcillin', 'Dicloxacillin',
     'Cefazolin', 'Cephalexin', 'Cefalexin', 'Ceftriaxone', 'Ceftazidime/Avibactam',
     'Ceftazidime', 'Cefepime', 'Ceftaroline', 'Meropenem', 'Imipenem', 'Ertapenem', 'Doripenem',
-    'Piperacillin/Tazobactam', 'Piperacillin', 'Tazobactam', 'Sulbactam', 'Clavulanate',
-    'Vancomycin', 'Daptomycin', 'Linezolid', 'Tedizolid', 'Colistin', 'Polymyxin B',
-    'Fosfomycin', 'Gentamicin', 'Amikacin', 'Tobramycin', 'Streptomycin', 'Kanamycin',
-    'Ciprofloxacin', 'Levofloxacin', 'Moxifloxacin', 'Azithromycin', 'Clarithromycin',
-    'Erythromycin', 'Doxycycline', 'Minocycline', 'Tigecycline', 'Cotrimoxazole',
-    'TMP/SMX', 'Metronidazole', 'Clindamycin', 'Rifampin', 'Rifampicin', 'Isoniazid',
-    'Pyrazinamide', 'Ethambutol', 'Bedaquiline', 'Pretomanid', 'Delamanid', 'Clofazimine',
-    'Cycloserine', 'Ethionamide', 'Prothionamide', 'Pyridoxine', 'Vitamin B6',
-    'Levothyroxine', 'Dexamethasone', 'Remdesivir', 'Molnupiravir', 'Paxlovid', 'Favipiravir'
+    'Piperacillin/Tazobactam', 'Piperacillin-Tazobactam', 'Piperacillin', 'Tazobactam', 'Sulbactam', 'Clavulanate',
+    'Vancomycin', 'Daptomycin', 'Linezolid', 'Colistin', 'Polymyxin B', 'Fosfomycin',
+    'Gentamicin', 'Amikacin', 'Tobramycin', 'Ciprofloxacin', 'Levofloxacin', 'Moxifloxacin',
+    'Azithromycin', 'Clarithromycin', 'Erythromycin', 'Doxycycline', 'Minocycline', 'Tigecycline',
+    'TMP/SMX', 'TMP-SMX', 'Metronidazole', 'Clindamycin', 'Rifampin', 'Rifampicin', 'Isoniazid',
+    'Pyrazinamide', 'Ethambutol', 'Bedaquiline', 'Pretomanid', 'Delamanid', 'Pyridoxine',
+    'Levothyroxine', 'Dexamethasone', 'Remdesivir', 'Paxlovid', 'Favipiravir',
+    'ACEi', 'ARB', 'ARBs', 'ARNI', 'SGLT2i', 'GLP-1 RA', 'Metformin', 'Warfarin', 'DOACs',
+    'Apixaban', 'Rivaroxaban', 'Dabigatran', 'Spironolactone', 'Finerenone', 'Amiodarone', 'Digoxin',
+    'Clopidogrel', 'Aspirin', 'Atorvastatin', 'Rosuvastatin', 'Simvastatin',
+    'Omeprazole', 'Esomeprazole', 'Lithium', 'Clozapine', 'Fluoxetine', 'Sertraline',
+    'Phenytoin', 'Valproate', 'Carbamazepine', 'Oxcarbazepine', 'Levetiracetam', 'Lamotrigine',
+    'Levodopa', 'Methotrexate', 'Allopurinol', 'Febuxostat', 'Colchicine',
+    'Tacrolimus', 'Cyclosporine', 'Rituximab', 'Prednisolone', 'Epinephrine',
+    'Budesonide', 'Formoterol', 'Isotretinoin', 'Olaparib', 'Osimertinib', 'Trastuzumab', 'Mesna'
   ];
+
+  var tagMasks = {};
+  var currentText = escaped.replace(/<[^>]+>/g, function(m) {
+    var k = '___HTMLTAG_' + Object.keys(tagMasks).length + '___';
+    tagMasks[k] = m;
+    return k;
+  });
 
   var groups = [
-    { color: C_GREEN, list: regGreen },
-    { color: C_RED, list: regRed },
-    { color: C_AMBER, list: regAmber },
-    { color: C_PURPLE, list: regPurple },
-    { color: C_BLUE, list: regBlue }
+    { cls: 'fc-kw-green', list: regGreen },
+    { cls: 'fc-kw-red', list: regRed },
+    { cls: 'fc-kw-amber', list: regAmber },
+    { cls: 'fc-kw-purple', list: regPurple },
+    { cls: 'fc-kw-blue', list: regBlue }
   ];
-
   var placeholders = {};
   var count = 0;
-
   groups.forEach(function(g) {
     var sortedList = g.list.slice().sort(function(a, b) { return b.length - a.length; });
-    var escapedPats = sortedList.map(function(p) {
-      return p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    });
+    var escapedPats = sortedList.map(function(p) { return p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); });
     var combinedRegex = new RegExp('(?<![a-zA-Z0-9_\\u0E00-\\u0E7F])(' + escapedPats.join('|') + ')(?![a-zA-Z0-9_\\u0E00-\\u0E7F])', 'gi');
-
-    escaped = escaped.replace(combinedRegex, function(match) {
+    currentText = currentText.replace(combinedRegex, function(match) {
       var key = '___HL_PH_' + (count++) + '___';
-      placeholders[key] = '<b style="color:' + g.color + ';">' + match + '</b>';
+      placeholders[key] = '<b class="' + g.cls + '">' + match + '</b>';
       return key;
     });
   });
 
-  for (var k in placeholders) {
-    escaped = escaped.replace(k, placeholders[k]);
-  }
+  var classifyLabel = function(lbl) {
+    var low = lbl.toLowerCase();
+    if (/ห้าม|ข้อห้าม|ระวัง|พิษ|adr|toxic|black box|antidote|เตือน|เสียชีวิต|ไม่แนะนำ|red flag/.test(low)) return 'fc-lbl-red';
+    if (/first-line|1st-line|doc|gold standard|ยาหลัก|ทางเลือกแรก|เป้าหมาย|target|ปลอดภัย|แนะนำ|สูตรมาตรฐาน|proactive/.test(low)) return 'fc-lbl-green';
+    if (/กลไก|moa|เกณฑ์|ขนาด|วิธี|monitoring|ติดตาม|ตัวอย่าง|pk|สรุป|นิยาม|อาการ|แนวทาง/.test(low)) return 'fc-lbl-blue';
+    return 'fc-lbl-slate';
+  };
+  var styleLeadLabel = function(bodyS) {
+    var mLbl = bodyS.match(/^([^:\n<>]{2,44}:)\s+([\s\S]+)$/);
+    if (mLbl && !/^(http|https|___KMATH_|___HTMLTAG_)/.test(mLbl[1])) {
+      var plain = mLbl[1].replace(/___HL_PH_\d+___/g, function(k) {
+        return (placeholders[k] || '').replace(/<[^>]+>/g, '');
+      });
+      return '<span class="' + classifyLabel(plain) + '">' + mLbl[1] + '</span> ' + mLbl[2];
+    }
+    return bodyS;
+  };
 
-  return escaped.replace(/\n/g, '<br>');
+  var lines = currentText.split(/\r?\n/);
+  var blocks = ctxHtml ? [ctxHtml] : [];
+  lines.forEach(function(rawLine) {
+    var line = rawLine.trim();
+    if (!line) return;
+    if (/^___HTMLTAG_\d+___$/.test(line)) { blocks.push(line); return; }
+    var mThai = line.match(/^([ก-ง]\.)\s+(.+)$/);
+    if (mThai) { blocks.push('<div class="fc-li"><span class="fc-num-pill">' + mThai[1] + '</span><div class="fc-li-body">' + styleLeadLabel(mThai[2]) + '</div></div>'); return; }
+    var mNum = line.match(/^([1-9]|1\d|2[0-5])[.)]\s+(.+)$/);
+    if (mNum) { blocks.push('<div class="fc-li"><span class="fc-num-pill">' + mNum[1] + '</span><div class="fc-li-body">' + styleLeadLabel(mNum[2]) + '</div></div>'); return; }
+    if ((/^(?:  |\t|↳)/.test(rawLine)) && (/^(?:↳|-\s+|•\s+)/.test(line))) {
+      var subBody = line.replace(/^(?:↳|-|•)\s*/, '');
+      blocks.push('<div class="fc-sub-li"><span class="fc-sub-mark">↳</span><div class="fc-li-body">' + styleLeadLabel(subBody) + '</div></div>');
+      return;
+    }
+    var mBul = line.match(/^[•\-]\s+(.+)$/);
+    if (mBul) { blocks.push('<div class="fc-li"><span class="fc-dot"></span><div class="fc-li-body">' + styleLeadLabel(mBul[1]) + '</div></div>'); return; }
+    if (lines.length > 1) blocks.push('<div class="fc-para">' + styleLeadLabel(line) + '</div>');
+    else blocks.push(styleLeadLabel(line));
+  });
+
+  var outHtml = blocks.join('');
+  for (var k in placeholders) outHtml = outHtml.replace(k, placeholders[k]);
+  for (var tk in tagMasks) outHtml = outHtml.replace(tk, tagMasks[tk]);
+  katexSpans.forEach(function(km, idx) {
+    outHtml = outHtml.replace('___KMATH_' + idx + '___', km);
+  });
+  return outHtml;
 }
 
 // ─── TRUE REALTIME FETCH: ZERO CACHE (Always fetches newest edits from Google Sheet) ───

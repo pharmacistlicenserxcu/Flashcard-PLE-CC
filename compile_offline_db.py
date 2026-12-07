@@ -263,55 +263,133 @@ def escape_html(s):
         return ""
     return str(s).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;').replace("'", '&#039;')
 
+def split_inline_lists_safe(s):
+    """Break cramped inline bullets (•), numbered sequences (1) 2) and 1. 2.), and long label-led clauses onto separate lines without touching text inside parentheses or placeholders."""
+    # Convert literal \n sequences (from raw strings in Sheets) into real newlines (KaTeX already masked)
+    s = s.replace('\\n', '\n')
+    # Always split explicit inline bullet symbols onto a new line
+    s = re.sub(r'[ \t]+•[ \t]+', '\n• ', s)
+
+    # Scan character-by-character so we never split inside (...)
+    out = []
+    depth = 0
+    i = 0
+    n = len(s)
+    while i < n:
+        ch = s[i]
+        if ch == '(':
+            depth += 1
+            out.append(ch)
+            i += 1
+            continue
+        if ch == ')':
+            if depth > 0:
+                depth -= 1
+            out.append(ch)
+            i += 1
+            continue
+
+        if depth == 0:
+            # Break before numbered list items like " 1) ", " 2) ", or " 2. ", " 3. "
+            m_num = re.match(r'^([ \t]+)([1-9]\)|[1-9]\.)\s+(?=[A-Za-z0-9\u0E00-\u0E7F_\(<])', s[i:])
+            if m_num and out:
+                tok = m_num.group(2)
+                prev_tail = "".join(out[-3:])
+                if prev_tail.endswith(('\n', ':', ';', '!', '?')) or tok not in ('1)', '1.'):
+                    out.append('\n' + tok + ' ')
+                    i += len(m_num.group(0))
+                    continue
+
+            # Break after semicolon when followed by a sub-label (e.g. "; ADR:" or "; ห้ามใช้:") or long second clause (>28 chars)
+            if ch == ';' and i + 1 < n and s[i + 1] in ' \t':
+                rest = s[i + 1:].lstrip(' \t')
+                next_nl = rest.find('\n')
+                seg = rest if next_nl == -1 else rest[:next_nl]
+                has_label = bool(re.match(r'^(?:[A-Za-z0-9\u0E00-\u0E7F\-\+\*/\s\(\)]{2,36}:|\d+[.)]\s|•\s)', seg))
+                prev_line_len = len("".join(out).split('\n')[-1])
+                if has_label or (prev_line_len >= 28 and len(seg) >= 28 and not seg.startswith(('และ', 'หรือ', 'แต่'))):
+                    out.append('\n• ' if not has_label and not re.match(r'^(\d+[.)]|•|-)', seg) else '\n')
+                    i += 1
+                    while i < n and s[i] in ' \t':
+                        i += 1
+                    continue
+
+        out.append(ch)
+        i += 1
+    return "".join(out)
+
+def _classify_label_cls(lbl_text):
+    low = lbl_text.lower()
+    if any(w in low for w in ['ห้าม', 'ข้อห้าม', 'ระวัง', 'พิษ', 'adr', 'toxic', 'black box', 'antidote', 'เตือน', 'เสียชีวิต', 'ไม่แนะนำ', 'red flag']):
+        return 'fc-lbl-red'
+    if any(w in low for w in ['first-line', '1st-line', 'doc', 'gold standard', 'ยาหลัก', 'ทางเลือกแรก', 'เป้าหมาย', 'target', 'ปลอดภัย', 'แนะนำ', 'สูตรมาตรฐาน', 'proactive']):
+        return 'fc-lbl-green'
+    if any(w in low for w in ['กลไก', 'moa', 'เกณฑ์', 'ขนาด', 'วิธี', 'monitoring', 'ติดตาม', 'ตัวอย่าง', 'pk', 'สรุป', 'นิยาม', 'อาการ', 'แนวทาง']):
+        return 'fc-lbl-blue'
+    return 'fc-lbl-slate'
+
 def apply_clinical_highlighting(text):
     if not text:
         return ""
-    
-    escaped = escape_html(text)
+
+    # 0. Protect KaTeX blocks ($...$ and $$...$$) before any splitting/escaping-tag work
+    katex_spans = []
+    def _mask_katex(m):
+        idx = len(katex_spans)
+        katex_spans.append(escape_html(m.group(0)))
+        return f"___KMATH_{idx}___"
+
+    # Match $$...$$ first, then balanced $...$
+    masked_raw = re.sub(r'\$\$.+?\$\$|\$[^$\n]+?\$', _mask_katex, str(text), flags=re.S)
+    escaped = escape_html(masked_raw)
+
+    # Restore placeholders cleanly? No, keep ___KMATH_i___ until HTML tags are built!
+    # Normalize ASCII arrows outside KaTeX
+    escaped = re.sub(r'\s*-&gt;\s*', ' <span class="fc-arrow">→</span> ', escaped)
 
     # 1. Header Badges & Callout Formatting
     escaped = re.sub(
         r'▶\s*\[(ข้อสอบจริง\s*/\s*Real Exam Question|ข้อสอบจริง|Real Exam Question)\]:?',
-        r'<div style="display:inline-flex; align-items:center; gap:5px; background:#fef2f2; color:#b91c1c; border:1px solid #fecaca; padding:3px 10px; border-radius:6px; font-weight:700; font-size:0.88em; margin-bottom:8px; box-shadow:0 1px 2px rgba(0,0,0,0.05);">🎯 ข้อสอบจริง / Real Exam</div><br>',
+        r'<div class="fc-badge-exam">🎯 ข้อสอบจริง / Real Exam</div>\n',
         escaped
     )
     escaped = re.sub(
         r'▶\s*\[(Clinical Case Scenario|Clinical Case)\]:?|Case\s*\[(Easy|Hard|Medium)[^\]]*\]:?',
-        r'<div style="display:inline-flex; align-items:center; gap:5px; background:#eff6ff; color:#1d4ed8; border:1px solid #bfdbfe; padding:3px 10px; border-radius:6px; font-weight:700; font-size:0.88em; margin-bottom:8px; box-shadow:0 1px 2px rgba(0,0,0,0.05);">📋 Clinical Case Scenario</div><br>',
+        r'<div class="fc-badge-case">📋 Clinical Case Scenario</div>\n',
         escaped
     )
     escaped = re.sub(
         r'▶\s*\[(เฉลย)\]:?',
-        r'<div style="display:inline-flex; align-items:center; gap:5px; background:#f0fdf4; color:#15803d; border:1px solid #bbf7d0; padding:2px 8px; border-radius:5px; font-weight:700; font-size:0.9em; margin-bottom:6px;">✅ เฉลย:</div>',
+        r'<div class="fc-badge-ans">✅ เฉลย</div>\n',
         escaped
     )
     escaped = re.sub(
         r'💡\s*\[(คำอธิบายและจุดเน้นข้อสอบ|คำอธิบาย[^\]]*)\]:?',
-        r'<div style="background:#fffbeb; color:#92400e; border-left:3px solid #f59e0b; padding:6px 12px; border-radius:0 6px 6px 0; font-weight:600; margin:10px 0;">💡 คำอธิบายและจุดเน้นข้อสอบ:</div>',
+        r'<div class="fc-badge-tip">💡 คำอธิบายและจุดเน้นข้อสอบ</div>\n',
         escaped
     )
     escaped = re.sub(
         r'▶\s*\[([^\]]+)\]:?',
-        r'<div style="color:#0f172a; font-weight:700; font-size:0.95em; margin:8px 0 4px 0; border-bottom:1px dashed #cbd5e1; padding-bottom:2px;">▶ \1</div>',
-        escaped
-    )
-    escaped = re.sub(
-        r'(?m)^([ก-ง]\.)\s+',
-        r'<div style="margin:4px 0 4px 8px;"><b style="color:#1e293b; background:#f1f5f9; padding:1px 6px; border-radius:4px; margin-right:4px;">\1</b> ',
-        escaped
-    )
-    escaped = re.sub(
-        r'↳\s+',
-        r'<span style="color:#64748b; font-weight:bold; margin-right:4px;">↳</span>',
+        r'<div class="fc-sec-hdr">▶ \1</div>\n',
         escaped
     )
 
-    # 2. 5-Color Clinical Palette
-    C_GREEN  = '#16a34a' # DOC & Regimens
-    C_RED    = '#dc2626' # Warnings, Contraindications, Severe ADRs
-    C_AMBER  = '#d97706' # Criteria, Scores, Cutoffs
-    C_PURPLE = '#7c3aed' # Pathogens, Resistance Genes, Enzymes
-    C_BLUE   = '#0284c7' # Drug Names & Classes
+    # Optional leading context tag pill on the very first line (e.g. "[Thai HTN 2567] ...")
+    m_ctx = re.match(r'^\[([^\n\]]{3,55})\]\s+(.+)$', escaped, flags=re.S)
+    ctx_html = ''
+    if m_ctx and not m_ctx.group(1).startswith(('ข้อสอบจริง', 'Clinical Case', 'เฉลย', 'คำอธิบาย')):
+        ctx_html = f'<div class="fc-ctx-row"><span class="fc-ctx-tag">{m_ctx.group(1)}</span></div>'
+        escaped = m_ctx.group(2)
+
+    # 2. Split cramped inline lists & semicolons onto clean lines (preserving existing HTML tags / newlines)
+    escaped = split_inline_lists_safe(escaped)
+
+    # 3. Highlight Clinical Keywords (5-color palette, expanded across all Clinic/Product/SAP subjects)
+    C_GREEN  = 'fc-kw-green'
+    C_RED    = 'fc-kw-red'
+    C_AMBER  = 'fc-kw-amber'
+    C_PURPLE = 'fc-kw-purple'
+    C_BLUE   = 'fc-kw-blue'
 
     reg_purple_species = [
         r'Streptococcus pneumoniae', r'S\.\s*pneumoniae', r'Streptococcus pyogenes', r'S\.\s*pyogenes',
@@ -322,10 +400,9 @@ def apply_clinical_highlighting(text):
         r'Neisseria meningitidis', r'N\.\s*meningitidis', r'Neisseria gonorrhoeae', r'N\.\s*gonorrhoeae',
         r'Listeria monocytogenes', r'L\.\s*monocytogenes', r'Haemophilus influenzae', r'H\.\s*influenzae',
         r'Mycobacterium tuberculosis', r'M\.\s*tuberculosis', r'Mycobacterium bovis', r'M\.\s*bovis',
-        r'Pasteurella multocida', r'Pasteurella spp\.', r'Pasteurella',
-        r'Eikenella corrodens', r'Eikenella spp\.', r'Eikenella',
-        r'Viridans Streptococci', r'Viridans Group Streptococci', r'Viridans strep',
-        r'Streptococcus gallolyticus', r'Streptococcus bovis', r'S\.\s*bovis'
+        r'Helicobacter pylori', r'H\.\s*pylori', r'Clostridioides difficile', r'C\.\s*difficile',
+        r'Pasteurella multocida', r'Pasteurella spp\.', r'Eikenella corrodens',
+        r'Viridans Streptococci', r'Streptococcus gallolyticus', r'S\.\s*bovis'
     ]
 
     reg_purple_genes = [
@@ -334,66 +411,87 @@ def apply_clinical_highlighting(text):
         r'mecA', r'PBP2a', r'PBP', r'vanA', r'vanB', r'blaCTX-M', r'blaSHV', r'blaTEM',
         r'blaKPC', r'blaNDM', r'blaOXA', r'katG', r'inhA', r'rpoB', r'pncA', r'embB',
         r'atpE', r'gyrA', r'gyrB', r'rrs', r'23S rRNA', r'OprD', r'MexAB-OprM', r'Efflux pumps?',
-        r'DNA Gyrase', r'Topoisomerase IV', r'ATP Synthase', r'RNA Polymerase'
+        r'DNA Gyrase', r'Topoisomerase IV', r'ATP Synthase', r'RNA Polymerase',
+        r'HLA-B\*15:02', r'HLA-B\*58:01', r'HLA-B\*57:01', r'HLA-B27',
+        r'CYP2C19', r'CYP2D6', r'CYP3A4', r'CYP1A2', r'CYP2C9', r'UGT1A1', r'TPMT', r'NUDT15', r'G6PD', r'DPYD', r'BRCA1/2', r'BRCA1', r'BRCA2'
     ]
 
     reg_green = [
-        r'Drug of Choice', r'First-line DOC', r'First-line', r'DOC',
-        r'ยาขนานแรก', r'ยาทางเลือกอันดับ 1', r'ยาหลัก', r'สูตรมาตรฐาน',
+        r'Drug of Choice', r'First-line DOC', r'First-line', r'1st-line', r'DOC', r'Gold standard',
+        r'ยาขนานแรก', r'ยาทางเลือกอันดับ 1', r'ยาทางเลือกแรก', r'ยาหลัก', r'สูตรมาตรฐาน', r'ปลอดภัยที่สุด', r'ลดอัตราการตาย',
         r'BPaLM Regimen', r'BPaLM', r'BPaL Regimen', r'BPaL',
         r'2HRZE\s*/\s*4HR', r'2HRZE', r'4HR', r'6\s*R-Z-E-Lfx',
         r'Empirical therapy', r'Empiric therapy', r'Empiric DOC'
     ]
 
     reg_red = [
-        r'QT Prolongation', r'QTc\s*>\s*500\s*ms', r'Torsades de Pointes', r'TdP',
-        r'TB-DILI', r'DILI', r'ตับอักเสบรุนแรง', r'ตับวาย', r'มะเร็งตับวาย',
-        r'Myelosuppression', r'กดไขกระดูก', r'Aplastic anemia', r'Thrombocytopenia',
+        r'Black Box Warning', r'FDA Boxed Warning', r'QTc prolongation', r'QT Prolongation', r'QTc\s*&gt;\s*500\s*ms',
+        r'Torsades de Pointes', r'TdP', r'Serotonin syndrome', r'Neuroleptic Malignant Syndrome',
+        r'TB-DILI', r'DILI', r'ตับอักเสบรุนแรง', r'ตับวาย', r'SJS/TEN', r'DRESS', r'AGEP', r'Anaphylaxis',
+        r'Myelosuppression', r'Agranulocytosis', r'กดไขกระดูก', r'Aplastic anemia', r'Thrombocytopenia',
         r'เกล็ดเลือดต่ำ', r'เม็ดเลือดขาวต่ำ', r'Optic Neuropathy', r'ตาบอดสีแดง-เขียว',
         r'Peripheral Neuropathy', r'ปลายประสาทอักเสบ', r'Ototoxicity', r'พิษต่อหู',
-        r'Nephrotoxicity', r'พิษต่อไต', r'ไตวายเฉียบพลัน', r'Red Man Syndrome',
+        r'Nephrotoxicity', r'Hepatotoxicity', r'Hemorrhagic cystitis', r'Lactic acidosis',
+        r'พิษต่อไต', r'ไตวายเฉียบพลัน', r'Red Man Syndrome', r'Hyperkalemia', r'Hypocalcemia',
         r'Hypothyroidism', r'ภาวะไทรอยด์ทำงานต่ำ', r'Psychosis', r'อาการทางจิตเวช',
-        r'Suicidal ideation', r'Seizure', r'ชัก', r'ห้ามใช้เด็ดขาด', r'ข้อห้ามใช้เด็ดขาด',
-        r'ข้อห้ามใช้', r'Contraindicated', r'ห้ามใช้', r'อันตราย', r'Dead Zone'
+        r'Suicidal ideation', r'Seizure', r'ชัก', r'Teratogenic', r'Teratogen',
+        r'ห้ามใช้เด็ดขาด', r'ข้อห้ามใช้เด็ดขาด', r'ข้อห้ามใช้', r'Contraindicated',
+        r'ห้ามใช้', r'หลีกเลี่ยงเด็ดขาด', r'อันตราย', r'Dead Zone', r'ถึงชีวิต'
     ]
 
     reg_amber = [
         r'Modified Duke Criteria', r'Duke Criteria', r'Definite IE', r'Possible IE',
         r'Major criteria', r'Minor criteria', r'Major Criteria', r'Minor Criteria',
-        r'CURB-65\s*>=\s*[0-9]', r'CURB-65', r'CURB65', r'PEDIS Grade\s*[0-9]',
-        r'PEDIS Grade', r'CrCl\s*<\s*30\s*mL/min', r'CrCl\s*<\s*50\s*mL/min',
-        r'CrCl\s*<\s*[0-9]+', r'ALT\s*>\s*3x\s*ULN', r'ALT\s*>\s*5x\s*ULN',
-        r'Total Bilirubin\s*>\s*2\.0\s*mg/dL', r'Hb\s*<\s*8(\.0)?\s*g/dL',
-        r'Platelets\s*<\s*50,000\s*/mcL', r'PMN\s*>\s*75%', r'CSF opening pressure',
-        r'GeneXpert MTB/RIF', r'GeneXpert', r'Line Probe Assay', r'LPA'
+        r'CURB-65\s*&gt;=\s*[0-9]', r'CURB-65', r'CURB65', r'PEDIS Grade\s*[0-9]', r'PEDIS Grade',
+        r'CHA2DS2-VASc', r'SOFA score', r'CrCl\s*&lt;\s*30\s*mL/min', r'CrCl\s*&lt;\s*50\s*mL/min',
+        r'CrCl\s*&lt;\s*[0-9]+', r'eGFR\s*&lt;\s*[0-9]+', r'ALT\s*&gt;\s*3x\s*ULN', r'ALT\s*&gt;\s*5x\s*ULN',
+        r'Total Bilirubin\s*&gt;\s*2\.0\s*mg/dL', r'Hb\s*&lt;\s*8(\.0)?\s*g/dL',
+        r'Platelets\s*&lt;\s*50,000\s*/mcL', r'PMN\s*&gt;\s*75%', r'CSF opening pressure',
+        r'GeneXpert MTB/RIF', r'GeneXpert', r'Line Probe Assay', r'LPA', r'Beers Criteria'
     ]
 
     reg_blue = [
-        r'Penicillin G', r'Penicillin', r'Ampicillin', r'Amoxicillin-Clavulanate', r'Amoxicillin/Clavulanate',
+        r'Penicillin G', r'Penicillin V', r'Penicillin', r'Ampicillin', r'Amoxicillin-Clavulanate', r'Amoxicillin/Clavulanate',
         r'Amoxicillin', r'Augmentin', r'Cloxacillin', r'Oxacillin', r'Nafcillin', r'Dicloxacillin',
         r'Cefazolin', r'Cephalexin', r'Cefalexin', r'Ceftriaxone', r'Ceftazidime/Avibactam',
         r'Ceftazidime', r'Cefepime', r'Ceftaroline', r'Meropenem', r'Imipenem', r'Ertapenem', r'Doripenem',
-        r'Piperacillin/Tazobactam', r'Piperacillin', r'Tazobactam', r'Sulbactam', r'Clavulanate',
+        r'Piperacillin/Tazobactam', r'Piperacillin-Tazobactam', r'Piperacillin', r'Tazobactam', r'Sulbactam', r'Clavulanate',
         r'Vancomycin', r'Daptomycin', r'Linezolid', r'Tedizolid', r'Colistin', r'Polymyxin B',
         r'Fosfomycin', r'Gentamicin', r'Amikacin', r'Tobramycin', r'Streptomycin', r'Kanamycin',
         r'Ciprofloxacin', r'Levofloxacin', r'Moxifloxacin', r'Azithromycin', r'Clarithromycin',
         r'Erythromycin', r'Doxycycline', r'Minocycline', r'Tigecycline', r'Cotrimoxazole',
-        r'TMP/SMX', r'Metronidazole', r'Clindamycin', r'Rifampin', r'Rifampicin', r'Isoniazid',
+        r'TMP/SMX', r'TMP-SMX', r'Metronidazole', r'Clindamycin', r'Rifampin', r'Rifampicin', r'Isoniazid',
         r'Pyrazinamide', r'Ethambutol', r'Bedaquiline', r'Pretomanid', r'Delamanid', r'Clofazimine',
         r'Cycloserine', r'Ethionamide', r'Prothionamide', r'Pyridoxine', r'Vitamin B6',
-        r'Levothyroxine', r'Dexamethasone', r'Remdesivir', r'Molnupiravir', r'Paxlovid', r'Favipiravir'
+        r'Levothyroxine', r'Dexamethasone', r'Remdesivir', r'Molnupiravir', r'Paxlovid', r'Favipiravir',
+        r'ACEi', r'ARBs?', r'ARNI', r'SGLT2i', r'GLP-1 RA', r'Metformin', r'Warfarin', r'DOACs?',
+        r'Apixaban', r'Rivaroxaban', r'Dabigatran', r'Spironolactone', r'Finerenone', r'Amiodarone', r'Digoxin',
+        r'Clopidogrel', r'Aspirin', r'Atorvastatin', r'Rosuvastatin', r'Simvastatin',
+        r'Omeprazole', r'Esomeprazole', r'Lithium', r'Clozapine', r'Fluoxetine', r'Sertraline',
+        r'Phenytoin', r'Valproate', r'Carbamazepine', r'Oxcarbazepine', r'Levetiracetam', r'Lamotrigine',
+        r'Levodopa', r'Methotrexate', r'Allopurinol', r'Febuxostat', r'Colchicine',
+        r'Tacrolimus', r'Cyclosporine', r'Rituximab', r'Prednisolone', r'Epinephrine',
+        r'Budesonide', r'Formoterol', r'Isotretinoin', r'Olaparib', r'Osimertinib', r'Trastuzumab', r'Mesna'
     ]
 
     placeholders = {}
     counter = [0]
-    def make_span(m, color, is_italic=False):
+    def make_span(m, cls, is_italic=False):
         val = m.group(0)
         idx = counter[0]
         counter[0] += 1
         key = f"___HL_SPAN_{idx}___"
         inner = f"<i>{val}</i>" if is_italic else val
-        placeholders[key] = f'<b style="color:{color};">{inner}</b>'
+        placeholders[key] = f'<b class="{cls}">{inner}</b>'
         return key
+
+    # Mask any existing <...> HTML tags before keyword replacement so tag attributes are never altered
+    tag_masks = {}
+    def _mask_tag(m):
+        k = f"___HTMLTAG_{len(tag_masks)}___"
+        tag_masks[k] = m.group(0)
+        return k
+    current_text = re.sub(r'<[^>]+>', _mask_tag, escaped)
 
     order = [
         (C_GREEN, reg_green, False),
@@ -404,16 +502,79 @@ def apply_clinical_highlighting(text):
         (C_BLUE, reg_blue, False)
     ]
 
-    current_text = escaped
-    for color, pat_list, is_it in order:
+    for cls, pat_list, is_it in order:
         sorted_pats = sorted(pat_list, key=len, reverse=True)
         combined_regex = r'(?<![a-zA-Z0-9_\u0E00-\u0E7F])(' + '|'.join(sorted_pats) + r')(?![a-zA-Z0-9_\u0E00-\u0E7F])'
-        current_text = re.sub(combined_regex, lambda m, c=color, it=is_it: make_span(m, c, it), current_text, flags=re.IGNORECASE)
+        current_text = re.sub(combined_regex, lambda m, c=cls, it=is_it: make_span(m, c, it), current_text, flags=re.IGNORECASE)
 
+    # 4. Line-by-line structured formatting (pills, bullets, section labels, airy vertical spacing)
+    lines = current_text.splitlines()
+    blocks = [ctx_html] if ctx_html else []
+
+    def _style_lead_label(body_s):
+        # Highlight a short label like "First-line:" or "ADR เด่น:" at the start of a line/bullet
+        m_lbl = re.match(r'^([^:\n<>]{2,44}:)\s+(.+)$', body_s)
+        if m_lbl and not m_lbl.group(1).startswith(('http', 'https', '___KMATH_', '___HTMLTAG_')):
+            lbl = m_lbl.group(1)
+            # Clean temporary HL/TAG tokens when inspecting label polarity
+            lbl_plain = re.sub(r'<[^>]+>', '', lbl)
+            for k, v in placeholders.items():
+                lbl_plain = lbl_plain.replace(k, re.sub(r'<[^>]+>', '', v))
+            cls = _classify_label_cls(lbl_plain)
+            return f'<span class="{cls}">{lbl}</span> {m_lbl.group(2)}'
+        return body_s
+
+    for raw_line in lines:
+        line = raw_line.strip()
+        if not line:
+            continue
+        # Already a standalone badge div line
+        if re.match(r'^___HTMLTAG_\d+___$', line):
+            blocks.append(line)
+            continue
+
+        # Thai choices (ก. ข. ค. ง.)
+        m_thai = re.match(r'^([ก-ง]\.)\s+(.+)$', line)
+        if m_thai:
+            blocks.append(f'<div class="fc-li"><span class="fc-num-pill">{m_thai.group(1)}</span><div class="fc-li-body">{_style_lead_label(m_thai.group(2))}</div></div>')
+            continue
+
+        # Numbered items: 1) ... or 1. ... (only 1..25)
+        m_num = re.match(r'^([1-9]|1\d|2[0-5])[.)]\s+(.+)$', line)
+        if m_num:
+            blocks.append(f'<div class="fc-li"><span class="fc-num-pill">{m_num.group(1)}</span><div class="fc-li-body">{_style_lead_label(m_num.group(2))}</div></div>')
+            continue
+
+        # Sub-bullet (indented - or • or ↳)
+        m_sub = re.match(r'^(?:↳|-\s+)(.+)$', line) if raw_line.startswith(('  ', '\t', '↳')) else None
+        if m_sub or line.startswith('↳'):
+            content_sub = re.sub(r'^(?:↳|-|•)\s*', '', line)
+            blocks.append(f'<div class="fc-sub-li"><span class="fc-sub-mark">↳</span><div class="fc-li-body">{_style_lead_label(content_sub)}</div></div>')
+            continue
+
+        # Bullet item (• or -)
+        m_bul = re.match(r'^[•\-]\s+(.+)$', line)
+        if m_bul:
+            blocks.append(f'<div class="fc-li"><span class="fc-dot"></span><div class="fc-li-body">{_style_lead_label(m_bul.group(1))}</div></div>')
+            continue
+
+        # Standard paragraph line (still highlight lead label if present!)
+        if len(lines) > 1:
+            blocks.append(f'<div class="fc-para">{_style_lead_label(line)}</div>')
+        else:
+            blocks.append(_style_lead_label(line))
+
+    final_html = "".join(blocks)
+
+    # Restore HL spans, HTML tags, and KaTeX spans cleanly
     for key, span_html in placeholders.items():
-        current_text = current_text.replace(key, span_html)
+        final_html = final_html.replace(key, span_html)
+    for k, tag_html in tag_masks.items():
+        final_html = final_html.replace(k, tag_html)
+    for idx, km in enumerate(katex_spans):
+        final_html = final_html.replace(f"___KMATH_{idx}___", km)
 
-    return current_text.replace('\n', '<br>')
+    return final_html
 
 def rich_text_to_html(cell):
     text = cell.get('formattedValue') or cell.get('userEnteredValue', {}).get('stringValue', '')
