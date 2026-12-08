@@ -66,7 +66,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "4. Endocrine",
     "track": "Clinic",
-    "count": 163,
+    "count": 161,
     "subtopics": [
       "Diabetes Mellitus",
       "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -81,7 +81,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "5. Gastrointestinal",
     "track": "Clinic",
-    "count": 165,
+    "count": 147,
     "subtopics": [
       "Diarrhea & Constipation",
       "Gastroesophageal Reflux Disease",
@@ -101,7 +101,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "6. Hematologic",
     "track": "Clinic",
-    "count": 115,
+    "count": 114,
     "subtopics": [
       "Anemia of CKD",
       "Anticoagulation & Hemostasis",
@@ -202,7 +202,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "11. Pulmonary",
     "track": "Clinic",
-    "count": 112,
+    "count": 106,
     "subtopics": [
       "11.2 COPD",
       "Asthma",
@@ -406,7 +406,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "7. Liquid & Semisolids",
     "track": "Product",
-    "count": 119,
+    "count": 118,
     "subtopics": [
       "7.1 Solutions, Syrups & Elixirs",
       "7.2 Suspensions",
@@ -435,7 +435,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "9. Sterile & Special Forms",
     "track": "Product",
-    "count": 78,
+    "count": 73,
     "subtopics": [
       "9.1 Sterile Cleanroom specs",
       "9.2 Autoclave & Sterilization",
@@ -11717,18 +11717,6 @@ window.OFFLINE_CARDS = {
     },
     {
       "id": "4. Endocrine::145",
-      "itemNo": "143",
-      "group": "4. Endocrine",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "เหตุใด Desmopressin (DDAVP) จึงใช้รักษา Central Diabetes Insipidus (DI) แต่ไม่ได้ผลใน Nephrogenic DI?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">DDAVP เป็น Vasopressin $V_2$ agonist กระตุ้น Aquaporin-2 water channels ที่ Collecting duct <span class=\"fc-arrow\">→</span> ได้ผลดีใน Central DI (ขาด ADH)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ส่วน Nephrogenic DI ไตไม่ตอบสนองต่อ ADH (เช่น จาก <b class=\"fc-kw-blue\">Lithium</b>) ต้องรักษาด้วย Thiazide diuretic $\\pm$ Amiloride หรือ NSAID (Indomethacin)</div></div>",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "4. Endocrine::146",
       "itemNo": "144",
       "group": "4. Endocrine",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -11740,19 +11728,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "4. Endocrine::147",
-      "itemNo": "145",
-      "group": "4. Endocrine",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "Bexagliflozin หรือ <b class=\"fc-kw-blue\">Finerenone</b> (Non-steroidal MRA) มีบทบาทต่อผู้ป่วย T2DM ที่มี Diabetic Kidney Disease (DKD) อย่างไร?",
-      "questionImage": "",
-      "answer": "<b class=\"fc-kw-blue\">Finerenone</b> (Non-steroidal selective MRA) บล็อก Mineralocorticoid receptor ลดการอักเสบและพังผืดในไตและหัวใจ โดยเกิด <b class=\"fc-kw-red\">Hyperkalemia</b> และ Gynecomastia น้อยกว่า <b class=\"fc-kw-blue\">Spironolactone</b> <span class=\"fc-arrow\">→</span> แนะนำเพิ่มใน T2DM + CKD ($\\text{eGFR} \\geq 25$) ที่มี Albuminuria ($\\text{UACR} \\geq 30\\text{ mg/g}$) และ $\\text{K}^+ \\leq 4.8\\text{ mEq/L}$",
-      "answerImage": "images/struct_finerenone.png",
-      "note": "Pharmacology / KDIGO"
-    },
-    {
-      "id": "4. Endocrine::148",
+      "id": "4. Endocrine::146",
       "itemNo": "146",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -11764,7 +11740,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::149",
+      "id": "4. Endocrine::147",
       "itemNo": "147",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -11776,7 +11752,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::150",
+      "id": "4. Endocrine::148",
       "itemNo": "148",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -11788,7 +11764,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::151",
+      "id": "4. Endocrine::149",
       "itemNo": "149",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -11800,7 +11776,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::152",
+      "id": "4. Endocrine::150",
       "itemNo": "150",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -11812,7 +11788,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::153",
+      "id": "4. Endocrine::151",
       "itemNo": "151",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -11824,7 +11800,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::154",
+      "id": "4. Endocrine::152",
       "itemNo": "152",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -11836,7 +11812,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::155",
+      "id": "4. Endocrine::153",
       "itemNo": "153",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11848,7 +11824,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::156",
+      "id": "4. Endocrine::154",
       "itemNo": "154",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11860,7 +11836,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::157",
+      "id": "4. Endocrine::155",
       "itemNo": "155",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11872,7 +11848,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::158",
+      "id": "4. Endocrine::156",
       "itemNo": "156",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11884,7 +11860,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::159",
+      "id": "4. Endocrine::157",
       "itemNo": "157",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11896,7 +11872,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::160",
+      "id": "4. Endocrine::158",
       "itemNo": "158",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11908,7 +11884,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::161",
+      "id": "4. Endocrine::159",
       "itemNo": "159",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11920,7 +11896,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::162",
+      "id": "4. Endocrine::160",
       "itemNo": "160",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11932,7 +11908,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Thyroid 2568 (267)"
     },
     {
-      "id": "4. Endocrine::163",
+      "id": "4. Endocrine::161",
       "itemNo": "161",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -11944,7 +11920,7 @@ window.OFFLINE_CARDS = {
       "note": "Endocrine Society Guideline"
     },
     {
-      "id": "4. Endocrine::164",
+      "id": "4. Endocrine::162",
       "itemNo": "162",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Obesity (NICE 2025)",
@@ -11956,7 +11932,7 @@ window.OFFLINE_CARDS = {
       "note": "NICE Obesity 2025 (250) / Thai DM 2566"
     },
     {
-      "id": "4. Endocrine::165",
+      "id": "4. Endocrine::163",
       "itemNo": "163",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -12025,25 +12001,13 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span style=\"color:#2563eb; font-weight:600;\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)</span></div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
+      "answer": "<div class=\"fc-para\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
       "answerImage": "",
       "note": ""
     },
     {
       "id": "5. Gastrointestinal::8",
       "itemNo": "6",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::9",
-      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12054,8 +12018,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::10",
-      "itemNo": "8",
+      "id": "5. Gastrointestinal::9",
+      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12066,8 +12030,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::11",
-      "itemNo": "9",
+      "id": "5. Gastrointestinal::10",
+      "itemNo": "8",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12078,8 +12042,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::12",
-      "itemNo": "10",
+      "id": "5. Gastrointestinal::11",
+      "itemNo": "9",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12090,20 +12054,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::13",
-      "itemNo": "12",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "ปัจจัยเสี่ยงสำคัญที่ทำให้ผู้ใช้ยา NSAIDs เสี่ยงต่อการเกิดแผลและเลือดออกในทางเดินอาหารมีอะไรบ้าง?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">อายุเกิน 65 ปี,</div><div class=\"fc-para\">มีประวัติเคยเป็นแผลหรือเลือดออกในทางเดินอาหาร,</div><div class=\"fc-para\">ใช้ยา NSAID ขนาดสูง,</div><div class=\"fc-para\">และใช้ร่วมกับ <b class=\"fc-kw-blue\">Aspirin</b>, Anticoagulants, Antiplatelets, สเตียรอยด์ หรือยากลุ่ม SSRIs</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::14",
-      "itemNo": "12",
+      "id": "5. Gastrointestinal::12",
+      "itemNo": "10",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12114,20 +12066,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::15",
-      "itemNo": "13",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "ข้อห้ามใช้อย่างเด็ดขาดและอาการไม่พึงประสงค์สำคัญของยา Misoprostol คืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ห้ามใช้ในหญิงตั้งครรภ์เด็ดขาดเพราะกระตุ้นการบีบตัวของมดลูกทำให้แท้งบุตรได้ (Abortifacient)</div><div class=\"fc-para\">และมักทำให้เกิดอาการท้องเสีย ถ่ายเหลว และปวดเกร็งท้องอย่างรุนแรง</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::16",
-      "itemNo": "14",
+      "id": "5. Gastrointestinal::13",
+      "itemNo": "11",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12138,8 +12078,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::17",
-      "itemNo": "15",
+      "id": "5. Gastrointestinal::14",
+      "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12150,8 +12090,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::18",
-      "itemNo": "16",
+      "id": "5. Gastrointestinal::15",
+      "itemNo": "13",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12162,8 +12102,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::19",
-      "itemNo": "17",
+      "id": "5. Gastrointestinal::16",
+      "itemNo": "14",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12174,8 +12114,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::20",
-      "itemNo": "18",
+      "id": "5. Gastrointestinal::17",
+      "itemNo": "15",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12186,8 +12126,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::21",
-      "itemNo": "19",
+      "id": "5. Gastrointestinal::18",
+      "itemNo": "16",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12198,8 +12138,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::22",
-      "itemNo": "20",
+      "id": "5. Gastrointestinal::19",
+      "itemNo": "17",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12210,8 +12150,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::23",
-      "itemNo": "21",
+      "id": "5. Gastrointestinal::20",
+      "itemNo": "18",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12222,8 +12162,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::24",
-      "itemNo": "22",
+      "id": "5. Gastrointestinal::21",
+      "itemNo": "19",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12234,8 +12174,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::25",
-      "itemNo": "23",
+      "id": "5. Gastrointestinal::22",
+      "itemNo": "20",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -12246,7 +12186,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::26",
+      "id": "5. Gastrointestinal::23",
       "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -12258,8 +12198,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::27",
-      "itemNo": "25",
+      "id": "5. Gastrointestinal::24",
+      "itemNo": "22",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12270,20 +12210,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::28",
-      "itemNo": "27",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "อาการแสดงแบบฉบับ (Typical symptoms) 2 ประการของโรคกรดไหลย้อนคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">อาการแสบร้อนกลางอก (Heartburn)</div><div class=\"fc-para\">อาการขย้อนน้ำรสเปรี้ยวหรือขมขึ้นมาที่คอ (Acid regurgitation)</div><div class=\"fc-para\">มักมีอาการมากขึ้นหลังมื้ออาหารหรือขณะนอนราบ</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::29",
-      "itemNo": "27",
+      "id": "5. Gastrointestinal::25",
+      "itemNo": "23",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12294,8 +12222,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::30",
-      "itemNo": "28",
+      "id": "5. Gastrointestinal::26",
+      "itemNo": "24",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12306,20 +12234,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::31",
-      "itemNo": "29",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "อาหารและเครื่องดื่มชนิดใดที่ทำให้หูรูดหลอดอาหารส่วนล่าง (LES) คลายตัวและควรหลีกเลี่ยง?",
-      "questionImage": "",
-      "answer": "ช็อกโกแลต, สารสกัดสะระแหน่ (Peppermint), อาหารไขมันสูงของทอด, แอลกอฮอล์, และกาแฟ",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::32",
-      "itemNo": "30",
+      "id": "5. Gastrointestinal::27",
+      "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12330,8 +12246,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::33",
-      "itemNo": "31",
+      "id": "5. Gastrointestinal::28",
+      "itemNo": "26",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12342,20 +12258,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::34",
-      "itemNo": "32",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "หากผู้ป่วยใช้ PPI วันละครั้งแล้วอาการกรดไหลย้อนยังไม่ดีขึ้น ควรปรับแผนการรักษาอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ตรวจสอบความร่วมมือและเวลาการกินยาก่อนมื้ออาหาร ปรับเป็น PPI วันละ 2 ครั้ง (ก่อนอาหารเช้าและเย็น)</div><div class=\"fc-para\">หรือเปลี่ยนไปใช้ยากลุ่ม PPI ตัวอื่น หรือยากลุ่ม P-CAB (Vonoprazan)</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::35",
-      "itemNo": "33",
+      "id": "5. Gastrointestinal::29",
+      "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12366,8 +12270,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::36",
-      "itemNo": "34",
+      "id": "5. Gastrointestinal::30",
+      "itemNo": "28",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12378,8 +12282,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::37",
-      "itemNo": "35",
+      "id": "5. Gastrointestinal::31",
+      "itemNo": "29",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12390,8 +12294,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::38",
-      "itemNo": "36",
+      "id": "5. Gastrointestinal::32",
+      "itemNo": "30",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12402,8 +12306,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::39",
-      "itemNo": "37",
+      "id": "5. Gastrointestinal::33",
+      "itemNo": "31",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -12414,8 +12318,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::40",
-      "itemNo": "38",
+      "id": "5. Gastrointestinal::34",
+      "itemNo": "32",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12426,8 +12330,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::41",
-      "itemNo": "39",
+      "id": "5. Gastrointestinal::35",
+      "itemNo": "33",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12438,8 +12342,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::42",
-      "itemNo": "40",
+      "id": "5. Gastrointestinal::36",
+      "itemNo": "34",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12450,8 +12354,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::43",
-      "itemNo": "41",
+      "id": "5. Gastrointestinal::37",
+      "itemNo": "35",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12462,8 +12366,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::44",
-      "itemNo": "42",
+      "id": "5. Gastrointestinal::38",
+      "itemNo": "36",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12474,8 +12378,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::45",
-      "itemNo": "43",
+      "id": "5. Gastrointestinal::39",
+      "itemNo": "37",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12486,8 +12390,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::46",
-      "itemNo": "44",
+      "id": "5. Gastrointestinal::40",
+      "itemNo": "38",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12498,8 +12402,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::47",
-      "itemNo": "45",
+      "id": "5. Gastrointestinal::41",
+      "itemNo": "39",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12510,8 +12414,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::48",
-      "itemNo": "46",
+      "id": "5. Gastrointestinal::42",
+      "itemNo": "40",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12522,8 +12426,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::49",
-      "itemNo": "47",
+      "id": "5. Gastrointestinal::43",
+      "itemNo": "41",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12534,8 +12438,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::50",
-      "itemNo": "48",
+      "id": "5. Gastrointestinal::44",
+      "itemNo": "42",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12546,8 +12450,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::51",
-      "itemNo": "49",
+      "id": "5. Gastrointestinal::45",
+      "itemNo": "43",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12558,8 +12462,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::52",
-      "itemNo": "50",
+      "id": "5. Gastrointestinal::46",
+      "itemNo": "44",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12570,8 +12474,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::53",
-      "itemNo": "51",
+      "id": "5. Gastrointestinal::47",
+      "itemNo": "45",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12582,8 +12486,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::54",
-      "itemNo": "52",
+      "id": "5. Gastrointestinal::48",
+      "itemNo": "46",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -12594,8 +12498,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::55",
-      "itemNo": "53",
+      "id": "5. Gastrointestinal::49",
+      "itemNo": "47",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12606,8 +12510,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::56",
-      "itemNo": "54",
+      "id": "5. Gastrointestinal::50",
+      "itemNo": "48",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12618,8 +12522,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::57",
-      "itemNo": "55",
+      "id": "5. Gastrointestinal::51",
+      "itemNo": "49",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12630,8 +12534,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::58",
-      "itemNo": "56",
+      "id": "5. Gastrointestinal::52",
+      "itemNo": "50",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12642,8 +12546,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::59",
-      "itemNo": "57",
+      "id": "5. Gastrointestinal::53",
+      "itemNo": "51",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12654,8 +12558,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::60",
-      "itemNo": "58",
+      "id": "5. Gastrointestinal::54",
+      "itemNo": "52",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12666,8 +12570,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::61",
-      "itemNo": "59",
+      "id": "5. Gastrointestinal::55",
+      "itemNo": "53",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12678,8 +12582,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::62",
-      "itemNo": "60",
+      "id": "5. Gastrointestinal::56",
+      "itemNo": "54",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12690,8 +12594,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::63",
-      "itemNo": "61",
+      "id": "5. Gastrointestinal::57",
+      "itemNo": "55",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12702,8 +12606,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::64",
-      "itemNo": "62",
+      "id": "5. Gastrointestinal::58",
+      "itemNo": "56",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12714,8 +12618,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::65",
-      "itemNo": "63",
+      "id": "5. Gastrointestinal::59",
+      "itemNo": "57",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12726,8 +12630,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::66",
-      "itemNo": "64",
+      "id": "5. Gastrointestinal::60",
+      "itemNo": "58",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12738,8 +12642,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::67",
-      "itemNo": "65",
+      "id": "5. Gastrointestinal::61",
+      "itemNo": "59",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12750,8 +12654,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::68",
-      "itemNo": "66",
+      "id": "5. Gastrointestinal::62",
+      "itemNo": "60",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12762,8 +12666,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::69",
-      "itemNo": "67",
+      "id": "5. Gastrointestinal::63",
+      "itemNo": "61",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12774,8 +12678,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::70",
-      "itemNo": "68",
+      "id": "5. Gastrointestinal::64",
+      "itemNo": "62",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12786,8 +12690,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::71",
-      "itemNo": "69",
+      "id": "5. Gastrointestinal::65",
+      "itemNo": "63",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12798,8 +12702,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::72",
-      "itemNo": "70",
+      "id": "5. Gastrointestinal::66",
+      "itemNo": "64",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -12810,8 +12714,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::73",
-      "itemNo": "71",
+      "id": "5. Gastrointestinal::67",
+      "itemNo": "65",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12822,8 +12726,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::74",
-      "itemNo": "72",
+      "id": "5. Gastrointestinal::68",
+      "itemNo": "66",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12834,8 +12738,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::75",
-      "itemNo": "73",
+      "id": "5. Gastrointestinal::69",
+      "itemNo": "67",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12846,7 +12750,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::76",
+      "id": "5. Gastrointestinal::70",
       "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
@@ -12858,8 +12762,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::77",
-      "itemNo": "75",
+      "id": "5. Gastrointestinal::71",
+      "itemNo": "69",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12870,8 +12774,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::78",
-      "itemNo": "76",
+      "id": "5. Gastrointestinal::72",
+      "itemNo": "70",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12882,8 +12786,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::79",
-      "itemNo": "77",
+      "id": "5. Gastrointestinal::73",
+      "itemNo": "71",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12894,8 +12798,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::80",
-      "itemNo": "78",
+      "id": "5. Gastrointestinal::74",
+      "itemNo": "72",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12906,8 +12810,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::81",
-      "itemNo": "79",
+      "id": "5. Gastrointestinal::75",
+      "itemNo": "73",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12918,20 +12822,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::82",
-      "itemNo": "80",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Nausea & Vomiting",
-      "track": "Clinic",
-      "question": "แนวทางการรักษาทางเลือกแรกที่ปลอดภัยในหญิงตั้งครรภ์ที่มีอาการแพ้ท้อง (Morning sickness) คืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">วิตามินบี 6 (<b class=\"fc-kw-blue\">Pyridoxine</b> 10-25 mg วันละ 3-4 ครั้ง) ร่วมกับยา Doxylamine</div><div class=\"fc-para\">ได้รับการรับรองว่าปลอดภัยและมีประสิทธิผลในการลดอาการคลื่นไส้อาเจียนในหญิงตั้งครรภ์</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::83",
-      "itemNo": "81",
+      "id": "5. Gastrointestinal::76",
+      "itemNo": "74",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12942,20 +12834,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::84",
-      "itemNo": "82",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Nausea & Vomiting",
-      "track": "Clinic",
-      "question": "เวลาที่เหมาะสมในการบริหารยา Ondansetron IV เพื่อป้องกันภาวะ PONV ในห้องผ่าตัดคือเมื่อใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ฉีดเข้าหลอดเลือดดำในช่วง ท้ายของการผ่าตัด (ประมาณ 15-30 นาทีก่อนเสร็จสิ้นการผ่าตัด)</div><div class=\"fc-para\">เพื่อให้ได้ระดับยาสูงสุดขณะที่ผู้ป่วยฟื้นจากการดมยาสลบ</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::85",
-      "itemNo": "83",
+      "id": "5. Gastrointestinal::77",
+      "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -12966,8 +12846,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::86",
-      "itemNo": "84",
+      "id": "5. Gastrointestinal::78",
+      "itemNo": "76",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -12978,8 +12858,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::87",
-      "itemNo": "85",
+      "id": "5. Gastrointestinal::79",
+      "itemNo": "77",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -12990,8 +12870,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::88",
-      "itemNo": "86",
+      "id": "5. Gastrointestinal::80",
+      "itemNo": "78",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13002,8 +12882,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::89",
-      "itemNo": "87",
+      "id": "5. Gastrointestinal::81",
+      "itemNo": "79",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13014,8 +12894,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::90",
-      "itemNo": "88",
+      "id": "5. Gastrointestinal::82",
+      "itemNo": "80",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13026,8 +12906,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::91",
-      "itemNo": "89",
+      "id": "5. Gastrointestinal::83",
+      "itemNo": "81",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13038,8 +12918,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::92",
-      "itemNo": "90",
+      "id": "5. Gastrointestinal::84",
+      "itemNo": "82",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13050,8 +12930,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::93",
-      "itemNo": "91",
+      "id": "5. Gastrointestinal::85",
+      "itemNo": "83",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13062,8 +12942,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::94",
-      "itemNo": "92",
+      "id": "5. Gastrointestinal::86",
+      "itemNo": "84",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13074,8 +12954,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::95",
-      "itemNo": "93",
+      "id": "5. Gastrointestinal::87",
+      "itemNo": "85",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13086,8 +12966,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::96",
-      "itemNo": "94",
+      "id": "5. Gastrointestinal::88",
+      "itemNo": "86",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13098,8 +12978,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::97",
-      "itemNo": "95",
+      "id": "5. Gastrointestinal::89",
+      "itemNo": "87",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13110,8 +12990,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::98",
-      "itemNo": "96",
+      "id": "5. Gastrointestinal::90",
+      "itemNo": "88",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13122,8 +13002,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::99",
-      "itemNo": "97",
+      "id": "5. Gastrointestinal::91",
+      "itemNo": "89",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13134,8 +13014,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::100",
-      "itemNo": "98",
+      "id": "5. Gastrointestinal::92",
+      "itemNo": "90",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13146,8 +13026,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::101",
-      "itemNo": "99",
+      "id": "5. Gastrointestinal::93",
+      "itemNo": "91",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -13158,8 +13038,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::102",
-      "itemNo": "100",
+      "id": "5. Gastrointestinal::94",
+      "itemNo": "92",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13170,8 +13050,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::103",
-      "itemNo": "101",
+      "id": "5. Gastrointestinal::95",
+      "itemNo": "93",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13182,8 +13062,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::104",
-      "itemNo": "102",
+      "id": "5. Gastrointestinal::96",
+      "itemNo": "94",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13194,8 +13074,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::105",
-      "itemNo": "103",
+      "id": "5. Gastrointestinal::97",
+      "itemNo": "95",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13206,8 +13086,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::106",
-      "itemNo": "104",
+      "id": "5. Gastrointestinal::98",
+      "itemNo": "96",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13218,8 +13098,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::107",
-      "itemNo": "105",
+      "id": "5. Gastrointestinal::99",
+      "itemNo": "97",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13230,8 +13110,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::108",
-      "itemNo": "106",
+      "id": "5. Gastrointestinal::100",
+      "itemNo": "98",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13242,8 +13122,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::109",
-      "itemNo": "107",
+      "id": "5. Gastrointestinal::101",
+      "itemNo": "99",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13254,8 +13134,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::110",
-      "itemNo": "108",
+      "id": "5. Gastrointestinal::102",
+      "itemNo": "100",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -13266,91 +13146,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::111",
-      "itemNo": "109",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::112",
-      "itemNo": "110",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "อัตราส่วนของยาขับปัสสาวะ <b class=\"fc-kw-blue\">Spironolactone</b> ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::113",
-      "itemNo": "111",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::114",
-      "itemNo": "112",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::115",
-      "itemNo": "113",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::116",
-      "itemNo": "114",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::117",
-      "itemNo": "115",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยา Rifaximin (550 mg วันละ 2 ครั้ง) มีบทบาทอย่างไรใน Hepatic Encephalopathy?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::118",
+      "id": "5. Gastrointestinal::103",
       "itemNo": "116",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13362,19 +13158,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / SCCM"
     },
     {
-      "id": "5. Gastrointestinal::119",
-      "itemNo": "117",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Acute Upper GI Bleeding</span></div>ยาฉุกเฉิน 2 กลุ่มที่ต้องเริ่มทันทีเมื่อสงสัย Variceal Upper GI Bleeding ในผู้ป่วยตับแข็งคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Vasoactive drug:</span> Octreotide IV (หรือ Terlipressin/Somatostatin) ทันที 3–5 วัน เพื่อลด Portal pressure</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Prophylactic Antibiotics:</span> <b class=\"fc-kw-blue\">Ceftriaxone</b> 1 g IV วันละครั้ง นานสูงสุด 7 วัน เพื่อป้องกัน SBP และลดอัตราการตาย (ควบคู่ IV PPI ก่อนส่องกล้อง)</div></div>",
-      "answerImage": "",
-      "note": "Thai UGIB (073) / AASLD"
-    },
-    {
-      "id": "5. Gastrointestinal::120",
+      "id": "5. Gastrointestinal::104",
       "itemNo": "118",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13386,7 +13170,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::121",
+      "id": "5. Gastrointestinal::105",
       "itemNo": "119",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13398,7 +13182,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::122",
+      "id": "5. Gastrointestinal::106",
       "itemNo": "120",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13410,7 +13194,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::123",
+      "id": "5. Gastrointestinal::107",
       "itemNo": "121",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13422,7 +13206,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::124",
+      "id": "5. Gastrointestinal::108",
       "itemNo": "122",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13434,7 +13218,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::125",
+      "id": "5. Gastrointestinal::109",
       "itemNo": "123",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13446,7 +13230,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::126",
+      "id": "5. Gastrointestinal::110",
       "itemNo": "124",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13458,7 +13242,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::127",
+      "id": "5. Gastrointestinal::111",
       "itemNo": "125",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13470,7 +13254,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::128",
+      "id": "5. Gastrointestinal::112",
       "itemNo": "126",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13482,7 +13266,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::129",
+      "id": "5. Gastrointestinal::113",
       "itemNo": "127",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -13494,7 +13278,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology / PK"
     },
     {
-      "id": "5. Gastrointestinal::130",
+      "id": "5. Gastrointestinal::114",
       "itemNo": "128",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13506,7 +13290,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::131",
+      "id": "5. Gastrointestinal::115",
       "itemNo": "129",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13518,7 +13302,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::132",
+      "id": "5. Gastrointestinal::116",
       "itemNo": "130",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13530,7 +13314,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Thai GERD"
     },
     {
-      "id": "5. Gastrointestinal::133",
+      "id": "5. Gastrointestinal::117",
       "itemNo": "131",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13542,7 +13326,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::134",
+      "id": "5. Gastrointestinal::118",
       "itemNo": "132",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13554,7 +13338,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::135",
+      "id": "5. Gastrointestinal::119",
       "itemNo": "133",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13566,7 +13350,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::136",
+      "id": "5. Gastrointestinal::120",
       "itemNo": "134",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13578,7 +13362,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::137",
+      "id": "5. Gastrointestinal::121",
       "itemNo": "135",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13590,19 +13374,19 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::138",
+      "id": "5. Gastrointestinal::122",
       "itemNo": "136",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
       "question": "<span class=\"fc-lbl-blue\">กลไกของ Antiemetics:</span> Ondansetron ($5\\text{-HT}_3$), Aprepitant ($\\text{NK}_1$), Olanzapine และ Hyoscine ($M_1$)?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Ondansetron/Granisetron ($5\\text{-HT}_3$ antagonist): คุม Acute CINV และ PONV (ระวังปวดหัว ท้องผูก และ <b class=\"fc-kw-red\">QTc prolongation</b>!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Aprepitant/Fosaprepitant ($\\text{NK}_1$ antagonist): คุม Delayed CINV (ยับยั้งปานกลางและเหนี่ยวนำ <b class=\"fc-kw-purple\">CYP3A4</b> <span class=\"fc-arrow\">→</span> ต้องลดขนาด <b class=\"fc-kw-blue\">Dexamethasone</b> คู่ลง 50%!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Olanzapine ($D_2/5\\text{-HT}_2$):</span> เพิ่มเข้าสูตร CINV High emetogenic</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Scopolamine/Dimenhydrinate:</span> ป้องกันเมารถ</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Ondansetron/Granisetron ($5\\text{-HT}_3$ antagonist): คุม Acute CINV และ PONV (ระวังปวดหัว ท้องผูก และ <b class=\"fc-kw-red\">QTc prolongation</b>!)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">[Aprepitant/Fosaprepitant ($\\text{N] K}_1$ antagonist): คุม Delayed CINV (ยับยั้งปานกลางและเหนี่ยวนำ <b class=\"fc-kw-purple\">CYP3A4</b> <span class=\"fc-arrow\">→</span> ต้องลดขนาด <b class=\"fc-kw-blue\">Dexamethasone</b> คู่ลง 50%!)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Olanzapine ($D_2/5\\text{-HT}_2$):</span> เพิ่มเข้าสูตร CINV High emetogenic</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Scopolamine/Dimenhydrinate:</span> ป้องกันเมารถ</div></div>",
       "answerImage": "",
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::139",
+      "id": "5. Gastrointestinal::123",
       "itemNo": "137",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13614,19 +13398,19 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::140",
+      "id": "5. Gastrointestinal::124",
       "itemNo": "138",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
       "question": "<span class=\"fc-lbl-slate\">Antidiarrheals:</span> Loperamide vs Diphenoxylate/Atropine vs Racecadotril vs Bismuth ออกฤทธิ์ต่างกันอย่างไร และห้ามใช้ Loperamide เมื่อใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Loperamide ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ <span class=\"fc-arrow\">→</span> ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / <b class=\"fc-kw-purple\"><i>C. difficile</i></b>) เพราะกักเชื้อ/สารพิษ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Racecadotril:</span> Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Loperamide:</span> ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ <span class=\"fc-arrow\">→</span> ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / <b class=\"fc-kw-purple\"><i>C. difficile</i></b>) เพราะกักเชื้อ/สารพิษ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Racecadotril:</span> Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)</div></div>",
       "answerImage": "images/struct_loperamide.png",
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::141",
+      "id": "5. Gastrointestinal::125",
       "itemNo": "139",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13638,7 +13422,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Physiology"
     },
     {
-      "id": "5. Gastrointestinal::142",
+      "id": "5. Gastrointestinal::126",
       "itemNo": "140",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13650,7 +13434,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::143",
+      "id": "5. Gastrointestinal::127",
       "itemNo": "141",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13662,19 +13446,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / AASLD"
     },
     {
-      "id": "5. Gastrointestinal::144",
-      "itemNo": "142",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "การให้ยาขับปัสสาวะลดน้ำในช่องท้อง (Ascites ในตับแข็ง) ใช้อัตราส่วน <b class=\"fc-kw-blue\">Spironolactone</b> : Furosemide เท่าใดและเพราะเหตุใด?",
-      "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">อัตราส่วน 100 mg :</span> 40 mg (เช่น <b class=\"fc-kw-blue\">Spironolactone</b> 100 mg + Furosemide 40 mg วันละครั้งตอนเช้า สูงสุดไม่เกิน 400:160 mg) เพื่อต้านภาวะ Secondary hyperaldosteronism ที่สูงมากในตับแข็ง พร้อมรักษาสมดุลระดับ $\\text{K}^+$ ให้ปกติ (Normokalemia)",
-      "answerImage": "",
-      "note": "Pharmacology / AASLD"
-    },
-    {
-      "id": "5. Gastrointestinal::145",
+      "id": "5. Gastrointestinal::128",
       "itemNo": "143",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13686,7 +13458,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::146",
+      "id": "5. Gastrointestinal::129",
       "itemNo": "144",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13698,7 +13470,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::147",
+      "id": "5. Gastrointestinal::130",
       "itemNo": "145",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13710,7 +13482,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Thai IBS"
     },
     {
-      "id": "5. Gastrointestinal::148",
+      "id": "5. Gastrointestinal::131",
       "itemNo": "146",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -13722,19 +13494,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::149",
-      "itemNo": "147",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "กลุ่ม Pancreatic Enzyme Replacement Therapy (PERT เช่น Creon) ในผู้ป่วยตับอ่อนอักเสบเรื้อรังมีคำแนะนำการกินอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ต้องกินพร้อมอาหารและของว่างทุกมื้อ (ห้ามเคี้ยวหรือบดเม็ด Enteric-coated microspheres เพื่อไม่ให้กรดทำลายเอนไซม์และระคายเคืองปาก) อาจเสริม PPI ลดกรดช่วยเพิ่มประสิทธิภาพ</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">หากลืมหลังกินอาหารไปแล้วมักไม่ช่วยย่อยมื้อนั้น</div></div>",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "5. Gastrointestinal::150",
+      "id": "5. Gastrointestinal::132",
       "itemNo": "148",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -13746,7 +13506,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai GERD 2020 (065)"
     },
     {
-      "id": "5. Gastrointestinal::151",
+      "id": "5. Gastrointestinal::133",
       "itemNo": "149",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -13758,7 +13518,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai GERD 2020 (065)"
     },
     {
-      "id": "5. Gastrointestinal::152",
+      "id": "5. Gastrointestinal::134",
       "itemNo": "150",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -13770,7 +13530,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Dyspepsia Guideline (035)"
     },
     {
-      "id": "5. Gastrointestinal::153",
+      "id": "5. Gastrointestinal::135",
       "itemNo": "151",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -13782,7 +13542,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai H. pylori / ACG (068)"
     },
     {
-      "id": "5. Gastrointestinal::154",
+      "id": "5. Gastrointestinal::136",
       "itemNo": "152",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -13794,7 +13554,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::155",
+      "id": "5. Gastrointestinal::137",
       "itemNo": "153",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -13806,7 +13566,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::156",
+      "id": "5. Gastrointestinal::138",
       "itemNo": "154",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -13818,7 +13578,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::157",
+      "id": "5. Gastrointestinal::139",
       "itemNo": "155",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -13830,7 +13590,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Constipation CPG 2564 (164)"
     },
     {
-      "id": "5. Gastrointestinal::158",
+      "id": "5. Gastrointestinal::140",
       "itemNo": "156",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -13842,7 +13602,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
-      "id": "5. Gastrointestinal::159",
+      "id": "5. Gastrointestinal::141",
       "itemNo": "157",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -13854,7 +13614,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
-      "id": "5. Gastrointestinal::160",
+      "id": "5. Gastrointestinal::142",
       "itemNo": "158",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -13866,7 +13626,7 @@ window.OFFLINE_CARDS = {
       "note": "AASLD / Fluid 2567"
     },
     {
-      "id": "5. Gastrointestinal::161",
+      "id": "5. Gastrointestinal::143",
       "itemNo": "159",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -13878,7 +13638,7 @@ window.OFFLINE_CARDS = {
       "note": "ACG NSAID Guideline"
     },
     {
-      "id": "5. Gastrointestinal::162",
+      "id": "5. Gastrointestinal::144",
       "itemNo": "160",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
@@ -13890,7 +13650,7 @@ window.OFFLINE_CARDS = {
       "note": "ACG Pancreatitis Guideline"
     },
     {
-      "id": "5. Gastrointestinal::163",
+      "id": "5. Gastrointestinal::145",
       "itemNo": "161",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
@@ -13902,7 +13662,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai UGIB (073) / ESGE"
     },
     {
-      "id": "5. Gastrointestinal::164",
+      "id": "5. Gastrointestinal::146",
       "itemNo": "162",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -13914,7 +13674,7 @@ window.OFFLINE_CARDS = {
       "note": "AGA / ECCO IBD Guideline"
     },
     {
-      "id": "5. Gastrointestinal::165",
+      "id": "5. Gastrointestinal::147",
       "itemNo": "163",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -13926,7 +13686,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Ped Diarrhea 2562 (036)"
     },
     {
-      "id": "5. Gastrointestinal::166",
+      "id": "5. Gastrointestinal::148",
       "itemNo": "164",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -13938,7 +13698,7 @@ window.OFFLINE_CARDS = {
       "note": "AASLD / Clinical Guidance"
     },
     {
-      "id": "5. Gastrointestinal::167",
+      "id": "5. Gastrointestinal::149",
       "itemNo": "165",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -13959,7 +13719,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "นิยามภาวะโลหิตจาง (Anemia) ตามองค์การอนามัยโลก (WHO) ในผู้ใหญ่แบ่งตามค่า Hemoglobin (Hb) อย่างไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ชาย:</span> Hb &lt; 13 g/dL , หญิงวัยเจริญพันธุ์ (ไม่ตั้งครรภ์): Hb &lt</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">12 g/dL, หญิงตั้งครรภ์:</span> Hb &lt; 11 g/dL</div></div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ชาย:</span> Hb &lt; 13 g/dL ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">หญิงวัยเจริญพันธุ์ (ไม่ตั้งครรภ์):</span> Hb &lt;12 g/dL,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">หญิงตั้งครรภ์:</span> Hb &lt; 11 g/dL</div>",
       "answerImage": "",
       "note": ""
     },
@@ -14055,7 +13815,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "จงบอกสัดส่วนเปอร์เซ็นต์ Elemental Iron ของเกลือธาตุเหล็กกิน 3 ชนิดหลัก (Fumarate, Sulfate, Gluconate)",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">Ferrous fumarate:</span> 33% (200 mg มี Fe 66 mg)  ,  Ferrous sulfate: 20% (325 mg มี Fe 65 mg) , Ferrous gluconate: 11–12% (300–325 mg มี Fe 35–38 mg)",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous fumarate:</span> 33% (200 mg มี Fe 66 mg)  ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous sulfate:</span> 20% (325 mg มี Fe 65 mg) ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous gluconate:</span> 11–12% (300–325 mg มี Fe 35–38 mg)</div>",
       "answerImage": "",
       "note": ""
     },
@@ -14091,7 +13851,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "จงบอกอาการข้างเคียงที่พบบ่อยของ Oral Iron พร้อมคำแนะนำในการจัดการแก่ผู้ป่วย",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">อุจจาระสีดำ:</span> เป็นเรื่องปกติจากการเกิด Iron sulfide ไม่ใช่อันตราย   คลื่นไส้/ท้องผูก/แน่นท้อง: ให้ดื่มน้ำและกินไฟเบอร์เพิ่ม ทานพร้อมอาหาร หรือปรับเกลือยาที่มี elemental iron ต่ำลง                                              ฟันติดสีดำ (ชนิดน้ำ): ใช้หลอดดูด เจือจางน้ำ และบ้วนปากหลังทาน",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">อุจจาระสีดำ:</span> เป็นเรื่องปกติจากการเกิด Iron sulfide ไม่ใช่อันตราย</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">คลื่นไส้/ท้องผูก/แน่นท้อง:</span> ให้ดื่มน้ำและกินไฟเบอร์เพิ่ม ทานพร้อมอาหาร หรือปรับเกลือยาที่มี elemental iron ต่ำลง</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ฟันติดสีดำ (ชนิดน้ำ):</span> ใช้หลอดดูด เจือจางน้ำ และบ้วนปากหลังทาน</div>",
       "answerImage": "",
       "note": ""
     },
@@ -14175,7 +13935,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "จงเปรียบเทียบข้อแตกต่างระหว่างการขาด Vitamin B12 และการขาด Folate",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">ขาด B12:</span> มีอาการทางระบบประสาทเด่น (ชาปลายมือปลายเท้า, เสียการทรงตัว), ค่า MMA สูง และ Homocysteine สูง                                     ขาด Folate: ไม่มีอาการทางระบบประสาท, ค่า MMA ปกติ แต่ Homocysteine สูง",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ขาด B12:</span> มีอาการทางระบบประสาทเด่น (ชาปลายมือปลายเท้า, เสียการทรงตัว), ค่า MMA สูง และ Homocysteine สูง</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ขาด Folate:</span> ไม่มีอาการทางระบบประสาท, ค่า MMA ปกติ แต่ Homocysteine สูง</div>",
       "answerImage": "",
       "note": ""
     },
@@ -14283,7 +14043,7 @@ window.OFFLINE_CARDS = {
       "track": "Clinic",
       "question": "จงเปรียบเทียบ Half-life และความถี่ในการบริหารยาของ Epoetin alfa, Darbepoetin alfa และ CERA",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">Epoetin alfa:</span> t1/2สั้น ให้ 2–3 ครั้งต่อสัปดาห์                      Darbepoetin alfa: t1/2ยาวขึ้น (มีสายน้ำตาล N-linked 5 สาย) ให้ สัปดาห์ละครั้ง หรือ ทุก 2 สัปดาห์                                                           CERA (Pegylated): t1/2ยาวมาก (~130 ชม.) ให้ ทุก 2 สัปดาห์ หรือ เดือนละครั้ง",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">Epoetin alfa:</span> t1/2สั้น ให้ 2–3 ครั้งต่อสัปดาห์</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Darbepoetin alfa:</span> t1/2ยาวขึ้น (มีสายน้ำตาล N-linked 5 สาย) ให้ สัปดาห์ละครั้ง หรือ ทุก 2 สัปดาห์</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">CERA (Pegylated):</span> t1/2ยาวมาก (~130 ชม.) ให้ ทุก 2 สัปดาห์ หรือ เดือนละครั้ง</div>",
       "answerImage": "",
       "note": ""
     },
@@ -14315,18 +14075,6 @@ window.OFFLINE_CARDS = {
       "id": "6. Hematologic::33",
       "itemNo": "31",
       "group": "6. Hematologic",
-      "subTopic": "Anemia of CKD",
-      "track": "Clinic",
-      "question": "ยานวัตกรรมกลุ่ม HIF-Prolyl Hydroxylase Inhibitors (HIF-PHIs) เช่น Roxadustat, Daprodustat มีกลไกการทำงานอย่างไร?",
-      "questionImage": "",
-      "answer": "ยับยั้งเอนไซม์ Prolyl Hydroxylase (PHD) ทำให้ HIF-alpha ไม่ถูกทำลาย ยาจึงออกฤทธิ์เลียนแบบภาวะขาดออกซิเจน (Hypoxia mimicking) กระตุ้นการสร้าง EPO ตามธรรมชาติ เพิ่มการดูดซึมเหล็ก (เพิ่ม DMT1) และช่วยลดระดับ Hepcidin",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "6. Hematologic::34",
-      "itemNo": "32",
-      "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
       "question": "เพราะเหตุใดจึงไม่ควรตรวจระดับเอนไซม์ <b class=\"fc-kw-purple\">G6PD</b> ทันทีในขณะที่มีภาวะเม็ดเลือดแดงแตกเฉียบพลัน?",
@@ -14336,8 +14084,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::35",
-      "itemNo": "33",
+      "id": "6. Hematologic::34",
+      "itemNo": "32",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14348,8 +14096,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::36",
-      "itemNo": "34",
+      "id": "6. Hematologic::35",
+      "itemNo": "33",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14360,8 +14108,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::37",
-      "itemNo": "35",
+      "id": "6. Hematologic::36",
+      "itemNo": "34",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14372,8 +14120,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::38",
-      "itemNo": "36",
+      "id": "6. Hematologic::37",
+      "itemNo": "35",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14384,8 +14132,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::39",
-      "itemNo": "37",
+      "id": "6. Hematologic::38",
+      "itemNo": "36",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14396,8 +14144,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::40",
-      "itemNo": "38",
+      "id": "6. Hematologic::39",
+      "itemNo": "37",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14408,8 +14156,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::41",
-      "itemNo": "39",
+      "id": "6. Hematologic::40",
+      "itemNo": "38",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14420,8 +14168,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::42",
-      "itemNo": "40",
+      "id": "6. Hematologic::41",
+      "itemNo": "39",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14432,8 +14180,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::43",
-      "itemNo": "41",
+      "id": "6. Hematologic::42",
+      "itemNo": "40",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14444,8 +14192,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::44",
-      "itemNo": "42",
+      "id": "6. Hematologic::43",
+      "itemNo": "41",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14456,8 +14204,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::45",
-      "itemNo": "43",
+      "id": "6. Hematologic::44",
+      "itemNo": "42",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14468,8 +14216,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::46",
-      "itemNo": "44",
+      "id": "6. Hematologic::45",
+      "itemNo": "43",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14480,8 +14228,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::47",
-      "itemNo": "45",
+      "id": "6. Hematologic::46",
+      "itemNo": "44",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14492,8 +14240,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::48",
-      "itemNo": "46",
+      "id": "6. Hematologic::47",
+      "itemNo": "45",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14504,8 +14252,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::49",
-      "itemNo": "47",
+      "id": "6. Hematologic::48",
+      "itemNo": "46",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14516,8 +14264,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::50",
-      "itemNo": "48",
+      "id": "6. Hematologic::49",
+      "itemNo": "47",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14528,8 +14276,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::51",
-      "itemNo": "49",
+      "id": "6. Hematologic::50",
+      "itemNo": "48",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14540,8 +14288,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::52",
-      "itemNo": "50",
+      "id": "6. Hematologic::51",
+      "itemNo": "49",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14552,8 +14300,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::53",
-      "itemNo": "51",
+      "id": "6. Hematologic::52",
+      "itemNo": "50",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -14564,8 +14312,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::54",
-      "itemNo": "52",
+      "id": "6. Hematologic::53",
+      "itemNo": "51",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14576,8 +14324,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::55",
-      "itemNo": "53",
+      "id": "6. Hematologic::54",
+      "itemNo": "52",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14588,8 +14336,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::56",
-      "itemNo": "54",
+      "id": "6. Hematologic::55",
+      "itemNo": "53",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14600,8 +14348,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::57",
-      "itemNo": "55",
+      "id": "6. Hematologic::56",
+      "itemNo": "54",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14612,8 +14360,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::58",
-      "itemNo": "56",
+      "id": "6. Hematologic::57",
+      "itemNo": "55",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14624,8 +14372,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::59",
-      "itemNo": "57",
+      "id": "6. Hematologic::58",
+      "itemNo": "56",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14636,8 +14384,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::60",
-      "itemNo": "58",
+      "id": "6. Hematologic::59",
+      "itemNo": "57",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14648,8 +14396,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::61",
-      "itemNo": "59",
+      "id": "6. Hematologic::60",
+      "itemNo": "58",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14660,8 +14408,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::62",
-      "itemNo": "60",
+      "id": "6. Hematologic::61",
+      "itemNo": "59",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14672,8 +14420,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::63",
-      "itemNo": "61",
+      "id": "6. Hematologic::62",
+      "itemNo": "60",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -14684,7 +14432,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::64",
+      "id": "6. Hematologic::63",
       "itemNo": "62",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -14696,7 +14444,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::65",
+      "id": "6. Hematologic::64",
       "itemNo": "63",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -14708,7 +14456,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::66",
+      "id": "6. Hematologic::65",
       "itemNo": "64",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -14720,7 +14468,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::67",
+      "id": "6. Hematologic::66",
       "itemNo": "65",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14732,7 +14480,7 @@ window.OFFLINE_CARDS = {
       "note": "Clinical PGx / Malaria 2025"
     },
     {
-      "id": "6. Hematologic::68",
+      "id": "6. Hematologic::67",
       "itemNo": "66",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14744,7 +14492,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::69",
+      "id": "6. Hematologic::68",
       "itemNo": "67",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14756,7 +14504,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology / Pathophysiology"
     },
     {
-      "id": "6. Hematologic::70",
+      "id": "6. Hematologic::69",
       "itemNo": "68",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14768,7 +14516,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::71",
+      "id": "6. Hematologic::70",
       "itemNo": "69",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14780,7 +14528,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::72",
+      "id": "6. Hematologic::71",
       "itemNo": "70",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14792,7 +14540,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::73",
+      "id": "6. Hematologic::72",
       "itemNo": "71",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14804,7 +14552,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::74",
+      "id": "6. Hematologic::73",
       "itemNo": "72",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14816,7 +14564,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::75",
+      "id": "6. Hematologic::74",
       "itemNo": "73",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14828,7 +14576,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::76",
+      "id": "6. Hematologic::75",
       "itemNo": "74",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14840,7 +14588,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology / Thai Thal 2568"
     },
     {
-      "id": "6. Hematologic::77",
+      "id": "6. Hematologic::76",
       "itemNo": "75",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -14852,7 +14600,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::78",
+      "id": "6. Hematologic::77",
       "itemNo": "76",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14864,7 +14612,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Thai Anemia"
     },
     {
-      "id": "6. Hematologic::79",
+      "id": "6. Hematologic::78",
       "itemNo": "77",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14876,7 +14624,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::80",
+      "id": "6. Hematologic::79",
       "itemNo": "78",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14888,7 +14636,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::81",
+      "id": "6. Hematologic::80",
       "itemNo": "79",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14900,7 +14648,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Thai Thal 2568"
     },
     {
-      "id": "6. Hematologic::82",
+      "id": "6. Hematologic::81",
       "itemNo": "80",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14912,7 +14660,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::83",
+      "id": "6. Hematologic::82",
       "itemNo": "81",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14924,7 +14672,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::84",
+      "id": "6. Hematologic::83",
       "itemNo": "82",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14936,7 +14684,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::85",
+      "id": "6. Hematologic::84",
       "itemNo": "83",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14948,7 +14696,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::86",
+      "id": "6. Hematologic::85",
       "itemNo": "84",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14960,7 +14708,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::87",
+      "id": "6. Hematologic::86",
       "itemNo": "85",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14972,7 +14720,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::88",
+      "id": "6. Hematologic::87",
       "itemNo": "86",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14984,7 +14732,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::89",
+      "id": "6. Hematologic::88",
       "itemNo": "87",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -14996,7 +14744,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::90",
+      "id": "6. Hematologic::89",
       "itemNo": "88",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15008,7 +14756,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::91",
+      "id": "6. Hematologic::90",
       "itemNo": "89",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15020,7 +14768,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::92",
+      "id": "6. Hematologic::91",
       "itemNo": "90",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15032,7 +14780,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::93",
+      "id": "6. Hematologic::92",
       "itemNo": "91",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15044,7 +14792,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::94",
+      "id": "6. Hematologic::93",
       "itemNo": "92",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15056,7 +14804,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::95",
+      "id": "6. Hematologic::94",
       "itemNo": "93",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15068,7 +14816,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::96",
+      "id": "6. Hematologic::95",
       "itemNo": "94",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15080,7 +14828,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::97",
+      "id": "6. Hematologic::96",
       "itemNo": "95",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15092,7 +14840,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::98",
+      "id": "6. Hematologic::97",
       "itemNo": "96",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15104,7 +14852,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::99",
+      "id": "6. Hematologic::98",
       "itemNo": "97",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -15116,7 +14864,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Pediatrics"
     },
     {
-      "id": "6. Hematologic::100",
+      "id": "6. Hematologic::99",
       "itemNo": "98",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -15128,19 +14876,19 @@ window.OFFLINE_CARDS = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::101",
-      "itemNo": "99",
+      "id": "6. Hematologic::100",
+      "itemNo": "98",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
       "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai Anemia &amp; Thalassemia 2568</span></div>ความแตกต่างในการวินิจฉัยแยก Iron Deficiency Anemia (IDA) ออกจาก Thalassemia Trait ด้วย Mentzer Index และ Ferritin?",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai Anemia &amp; Thalassemia 2568</span></div>วิธีตรวจคัดกรองเบื้องต้น (OF/KKU-OF และ DCIP) ใช้คัดกรองพาหะธาลัสซีเมียชนิดใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mentzer Index ($\\text{MCV} / \\text{RBC}$):</span> Thalassemia trait $&lt; 13$ (RBC มักสูง $&gt;5$ ล้าน, RDW ปกติ), IDA $&gt; 13$ (RBC ต่ำ, RDW สูง!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Serum Ferritin:</span> IDA $&lt; 30\\text{ ng/mL}$ (จำเพาะที่สุด!), Thalassemia มักปกติหรือสูง (ห้ามจ่ายธาตุเหล็กให้ผู้ป่วย Thalassemia หากไม่ได้ตรวจพบ IDA ร่วมด้วย!)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">OF test (Osmotic Fragility) / MCV $\\alpha$lt;80\\text{ fL}$: คัดกรองพาหะ alpha-thalassemia-1</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">DCIP test:</span> คัดกรองพาหะ Hemoglobin E (HbE) โดยตรง<span style=\"color:#ea580c; font-weight:600;\"> (พบมากในภาคอีสาน) </span>— จากนั้นส่งตรวจยืนยันด้วย Hb typing และ PCR $\\alpha$-thal</div></div>",
       "answerImage": "",
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::102",
+      "id": "6. Hematologic::101",
       "itemNo": "100",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -15152,7 +14900,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::103",
+      "id": "6. Hematologic::102",
       "itemNo": "101",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -15164,7 +14912,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::104",
+      "id": "6. Hematologic::103",
       "itemNo": "102",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -15176,7 +14924,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::105",
+      "id": "6. Hematologic::104",
       "itemNo": "103",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -15188,7 +14936,7 @@ window.OFFLINE_CARDS = {
       "note": "RTCOG Anemia in Pregnancy 2568 (218)"
     },
     {
-      "id": "6. Hematologic::106",
+      "id": "6. Hematologic::105",
       "itemNo": "104",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -15200,7 +14948,7 @@ window.OFFLINE_CARDS = {
       "note": "RTCOG Anemia in Pregnancy 2568 (218)"
     },
     {
-      "id": "6. Hematologic::107",
+      "id": "6. Hematologic::106",
       "itemNo": "105",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -15212,7 +14960,7 @@ window.OFFLINE_CARDS = {
       "note": "ASH / ACCP Anticoagulation"
     },
     {
-      "id": "6. Hematologic::108",
+      "id": "6. Hematologic::107",
       "itemNo": "106",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -15224,7 +14972,7 @@ window.OFFLINE_CARDS = {
       "note": "ASH / ACCP Anticoagulation"
     },
     {
-      "id": "6. Hematologic::109",
+      "id": "6. Hematologic::108",
       "itemNo": "107",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -15236,7 +14984,7 @@ window.OFFLINE_CARDS = {
       "note": "ASH HIT Guideline"
     },
     {
-      "id": "6. Hematologic::110",
+      "id": "6. Hematologic::109",
       "itemNo": "108",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -15248,7 +14996,7 @@ window.OFFLINE_CARDS = {
       "note": "PAUSE / CHEST Perioperative"
     },
     {
-      "id": "6. Hematologic::111",
+      "id": "6. Hematologic::110",
       "itemNo": "109",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -15260,7 +15008,7 @@ window.OFFLINE_CARDS = {
       "note": "ASCO / ASH VTE Guideline"
     },
     {
-      "id": "6. Hematologic::112",
+      "id": "6. Hematologic::111",
       "itemNo": "110",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -15272,7 +15020,7 @@ window.OFFLINE_CARDS = {
       "note": "ASH Sickle Cell Guideline"
     },
     {
-      "id": "6. Hematologic::113",
+      "id": "6. Hematologic::112",
       "itemNo": "111",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -15284,7 +15032,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Leukemia 2569 (296)"
     },
     {
-      "id": "6. Hematologic::114",
+      "id": "6. Hematologic::113",
       "itemNo": "112",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -15296,7 +15044,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Leukemia 2569 (296)"
     },
     {
-      "id": "6. Hematologic::115",
+      "id": "6. Hematologic::114",
       "itemNo": "113",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -15308,7 +15056,7 @@ window.OFFLINE_CARDS = {
       "note": "ASH ITP Guideline"
     },
     {
-      "id": "6. Hematologic::116",
+      "id": "6. Hematologic::115",
       "itemNo": "114",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -15320,7 +15068,7 @@ window.OFFLINE_CARDS = {
       "note": "WFH Hemophilia Guideline"
     },
     {
-      "id": "6. Hematologic::117",
+      "id": "6. Hematologic::116",
       "itemNo": "115",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -23064,7 +22812,7 @@ window.OFFLINE_CARDS = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
       "note": ""
     },
     {
@@ -23088,7 +22836,7 @@ window.OFFLINE_CARDS = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
       "note": ""
     },
     {
@@ -23112,7 +22860,7 @@ window.OFFLINE_CARDS = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง</div><div class=\"fc-para\">▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
       "note": ""
     },
     {
@@ -23124,7 +22872,7 @@ window.OFFLINE_CARDS = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)</div><div class=\"fc-para\">▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
       "note": ""
     },
     {
@@ -23232,7 +22980,7 @@ window.OFFLINE_CARDS = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง</div><div class=\"fc-para\">แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
       "note": ""
     },
     {
@@ -23256,7 +23004,7 @@ window.OFFLINE_CARDS = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
       "note": ""
     },
     {
@@ -23304,7 +23052,7 @@ window.OFFLINE_CARDS = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
       "note": ""
     },
     {
@@ -23340,7 +23088,7 @@ window.OFFLINE_CARDS = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
       "note": ""
     },
     {
@@ -23376,7 +23124,7 @@ window.OFFLINE_CARDS = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
       "note": ""
     },
     {
@@ -23412,7 +23160,7 @@ window.OFFLINE_CARDS = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ TQD:</span> เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
       "note": ""
     },
     {
@@ -23460,7 +23208,7 @@ window.OFFLINE_CARDS = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
       "note": ""
     },
     {
@@ -24768,7 +24516,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "",
+      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
       "answer": "<div class=\"fc-para\">▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-<b class=\"fc-kw-blue\">Formoterol</b>):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 1-2:</span> สูด Low-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 3:</span> สูด Low-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 4:</span> สูด Medium-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 5:</span> สูด High-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> (MART) + Add-on LAMA / Biologics</div></div>",
       "answerImage": "",
       "note": ""
@@ -24780,7 +24528,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "",
+      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
       "answer": "<div class=\"fc-para\">▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 1:</span> สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 2:</span> สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 3:</span> สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 4:</span> สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 5:</span> สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ ข้อกำหนดสำคัญ:</span> ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม</div>",
       "answerImage": "",
       "note": ""
@@ -25231,18 +24979,6 @@ window.OFFLINE_CARDS = {
     },
     {
       "id": "11. Pulmonary::59",
-      "itemNo": "57",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "กลไกการเกิด ARDS (Acute Respiratory Distress Syndrome) แบ่งเป็นกี่ระยะ และเหตุใดจึงเกิด Severe hypoxemia ที่ไม่ตอบสนองต่อ $\\text{O}_2$?",
-      "questionImage": "",
-      "answer": "Cytokine ทำลาย Alveolar-capillary membrane <span class=\"fc-arrow\">→</span> Capillary leak น้ำท่วมถุงลม (Non-cardiogenic pulmonary edema) + ทำลาย Surfactant ทำให้ถุงลมแฟบ <span class=\"fc-arrow\">→</span> เกิด Intrapulmonary shunt ($\\text{V/Q} = 0$) จึงไม่ดีขึ้นแม้เพิ่ม $\\text{FiO}_2$",
-      "answerImage": "",
-      "note": "Physiology / ARDS"
-    },
-    {
-      "id": "11. Pulmonary::60",
       "itemNo": "58",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25254,19 +24990,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::61",
-      "itemNo": "59",
-      "group": "11. Pulmonary",
-      "subTopic": "Guideline: ARDS (Thai 2569)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai ARDS 2569</span></div>เกณฑ์ความรุนแรงของ ARDS ตามระดับค่า $\\text{PaO}_2/\\text{FiO}_2$ (เมื่อ PEEP $\\geq 5\\text{ cmH}_2\\text{O}$) แบ่งอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mild ARDS:</span> $200 &lt; \\text{PaO}_2/\\text{FiO}_2 \\leq 300$ mmHg</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Moderate ARDS:</span> $100 &lt; \\text{PaO}_2/\\text{FiO}_2 \\leq 200$ mmHg</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Severe ARDS:</span> $\\text{PaO}_2/\\text{FiO}_2 \\leq 100$ mmHg</div></div>",
-      "answerImage": "",
-      "note": "Thai ARDS CPG 2569 (377)"
-    },
-    {
-      "id": "11. Pulmonary::62",
+      "id": "11. Pulmonary::60",
       "itemNo": "60",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: ARDS (Thai 2569)",
@@ -25278,19 +25002,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai ARDS CPG 2569 (377)"
     },
     {
-      "id": "11. Pulmonary::63",
-      "itemNo": "61",
-      "group": "11. Pulmonary",
-      "subTopic": "Guideline: ARDS (Thai 2569)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai ARDS 2569</span></div>การนอนคว่ำ (Prone positioning) และ Neuromuscular blockers มีข้อบ่งชี้ในผู้ป่วย ARDS ระดับใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Prone positioning:</span> แนะนำทำอย่างน้อย 12–16 ชม./วัน ใน Moderate-to-Severe ARDS ($\\text{PaO}_2/\\text{FiO}_2 &lt; 150$ mmHg)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">NMBA (Cisatracurium) และ Systemic Corticosteroids พิจารณาเฉพาะกรณี Severe ARDS / Early refractory hypoxemia</div></div>",
-      "answerImage": "",
-      "note": "Thai ARDS CPG 2569 (377)"
-    },
-    {
-      "id": "11. Pulmonary::64",
+      "id": "11. Pulmonary::61",
       "itemNo": "62",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: ARDS (Thai 2569)",
@@ -25302,19 +25014,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai ARDS CPG 2569 (377)"
     },
     {
-      "id": "11. Pulmonary::65",
-      "itemNo": "63",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "เกณฑ์ Spirometry ในการแยกลักษณะ Obstructive lung disease ออกจาก Restrictive lung disease ดูจากค่าใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Obstructive (Asthma, COPD):</span> ค่า $\\text{FEV}_1/\\text{FVC} &lt; 0.70$ (หรือ $&lt;$ LLN) หลังพ่นยาขยายหลอดลม</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Restrictive (Pulmonary fibrosis, กายวิภาคทรวงอก): FVC ลดลงมาก แต่สัดส่วน $\\text{FEV}_1/\\text{FVC}$ ปกติหรือสูง ($\\geq 0.70\\text{–}0.80$)</div></div>",
-      "answerImage": "",
-      "note": "Physiology"
-    },
-    {
-      "id": "11. Pulmonary::66",
+      "id": "11. Pulmonary::62",
       "itemNo": "64",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25326,19 +25026,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology / GINA"
     },
     {
-      "id": "11. Pulmonary::67",
-      "itemNo": "65",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "กลไกการอักเสบของหลอดลมในโรคหืด (Type 2 Airway Inflammation) เกี่ยวข้องกับเซลล์และ Cytokines ใดบ้าง?",
-      "questionImage": "",
-      "answer": "Allergen กระตุ้น $\\text{Th}_2$ และ ILC2 หลั่ง IL-4/IL-13 (กระตุ้น B-cell สร้าง IgE เกาะ Mast cell และเพิ่ม Goblet cell/iNOS/FeNO) และ IL-5 (กระตุ้น Eosinophils ทำลายเยื่อบุหลอดลมและเกิด Bronchial hyperresponsiveness)",
-      "answerImage": "",
-      "note": "Pathophysiology"
-    },
-    {
-      "id": "11. Pulmonary::68",
+      "id": "11. Pulmonary::63",
       "itemNo": "66",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25350,7 +25038,7 @@ window.OFFLINE_CARDS = {
       "note": "Pathophysiology"
     },
     {
-      "id": "11. Pulmonary::69",
+      "id": "11. Pulmonary::64",
       "itemNo": "67",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25362,7 +25050,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::70",
+      "id": "11. Pulmonary::65",
       "itemNo": "68",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25374,7 +25062,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::71",
+      "id": "11. Pulmonary::66",
       "itemNo": "69",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25386,7 +25074,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology / GOLD"
     },
     {
-      "id": "11. Pulmonary::72",
+      "id": "11. Pulmonary::67",
       "itemNo": "70",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25398,7 +25086,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::73",
+      "id": "11. Pulmonary::68",
       "itemNo": "71",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25410,7 +25098,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::74",
+      "id": "11. Pulmonary::69",
       "itemNo": "72",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -25422,7 +25110,7 @@ window.OFFLINE_CARDS = {
       "note": "Physiology / Biopharm"
     },
     {
-      "id": "11. Pulmonary::75",
+      "id": "11. Pulmonary::70",
       "itemNo": "73",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25434,7 +25122,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::76",
+      "id": "11. Pulmonary::71",
       "itemNo": "74",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25446,19 +25134,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::77",
-      "itemNo": "75",
-      "group": "11. Pulmonary",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-para\">เหตุใดจึง &#039;<b class=\"fc-kw-red\">ห้ามใช้</b> LABA เดี่ยว (Monotherapy) โดยไม่มี ICS&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ในผู้ป่วยโรคหืด (Asthma) แต่ใช้ใน COPD ได้?</div></div>",
-      "questionImage": "",
-      "answer": "ใน Asthma การใช้ LABA เดี่ยวเพิ่มความเสี่ยง Asthma-related death และ Severe exacerbations (จาก $\\beta_2$ downregulation และปิดบังอาการอักเสบที่แย่ลง) จึงต้องใช้คู่กับ ICS เสมอ ต่างจาก COPD ที่ใช้ LAMA/LABA เป็นยาหลัก",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "11. Pulmonary::78",
+      "id": "11. Pulmonary::72",
       "itemNo": "76",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25470,7 +25146,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::79",
+      "id": "11. Pulmonary::73",
       "itemNo": "77",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25482,7 +25158,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::80",
+      "id": "11. Pulmonary::74",
       "itemNo": "78",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25494,7 +25170,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::81",
+      "id": "11. Pulmonary::75",
       "itemNo": "79",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25506,19 +25182,19 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::82",
-      "itemNo": "80",
+      "id": "11. Pulmonary::76",
+      "itemNo": "76",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
-      "question": "Leukotriene Receptor Antagonist (Montelukast) และ 5-LO inhibitor (Zileuton) มีกลไกและ Black-box warning ใด?",
+      "question": "กลไกและตัวอย่างยา SAMA vs LAMA และข้อควรระวังเฉพาะเมื่อพ่น/พ่นละอองฝอยเข้าตาคืออะไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Montelukast:</span> ปิดกั้นตัวรับ CysLT1 (ลดหลอดลมตีบ/บวม) เด่นใน Exercise-induced, <b class=\"fc-kw-blue\">Aspirin</b>-exacerbated respiratory disease (AERD) และ Asthma + Allergic rhinitis</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\"><b class=\"fc-kw-red\">FDA Boxed Warning</b>:</span> Neuropsychiatric events (อารมณ์เปลี่ยนแปลง ฝันร้าย ซึมเศร้า ฆ่าตัวตาย <span class=\"fc-arrow\">→</span> แจ้งผู้ป่วย/ผู้ปกครองเฝ้าระวัง)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ปิดกั้น $M_3$ muscarinic receptors ลดหลอดลมตีบและเมือก</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">SAMA:</span> Ipratropium นาน 6 ชม.</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">LAMA:</span> Tiotropium, Umeclidinium, Glycopyrronium นาน 24 ชม.)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\">ADR:</span> ปากแห้ง (พบบ่อย), ปัสสาวะคั่งใน BPH, และหากพ่นละอองฝอยเข้าตาเสี่ยง Acute angle-closure glaucoma (ใช้ Mouthpiece แทน Mask ได้ยิ่งดี)</div></div>",
       "answerImage": "",
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::83",
+      "id": "11. Pulmonary::77",
       "itemNo": "81",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25530,7 +25206,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::84",
+      "id": "11. Pulmonary::78",
       "itemNo": "82",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25542,7 +25218,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::85",
+      "id": "11. Pulmonary::79",
       "itemNo": "83",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25554,7 +25230,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / GINA 2026"
     },
     {
-      "id": "11. Pulmonary::86",
+      "id": "11. Pulmonary::80",
       "itemNo": "84",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25566,7 +25242,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::87",
+      "id": "11. Pulmonary::81",
       "itemNo": "85",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25578,7 +25254,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Device"
     },
     {
-      "id": "11. Pulmonary::88",
+      "id": "11. Pulmonary::82",
       "itemNo": "86",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25590,7 +25266,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::89",
+      "id": "11. Pulmonary::83",
       "itemNo": "87",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25602,7 +25278,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology / Device"
     },
     {
-      "id": "11. Pulmonary::90",
+      "id": "11. Pulmonary::84",
       "itemNo": "88",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25614,7 +25290,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::91",
+      "id": "11. Pulmonary::85",
       "itemNo": "89",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25626,7 +25302,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::92",
+      "id": "11. Pulmonary::86",
       "itemNo": "90",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25638,7 +25314,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::93",
+      "id": "11. Pulmonary::87",
       "itemNo": "91",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25650,7 +25326,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::94",
+      "id": "11. Pulmonary::88",
       "itemNo": "92",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -25662,7 +25338,7 @@ window.OFFLINE_CARDS = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::95",
+      "id": "11. Pulmonary::89",
       "itemNo": "93",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25674,7 +25350,7 @@ window.OFFLINE_CARDS = {
       "note": "GINA 2026 (264) / Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::96",
+      "id": "11. Pulmonary::90",
       "itemNo": "94",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25686,7 +25362,7 @@ window.OFFLINE_CARDS = {
       "note": "GINA 2026 (264) / Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::97",
+      "id": "11. Pulmonary::91",
       "itemNo": "95",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25698,7 +25374,7 @@ window.OFFLINE_CARDS = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::98",
+      "id": "11. Pulmonary::92",
       "itemNo": "96",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25710,7 +25386,7 @@ window.OFFLINE_CARDS = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::99",
+      "id": "11. Pulmonary::93",
       "itemNo": "97",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25722,7 +25398,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::100",
+      "id": "11. Pulmonary::94",
       "itemNo": "98",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25734,7 +25410,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Asthma 2568 (003) / GINA 2026"
     },
     {
-      "id": "11. Pulmonary::101",
+      "id": "11. Pulmonary::95",
       "itemNo": "99",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25746,7 +25422,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::102",
+      "id": "11. Pulmonary::96",
       "itemNo": "100",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25758,7 +25434,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::103",
+      "id": "11. Pulmonary::97",
       "itemNo": "101",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25770,7 +25446,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::104",
+      "id": "11. Pulmonary::98",
       "itemNo": "102",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25782,7 +25458,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::105",
+      "id": "11. Pulmonary::99",
       "itemNo": "103",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25794,7 +25470,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 / Thai COPD (004)"
     },
     {
-      "id": "11. Pulmonary::106",
+      "id": "11. Pulmonary::100",
       "itemNo": "104",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25806,7 +25482,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::107",
+      "id": "11. Pulmonary::101",
       "itemNo": "105",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25818,7 +25494,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::108",
+      "id": "11. Pulmonary::102",
       "itemNo": "106",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25830,7 +25506,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::109",
+      "id": "11. Pulmonary::103",
       "itemNo": "107",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25842,7 +25518,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::110",
+      "id": "11. Pulmonary::104",
       "itemNo": "108",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -25854,7 +25530,7 @@ window.OFFLINE_CARDS = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::111",
+      "id": "11. Pulmonary::105",
       "itemNo": "109",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25866,7 +25542,7 @@ window.OFFLINE_CARDS = {
       "note": "Thai Nicotine Guideline (374/182)"
     },
     {
-      "id": "11. Pulmonary::112",
+      "id": "11. Pulmonary::106",
       "itemNo": "110",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25878,7 +25554,7 @@ window.OFFLINE_CARDS = {
       "note": "GOLD 2026 / Thai COPD (004)"
     },
     {
-      "id": "11. Pulmonary::113",
+      "id": "11. Pulmonary::107",
       "itemNo": "111",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -25890,7 +25566,7 @@ window.OFFLINE_CARDS = {
       "note": "BTS / ERS Bronchiectasis"
     },
     {
-      "id": "11. Pulmonary::114",
+      "id": "11. Pulmonary::108",
       "itemNo": "112",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -36850,7 +36526,7 @@ window.OFFLINE_CARDS = {
       "group": "3. Spectroscopy & Optics",
       "subTopic": "UV",
       "track": "Product",
-      "question": "<div class=\"fc-para\">Isosbestic point มีความสำคัญในการวิเคราะห์ด้านใดมากที่สุด? ก. หาค่า Molecular weight ของสาร</div><div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ค.</span><div class=\"fc-li-body\">หาค่า Limit of detection (LOD)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ง.</span><div class=\"fc-li-body\">หาค่า Refractive index ของตัวทำละลาย&quot;</div></div>",
+      "question": "<div class=\"fc-para\">Isosbestic point มีความสำคัญในการวิเคราะห์ด้านใดมากที่สุด?</div><div class=\"fc-li\"><span class=\"fc-num-pill\">ก.</span><div class=\"fc-li-body\">หาค่า Molecular weight ของสาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ค.</span><div class=\"fc-li-body\">หาค่า Limit of detection (LOD)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ง.</span><div class=\"fc-li-body\">หาค่า Refractive index ของตัวทำละลาย&quot;</div></div>",
       "questionImage": "",
       "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div>",
       "answerImage": "",
@@ -36935,7 +36611,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -36947,7 +36623,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -36959,7 +36635,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -36971,7 +36647,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -36983,7 +36659,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -36995,7 +36671,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -37007,7 +36683,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -37019,7 +36695,7 @@ window.OFFLINE_CARDS = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -37225,7 +36901,7 @@ window.OFFLINE_CARDS = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">สมการ Specific Rotation:</span> $[\\alpha]^T_\\lambda = \\frac{\\alpha}{l \\times c}$</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$\\alpha$ = observed rotation (องศา)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$l$ = ความยาวหลอด (dm, decimeter = 10 cm)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$c$ = ความเข้มข้น (g/mL หรือ g/100 mL ถ้าใช้สูตร $\\frac{100 \\times \\alpha}{l \\times c}$)</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
       "note": ""
     },
     {
@@ -41570,18 +41246,6 @@ window.OFFLINE_CARDS = {
     },
     {
       "id": "7. Liquid & Semisolids::14",
-      "itemNo": "4",
-      "group": "7. Liquid & Semisolids",
-      "subTopic": "suspension",
-      "track": "Product",
-      "question": "ระบบ deflocculated และ flocculated ต่างกันอย่างไรในด้านอัตราการตกตะกอน ลักษณะตะกอน และน้ำใสด้านบน?",
-      "questionImage": "",
-      "answer": "ระบบ deflocculated และ flocculated ต่างกันอย่างไรในด้านอัตราการตกตะกอน ลักษณะตะกอน และน้ำใสด้านบน?",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "7. Liquid & Semisolids::15",
       "itemNo": "5",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -41593,7 +41257,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::16",
+      "id": "7. Liquid & Semisolids::15",
       "itemNo": "6",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -41605,7 +41269,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::17",
+      "id": "7. Liquid & Semisolids::16",
       "itemNo": "7",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -41617,7 +41281,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::18",
+      "id": "7. Liquid & Semisolids::17",
       "itemNo": "8",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -41629,8 +41293,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::34",
-      "itemNo": "17",
+      "id": "7. Liquid & Semisolids::33",
+      "itemNo": "16",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41641,20 +41305,20 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::35",
-      "itemNo": "18",
+      "id": "7. Liquid & Semisolids::34",
+      "itemNo": "17",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "กฎของแบนครอฟต์ (Bancroft’s Rule) กล่าวไว้อย่างไร และนำไปใช้อย่างไร?",
+      "question": "นิยามของ Emulsion ทางเภสัชกรรมคืออะไร และมีองค์ประกอบหลักกี่ส่วน?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ กฎของแบนครอฟต์ (Bancroft’s Rule):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">&quot;เฟสที่สารทำอิมัลชัน (Emulsifier) ละลายได้ดีกว่า จะกลายเป็น External phase (Continuous phase) เสมอ&quot;</div></div><div class=\"fc-para\">▶ การนำไปประยุกต์ใช้:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">สารทำอิมัลชันที่ชอบน้ำ (Hydrophilic, ละลายในน้ำได้ดีกว่า, HLB สูง) ➔ จะได้ O/W emulsion</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">สารทำอิมัลชันที่ชอบน้ำมัน (Lipophilic, ละลายในน้ำมันได้ดีกว่า, HLB ต่ำ) ➔ จะได้ W/O emulsion</div></div>",
+      "answer": "<div class=\"fc-para\">▶ นิยามของ Emulsion:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ระบบกระจายตัวของของเหลว 2 ชนิดที่ไม่ผสมกัน (Immiscible liquids)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ของเหลวหนึ่งแตกกระจายเป็นหยดเล็กๆ (Dispersed phase / Internal phase) ในของเหลวอีกชนิดหนึ่ง (Continuous phase / External phase)</div></div><div class=\"fc-para\">▶ องค์ประกอบหลัก 3 ส่วน:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เฟสน้ำมัน (Oil phase):</span> Oils, fats, waxes, nonpolar actives</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เฟสน้ำ (Water phase):</span> Water, hydrophilic actives, preservatives</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">สารทำอิมัลชัน (Emulsifier / Emulsifying agent): ตัวประสานรอยต่อระหว่าง 2 เฟส</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::36",
-      "itemNo": "19",
+      "id": "7. Liquid & Semisolids::35",
+      "itemNo": "18",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41665,8 +41329,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::37",
-      "itemNo": "20",
+      "id": "7. Liquid & Semisolids::36",
+      "itemNo": "19",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41677,8 +41341,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::38",
-      "itemNo": "21",
+      "id": "7. Liquid & Semisolids::37",
+      "itemNo": "20",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41689,14 +41353,26 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::39",
-      "itemNo": "22",
+      "id": "7. Liquid & Semisolids::38",
+      "itemNo": "21",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
       "question": "[11] เปรียบเทียบข้อดี-ข้อจำกัดระหว่าง Acacia และ Tragacanth ในตำรับอิมัลชัน?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ 1. Acacia</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อดี:</span> สารทำอิมัลชันแท้ที่ดีที่สุดสำหรับยาน้ำรับประทาน รสชาติดี ปลอดภัย ไม่เป็นพิษ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อจำกัด:</span> ความหนืดต่ำมาก เกิด Creaming ได้ง่าย และเหนียวเหนอะหนะจึงไม่นิยมใช้ในยาทาภายนอก</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">Tragacanth:</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อดี:</span> ให้ความหนืดสูงกว่า Acacia ประมาณ 10 เท่า ใช้ได้ทั้งยาน้ำรับประทานและยาทาภายนอก นิยมใช้เป็น Secondary EA ร่วมกับ Acacia เพื่อป้องกัน Creaming</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อจำกัด:</span> หากใช้เดี่ยวๆ จะได้หยดอิมัลชันที่ค่อนข้างหยาบ</div></div>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::39",
+      "itemNo": "22",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "emulsion",
+      "track": "Product",
+      "question": "[12] Cellulose Derivatives (MC, Na CMC, HPMC) มีจุดเด่นเหนือกว่า Natural Gums อย่างไร?",
+      "questionImage": "",
+      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -41708,7 +41384,7 @@ window.OFFLINE_CARDS = {
       "track": "Product",
       "question": "[12] Cellulose Derivatives (MC, Na CMC, HPMC) มีจุดเด่นเหนือกว่า Natural Gums อย่างไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
+      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -41718,9 +41394,9 @@ window.OFFLINE_CARDS = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[14] Phospholipids (Lecithin) มีคุณสมบัติเด่นอย่างไร และทำไมจึงเป็นสารหลักใน IV Fat Emulsion?",
+      "question": "[15] Pickering Emulsion คืออะไร มีสารตัวอย่างอะไรบ้าง และชนิดของอิมัลชันขึ้นกับอะไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ คุณสมบัติเด่นของ Lecithin (Phosphatidylcholine):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารจากธรรมชาติ สกัดได้จากไข่แดง (Egg yolk) หรือถั่วเหลือง (Soybean)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารลดแรงตึงผิวชนิด Amphoteric (Zwitterion) มีทั้งขั้วบวกและลบในโมเลกุล ปลอดภัย ไม่ระคายเคือง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ย่อยสลายได้ทางชีวภาพ (Biodegradable) และร่างกายนำไปเผาผลาญในกระบวนการทางสรีรวิทยาได้ตามปกติ</div></div><div class=\"fc-para\">▶ เหตุผลที่ได้รับเลือกในยาฉีดทางหลอดเลือดดำ (IV Fat Emulsion):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารทำอิมัลชันที่ผ่านการรับรองจาก US FDA ให้ใช้ฉีดเข้าหลอดเลือดดำได้</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ให้หยดไขมันขนาดเล็กสม่ำเสมอ (&lt; 0.5 ไมโครเมตร) ไม่ทำให้เม็ดเลือดแตก (Non-hemolytic)</div></div>",
+      "answer": "<div class=\"fc-para\">▶ Pickering Emulsion:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">อิมัลชันที่ทำให้คงตัวด้วย &quot;ผงของแข็งขนาดเล็กละเอียดมาก&quot</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">(Finely divided solids) โดยไม่มีสารลดแรงตึงผิว (Surfactant-free emulsion)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">กลไก:</span> ผงของแข็งไปเรียงตัวที่ผิวประจัน กลายเป็น Mechanical barrier แข็งแกร่งขวางการรวมตัว</div></div><div class=\"fc-para\">▶ ชนิดของอิมัลชันขึ้นกับมุมสัมผัส (Contact angle: θ):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ผงของแข็งที่ชอบน้ำ (Hydrophilic, มุมสัมผัส θ &lt; 90°) ➔ ให้ O/W emulsion</div></div><div class=\"fc-para\"><span class=\"fc-lbl-blue\">✦ ตัวอย่าง:</span> Magnesium hydroxide, Aluminum hydroxide, Bentonite, Veegum, Kaolin</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ผงของแข็งที่ชอบน้ำมัน (Lipophilic, มุมสัมผัส θ &gt; 90°) ➔ ให้ W/O emulsion</div></div><div class=\"fc-para\"><span class=\"fc-lbl-blue\">✦ ตัวอย่าง:</span> Carbon black, Talc, Hydrophobic silica</div>",
       "answerImage": "",
       "note": ""
     },
@@ -41742,9 +41418,9 @@ window.OFFLINE_CARDS = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[16] เปรียบเทียบสบู่โลหะประจุเดี่ยว (Monovalent soaps) กับสบู่โลหะประจุคู่ (Polyvalent soaps)?",
+      "question": "[17] Non-ionic Surfactants กลุ่ม Spans และ Tweens ต่างกันอย่างไรทั้งชื่อเคมีและชนิดอิมัลชันที่ได้?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ 1. Monovalent Soaps (สบู่ประจุเดี่ยว):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เกิดจากกรดไขมันทำปฏิกิริยากับเบสประจุเดี่ยว (Na+, K+, Triethanolamine [TEA]) เช่น Sodium stearate, Potassium oleate</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsion (เนื่องจากชอบน้ำมากกว่า)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ล้างน้ำออกง่าย pH เป็นด่าง ไม่ทนต่อกรด</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">Polyvalent / Metallic Soaps (สบู่ประจุคู่หรือหลายประจุ):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เกิดจากกรดไขมันทำปฏิกิริยากับเบสประจุคู่ (Ca2+, Mg2+, Zn2+, Al3+) เช่น Calcium oleate, Zinc stearate</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsion (เนื่องจากชอบน้ำมันมากกว่า)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ทนน้ำ ไม่ลอกหลุดง่าย นิยมในยาทาแผลไฟไหม้ ครีมกันน้ำ (Water-resistant creams)</div></div>",
+      "answer": "<div class=\"fc-para\">▶ 1. กลุ่ม Spans (Sorbitan Fatty Acid Esters):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำมัน (Lipophilic), ค่า HLB ต่ำ (1.8 - 8.6)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsifier (เช่น Span 20, Span 60, Span 80)</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">กลุ่ม Tweens / Polysorbates (Polyoxyethylene Sorbitan Esters):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำ (Hydrophilic), ค่า HLB สูง (9.6 - 16.7)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsifier (เช่น Tween 20, Tween 60, Tween 80)</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อดีร่วมกัน:</span> ปลอดภัย ไม่ระคายเคือง ไม่แตกตัวเป็นไอออน ทนต่อการเปลี่ยนแปลง pH และเกลือได้ดีเยี่ยม</div>",
       "answerImage": "",
       "note": ""
     },
@@ -41754,9 +41430,9 @@ window.OFFLINE_CARDS = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[17] Non-ionic Surfactants กลุ่ม Spans และ Tweens ต่างกันอย่างไรทั้งชื่อเคมีและชนิดอิมัลชันที่ได้?",
+      "question": "[21] เหตุใดการใช้ Mixed Emulsifiers (เช่น Tween คู่กับ Span) จึงให้ผลดีกว่าการใช้ Surfactant เดี่ยว?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ 1. กลุ่ม Spans (Sorbitan Fatty Acid Esters):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำมัน (Lipophilic), ค่า HLB ต่ำ (1.8 - 8.6)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsifier (เช่น Span 20, Span 60, Span 80)</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">กลุ่ม Tweens / Polysorbates (Polyoxyethylene Sorbitan Esters):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำ (Hydrophilic), ค่า HLB สูง (9.6 - 16.7)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsifier (เช่น Tween 20, Tween 60, Tween 80)</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อดีร่วมกัน:</span> ปลอดภัย ไม่ระคายเคือง ไม่แตกตัวเป็นไอออน ทนต่อการเปลี่ยนแปลง pH และเกลือได้ดีเยี่ยม</div>",
+      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -41768,7 +41444,7 @@ window.OFFLINE_CARDS = {
       "track": "Product",
       "question": "[21] เหตุใดการใช้ Mixed Emulsifiers (เช่น Tween คู่กับ Span) จึงให้ผลดีกว่าการใช้ Surfactant เดี่ยว?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -41780,7 +41456,7 @@ window.OFFLINE_CARDS = {
       "track": "Product",
       "question": "<span class=\"fc-lbl-slate\">[23] สัดส่วน Primary Emulsion (Oil :</span> Water : Gum) ของน้ำมันประเภท Fixed oil, Mineral oil และ Volatile oil คือเท่าใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ สัดส่วนทองคำ Primary Emulsion (น้ำมัน :</span> น้ำ : กัม):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. Fixed Vegetable Oils (เช่น Castor oil, Almond oil, Cod liver oil): 4 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mineral Oil (Liquid Paraffin):</span> 3 : 2 : 1 หรือ 4 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Volatile Oils / Essential Oils (เช่น Peppermint oil, Turpentine oil): 2 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Oleoresin:</span> 1 : 2 : 1</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อสังเกต:</span> ปริมาณ Gum จะแปรผันตามพื้นที่ผิวและความยากง่ายในการกระจายตัวของน้ำมัน ยิ่งน้ำมันหนืดต่ำหรือระเหยง่ายต้องใช้กัมสัดส่วนสูงขึ้น</div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ สัดส่วนทองคำ Primary Emulsion (น้ำมัน :</span> น้ำ : กัม):</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Fixed Vegetable Oils (เช่น Castor oil, Almond oil, Cod liver oil): 4 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mineral Oil (Liquid Paraffin):</span> 3 : 2 : 1 หรือ 4 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Volatile Oils / Essential Oils (เช่น Peppermint oil, Turpentine oil): 2 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Oleoresin:</span> 1 : 2 : 1</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อสังเกต:</span> ปริมาณ Gum จะแปรผันตามพื้นที่ผิวและความยากง่ายในการกระจายตัวของน้ำมัน ยิ่งน้ำมันหนืดต่ำหรือระเหยง่ายต้องใช้กัมสัดส่วนสูงขึ้น</div>",
       "answerImage": "",
       "note": ""
     },
@@ -41792,7 +41468,7 @@ window.OFFLINE_CARDS = {
       "track": "Product",
       "question": "[24] อธิบายขั้นตอนและเทคนิคสำคัญของ Dry Gum Method (Continental Method)?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Dry Gum Method:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. ใช้โกรกและสากที่ แห้งสนิท 100% บดผสมผง Acacia กับ น้ำมัน ทั้งหมดในโกรกจนผงกระจายตัวทั่ว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">เติมน้ำส่วน Primary Emulsion ทั้งหมดในคราวเดียว (รวดเดียว ห้ามแบ่งเติม)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">บดอย่างเร็ว แรง และสม่ำเสมอใน ทิศทางเดียวตลอด ด้วยแรงเหวี่ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">สังเกตเมื่อเกิด Primary Emulsion สมบูรณ์:</div></div><div class=\"fc-para\">✦ เกิดเสียงดังคลิก/เปรี๊ยะ (Clicking sound) ชัดเจน</div><div class=\"fc-para\">✦ เนื้อตำรับข้นเหนียวและเปลี่ยนเป็นสีขาวขุ่นทึบ</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">เติมสารอื่นๆ ที่ละลายน้ำหรือเจือจางน้ำแล้วลงไปทีละน้อย บดปรับปริมาตรจนครบ</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Dry Gum Method:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ใช้โกรกและสากที่ แห้งสนิท 100% บดผสมผง Acacia กับ น้ำมัน ทั้งหมดในโกรกจนผงกระจายตัวทั่ว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">เติมน้ำส่วน Primary Emulsion ทั้งหมดในคราวเดียว (รวดเดียว ห้ามแบ่งเติม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">บดอย่างเร็ว แรง และสม่ำเสมอใน ทิศทางเดียวตลอด ด้วยแรงเหวี่ยง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">สังเกตเมื่อเกิด Primary Emulsion สมบูรณ์:</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">✦ เกิดเสียงดังคลิก/เปรี๊ยะ (Clicking sound) ชัดเจน</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">✦ เนื้อตำรับข้นเหนียวและเปลี่ยนเป็นสีขาวขุ่นทึบ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">เติมสารอื่นๆ ที่ละลายน้ำหรือเจือจางน้ำแล้วลงไปทีละน้อย บดปรับปริมาตรจนครบ</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -41802,27 +41478,15 @@ window.OFFLINE_CARDS = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[25] อธิบายขั้นตอน Wet Gum Method (English Method) และปรากฏการณ์ &quot;Ropy&quot; พร้อมวิธีแก้ไข?",
+      "question": "[25] อธิบายขั้นตอน Wet Gum Method และปรากฏการณ์ &quot;Ropy&quot; พร้อมวิธีแก้ไข?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Wet Gum Method:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. บดผง Acacia กับน้ำส่วน Primary Emulsion จนได้เนื้อ Mucilage เนียนพองตัวเต็มที่</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ค่อยๆ รินน้ำมันลงตรงกลาง ทีละน้อย (Portion-wise) บดให้เข้ากันเป็นเนื้อเดียวก่อนเติมส่วนต่อไป</div></div><div class=\"fc-para\">▶ ปรากฏการณ์ &quot;Ropy&quot</div><div class=\"fc-para\">(ข้อสอบออกบ่อย):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ลักษณะ:</span> อิมัลชันข้นเหนียวจัด เนื้อขาดๆ หรือผิวด้าน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สาเหตุ:</span> หยดน้ำมันแตกตัวละเอียดมากจนพื้นที่ผิวสูงเกินไป ทำให้อิมัลชันขาดน้ำหล่อเลี้ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">วิธีแก้ไข:</span> หยุดบดทันที ➔ เติมน้ำลงไปเล็กน้อย (2-3 หยด) แล้วบดต่อ เนื้ออิมัลชันจะกลับมาเนียนนุ่มทันที</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Wet Gum Method:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">บดผง Acacia กับน้ำส่วน Primary Emulsion จนได้เนื้อ Mucilage เนียนพองตัวเต็มที่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ค่อยๆ รินน้ำมันลงตรงกลาง ทีละน้อย (Portion-wise) บดให้เข้ากันเป็นเนื้อเดียวก่อนเติมส่วนต่อไป</div></div><div class=\"fc-para\">▶ ปรากฏการณ์ &quot;Ropy&quot;</div><div class=\"fc-para\">(ข้อสอบออกบ่อย):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ลักษณะ:</span> อิมัลชันข้นเหนียวจัด เนื้อขาดๆ หรือผิวด้าน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สาเหตุ:</span> หยดน้ำมันแตกตัวละเอียดมากจนพื้นที่ผิวสูงเกินไป ทำให้อิมัลชันขาดน้ำหล่อเลี้ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">วิธีแก้ไข:</span> หยุดบดทันที ➔ เติมน้ำลงไปเล็กน้อย (2-3 หยด) แล้วบดต่อ เนื้ออิมัลชันจะกลับมาเนียนนุ่มทันที</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
       "id": "7. Liquid & Semisolids::49",
       "itemNo": "32",
-      "group": "7. Liquid & Semisolids",
-      "subTopic": "emulsion",
-      "track": "Product",
-      "question": "[30] Creaming คืออะไร มีกี่แบบ และแตกต่างจาก Coalescence อย่างไรในแง่การคืนสภาพ?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ Creaming:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">การเคลื่อนที่แยกชั้นของหยดเฟสภายในตามแรงโน้มถ่วง (ความหนาแน่นต่างกัน)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. Upward Creaming:</span> หยดน้ำมันลอยขึ้นด้านบน (พบบ่อยใน O/W เพราะน้ำมันเบากว่าน้ำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Downward Creaming (Sedimentation):</span> หยดจมลงด้านล่าง (พบบ่อยใน W/O หรือน้ำมันหนักกว่าน้ำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">การคืนสภาพ:</span> ผันกลับได้ (Reversible) โดยการเขย่าขวดเบาๆ เพราะฟิล์มหุ้มหยดยังคงสมบูรณ์</div></div><div class=\"fc-para\">▶ จุดต่างจาก Coalescence / Breaking:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">Coalescence ฟิล์ม interfacial แตกทำลาย หยดน้ำมันหลอมรวมเป็นเนื้อเดียวกันอย่างถาวร ผันกลับไม่ได้ (Irreversible) เขย่าอย่างไรก็ไม่รวมตัว ต้องทิ้งตำรับ</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "7. Liquid & Semisolids::50",
-      "itemNo": "33",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41833,8 +41497,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::51",
-      "itemNo": "34",
+      "id": "7. Liquid & Semisolids::50",
+      "itemNo": "33",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41845,8 +41509,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::52",
-      "itemNo": "35",
+      "id": "7. Liquid & Semisolids::51",
+      "itemNo": "34",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41857,8 +41521,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::53",
-      "itemNo": "36",
+      "id": "7. Liquid & Semisolids::52",
+      "itemNo": "35",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41869,8 +41533,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::54",
-      "itemNo": "37",
+      "id": "7. Liquid & Semisolids::53",
+      "itemNo": "36",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41881,8 +41545,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::55",
-      "itemNo": "38",
+      "id": "7. Liquid & Semisolids::54",
+      "itemNo": "37",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41893,8 +41557,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::56",
-      "itemNo": "39",
+      "id": "7. Liquid & Semisolids::55",
+      "itemNo": "38",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41905,8 +41569,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::57",
-      "itemNo": "40",
+      "id": "7. Liquid & Semisolids::56",
+      "itemNo": "39",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -41917,8 +41581,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::58",
-      "itemNo": "41",
+      "id": "7. Liquid & Semisolids::57",
+      "itemNo": "40",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -41929,8 +41593,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::59",
-      "itemNo": "42",
+      "id": "7. Liquid & Semisolids::58",
+      "itemNo": "41",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -41941,8 +41605,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::60",
-      "itemNo": "43",
+      "id": "7. Liquid & Semisolids::59",
+      "itemNo": "42",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -41953,8 +41617,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::61",
-      "itemNo": "44",
+      "id": "7. Liquid & Semisolids::60",
+      "itemNo": "43",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -41965,8 +41629,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::62",
-      "itemNo": "45",
+      "id": "7. Liquid & Semisolids::61",
+      "itemNo": "44",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -41977,8 +41641,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::63",
-      "itemNo": "46",
+      "id": "7. Liquid & Semisolids::62",
+      "itemNo": "45",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -41989,8 +41653,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::64",
-      "itemNo": "47",
+      "id": "7. Liquid & Semisolids::63",
+      "itemNo": "46",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42001,8 +41665,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::65",
-      "itemNo": "48",
+      "id": "7. Liquid & Semisolids::64",
+      "itemNo": "47",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42013,8 +41677,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::66",
-      "itemNo": "49",
+      "id": "7. Liquid & Semisolids::65",
+      "itemNo": "48",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42025,8 +41689,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::67",
-      "itemNo": "50",
+      "id": "7. Liquid & Semisolids::66",
+      "itemNo": "49",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42037,8 +41701,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::68",
-      "itemNo": "51",
+      "id": "7. Liquid & Semisolids::67",
+      "itemNo": "50",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42049,8 +41713,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::69",
-      "itemNo": "52",
+      "id": "7. Liquid & Semisolids::68",
+      "itemNo": "51",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42061,8 +41725,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::70",
-      "itemNo": "53",
+      "id": "7. Liquid & Semisolids::69",
+      "itemNo": "52",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42073,8 +41737,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::71",
-      "itemNo": "54",
+      "id": "7. Liquid & Semisolids::70",
+      "itemNo": "53",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42085,8 +41749,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::72",
-      "itemNo": "55",
+      "id": "7. Liquid & Semisolids::71",
+      "itemNo": "54",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42097,8 +41761,8 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::73",
-      "itemNo": "56",
+      "id": "7. Liquid & Semisolids::72",
+      "itemNo": "55",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -42109,7 +41773,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::74",
+      "id": "7. Liquid & Semisolids::73",
       "itemNo": "72",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42121,7 +41785,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::75",
+      "id": "7. Liquid & Semisolids::74",
       "itemNo": "73",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42133,7 +41797,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::76",
+      "id": "7. Liquid & Semisolids::75",
       "itemNo": "74",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42145,7 +41809,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::77",
+      "id": "7. Liquid & Semisolids::76",
       "itemNo": "75",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42157,7 +41821,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::78",
+      "id": "7. Liquid & Semisolids::77",
       "itemNo": "76",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42169,7 +41833,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::79",
+      "id": "7. Liquid & Semisolids::78",
       "itemNo": "77",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42181,7 +41845,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::80",
+      "id": "7. Liquid & Semisolids::79",
       "itemNo": "78",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42193,7 +41857,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::81",
+      "id": "7. Liquid & Semisolids::80",
       "itemNo": "79",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42205,7 +41869,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::82",
+      "id": "7. Liquid & Semisolids::81",
       "itemNo": "80",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42217,7 +41881,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::83",
+      "id": "7. Liquid & Semisolids::82",
       "itemNo": "81",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42229,7 +41893,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::84",
+      "id": "7. Liquid & Semisolids::83",
       "itemNo": "82",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42241,7 +41905,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::85",
+      "id": "7. Liquid & Semisolids::84",
       "itemNo": "83",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42253,7 +41917,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::86",
+      "id": "7. Liquid & Semisolids::85",
       "itemNo": "84",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42265,7 +41929,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::87",
+      "id": "7. Liquid & Semisolids::86",
       "itemNo": "85",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42277,7 +41941,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::88",
+      "id": "7. Liquid & Semisolids::87",
       "itemNo": "86",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42289,7 +41953,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::89",
+      "id": "7. Liquid & Semisolids::88",
       "itemNo": "87",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42301,7 +41965,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::90",
+      "id": "7. Liquid & Semisolids::89",
       "itemNo": "88",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42313,7 +41977,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::91",
+      "id": "7. Liquid & Semisolids::90",
       "itemNo": "89",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42325,7 +41989,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::92",
+      "id": "7. Liquid & Semisolids::91",
       "itemNo": "90",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42337,7 +42001,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::93",
+      "id": "7. Liquid & Semisolids::92",
       "itemNo": "91",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42349,7 +42013,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::94",
+      "id": "7. Liquid & Semisolids::93",
       "itemNo": "92",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42361,7 +42025,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::95",
+      "id": "7. Liquid & Semisolids::94",
       "itemNo": "93",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42373,7 +42037,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::96",
+      "id": "7. Liquid & Semisolids::95",
       "itemNo": "94",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42385,7 +42049,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::97",
+      "id": "7. Liquid & Semisolids::96",
       "itemNo": "95",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42397,7 +42061,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::98",
+      "id": "7. Liquid & Semisolids::97",
       "itemNo": "96",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42409,7 +42073,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::99",
+      "id": "7. Liquid & Semisolids::98",
       "itemNo": "97",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42421,7 +42085,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::100",
+      "id": "7. Liquid & Semisolids::99",
       "itemNo": "98",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42433,7 +42097,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::101",
+      "id": "7. Liquid & Semisolids::100",
       "itemNo": "99",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42445,7 +42109,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::102",
+      "id": "7. Liquid & Semisolids::101",
       "itemNo": "100",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42457,7 +42121,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::103",
+      "id": "7. Liquid & Semisolids::102",
       "itemNo": "101",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42469,7 +42133,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::104",
+      "id": "7. Liquid & Semisolids::103",
       "itemNo": "102",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42481,7 +42145,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::105",
+      "id": "7. Liquid & Semisolids::104",
       "itemNo": "103",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42493,7 +42157,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::106",
+      "id": "7. Liquid & Semisolids::105",
       "itemNo": "104",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42505,7 +42169,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::107",
+      "id": "7. Liquid & Semisolids::106",
       "itemNo": "105",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42517,7 +42181,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::108",
+      "id": "7. Liquid & Semisolids::107",
       "itemNo": "106",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42529,7 +42193,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::109",
+      "id": "7. Liquid & Semisolids::108",
       "itemNo": "107",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42541,7 +42205,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::110",
+      "id": "7. Liquid & Semisolids::109",
       "itemNo": "108",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42553,7 +42217,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::111",
+      "id": "7. Liquid & Semisolids::110",
       "itemNo": "109",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42565,7 +42229,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::112",
+      "id": "7. Liquid & Semisolids::111",
       "itemNo": "110",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42577,7 +42241,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::113",
+      "id": "7. Liquid & Semisolids::112",
       "itemNo": "111",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42589,7 +42253,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::114",
+      "id": "7. Liquid & Semisolids::113",
       "itemNo": "112",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42601,7 +42265,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::115",
+      "id": "7. Liquid & Semisolids::114",
       "itemNo": "113",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42613,7 +42277,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::116",
+      "id": "7. Liquid & Semisolids::115",
       "itemNo": "114",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42625,7 +42289,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::117",
+      "id": "7. Liquid & Semisolids::116",
       "itemNo": "115",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42637,7 +42301,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::118",
+      "id": "7. Liquid & Semisolids::117",
       "itemNo": "116",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42649,7 +42313,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::119",
+      "id": "7. Liquid & Semisolids::118",
       "itemNo": "117",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42661,7 +42325,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::120",
+      "id": "7. Liquid & Semisolids::119",
       "itemNo": "118",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42673,7 +42337,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::121",
+      "id": "7. Liquid & Semisolids::120",
       "itemNo": "119",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42685,7 +42349,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::122",
+      "id": "7. Liquid & Semisolids::121",
       "itemNo": "120",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42697,7 +42361,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::123",
+      "id": "7. Liquid & Semisolids::122",
       "itemNo": "121",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42709,7 +42373,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::124",
+      "id": "7. Liquid & Semisolids::123",
       "itemNo": "122",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42721,7 +42385,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::125",
+      "id": "7. Liquid & Semisolids::124",
       "itemNo": "123",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -42733,7 +42397,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::126",
+      "id": "7. Liquid & Semisolids::125",
       "itemNo": "124",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42745,7 +42409,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::127",
+      "id": "7. Liquid & Semisolids::126",
       "itemNo": "125",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -42757,7 +42421,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::128",
+      "id": "7. Liquid & Semisolids::127",
       "itemNo": "126",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42769,7 +42433,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::129",
+      "id": "7. Liquid & Semisolids::128",
       "itemNo": "127",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -42781,7 +42445,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::130",
+      "id": "7. Liquid & Semisolids::129",
       "itemNo": "128",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42793,7 +42457,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::131",
+      "id": "7. Liquid & Semisolids::130",
       "itemNo": "129",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -42805,7 +42469,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::132",
+      "id": "7. Liquid & Semisolids::131",
       "itemNo": "130",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42817,7 +42481,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::133",
+      "id": "7. Liquid & Semisolids::132",
       "itemNo": "131",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42829,7 +42493,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::134",
+      "id": "7. Liquid & Semisolids::133",
       "itemNo": "132",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42841,7 +42505,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::135",
+      "id": "7. Liquid & Semisolids::134",
       "itemNo": "133",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -42853,7 +42517,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::136",
+      "id": "7. Liquid & Semisolids::135",
       "itemNo": "134",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -43962,18 +43626,6 @@ window.OFFLINE_CARDS = {
     },
     {
       "id": "9. Sterile & Special Forms::5",
-      "itemNo": "3",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "HEPA Filter ที่ใช้ในห้องสะอาดปราศจากเชื้อมีประสิทธิภาพในการกรองอนุภาคขนาด $0.3\\ \\mu\\text{m}$ อย่างน้อยกี่เปอร์เซ็นต์?",
-      "questionImage": "",
-      "answer": "อย่างน้อย $99.97\\%$ ของอนุภาคขนาด $0.3\\ \\mu\\text{m}$ (Most Penetrating Particle Size)",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::6",
       "itemNo": "4",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -43985,7 +43637,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::7",
+      "id": "9. Sterile & Special Forms::6",
       "itemNo": "5",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -43997,19 +43649,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::8",
-      "itemNo": "6",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "การทดสอบความเร็วลม (Airflow velocity) และ Air changes per hour (ACH) ใน Grade A ควรเป็นเท่าใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Unidirectional airflow (Grade A):</span> ความเร็วลม $0.36 - 0.54\\text{ m/s}$ (มาตรฐานทั่วไป $\\sim 0.45\\text{ m/s}$)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ISO Class 7 (Grade B/C) ต้องมี Air changes $\\geq 20 - 30$ ครั้ง/ชั่วโมง</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::9",
+      "id": "9. Sterile & Special Forms::7",
       "itemNo": "7",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44021,7 +43661,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::10",
+      "id": "9. Sterile & Special Forms::8",
       "itemNo": "8",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44033,7 +43673,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::11",
+      "id": "9. Sterile & Special Forms::9",
       "itemNo": "9",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44045,7 +43685,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::12",
+      "id": "9. Sterile & Special Forms::10",
       "itemNo": "10",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44057,7 +43697,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::13",
+      "id": "9. Sterile & Special Forms::11",
       "itemNo": "11",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44069,7 +43709,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::14",
+      "id": "9. Sterile & Special Forms::12",
       "itemNo": "12",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44081,7 +43721,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::15",
+      "id": "9. Sterile & Special Forms::13",
       "itemNo": "13",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44093,7 +43733,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::16",
+      "id": "9. Sterile & Special Forms::14",
       "itemNo": "14",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44105,19 +43745,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::17",
-      "itemNo": "15",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.2 Autoclave & Sterilization",
-      "track": "Product",
-      "question": "Biological Indicator (BI) ที่ใช้ตรวจสอบแต่ละวิธีฆ่าเชื้อคือเชื้อใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Moist heat (Autoclave) &amp</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">H2O2:</span> Geobacillus stearothermophilus</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Dry heat &amp</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ethylene oxide (EtO):</span> Bacillus atrophaeus (เดิม B. subtilis)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Radiation (Gamma):</span> Bacillus pumilus</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::18",
+      "id": "9. Sterile & Special Forms::15",
       "itemNo": "16",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44129,7 +43757,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::19",
+      "id": "9. Sterile & Special Forms::16",
       "itemNo": "17",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44141,7 +43769,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::20",
+      "id": "9. Sterile & Special Forms::17",
       "itemNo": "18",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44153,7 +43781,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::21",
+      "id": "9. Sterile & Special Forms::18",
       "itemNo": "19",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44165,7 +43793,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::22",
+      "id": "9. Sterile & Special Forms::19",
       "itemNo": "20",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44177,7 +43805,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::23",
+      "id": "9. Sterile & Special Forms::20",
       "itemNo": "21",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44189,7 +43817,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::24",
+      "id": "9. Sterile & Special Forms::21",
       "itemNo": "22",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44201,7 +43829,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::25",
+      "id": "9. Sterile & Special Forms::22",
       "itemNo": "23",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44213,7 +43841,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::26",
+      "id": "9. Sterile & Special Forms::23",
       "itemNo": "24",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44225,7 +43853,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::27",
+      "id": "9. Sterile & Special Forms::24",
       "itemNo": "25",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44237,7 +43865,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::28",
+      "id": "9. Sterile & Special Forms::25",
       "itemNo": "26",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44249,7 +43877,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::29",
+      "id": "9. Sterile & Special Forms::26",
       "itemNo": "27",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44261,7 +43889,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::30",
+      "id": "9. Sterile & Special Forms::27",
       "itemNo": "28",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44273,7 +43901,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::31",
+      "id": "9. Sterile & Special Forms::28",
       "itemNo": "29",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44285,7 +43913,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::32",
+      "id": "9. Sterile & Special Forms::29",
       "itemNo": "30",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44297,7 +43925,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::33",
+      "id": "9. Sterile & Special Forms::30",
       "itemNo": "31",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44309,7 +43937,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::34",
+      "id": "9. Sterile & Special Forms::31",
       "itemNo": "32",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44321,7 +43949,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::35",
+      "id": "9. Sterile & Special Forms::32",
       "itemNo": "33",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44333,7 +43961,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::36",
+      "id": "9. Sterile & Special Forms::33",
       "itemNo": "34",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44345,7 +43973,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::37",
+      "id": "9. Sterile & Special Forms::34",
       "itemNo": "35",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44357,7 +43985,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::38",
+      "id": "9. Sterile & Special Forms::35",
       "itemNo": "36",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44369,7 +43997,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::39",
+      "id": "9. Sterile & Special Forms::36",
       "itemNo": "37",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44381,19 +44009,19 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::40",
-      "itemNo": "38",
+      "id": "9. Sterile & Special Forms::37",
+      "itemNo": "35",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
       "track": "Product",
-      "question": "การดูแลทำความสะอาด Spacer ที่ถูกต้องเพื่อป้องกันไฟฟ้าสถิตเกาะยาควรทำอย่างไร?",
+      "question": "<span class=\"fc-lbl-blue\">ขนาดอนุภาคของยาสูดพ่น (MMAD:</span> Mass Median Aerodynamic Diameter) ที่เหมาะสมจะไปตกสะสมที่ถุงลมปอดและหลอดลมส่วนปลายคือช่วงใด?",
       "questionImage": "",
-      "answer": "ล้างด้วยน้ำผสมน้ำยาล้างจานอ่อนๆ แล้ว ผึ่งลมให้แห้งเอง (Air dry) ห้ามเช็ดด้วยผ้าหรือกระดาษทิชชู เพราะจะเกิดไฟฟ้าสถิตดูดตัวยาติดผนังกระบอก",
+      "answer": "<div class=\"fc-para\">ช่วง $1 - 5\\ \\mu\\text{m}$:</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">&gt;5  ตกค้างที่ปากและลำคอ (Inertial impaction)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">1-5 เข้าสู่หลอดลมเล็กและถุงลม (Sedimentation)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">&lt;1 ลอยกลับออกมากับลมหายใจ</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::41",
+      "id": "9. Sterile & Special Forms::38",
       "itemNo": "39",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44405,7 +44033,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::42",
+      "id": "9. Sterile & Special Forms::39",
       "itemNo": "40",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44417,7 +44045,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::43",
+      "id": "9. Sterile & Special Forms::40",
       "itemNo": "41",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44429,7 +44057,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::44",
+      "id": "9. Sterile & Special Forms::41",
       "itemNo": "42",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44441,7 +44069,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::45",
+      "id": "9. Sterile & Special Forms::42",
       "itemNo": "43",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44453,7 +44081,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::46",
+      "id": "9. Sterile & Special Forms::43",
       "itemNo": "44",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44465,7 +44093,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::47",
+      "id": "9. Sterile & Special Forms::44",
       "itemNo": "45",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44477,7 +44105,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::48",
+      "id": "9. Sterile & Special Forms::45",
       "itemNo": "46",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44489,7 +44117,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::49",
+      "id": "9. Sterile & Special Forms::46",
       "itemNo": "47",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44501,7 +44129,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::50",
+      "id": "9. Sterile & Special Forms::47",
       "itemNo": "48",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44513,7 +44141,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::51",
+      "id": "9. Sterile & Special Forms::48",
       "itemNo": "49",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -44525,7 +44153,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::52",
+      "id": "9. Sterile & Special Forms::49",
       "itemNo": "50",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44537,7 +44165,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::53",
+      "id": "9. Sterile & Special Forms::50",
       "itemNo": "51",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44549,7 +44177,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::54",
+      "id": "9. Sterile & Special Forms::51",
       "itemNo": "52",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44561,7 +44189,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::55",
+      "id": "9. Sterile & Special Forms::52",
       "itemNo": "53",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44573,7 +44201,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::56",
+      "id": "9. Sterile & Special Forms::53",
       "itemNo": "54",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44585,7 +44213,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::57",
+      "id": "9. Sterile & Special Forms::54",
       "itemNo": "55",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44597,7 +44225,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::58",
+      "id": "9. Sterile & Special Forms::55",
       "itemNo": "56",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -44609,7 +44237,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::59",
+      "id": "9. Sterile & Special Forms::56",
       "itemNo": "57",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44621,7 +44249,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::60",
+      "id": "9. Sterile & Special Forms::57",
       "itemNo": "58",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44633,7 +44261,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::61",
+      "id": "9. Sterile & Special Forms::58",
       "itemNo": "59",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44645,7 +44273,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::62",
+      "id": "9. Sterile & Special Forms::59",
       "itemNo": "60",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44657,7 +44285,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::63",
+      "id": "9. Sterile & Special Forms::60",
       "itemNo": "61",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44669,7 +44297,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::64",
+      "id": "9. Sterile & Special Forms::61",
       "itemNo": "62",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44681,7 +44309,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::65",
+      "id": "9. Sterile & Special Forms::62",
       "itemNo": "63",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44693,7 +44321,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::66",
+      "id": "9. Sterile & Special Forms::63",
       "itemNo": "64",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44705,19 +44333,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::67",
-      "itemNo": "65",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.4 Parenterals & Ophthalmic",
-      "track": "Product",
-      "question": "เหตุใดยาหยอดตาชนิดแขวนตะกอน (Ophthalmic Suspension เช่น <b class=\"fc-kw-blue\">Prednisolone</b> acetate) ต้องเขย่าขวดก่อนหยอดและมีขนาดอนุภาค $&lt; 10\\ \\mu\\text{m}$?",
-      "questionImage": "",
-      "answer": "เพื่อให้ได้ขนาดยาสม่ำเสมอและอนุภาคเล็กไม่ระคายเคืองหรือขูดกระจกตา",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::68",
+      "id": "9. Sterile & Special Forms::64",
       "itemNo": "66",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44729,7 +44345,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::69",
+      "id": "9. Sterile & Special Forms::65",
       "itemNo": "67",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44741,7 +44357,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::70",
+      "id": "9. Sterile & Special Forms::66",
       "itemNo": "68",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44753,7 +44369,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::71",
+      "id": "9. Sterile & Special Forms::67",
       "itemNo": "69",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44765,7 +44381,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::72",
+      "id": "9. Sterile & Special Forms::68",
       "itemNo": "70",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44777,7 +44393,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::73",
+      "id": "9. Sterile & Special Forms::69",
       "itemNo": "71",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44789,7 +44405,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::74",
+      "id": "9. Sterile & Special Forms::70",
       "itemNo": "72",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44801,7 +44417,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::75",
+      "id": "9. Sterile & Special Forms::71",
       "itemNo": "73",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -44813,19 +44429,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::76",
-      "itemNo": "74",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "<div class=\"fc-para\">เปรียบเทียบระดับห้องสะอาด (Grade A–D) ในขั้นตอนเตรียมและบรรจุระหว่าง &#039;Terminal Sterilization&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">vs &#039;Aseptic Technique&#039;?</div></div>",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Terminal Sterilization:</span> เตรียม/กรองใน Grade D $\\rightarrow$ บรรจุ/ปิดผนึกใน Grade C $\\rightarrow$ ฆ่าเชื้อ (Autoclave)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Aseptic Technique:</span> เตรียมใน Grade D/C $\\rightarrow$ กรอง 0.22 µm + บรรจุ + ปิดผนึกใน Grade A in B</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::77",
+      "id": "9. Sterile & Special Forms::72",
       "itemNo": "75",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44837,7 +44441,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::78",
+      "id": "9. Sterile & Special Forms::73",
       "itemNo": "76",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44849,7 +44453,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::79",
+      "id": "9. Sterile & Special Forms::74",
       "itemNo": "77",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -44861,7 +44465,7 @@ window.OFFLINE_CARDS = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::80",
+      "id": "9. Sterile & Special Forms::75",
       "itemNo": "78",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -44943,7 +44547,7 @@ window.OFFLINE_CARDS = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
       "note": ""
     },
     {
@@ -60133,18 +59737,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "4. Endocrine::145",
-      "itemNo": "143",
-      "group": "4. Endocrine",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "เหตุใด Desmopressin (DDAVP) จึงใช้รักษา Central Diabetes Insipidus (DI) แต่ไม่ได้ผลใน Nephrogenic DI?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">DDAVP เป็น Vasopressin $V_2$ agonist กระตุ้น Aquaporin-2 water channels ที่ Collecting duct <span class=\"fc-arrow\">→</span> ได้ผลดีใน Central DI (ขาด ADH)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ส่วน Nephrogenic DI ไตไม่ตอบสนองต่อ ADH (เช่น จาก <b class=\"fc-kw-blue\">Lithium</b>) ต้องรักษาด้วย Thiazide diuretic $\\pm$ Amiloride หรือ NSAID (Indomethacin)</div></div>",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "4. Endocrine::146",
       "itemNo": "144",
       "group": "4. Endocrine",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -60156,19 +59748,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "4. Endocrine::147",
-      "itemNo": "145",
-      "group": "4. Endocrine",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "Bexagliflozin หรือ <b class=\"fc-kw-blue\">Finerenone</b> (Non-steroidal MRA) มีบทบาทต่อผู้ป่วย T2DM ที่มี Diabetic Kidney Disease (DKD) อย่างไร?",
-      "questionImage": "",
-      "answer": "<b class=\"fc-kw-blue\">Finerenone</b> (Non-steroidal selective MRA) บล็อก Mineralocorticoid receptor ลดการอักเสบและพังผืดในไตและหัวใจ โดยเกิด <b class=\"fc-kw-red\">Hyperkalemia</b> และ Gynecomastia น้อยกว่า <b class=\"fc-kw-blue\">Spironolactone</b> <span class=\"fc-arrow\">→</span> แนะนำเพิ่มใน T2DM + CKD ($\\text{eGFR} \\geq 25$) ที่มี Albuminuria ($\\text{UACR} \\geq 30\\text{ mg/g}$) และ $\\text{K}^+ \\leq 4.8\\text{ mEq/L}$",
-      "answerImage": "images/struct_finerenone.png",
-      "note": "Pharmacology / KDIGO"
-    },
-    {
-      "id": "4. Endocrine::148",
+      "id": "4. Endocrine::146",
       "itemNo": "146",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60180,7 +59760,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::149",
+      "id": "4. Endocrine::147",
       "itemNo": "147",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60192,7 +59772,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::150",
+      "id": "4. Endocrine::148",
       "itemNo": "148",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60204,7 +59784,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::151",
+      "id": "4. Endocrine::149",
       "itemNo": "149",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60216,7 +59796,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::152",
+      "id": "4. Endocrine::150",
       "itemNo": "150",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60228,7 +59808,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::153",
+      "id": "4. Endocrine::151",
       "itemNo": "151",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60240,7 +59820,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::154",
+      "id": "4. Endocrine::152",
       "itemNo": "152",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60252,7 +59832,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::155",
+      "id": "4. Endocrine::153",
       "itemNo": "153",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60264,7 +59844,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::156",
+      "id": "4. Endocrine::154",
       "itemNo": "154",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60276,7 +59856,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::157",
+      "id": "4. Endocrine::155",
       "itemNo": "155",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60288,7 +59868,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::158",
+      "id": "4. Endocrine::156",
       "itemNo": "156",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60300,7 +59880,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::159",
+      "id": "4. Endocrine::157",
       "itemNo": "157",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60312,7 +59892,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::160",
+      "id": "4. Endocrine::158",
       "itemNo": "158",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60324,7 +59904,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::161",
+      "id": "4. Endocrine::159",
       "itemNo": "159",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60336,7 +59916,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::162",
+      "id": "4. Endocrine::160",
       "itemNo": "160",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60348,7 +59928,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid 2568 (267)"
     },
     {
-      "id": "4. Endocrine::163",
+      "id": "4. Endocrine::161",
       "itemNo": "161",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -60360,7 +59940,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Endocrine Society Guideline"
     },
     {
-      "id": "4. Endocrine::164",
+      "id": "4. Endocrine::162",
       "itemNo": "162",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Obesity (NICE 2025)",
@@ -60372,7 +59952,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NICE Obesity 2025 (250) / Thai DM 2566"
     },
     {
-      "id": "4. Endocrine::165",
+      "id": "4. Endocrine::163",
       "itemNo": "163",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -60439,25 +60019,13 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span style=\"color:#2563eb; font-weight:600;\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)</span></div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
+      "answer": "<div class=\"fc-para\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
       "answerImage": "",
       "note": ""
     },
     {
       "id": "5. Gastrointestinal::8",
       "itemNo": "6",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::9",
-      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60468,8 +60036,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::10",
-      "itemNo": "8",
+      "id": "5. Gastrointestinal::9",
+      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60480,8 +60048,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::11",
-      "itemNo": "9",
+      "id": "5. Gastrointestinal::10",
+      "itemNo": "8",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60492,8 +60060,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::12",
-      "itemNo": "10",
+      "id": "5. Gastrointestinal::11",
+      "itemNo": "9",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60504,20 +60072,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::13",
-      "itemNo": "12",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "ปัจจัยเสี่ยงสำคัญที่ทำให้ผู้ใช้ยา NSAIDs เสี่ยงต่อการเกิดแผลและเลือดออกในทางเดินอาหารมีอะไรบ้าง?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">อายุเกิน 65 ปี,</div><div class=\"fc-para\">มีประวัติเคยเป็นแผลหรือเลือดออกในทางเดินอาหาร,</div><div class=\"fc-para\">ใช้ยา NSAID ขนาดสูง,</div><div class=\"fc-para\">และใช้ร่วมกับ <b class=\"fc-kw-blue\">Aspirin</b>, Anticoagulants, Antiplatelets, สเตียรอยด์ หรือยากลุ่ม SSRIs</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::14",
-      "itemNo": "12",
+      "id": "5. Gastrointestinal::12",
+      "itemNo": "10",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60528,20 +60084,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::15",
-      "itemNo": "13",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "ข้อห้ามใช้อย่างเด็ดขาดและอาการไม่พึงประสงค์สำคัญของยา Misoprostol คืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ห้ามใช้ในหญิงตั้งครรภ์เด็ดขาดเพราะกระตุ้นการบีบตัวของมดลูกทำให้แท้งบุตรได้ (Abortifacient)</div><div class=\"fc-para\">และมักทำให้เกิดอาการท้องเสีย ถ่ายเหลว และปวดเกร็งท้องอย่างรุนแรง</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::16",
-      "itemNo": "14",
+      "id": "5. Gastrointestinal::13",
+      "itemNo": "11",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60552,8 +60096,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::17",
-      "itemNo": "15",
+      "id": "5. Gastrointestinal::14",
+      "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60564,8 +60108,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::18",
-      "itemNo": "16",
+      "id": "5. Gastrointestinal::15",
+      "itemNo": "13",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60576,8 +60120,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::19",
-      "itemNo": "17",
+      "id": "5. Gastrointestinal::16",
+      "itemNo": "14",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60588,8 +60132,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::20",
-      "itemNo": "18",
+      "id": "5. Gastrointestinal::17",
+      "itemNo": "15",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60600,8 +60144,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::21",
-      "itemNo": "19",
+      "id": "5. Gastrointestinal::18",
+      "itemNo": "16",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60612,8 +60156,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::22",
-      "itemNo": "20",
+      "id": "5. Gastrointestinal::19",
+      "itemNo": "17",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60624,8 +60168,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::23",
-      "itemNo": "21",
+      "id": "5. Gastrointestinal::20",
+      "itemNo": "18",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60636,8 +60180,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::24",
-      "itemNo": "22",
+      "id": "5. Gastrointestinal::21",
+      "itemNo": "19",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60648,8 +60192,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::25",
-      "itemNo": "23",
+      "id": "5. Gastrointestinal::22",
+      "itemNo": "20",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -60660,7 +60204,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::26",
+      "id": "5. Gastrointestinal::23",
       "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -60672,8 +60216,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::27",
-      "itemNo": "25",
+      "id": "5. Gastrointestinal::24",
+      "itemNo": "22",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60684,20 +60228,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::28",
-      "itemNo": "27",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "อาการแสดงแบบฉบับ (Typical symptoms) 2 ประการของโรคกรดไหลย้อนคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">อาการแสบร้อนกลางอก (Heartburn)</div><div class=\"fc-para\">อาการขย้อนน้ำรสเปรี้ยวหรือขมขึ้นมาที่คอ (Acid regurgitation)</div><div class=\"fc-para\">มักมีอาการมากขึ้นหลังมื้ออาหารหรือขณะนอนราบ</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::29",
-      "itemNo": "27",
+      "id": "5. Gastrointestinal::25",
+      "itemNo": "23",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60708,8 +60240,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::30",
-      "itemNo": "28",
+      "id": "5. Gastrointestinal::26",
+      "itemNo": "24",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60720,20 +60252,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::31",
-      "itemNo": "29",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "อาหารและเครื่องดื่มชนิดใดที่ทำให้หูรูดหลอดอาหารส่วนล่าง (LES) คลายตัวและควรหลีกเลี่ยง?",
-      "questionImage": "",
-      "answer": "ช็อกโกแลต, สารสกัดสะระแหน่ (Peppermint), อาหารไขมันสูงของทอด, แอลกอฮอล์, และกาแฟ",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::32",
-      "itemNo": "30",
+      "id": "5. Gastrointestinal::27",
+      "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60744,8 +60264,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::33",
-      "itemNo": "31",
+      "id": "5. Gastrointestinal::28",
+      "itemNo": "26",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60756,20 +60276,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::34",
-      "itemNo": "32",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "หากผู้ป่วยใช้ PPI วันละครั้งแล้วอาการกรดไหลย้อนยังไม่ดีขึ้น ควรปรับแผนการรักษาอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ตรวจสอบความร่วมมือและเวลาการกินยาก่อนมื้ออาหาร ปรับเป็น PPI วันละ 2 ครั้ง (ก่อนอาหารเช้าและเย็น)</div><div class=\"fc-para\">หรือเปลี่ยนไปใช้ยากลุ่ม PPI ตัวอื่น หรือยากลุ่ม P-CAB (Vonoprazan)</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::35",
-      "itemNo": "33",
+      "id": "5. Gastrointestinal::29",
+      "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60780,8 +60288,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::36",
-      "itemNo": "34",
+      "id": "5. Gastrointestinal::30",
+      "itemNo": "28",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60792,8 +60300,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::37",
-      "itemNo": "35",
+      "id": "5. Gastrointestinal::31",
+      "itemNo": "29",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60804,8 +60312,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::38",
-      "itemNo": "36",
+      "id": "5. Gastrointestinal::32",
+      "itemNo": "30",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60816,8 +60324,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::39",
-      "itemNo": "37",
+      "id": "5. Gastrointestinal::33",
+      "itemNo": "31",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -60828,8 +60336,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::40",
-      "itemNo": "38",
+      "id": "5. Gastrointestinal::34",
+      "itemNo": "32",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60840,8 +60348,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::41",
-      "itemNo": "39",
+      "id": "5. Gastrointestinal::35",
+      "itemNo": "33",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60852,8 +60360,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::42",
-      "itemNo": "40",
+      "id": "5. Gastrointestinal::36",
+      "itemNo": "34",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60864,8 +60372,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::43",
-      "itemNo": "41",
+      "id": "5. Gastrointestinal::37",
+      "itemNo": "35",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60876,8 +60384,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::44",
-      "itemNo": "42",
+      "id": "5. Gastrointestinal::38",
+      "itemNo": "36",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60888,8 +60396,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::45",
-      "itemNo": "43",
+      "id": "5. Gastrointestinal::39",
+      "itemNo": "37",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60900,8 +60408,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::46",
-      "itemNo": "44",
+      "id": "5. Gastrointestinal::40",
+      "itemNo": "38",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60912,8 +60420,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::47",
-      "itemNo": "45",
+      "id": "5. Gastrointestinal::41",
+      "itemNo": "39",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60924,8 +60432,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::48",
-      "itemNo": "46",
+      "id": "5. Gastrointestinal::42",
+      "itemNo": "40",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60936,8 +60444,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::49",
-      "itemNo": "47",
+      "id": "5. Gastrointestinal::43",
+      "itemNo": "41",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60948,8 +60456,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::50",
-      "itemNo": "48",
+      "id": "5. Gastrointestinal::44",
+      "itemNo": "42",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60960,8 +60468,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::51",
-      "itemNo": "49",
+      "id": "5. Gastrointestinal::45",
+      "itemNo": "43",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60972,8 +60480,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::52",
-      "itemNo": "50",
+      "id": "5. Gastrointestinal::46",
+      "itemNo": "44",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60984,8 +60492,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::53",
-      "itemNo": "51",
+      "id": "5. Gastrointestinal::47",
+      "itemNo": "45",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -60996,8 +60504,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::54",
-      "itemNo": "52",
+      "id": "5. Gastrointestinal::48",
+      "itemNo": "46",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -61008,8 +60516,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::55",
-      "itemNo": "53",
+      "id": "5. Gastrointestinal::49",
+      "itemNo": "47",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61020,8 +60528,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::56",
-      "itemNo": "54",
+      "id": "5. Gastrointestinal::50",
+      "itemNo": "48",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61032,8 +60540,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::57",
-      "itemNo": "55",
+      "id": "5. Gastrointestinal::51",
+      "itemNo": "49",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61044,8 +60552,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::58",
-      "itemNo": "56",
+      "id": "5. Gastrointestinal::52",
+      "itemNo": "50",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61056,8 +60564,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::59",
-      "itemNo": "57",
+      "id": "5. Gastrointestinal::53",
+      "itemNo": "51",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61068,8 +60576,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::60",
-      "itemNo": "58",
+      "id": "5. Gastrointestinal::54",
+      "itemNo": "52",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61080,8 +60588,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::61",
-      "itemNo": "59",
+      "id": "5. Gastrointestinal::55",
+      "itemNo": "53",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61092,8 +60600,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::62",
-      "itemNo": "60",
+      "id": "5. Gastrointestinal::56",
+      "itemNo": "54",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61104,8 +60612,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::63",
-      "itemNo": "61",
+      "id": "5. Gastrointestinal::57",
+      "itemNo": "55",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61116,8 +60624,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::64",
-      "itemNo": "62",
+      "id": "5. Gastrointestinal::58",
+      "itemNo": "56",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61128,8 +60636,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::65",
-      "itemNo": "63",
+      "id": "5. Gastrointestinal::59",
+      "itemNo": "57",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61140,8 +60648,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::66",
-      "itemNo": "64",
+      "id": "5. Gastrointestinal::60",
+      "itemNo": "58",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61152,8 +60660,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::67",
-      "itemNo": "65",
+      "id": "5. Gastrointestinal::61",
+      "itemNo": "59",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61164,8 +60672,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::68",
-      "itemNo": "66",
+      "id": "5. Gastrointestinal::62",
+      "itemNo": "60",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61176,8 +60684,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::69",
-      "itemNo": "67",
+      "id": "5. Gastrointestinal::63",
+      "itemNo": "61",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61188,8 +60696,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::70",
-      "itemNo": "68",
+      "id": "5. Gastrointestinal::64",
+      "itemNo": "62",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61200,8 +60708,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::71",
-      "itemNo": "69",
+      "id": "5. Gastrointestinal::65",
+      "itemNo": "63",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61212,8 +60720,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::72",
-      "itemNo": "70",
+      "id": "5. Gastrointestinal::66",
+      "itemNo": "64",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -61224,8 +60732,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::73",
-      "itemNo": "71",
+      "id": "5. Gastrointestinal::67",
+      "itemNo": "65",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61236,8 +60744,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::74",
-      "itemNo": "72",
+      "id": "5. Gastrointestinal::68",
+      "itemNo": "66",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61248,8 +60756,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::75",
-      "itemNo": "73",
+      "id": "5. Gastrointestinal::69",
+      "itemNo": "67",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61260,7 +60768,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::76",
+      "id": "5. Gastrointestinal::70",
       "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
@@ -61272,8 +60780,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::77",
-      "itemNo": "75",
+      "id": "5. Gastrointestinal::71",
+      "itemNo": "69",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61284,8 +60792,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::78",
-      "itemNo": "76",
+      "id": "5. Gastrointestinal::72",
+      "itemNo": "70",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61296,8 +60804,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::79",
-      "itemNo": "77",
+      "id": "5. Gastrointestinal::73",
+      "itemNo": "71",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61308,8 +60816,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::80",
-      "itemNo": "78",
+      "id": "5. Gastrointestinal::74",
+      "itemNo": "72",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61320,8 +60828,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::81",
-      "itemNo": "79",
+      "id": "5. Gastrointestinal::75",
+      "itemNo": "73",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61332,20 +60840,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::82",
-      "itemNo": "80",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Nausea & Vomiting",
-      "track": "Clinic",
-      "question": "แนวทางการรักษาทางเลือกแรกที่ปลอดภัยในหญิงตั้งครรภ์ที่มีอาการแพ้ท้อง (Morning sickness) คืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">วิตามินบี 6 (<b class=\"fc-kw-blue\">Pyridoxine</b> 10-25 mg วันละ 3-4 ครั้ง) ร่วมกับยา Doxylamine</div><div class=\"fc-para\">ได้รับการรับรองว่าปลอดภัยและมีประสิทธิผลในการลดอาการคลื่นไส้อาเจียนในหญิงตั้งครรภ์</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::83",
-      "itemNo": "81",
+      "id": "5. Gastrointestinal::76",
+      "itemNo": "74",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61356,20 +60852,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::84",
-      "itemNo": "82",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Nausea & Vomiting",
-      "track": "Clinic",
-      "question": "เวลาที่เหมาะสมในการบริหารยา Ondansetron IV เพื่อป้องกันภาวะ PONV ในห้องผ่าตัดคือเมื่อใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ฉีดเข้าหลอดเลือดดำในช่วง ท้ายของการผ่าตัด (ประมาณ 15-30 นาทีก่อนเสร็จสิ้นการผ่าตัด)</div><div class=\"fc-para\">เพื่อให้ได้ระดับยาสูงสุดขณะที่ผู้ป่วยฟื้นจากการดมยาสลบ</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::85",
-      "itemNo": "83",
+      "id": "5. Gastrointestinal::77",
+      "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -61380,8 +60864,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::86",
-      "itemNo": "84",
+      "id": "5. Gastrointestinal::78",
+      "itemNo": "76",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61392,8 +60876,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::87",
-      "itemNo": "85",
+      "id": "5. Gastrointestinal::79",
+      "itemNo": "77",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61404,8 +60888,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::88",
-      "itemNo": "86",
+      "id": "5. Gastrointestinal::80",
+      "itemNo": "78",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61416,8 +60900,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::89",
-      "itemNo": "87",
+      "id": "5. Gastrointestinal::81",
+      "itemNo": "79",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61428,8 +60912,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::90",
-      "itemNo": "88",
+      "id": "5. Gastrointestinal::82",
+      "itemNo": "80",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61440,8 +60924,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::91",
-      "itemNo": "89",
+      "id": "5. Gastrointestinal::83",
+      "itemNo": "81",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61452,8 +60936,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::92",
-      "itemNo": "90",
+      "id": "5. Gastrointestinal::84",
+      "itemNo": "82",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61464,8 +60948,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::93",
-      "itemNo": "91",
+      "id": "5. Gastrointestinal::85",
+      "itemNo": "83",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61476,8 +60960,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::94",
-      "itemNo": "92",
+      "id": "5. Gastrointestinal::86",
+      "itemNo": "84",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61488,8 +60972,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::95",
-      "itemNo": "93",
+      "id": "5. Gastrointestinal::87",
+      "itemNo": "85",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61500,8 +60984,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::96",
-      "itemNo": "94",
+      "id": "5. Gastrointestinal::88",
+      "itemNo": "86",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61512,8 +60996,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::97",
-      "itemNo": "95",
+      "id": "5. Gastrointestinal::89",
+      "itemNo": "87",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61524,8 +61008,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::98",
-      "itemNo": "96",
+      "id": "5. Gastrointestinal::90",
+      "itemNo": "88",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61536,8 +61020,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::99",
-      "itemNo": "97",
+      "id": "5. Gastrointestinal::91",
+      "itemNo": "89",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61548,8 +61032,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::100",
-      "itemNo": "98",
+      "id": "5. Gastrointestinal::92",
+      "itemNo": "90",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61560,8 +61044,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::101",
-      "itemNo": "99",
+      "id": "5. Gastrointestinal::93",
+      "itemNo": "91",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -61572,8 +61056,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::102",
-      "itemNo": "100",
+      "id": "5. Gastrointestinal::94",
+      "itemNo": "92",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61584,8 +61068,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::103",
-      "itemNo": "101",
+      "id": "5. Gastrointestinal::95",
+      "itemNo": "93",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61596,8 +61080,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::104",
-      "itemNo": "102",
+      "id": "5. Gastrointestinal::96",
+      "itemNo": "94",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61608,8 +61092,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::105",
-      "itemNo": "103",
+      "id": "5. Gastrointestinal::97",
+      "itemNo": "95",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61620,8 +61104,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::106",
-      "itemNo": "104",
+      "id": "5. Gastrointestinal::98",
+      "itemNo": "96",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61632,8 +61116,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::107",
-      "itemNo": "105",
+      "id": "5. Gastrointestinal::99",
+      "itemNo": "97",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61644,8 +61128,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::108",
-      "itemNo": "106",
+      "id": "5. Gastrointestinal::100",
+      "itemNo": "98",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61656,8 +61140,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::109",
-      "itemNo": "107",
+      "id": "5. Gastrointestinal::101",
+      "itemNo": "99",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61668,8 +61152,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::110",
-      "itemNo": "108",
+      "id": "5. Gastrointestinal::102",
+      "itemNo": "100",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -61680,91 +61164,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::111",
-      "itemNo": "109",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::112",
-      "itemNo": "110",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "อัตราส่วนของยาขับปัสสาวะ <b class=\"fc-kw-blue\">Spironolactone</b> ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::113",
-      "itemNo": "111",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::114",
-      "itemNo": "112",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::115",
-      "itemNo": "113",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::116",
-      "itemNo": "114",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::117",
-      "itemNo": "115",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยา Rifaximin (550 mg วันละ 2 ครั้ง) มีบทบาทอย่างไรใน Hepatic Encephalopathy?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::118",
+      "id": "5. Gastrointestinal::103",
       "itemNo": "116",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61776,19 +61176,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / SCCM"
     },
     {
-      "id": "5. Gastrointestinal::119",
-      "itemNo": "117",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Acute Upper GI Bleeding</span></div>ยาฉุกเฉิน 2 กลุ่มที่ต้องเริ่มทันทีเมื่อสงสัย Variceal Upper GI Bleeding ในผู้ป่วยตับแข็งคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Vasoactive drug:</span> Octreotide IV (หรือ Terlipressin/Somatostatin) ทันที 3–5 วัน เพื่อลด Portal pressure</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Prophylactic Antibiotics:</span> <b class=\"fc-kw-blue\">Ceftriaxone</b> 1 g IV วันละครั้ง นานสูงสุด 7 วัน เพื่อป้องกัน SBP และลดอัตราการตาย (ควบคู่ IV PPI ก่อนส่องกล้อง)</div></div>",
-      "answerImage": "",
-      "note": "Thai UGIB (073) / AASLD"
-    },
-    {
-      "id": "5. Gastrointestinal::120",
+      "id": "5. Gastrointestinal::104",
       "itemNo": "118",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61800,7 +61188,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::121",
+      "id": "5. Gastrointestinal::105",
       "itemNo": "119",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61812,7 +61200,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::122",
+      "id": "5. Gastrointestinal::106",
       "itemNo": "120",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61824,7 +61212,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::123",
+      "id": "5. Gastrointestinal::107",
       "itemNo": "121",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61836,7 +61224,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::124",
+      "id": "5. Gastrointestinal::108",
       "itemNo": "122",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61848,7 +61236,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::125",
+      "id": "5. Gastrointestinal::109",
       "itemNo": "123",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61860,7 +61248,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::126",
+      "id": "5. Gastrointestinal::110",
       "itemNo": "124",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61872,7 +61260,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::127",
+      "id": "5. Gastrointestinal::111",
       "itemNo": "125",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61884,7 +61272,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::128",
+      "id": "5. Gastrointestinal::112",
       "itemNo": "126",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61896,7 +61284,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::129",
+      "id": "5. Gastrointestinal::113",
       "itemNo": "127",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -61908,7 +61296,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology / PK"
     },
     {
-      "id": "5. Gastrointestinal::130",
+      "id": "5. Gastrointestinal::114",
       "itemNo": "128",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61920,7 +61308,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::131",
+      "id": "5. Gastrointestinal::115",
       "itemNo": "129",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61932,7 +61320,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::132",
+      "id": "5. Gastrointestinal::116",
       "itemNo": "130",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61944,7 +61332,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai GERD"
     },
     {
-      "id": "5. Gastrointestinal::133",
+      "id": "5. Gastrointestinal::117",
       "itemNo": "131",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61956,7 +61344,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::134",
+      "id": "5. Gastrointestinal::118",
       "itemNo": "132",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61968,7 +61356,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::135",
+      "id": "5. Gastrointestinal::119",
       "itemNo": "133",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61980,7 +61368,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::136",
+      "id": "5. Gastrointestinal::120",
       "itemNo": "134",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -61992,7 +61380,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::137",
+      "id": "5. Gastrointestinal::121",
       "itemNo": "135",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62004,19 +61392,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::138",
+      "id": "5. Gastrointestinal::122",
       "itemNo": "136",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
       "question": "<span class=\"fc-lbl-blue\">กลไกของ Antiemetics:</span> Ondansetron ($5\\text{-HT}_3$), Aprepitant ($\\text{NK}_1$), Olanzapine และ Hyoscine ($M_1$)?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Ondansetron/Granisetron ($5\\text{-HT}_3$ antagonist): คุม Acute CINV และ PONV (ระวังปวดหัว ท้องผูก และ <b class=\"fc-kw-red\">QTc prolongation</b>!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Aprepitant/Fosaprepitant ($\\text{NK}_1$ antagonist): คุม Delayed CINV (ยับยั้งปานกลางและเหนี่ยวนำ <b class=\"fc-kw-purple\">CYP3A4</b> <span class=\"fc-arrow\">→</span> ต้องลดขนาด <b class=\"fc-kw-blue\">Dexamethasone</b> คู่ลง 50%!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Olanzapine ($D_2/5\\text{-HT}_2$):</span> เพิ่มเข้าสูตร CINV High emetogenic</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Scopolamine/Dimenhydrinate:</span> ป้องกันเมารถ</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Ondansetron/Granisetron ($5\\text{-HT}_3$ antagonist): คุม Acute CINV และ PONV (ระวังปวดหัว ท้องผูก และ <b class=\"fc-kw-red\">QTc prolongation</b>!)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">[Aprepitant/Fosaprepitant ($\\text{N] K}_1$ antagonist): คุม Delayed CINV (ยับยั้งปานกลางและเหนี่ยวนำ <b class=\"fc-kw-purple\">CYP3A4</b> <span class=\"fc-arrow\">→</span> ต้องลดขนาด <b class=\"fc-kw-blue\">Dexamethasone</b> คู่ลง 50%!)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Olanzapine ($D_2/5\\text{-HT}_2$):</span> เพิ่มเข้าสูตร CINV High emetogenic</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Scopolamine/Dimenhydrinate:</span> ป้องกันเมารถ</div></div>",
       "answerImage": "",
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::139",
+      "id": "5. Gastrointestinal::123",
       "itemNo": "137",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62028,19 +61416,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::140",
+      "id": "5. Gastrointestinal::124",
       "itemNo": "138",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
       "question": "<span class=\"fc-lbl-slate\">Antidiarrheals:</span> Loperamide vs Diphenoxylate/Atropine vs Racecadotril vs Bismuth ออกฤทธิ์ต่างกันอย่างไร และห้ามใช้ Loperamide เมื่อใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Loperamide ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ <span class=\"fc-arrow\">→</span> ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / <b class=\"fc-kw-purple\"><i>C. difficile</i></b>) เพราะกักเชื้อ/สารพิษ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Racecadotril:</span> Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Loperamide:</span> ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ <span class=\"fc-arrow\">→</span> ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / <b class=\"fc-kw-purple\"><i>C. difficile</i></b>) เพราะกักเชื้อ/สารพิษ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Racecadotril:</span> Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)</div></div>",
       "answerImage": "images/struct_loperamide.png",
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::141",
+      "id": "5. Gastrointestinal::125",
       "itemNo": "139",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62052,7 +61440,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Physiology"
     },
     {
-      "id": "5. Gastrointestinal::142",
+      "id": "5. Gastrointestinal::126",
       "itemNo": "140",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62064,7 +61452,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::143",
+      "id": "5. Gastrointestinal::127",
       "itemNo": "141",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62076,19 +61464,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / AASLD"
     },
     {
-      "id": "5. Gastrointestinal::144",
-      "itemNo": "142",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "การให้ยาขับปัสสาวะลดน้ำในช่องท้อง (Ascites ในตับแข็ง) ใช้อัตราส่วน <b class=\"fc-kw-blue\">Spironolactone</b> : Furosemide เท่าใดและเพราะเหตุใด?",
-      "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">อัตราส่วน 100 mg :</span> 40 mg (เช่น <b class=\"fc-kw-blue\">Spironolactone</b> 100 mg + Furosemide 40 mg วันละครั้งตอนเช้า สูงสุดไม่เกิน 400:160 mg) เพื่อต้านภาวะ Secondary hyperaldosteronism ที่สูงมากในตับแข็ง พร้อมรักษาสมดุลระดับ $\\text{K}^+$ ให้ปกติ (Normokalemia)",
-      "answerImage": "",
-      "note": "Pharmacology / AASLD"
-    },
-    {
-      "id": "5. Gastrointestinal::145",
+      "id": "5. Gastrointestinal::128",
       "itemNo": "143",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62100,7 +61476,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::146",
+      "id": "5. Gastrointestinal::129",
       "itemNo": "144",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62112,7 +61488,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::147",
+      "id": "5. Gastrointestinal::130",
       "itemNo": "145",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62124,7 +61500,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai IBS"
     },
     {
-      "id": "5. Gastrointestinal::148",
+      "id": "5. Gastrointestinal::131",
       "itemNo": "146",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -62136,19 +61512,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::149",
-      "itemNo": "147",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "กลุ่ม Pancreatic Enzyme Replacement Therapy (PERT เช่น Creon) ในผู้ป่วยตับอ่อนอักเสบเรื้อรังมีคำแนะนำการกินอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ต้องกินพร้อมอาหารและของว่างทุกมื้อ (ห้ามเคี้ยวหรือบดเม็ด Enteric-coated microspheres เพื่อไม่ให้กรดทำลายเอนไซม์และระคายเคืองปาก) อาจเสริม PPI ลดกรดช่วยเพิ่มประสิทธิภาพ</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">หากลืมหลังกินอาหารไปแล้วมักไม่ช่วยย่อยมื้อนั้น</div></div>",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "5. Gastrointestinal::150",
+      "id": "5. Gastrointestinal::132",
       "itemNo": "148",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -62160,7 +61524,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai GERD 2020 (065)"
     },
     {
-      "id": "5. Gastrointestinal::151",
+      "id": "5. Gastrointestinal::133",
       "itemNo": "149",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -62172,7 +61536,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai GERD 2020 (065)"
     },
     {
-      "id": "5. Gastrointestinal::152",
+      "id": "5. Gastrointestinal::134",
       "itemNo": "150",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -62184,7 +61548,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Dyspepsia Guideline (035)"
     },
     {
-      "id": "5. Gastrointestinal::153",
+      "id": "5. Gastrointestinal::135",
       "itemNo": "151",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -62196,7 +61560,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai H. pylori / ACG (068)"
     },
     {
-      "id": "5. Gastrointestinal::154",
+      "id": "5. Gastrointestinal::136",
       "itemNo": "152",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -62208,7 +61572,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::155",
+      "id": "5. Gastrointestinal::137",
       "itemNo": "153",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -62220,7 +61584,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::156",
+      "id": "5. Gastrointestinal::138",
       "itemNo": "154",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -62232,7 +61596,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::157",
+      "id": "5. Gastrointestinal::139",
       "itemNo": "155",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -62244,7 +61608,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Constipation CPG 2564 (164)"
     },
     {
-      "id": "5. Gastrointestinal::158",
+      "id": "5. Gastrointestinal::140",
       "itemNo": "156",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -62256,7 +61620,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
-      "id": "5. Gastrointestinal::159",
+      "id": "5. Gastrointestinal::141",
       "itemNo": "157",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -62268,7 +61632,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
-      "id": "5. Gastrointestinal::160",
+      "id": "5. Gastrointestinal::142",
       "itemNo": "158",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -62280,7 +61644,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "AASLD / Fluid 2567"
     },
     {
-      "id": "5. Gastrointestinal::161",
+      "id": "5. Gastrointestinal::143",
       "itemNo": "159",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -62292,7 +61656,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACG NSAID Guideline"
     },
     {
-      "id": "5. Gastrointestinal::162",
+      "id": "5. Gastrointestinal::144",
       "itemNo": "160",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
@@ -62304,7 +61668,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACG Pancreatitis Guideline"
     },
     {
-      "id": "5. Gastrointestinal::163",
+      "id": "5. Gastrointestinal::145",
       "itemNo": "161",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
@@ -62316,7 +61680,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai UGIB (073) / ESGE"
     },
     {
-      "id": "5. Gastrointestinal::164",
+      "id": "5. Gastrointestinal::146",
       "itemNo": "162",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -62328,7 +61692,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "AGA / ECCO IBD Guideline"
     },
     {
-      "id": "5. Gastrointestinal::165",
+      "id": "5. Gastrointestinal::147",
       "itemNo": "163",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -62340,7 +61704,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Ped Diarrhea 2562 (036)"
     },
     {
-      "id": "5. Gastrointestinal::166",
+      "id": "5. Gastrointestinal::148",
       "itemNo": "164",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -62352,7 +61716,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "AASLD / Clinical Guidance"
     },
     {
-      "id": "5. Gastrointestinal::167",
+      "id": "5. Gastrointestinal::149",
       "itemNo": "165",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -62371,7 +61735,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "นิยามภาวะโลหิตจาง (Anemia) ตามองค์การอนามัยโลก (WHO) ในผู้ใหญ่แบ่งตามค่า Hemoglobin (Hb) อย่างไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ชาย:</span> Hb &lt; 13 g/dL , หญิงวัยเจริญพันธุ์ (ไม่ตั้งครรภ์): Hb &lt</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">12 g/dL, หญิงตั้งครรภ์:</span> Hb &lt; 11 g/dL</div></div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ชาย:</span> Hb &lt; 13 g/dL ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">หญิงวัยเจริญพันธุ์ (ไม่ตั้งครรภ์):</span> Hb &lt;12 g/dL,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">หญิงตั้งครรภ์:</span> Hb &lt; 11 g/dL</div>",
       "answerImage": "",
       "note": ""
     },
@@ -62467,7 +61831,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงบอกสัดส่วนเปอร์เซ็นต์ Elemental Iron ของเกลือธาตุเหล็กกิน 3 ชนิดหลัก (Fumarate, Sulfate, Gluconate)",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">Ferrous fumarate:</span> 33% (200 mg มี Fe 66 mg)  ,  Ferrous sulfate: 20% (325 mg มี Fe 65 mg) , Ferrous gluconate: 11–12% (300–325 mg มี Fe 35–38 mg)",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous fumarate:</span> 33% (200 mg มี Fe 66 mg)  ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous sulfate:</span> 20% (325 mg มี Fe 65 mg) ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous gluconate:</span> 11–12% (300–325 mg มี Fe 35–38 mg)</div>",
       "answerImage": "",
       "note": ""
     },
@@ -62503,7 +61867,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงบอกอาการข้างเคียงที่พบบ่อยของ Oral Iron พร้อมคำแนะนำในการจัดการแก่ผู้ป่วย",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">อุจจาระสีดำ:</span> เป็นเรื่องปกติจากการเกิด Iron sulfide ไม่ใช่อันตราย   คลื่นไส้/ท้องผูก/แน่นท้อง: ให้ดื่มน้ำและกินไฟเบอร์เพิ่ม ทานพร้อมอาหาร หรือปรับเกลือยาที่มี elemental iron ต่ำลง                                              ฟันติดสีดำ (ชนิดน้ำ): ใช้หลอดดูด เจือจางน้ำ และบ้วนปากหลังทาน",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">อุจจาระสีดำ:</span> เป็นเรื่องปกติจากการเกิด Iron sulfide ไม่ใช่อันตราย</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">คลื่นไส้/ท้องผูก/แน่นท้อง:</span> ให้ดื่มน้ำและกินไฟเบอร์เพิ่ม ทานพร้อมอาหาร หรือปรับเกลือยาที่มี elemental iron ต่ำลง</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ฟันติดสีดำ (ชนิดน้ำ):</span> ใช้หลอดดูด เจือจางน้ำ และบ้วนปากหลังทาน</div>",
       "answerImage": "",
       "note": ""
     },
@@ -62587,7 +61951,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงเปรียบเทียบข้อแตกต่างระหว่างการขาด Vitamin B12 และการขาด Folate",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">ขาด B12:</span> มีอาการทางระบบประสาทเด่น (ชาปลายมือปลายเท้า, เสียการทรงตัว), ค่า MMA สูง และ Homocysteine สูง                                     ขาด Folate: ไม่มีอาการทางระบบประสาท, ค่า MMA ปกติ แต่ Homocysteine สูง",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ขาด B12:</span> มีอาการทางระบบประสาทเด่น (ชาปลายมือปลายเท้า, เสียการทรงตัว), ค่า MMA สูง และ Homocysteine สูง</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ขาด Folate:</span> ไม่มีอาการทางระบบประสาท, ค่า MMA ปกติ แต่ Homocysteine สูง</div>",
       "answerImage": "",
       "note": ""
     },
@@ -62695,7 +62059,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงเปรียบเทียบ Half-life และความถี่ในการบริหารยาของ Epoetin alfa, Darbepoetin alfa และ CERA",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">Epoetin alfa:</span> t1/2สั้น ให้ 2–3 ครั้งต่อสัปดาห์                      Darbepoetin alfa: t1/2ยาวขึ้น (มีสายน้ำตาล N-linked 5 สาย) ให้ สัปดาห์ละครั้ง หรือ ทุก 2 สัปดาห์                                                           CERA (Pegylated): t1/2ยาวมาก (~130 ชม.) ให้ ทุก 2 สัปดาห์ หรือ เดือนละครั้ง",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">Epoetin alfa:</span> t1/2สั้น ให้ 2–3 ครั้งต่อสัปดาห์</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Darbepoetin alfa:</span> t1/2ยาวขึ้น (มีสายน้ำตาล N-linked 5 สาย) ให้ สัปดาห์ละครั้ง หรือ ทุก 2 สัปดาห์</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">CERA (Pegylated):</span> t1/2ยาวมาก (~130 ชม.) ให้ ทุก 2 สัปดาห์ หรือ เดือนละครั้ง</div>",
       "answerImage": "",
       "note": ""
     },
@@ -62727,18 +62091,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "id": "6. Hematologic::33",
       "itemNo": "31",
       "group": "6. Hematologic",
-      "subTopic": "Anemia of CKD",
-      "track": "Clinic",
-      "question": "ยานวัตกรรมกลุ่ม HIF-Prolyl Hydroxylase Inhibitors (HIF-PHIs) เช่น Roxadustat, Daprodustat มีกลไกการทำงานอย่างไร?",
-      "questionImage": "",
-      "answer": "ยับยั้งเอนไซม์ Prolyl Hydroxylase (PHD) ทำให้ HIF-alpha ไม่ถูกทำลาย ยาจึงออกฤทธิ์เลียนแบบภาวะขาดออกซิเจน (Hypoxia mimicking) กระตุ้นการสร้าง EPO ตามธรรมชาติ เพิ่มการดูดซึมเหล็ก (เพิ่ม DMT1) และช่วยลดระดับ Hepcidin",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "6. Hematologic::34",
-      "itemNo": "32",
-      "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
       "question": "เพราะเหตุใดจึงไม่ควรตรวจระดับเอนไซม์ <b class=\"fc-kw-purple\">G6PD</b> ทันทีในขณะที่มีภาวะเม็ดเลือดแดงแตกเฉียบพลัน?",
@@ -62748,8 +62100,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::35",
-      "itemNo": "33",
+      "id": "6. Hematologic::34",
+      "itemNo": "32",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62760,8 +62112,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::36",
-      "itemNo": "34",
+      "id": "6. Hematologic::35",
+      "itemNo": "33",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62772,8 +62124,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::37",
-      "itemNo": "35",
+      "id": "6. Hematologic::36",
+      "itemNo": "34",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62784,8 +62136,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::38",
-      "itemNo": "36",
+      "id": "6. Hematologic::37",
+      "itemNo": "35",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62796,8 +62148,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::39",
-      "itemNo": "37",
+      "id": "6. Hematologic::38",
+      "itemNo": "36",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62808,8 +62160,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::40",
-      "itemNo": "38",
+      "id": "6. Hematologic::39",
+      "itemNo": "37",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62820,8 +62172,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::41",
-      "itemNo": "39",
+      "id": "6. Hematologic::40",
+      "itemNo": "38",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62832,8 +62184,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::42",
-      "itemNo": "40",
+      "id": "6. Hematologic::41",
+      "itemNo": "39",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62844,8 +62196,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::43",
-      "itemNo": "41",
+      "id": "6. Hematologic::42",
+      "itemNo": "40",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62856,8 +62208,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::44",
-      "itemNo": "42",
+      "id": "6. Hematologic::43",
+      "itemNo": "41",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62868,8 +62220,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::45",
-      "itemNo": "43",
+      "id": "6. Hematologic::44",
+      "itemNo": "42",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62880,8 +62232,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::46",
-      "itemNo": "44",
+      "id": "6. Hematologic::45",
+      "itemNo": "43",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62892,8 +62244,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::47",
-      "itemNo": "45",
+      "id": "6. Hematologic::46",
+      "itemNo": "44",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62904,8 +62256,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::48",
-      "itemNo": "46",
+      "id": "6. Hematologic::47",
+      "itemNo": "45",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62916,8 +62268,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::49",
-      "itemNo": "47",
+      "id": "6. Hematologic::48",
+      "itemNo": "46",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62928,8 +62280,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::50",
-      "itemNo": "48",
+      "id": "6. Hematologic::49",
+      "itemNo": "47",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62940,8 +62292,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::51",
-      "itemNo": "49",
+      "id": "6. Hematologic::50",
+      "itemNo": "48",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62952,8 +62304,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::52",
-      "itemNo": "50",
+      "id": "6. Hematologic::51",
+      "itemNo": "49",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62964,8 +62316,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::53",
-      "itemNo": "51",
+      "id": "6. Hematologic::52",
+      "itemNo": "50",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -62976,8 +62328,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::54",
-      "itemNo": "52",
+      "id": "6. Hematologic::53",
+      "itemNo": "51",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -62988,8 +62340,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::55",
-      "itemNo": "53",
+      "id": "6. Hematologic::54",
+      "itemNo": "52",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63000,8 +62352,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::56",
-      "itemNo": "54",
+      "id": "6. Hematologic::55",
+      "itemNo": "53",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63012,8 +62364,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::57",
-      "itemNo": "55",
+      "id": "6. Hematologic::56",
+      "itemNo": "54",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63024,8 +62376,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::58",
-      "itemNo": "56",
+      "id": "6. Hematologic::57",
+      "itemNo": "55",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63036,8 +62388,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::59",
-      "itemNo": "57",
+      "id": "6. Hematologic::58",
+      "itemNo": "56",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63048,8 +62400,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::60",
-      "itemNo": "58",
+      "id": "6. Hematologic::59",
+      "itemNo": "57",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63060,8 +62412,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::61",
-      "itemNo": "59",
+      "id": "6. Hematologic::60",
+      "itemNo": "58",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63072,8 +62424,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::62",
-      "itemNo": "60",
+      "id": "6. Hematologic::61",
+      "itemNo": "59",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63084,8 +62436,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::63",
-      "itemNo": "61",
+      "id": "6. Hematologic::62",
+      "itemNo": "60",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -63096,7 +62448,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::64",
+      "id": "6. Hematologic::63",
       "itemNo": "62",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -63108,7 +62460,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::65",
+      "id": "6. Hematologic::64",
       "itemNo": "63",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -63120,7 +62472,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::66",
+      "id": "6. Hematologic::65",
       "itemNo": "64",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -63132,7 +62484,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::67",
+      "id": "6. Hematologic::66",
       "itemNo": "65",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63144,7 +62496,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Clinical PGx / Malaria 2025"
     },
     {
-      "id": "6. Hematologic::68",
+      "id": "6. Hematologic::67",
       "itemNo": "66",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63156,7 +62508,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::69",
+      "id": "6. Hematologic::68",
       "itemNo": "67",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63168,7 +62520,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / Pathophysiology"
     },
     {
-      "id": "6. Hematologic::70",
+      "id": "6. Hematologic::69",
       "itemNo": "68",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63180,7 +62532,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::71",
+      "id": "6. Hematologic::70",
       "itemNo": "69",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63192,7 +62544,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::72",
+      "id": "6. Hematologic::71",
       "itemNo": "70",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63204,7 +62556,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::73",
+      "id": "6. Hematologic::72",
       "itemNo": "71",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63216,7 +62568,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::74",
+      "id": "6. Hematologic::73",
       "itemNo": "72",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63228,7 +62580,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::75",
+      "id": "6. Hematologic::74",
       "itemNo": "73",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63240,7 +62592,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::76",
+      "id": "6. Hematologic::75",
       "itemNo": "74",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63252,7 +62604,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology / Thai Thal 2568"
     },
     {
-      "id": "6. Hematologic::77",
+      "id": "6. Hematologic::76",
       "itemNo": "75",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -63264,7 +62616,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::78",
+      "id": "6. Hematologic::77",
       "itemNo": "76",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63276,7 +62628,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai Anemia"
     },
     {
-      "id": "6. Hematologic::79",
+      "id": "6. Hematologic::78",
       "itemNo": "77",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63288,7 +62640,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::80",
+      "id": "6. Hematologic::79",
       "itemNo": "78",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63300,7 +62652,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::81",
+      "id": "6. Hematologic::80",
       "itemNo": "79",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63312,7 +62664,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai Thal 2568"
     },
     {
-      "id": "6. Hematologic::82",
+      "id": "6. Hematologic::81",
       "itemNo": "80",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63324,7 +62676,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::83",
+      "id": "6. Hematologic::82",
       "itemNo": "81",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63336,7 +62688,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::84",
+      "id": "6. Hematologic::83",
       "itemNo": "82",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63348,7 +62700,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::85",
+      "id": "6. Hematologic::84",
       "itemNo": "83",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63360,7 +62712,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::86",
+      "id": "6. Hematologic::85",
       "itemNo": "84",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63372,7 +62724,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::87",
+      "id": "6. Hematologic::86",
       "itemNo": "85",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63384,7 +62736,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::88",
+      "id": "6. Hematologic::87",
       "itemNo": "86",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63396,7 +62748,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::89",
+      "id": "6. Hematologic::88",
       "itemNo": "87",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63408,7 +62760,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::90",
+      "id": "6. Hematologic::89",
       "itemNo": "88",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63420,7 +62772,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::91",
+      "id": "6. Hematologic::90",
       "itemNo": "89",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63432,7 +62784,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::92",
+      "id": "6. Hematologic::91",
       "itemNo": "90",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63444,7 +62796,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::93",
+      "id": "6. Hematologic::92",
       "itemNo": "91",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63456,7 +62808,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::94",
+      "id": "6. Hematologic::93",
       "itemNo": "92",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63468,7 +62820,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::95",
+      "id": "6. Hematologic::94",
       "itemNo": "93",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63480,7 +62832,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::96",
+      "id": "6. Hematologic::95",
       "itemNo": "94",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63492,7 +62844,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::97",
+      "id": "6. Hematologic::96",
       "itemNo": "95",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63504,7 +62856,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::98",
+      "id": "6. Hematologic::97",
       "itemNo": "96",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63516,7 +62868,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::99",
+      "id": "6. Hematologic::98",
       "itemNo": "97",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -63528,7 +62880,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Pediatrics"
     },
     {
-      "id": "6. Hematologic::100",
+      "id": "6. Hematologic::99",
       "itemNo": "98",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -63540,19 +62892,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::101",
-      "itemNo": "99",
+      "id": "6. Hematologic::100",
+      "itemNo": "98",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
       "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai Anemia &amp; Thalassemia 2568</span></div>ความแตกต่างในการวินิจฉัยแยก Iron Deficiency Anemia (IDA) ออกจาก Thalassemia Trait ด้วย Mentzer Index และ Ferritin?",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai Anemia &amp; Thalassemia 2568</span></div>วิธีตรวจคัดกรองเบื้องต้น (OF/KKU-OF และ DCIP) ใช้คัดกรองพาหะธาลัสซีเมียชนิดใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mentzer Index ($\\text{MCV} / \\text{RBC}$):</span> Thalassemia trait $&lt; 13$ (RBC มักสูง $&gt;5$ ล้าน, RDW ปกติ), IDA $&gt; 13$ (RBC ต่ำ, RDW สูง!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Serum Ferritin:</span> IDA $&lt; 30\\text{ ng/mL}$ (จำเพาะที่สุด!), Thalassemia มักปกติหรือสูง (ห้ามจ่ายธาตุเหล็กให้ผู้ป่วย Thalassemia หากไม่ได้ตรวจพบ IDA ร่วมด้วย!)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">OF test (Osmotic Fragility) / MCV $\\alpha$lt;80\\text{ fL}$: คัดกรองพาหะ alpha-thalassemia-1</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">DCIP test:</span> คัดกรองพาหะ Hemoglobin E (HbE) โดยตรง<span style=\"color:#ea580c; font-weight:600;\"> (พบมากในภาคอีสาน) </span>— จากนั้นส่งตรวจยืนยันด้วย Hb typing และ PCR $\\alpha$-thal</div></div>",
       "answerImage": "",
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::102",
+      "id": "6. Hematologic::101",
       "itemNo": "100",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -63564,7 +62916,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::103",
+      "id": "6. Hematologic::102",
       "itemNo": "101",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -63576,7 +62928,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::104",
+      "id": "6. Hematologic::103",
       "itemNo": "102",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -63588,7 +62940,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::105",
+      "id": "6. Hematologic::104",
       "itemNo": "103",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -63600,7 +62952,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "RTCOG Anemia in Pregnancy 2568 (218)"
     },
     {
-      "id": "6. Hematologic::106",
+      "id": "6. Hematologic::105",
       "itemNo": "104",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -63612,7 +62964,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "RTCOG Anemia in Pregnancy 2568 (218)"
     },
     {
-      "id": "6. Hematologic::107",
+      "id": "6. Hematologic::106",
       "itemNo": "105",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -63624,7 +62976,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH / ACCP Anticoagulation"
     },
     {
-      "id": "6. Hematologic::108",
+      "id": "6. Hematologic::107",
       "itemNo": "106",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -63636,7 +62988,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH / ACCP Anticoagulation"
     },
     {
-      "id": "6. Hematologic::109",
+      "id": "6. Hematologic::108",
       "itemNo": "107",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -63648,7 +63000,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH HIT Guideline"
     },
     {
-      "id": "6. Hematologic::110",
+      "id": "6. Hematologic::109",
       "itemNo": "108",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -63660,7 +63012,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "PAUSE / CHEST Perioperative"
     },
     {
-      "id": "6. Hematologic::111",
+      "id": "6. Hematologic::110",
       "itemNo": "109",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -63672,7 +63024,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASCO / ASH VTE Guideline"
     },
     {
-      "id": "6. Hematologic::112",
+      "id": "6. Hematologic::111",
       "itemNo": "110",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -63684,7 +63036,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH Sickle Cell Guideline"
     },
     {
-      "id": "6. Hematologic::113",
+      "id": "6. Hematologic::112",
       "itemNo": "111",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -63696,7 +63048,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Leukemia 2569 (296)"
     },
     {
-      "id": "6. Hematologic::114",
+      "id": "6. Hematologic::113",
       "itemNo": "112",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -63708,7 +63060,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Leukemia 2569 (296)"
     },
     {
-      "id": "6. Hematologic::115",
+      "id": "6. Hematologic::114",
       "itemNo": "113",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -63720,7 +63072,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH ITP Guideline"
     },
     {
-      "id": "6. Hematologic::116",
+      "id": "6. Hematologic::115",
       "itemNo": "114",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -63732,7 +63084,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "WFH Hemophilia Guideline"
     },
     {
-      "id": "6. Hematologic::117",
+      "id": "6. Hematologic::116",
       "itemNo": "115",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -71468,7 +70820,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
       "note": ""
     },
     {
@@ -71492,7 +70844,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
       "note": ""
     },
     {
@@ -71516,7 +70868,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง</div><div class=\"fc-para\">▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
       "note": ""
     },
     {
@@ -71528,7 +70880,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)</div><div class=\"fc-para\">▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
       "note": ""
     },
     {
@@ -71636,7 +70988,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง</div><div class=\"fc-para\">แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
       "note": ""
     },
     {
@@ -71660,7 +71012,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
       "note": ""
     },
     {
@@ -71708,7 +71060,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
       "note": ""
     },
     {
@@ -71744,7 +71096,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
       "note": ""
     },
     {
@@ -71780,7 +71132,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
       "note": ""
     },
     {
@@ -71816,7 +71168,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ TQD:</span> เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
       "note": ""
     },
     {
@@ -71864,7 +71216,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
       "note": ""
     },
     {
@@ -73170,7 +72522,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "",
+      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
       "answer": "<div class=\"fc-para\">▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-<b class=\"fc-kw-blue\">Formoterol</b>):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 1-2:</span> สูด Low-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 3:</span> สูด Low-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 4:</span> สูด Medium-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 5:</span> สูด High-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> (MART) + Add-on LAMA / Biologics</div></div>",
       "answerImage": "",
       "note": ""
@@ -73182,7 +72534,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "",
+      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
       "answer": "<div class=\"fc-para\">▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 1:</span> สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 2:</span> สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 3:</span> สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 4:</span> สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 5:</span> สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ ข้อกำหนดสำคัญ:</span> ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม</div>",
       "answerImage": "",
       "note": ""
@@ -73633,18 +72985,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "11. Pulmonary::59",
-      "itemNo": "57",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "กลไกการเกิด ARDS (Acute Respiratory Distress Syndrome) แบ่งเป็นกี่ระยะ และเหตุใดจึงเกิด Severe hypoxemia ที่ไม่ตอบสนองต่อ $\\text{O}_2$?",
-      "questionImage": "",
-      "answer": "Cytokine ทำลาย Alveolar-capillary membrane <span class=\"fc-arrow\">→</span> Capillary leak น้ำท่วมถุงลม (Non-cardiogenic pulmonary edema) + ทำลาย Surfactant ทำให้ถุงลมแฟบ <span class=\"fc-arrow\">→</span> เกิด Intrapulmonary shunt ($\\text{V/Q} = 0$) จึงไม่ดีขึ้นแม้เพิ่ม $\\text{FiO}_2$",
-      "answerImage": "",
-      "note": "Physiology / ARDS"
-    },
-    {
-      "id": "11. Pulmonary::60",
       "itemNo": "58",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73656,19 +72996,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::61",
-      "itemNo": "59",
-      "group": "11. Pulmonary",
-      "subTopic": "Guideline: ARDS (Thai 2569)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai ARDS 2569</span></div>เกณฑ์ความรุนแรงของ ARDS ตามระดับค่า $\\text{PaO}_2/\\text{FiO}_2$ (เมื่อ PEEP $\\geq 5\\text{ cmH}_2\\text{O}$) แบ่งอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mild ARDS:</span> $200 &lt; \\text{PaO}_2/\\text{FiO}_2 \\leq 300$ mmHg</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Moderate ARDS:</span> $100 &lt; \\text{PaO}_2/\\text{FiO}_2 \\leq 200$ mmHg</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Severe ARDS:</span> $\\text{PaO}_2/\\text{FiO}_2 \\leq 100$ mmHg</div></div>",
-      "answerImage": "",
-      "note": "Thai ARDS CPG 2569 (377)"
-    },
-    {
-      "id": "11. Pulmonary::62",
+      "id": "11. Pulmonary::60",
       "itemNo": "60",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: ARDS (Thai 2569)",
@@ -73680,19 +73008,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai ARDS CPG 2569 (377)"
     },
     {
-      "id": "11. Pulmonary::63",
-      "itemNo": "61",
-      "group": "11. Pulmonary",
-      "subTopic": "Guideline: ARDS (Thai 2569)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai ARDS 2569</span></div>การนอนคว่ำ (Prone positioning) และ Neuromuscular blockers มีข้อบ่งชี้ในผู้ป่วย ARDS ระดับใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Prone positioning:</span> แนะนำทำอย่างน้อย 12–16 ชม./วัน ใน Moderate-to-Severe ARDS ($\\text{PaO}_2/\\text{FiO}_2 &lt; 150$ mmHg)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">NMBA (Cisatracurium) และ Systemic Corticosteroids พิจารณาเฉพาะกรณี Severe ARDS / Early refractory hypoxemia</div></div>",
-      "answerImage": "",
-      "note": "Thai ARDS CPG 2569 (377)"
-    },
-    {
-      "id": "11. Pulmonary::64",
+      "id": "11. Pulmonary::61",
       "itemNo": "62",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: ARDS (Thai 2569)",
@@ -73704,19 +73020,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai ARDS CPG 2569 (377)"
     },
     {
-      "id": "11. Pulmonary::65",
-      "itemNo": "63",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "เกณฑ์ Spirometry ในการแยกลักษณะ Obstructive lung disease ออกจาก Restrictive lung disease ดูจากค่าใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Obstructive (Asthma, COPD):</span> ค่า $\\text{FEV}_1/\\text{FVC} &lt; 0.70$ (หรือ $&lt;$ LLN) หลังพ่นยาขยายหลอดลม</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Restrictive (Pulmonary fibrosis, กายวิภาคทรวงอก): FVC ลดลงมาก แต่สัดส่วน $\\text{FEV}_1/\\text{FVC}$ ปกติหรือสูง ($\\geq 0.70\\text{–}0.80$)</div></div>",
-      "answerImage": "",
-      "note": "Physiology"
-    },
-    {
-      "id": "11. Pulmonary::66",
+      "id": "11. Pulmonary::62",
       "itemNo": "64",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73728,19 +73032,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / GINA"
     },
     {
-      "id": "11. Pulmonary::67",
-      "itemNo": "65",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "กลไกการอักเสบของหลอดลมในโรคหืด (Type 2 Airway Inflammation) เกี่ยวข้องกับเซลล์และ Cytokines ใดบ้าง?",
-      "questionImage": "",
-      "answer": "Allergen กระตุ้น $\\text{Th}_2$ และ ILC2 หลั่ง IL-4/IL-13 (กระตุ้น B-cell สร้าง IgE เกาะ Mast cell และเพิ่ม Goblet cell/iNOS/FeNO) และ IL-5 (กระตุ้น Eosinophils ทำลายเยื่อบุหลอดลมและเกิด Bronchial hyperresponsiveness)",
-      "answerImage": "",
-      "note": "Pathophysiology"
-    },
-    {
-      "id": "11. Pulmonary::68",
+      "id": "11. Pulmonary::63",
       "itemNo": "66",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73752,7 +73044,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "11. Pulmonary::69",
+      "id": "11. Pulmonary::64",
       "itemNo": "67",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73764,7 +73056,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::70",
+      "id": "11. Pulmonary::65",
       "itemNo": "68",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73776,7 +73068,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::71",
+      "id": "11. Pulmonary::66",
       "itemNo": "69",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73788,7 +73080,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / GOLD"
     },
     {
-      "id": "11. Pulmonary::72",
+      "id": "11. Pulmonary::67",
       "itemNo": "70",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73800,7 +73092,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::73",
+      "id": "11. Pulmonary::68",
       "itemNo": "71",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73812,7 +73104,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::74",
+      "id": "11. Pulmonary::69",
       "itemNo": "72",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -73824,7 +73116,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / Biopharm"
     },
     {
-      "id": "11. Pulmonary::75",
+      "id": "11. Pulmonary::70",
       "itemNo": "73",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73836,7 +73128,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::76",
+      "id": "11. Pulmonary::71",
       "itemNo": "74",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73848,19 +73140,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::77",
-      "itemNo": "75",
-      "group": "11. Pulmonary",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-para\">เหตุใดจึง &#039;<b class=\"fc-kw-red\">ห้ามใช้</b> LABA เดี่ยว (Monotherapy) โดยไม่มี ICS&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ในผู้ป่วยโรคหืด (Asthma) แต่ใช้ใน COPD ได้?</div></div>",
-      "questionImage": "",
-      "answer": "ใน Asthma การใช้ LABA เดี่ยวเพิ่มความเสี่ยง Asthma-related death และ Severe exacerbations (จาก $\\beta_2$ downregulation และปิดบังอาการอักเสบที่แย่ลง) จึงต้องใช้คู่กับ ICS เสมอ ต่างจาก COPD ที่ใช้ LAMA/LABA เป็นยาหลัก",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "11. Pulmonary::78",
+      "id": "11. Pulmonary::72",
       "itemNo": "76",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73872,7 +73152,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::79",
+      "id": "11. Pulmonary::73",
       "itemNo": "77",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73884,7 +73164,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::80",
+      "id": "11. Pulmonary::74",
       "itemNo": "78",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73896,7 +73176,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::81",
+      "id": "11. Pulmonary::75",
       "itemNo": "79",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73908,19 +73188,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::82",
-      "itemNo": "80",
+      "id": "11. Pulmonary::76",
+      "itemNo": "76",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
-      "question": "Leukotriene Receptor Antagonist (Montelukast) และ 5-LO inhibitor (Zileuton) มีกลไกและ Black-box warning ใด?",
+      "question": "กลไกและตัวอย่างยา SAMA vs LAMA และข้อควรระวังเฉพาะเมื่อพ่น/พ่นละอองฝอยเข้าตาคืออะไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Montelukast:</span> ปิดกั้นตัวรับ CysLT1 (ลดหลอดลมตีบ/บวม) เด่นใน Exercise-induced, <b class=\"fc-kw-blue\">Aspirin</b>-exacerbated respiratory disease (AERD) และ Asthma + Allergic rhinitis</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\"><b class=\"fc-kw-red\">FDA Boxed Warning</b>:</span> Neuropsychiatric events (อารมณ์เปลี่ยนแปลง ฝันร้าย ซึมเศร้า ฆ่าตัวตาย <span class=\"fc-arrow\">→</span> แจ้งผู้ป่วย/ผู้ปกครองเฝ้าระวัง)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ปิดกั้น $M_3$ muscarinic receptors ลดหลอดลมตีบและเมือก</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">SAMA:</span> Ipratropium นาน 6 ชม.</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">LAMA:</span> Tiotropium, Umeclidinium, Glycopyrronium นาน 24 ชม.)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\">ADR:</span> ปากแห้ง (พบบ่อย), ปัสสาวะคั่งใน BPH, และหากพ่นละอองฝอยเข้าตาเสี่ยง Acute angle-closure glaucoma (ใช้ Mouthpiece แทน Mask ได้ยิ่งดี)</div></div>",
       "answerImage": "",
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::83",
+      "id": "11. Pulmonary::77",
       "itemNo": "81",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73932,7 +73212,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::84",
+      "id": "11. Pulmonary::78",
       "itemNo": "82",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73944,7 +73224,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::85",
+      "id": "11. Pulmonary::79",
       "itemNo": "83",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73956,7 +73236,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / GINA 2026"
     },
     {
-      "id": "11. Pulmonary::86",
+      "id": "11. Pulmonary::80",
       "itemNo": "84",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73968,7 +73248,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::87",
+      "id": "11. Pulmonary::81",
       "itemNo": "85",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73980,7 +73260,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Device"
     },
     {
-      "id": "11. Pulmonary::88",
+      "id": "11. Pulmonary::82",
       "itemNo": "86",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -73992,7 +73272,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::89",
+      "id": "11. Pulmonary::83",
       "itemNo": "87",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -74004,7 +73284,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Device"
     },
     {
-      "id": "11. Pulmonary::90",
+      "id": "11. Pulmonary::84",
       "itemNo": "88",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -74016,7 +73296,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::91",
+      "id": "11. Pulmonary::85",
       "itemNo": "89",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -74028,7 +73308,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::92",
+      "id": "11. Pulmonary::86",
       "itemNo": "90",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -74040,7 +73320,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::93",
+      "id": "11. Pulmonary::87",
       "itemNo": "91",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -74052,7 +73332,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::94",
+      "id": "11. Pulmonary::88",
       "itemNo": "92",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -74064,7 +73344,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::95",
+      "id": "11. Pulmonary::89",
       "itemNo": "93",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74076,7 +73356,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264) / Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::96",
+      "id": "11. Pulmonary::90",
       "itemNo": "94",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74088,7 +73368,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264) / Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::97",
+      "id": "11. Pulmonary::91",
       "itemNo": "95",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74100,7 +73380,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::98",
+      "id": "11. Pulmonary::92",
       "itemNo": "96",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74112,7 +73392,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::99",
+      "id": "11. Pulmonary::93",
       "itemNo": "97",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74124,7 +73404,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::100",
+      "id": "11. Pulmonary::94",
       "itemNo": "98",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74136,7 +73416,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003) / GINA 2026"
     },
     {
-      "id": "11. Pulmonary::101",
+      "id": "11. Pulmonary::95",
       "itemNo": "99",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74148,7 +73428,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::102",
+      "id": "11. Pulmonary::96",
       "itemNo": "100",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74160,7 +73440,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::103",
+      "id": "11. Pulmonary::97",
       "itemNo": "101",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74172,7 +73452,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::104",
+      "id": "11. Pulmonary::98",
       "itemNo": "102",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74184,7 +73464,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::105",
+      "id": "11. Pulmonary::99",
       "itemNo": "103",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74196,7 +73476,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 / Thai COPD (004)"
     },
     {
-      "id": "11. Pulmonary::106",
+      "id": "11. Pulmonary::100",
       "itemNo": "104",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74208,7 +73488,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::107",
+      "id": "11. Pulmonary::101",
       "itemNo": "105",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74220,7 +73500,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::108",
+      "id": "11. Pulmonary::102",
       "itemNo": "106",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74232,7 +73512,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::109",
+      "id": "11. Pulmonary::103",
       "itemNo": "107",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74244,7 +73524,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::110",
+      "id": "11. Pulmonary::104",
       "itemNo": "108",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -74256,7 +73536,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::111",
+      "id": "11. Pulmonary::105",
       "itemNo": "109",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74268,7 +73548,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Nicotine Guideline (374/182)"
     },
     {
-      "id": "11. Pulmonary::112",
+      "id": "11. Pulmonary::106",
       "itemNo": "110",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74280,7 +73560,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 / Thai COPD (004)"
     },
     {
-      "id": "11. Pulmonary::113",
+      "id": "11. Pulmonary::107",
       "itemNo": "111",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -74292,7 +73572,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "BTS / ERS Bronchiectasis"
     },
     {
-      "id": "11. Pulmonary::114",
+      "id": "11. Pulmonary::108",
       "itemNo": "112",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -85231,7 +84511,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "3. Spectroscopy & Optics",
       "subTopic": "UV",
       "track": "Product",
-      "question": "<div class=\"fc-para\">Isosbestic point มีความสำคัญในการวิเคราะห์ด้านใดมากที่สุด? ก. หาค่า Molecular weight ของสาร</div><div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ค.</span><div class=\"fc-li-body\">หาค่า Limit of detection (LOD)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ง.</span><div class=\"fc-li-body\">หาค่า Refractive index ของตัวทำละลาย&quot;</div></div>",
+      "question": "<div class=\"fc-para\">Isosbestic point มีความสำคัญในการวิเคราะห์ด้านใดมากที่สุด?</div><div class=\"fc-li\"><span class=\"fc-num-pill\">ก.</span><div class=\"fc-li-body\">หาค่า Molecular weight ของสาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ค.</span><div class=\"fc-li-body\">หาค่า Limit of detection (LOD)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ง.</span><div class=\"fc-li-body\">หาค่า Refractive index ของตัวทำละลาย&quot;</div></div>",
       "questionImage": "",
       "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div>",
       "answerImage": "",
@@ -85316,7 +84596,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -85328,7 +84608,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -85340,7 +84620,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -85352,7 +84632,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -85364,7 +84644,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -85376,7 +84656,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -85388,7 +84668,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -85400,7 +84680,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -85606,7 +84886,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">สมการ Specific Rotation:</span> $[\\alpha]^T_\\lambda = \\frac{\\alpha}{l \\times c}$</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$\\alpha$ = observed rotation (องศา)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$l$ = ความยาวหลอด (dm, decimeter = 10 cm)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$c$ = ความเข้มข้น (g/mL หรือ g/100 mL ถ้าใช้สูตร $\\frac{100 \\times \\alpha}{l \\times c}$)</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
       "note": ""
     },
     {
@@ -89943,18 +89223,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "7. Liquid & Semisolids::14",
-      "itemNo": "4",
-      "group": "7. Liquid & Semisolids",
-      "subTopic": "suspension",
-      "track": "Product",
-      "question": "ระบบ deflocculated และ flocculated ต่างกันอย่างไรในด้านอัตราการตกตะกอน ลักษณะตะกอน และน้ำใสด้านบน?",
-      "questionImage": "",
-      "answer": "ระบบ deflocculated และ flocculated ต่างกันอย่างไรในด้านอัตราการตกตะกอน ลักษณะตะกอน และน้ำใสด้านบน?",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "7. Liquid & Semisolids::15",
       "itemNo": "5",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -89966,7 +89234,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::16",
+      "id": "7. Liquid & Semisolids::15",
       "itemNo": "6",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -89978,7 +89246,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::17",
+      "id": "7. Liquid & Semisolids::16",
       "itemNo": "7",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -89990,7 +89258,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::18",
+      "id": "7. Liquid & Semisolids::17",
       "itemNo": "8",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -90002,8 +89270,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::34",
-      "itemNo": "17",
+      "id": "7. Liquid & Semisolids::33",
+      "itemNo": "16",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90014,20 +89282,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::35",
-      "itemNo": "18",
+      "id": "7. Liquid & Semisolids::34",
+      "itemNo": "17",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "กฎของแบนครอฟต์ (Bancroft’s Rule) กล่าวไว้อย่างไร และนำไปใช้อย่างไร?",
+      "question": "นิยามของ Emulsion ทางเภสัชกรรมคืออะไร และมีองค์ประกอบหลักกี่ส่วน?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ กฎของแบนครอฟต์ (Bancroft’s Rule):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">&quot;เฟสที่สารทำอิมัลชัน (Emulsifier) ละลายได้ดีกว่า จะกลายเป็น External phase (Continuous phase) เสมอ&quot;</div></div><div class=\"fc-para\">▶ การนำไปประยุกต์ใช้:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">สารทำอิมัลชันที่ชอบน้ำ (Hydrophilic, ละลายในน้ำได้ดีกว่า, HLB สูง) ➔ จะได้ O/W emulsion</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">สารทำอิมัลชันที่ชอบน้ำมัน (Lipophilic, ละลายในน้ำมันได้ดีกว่า, HLB ต่ำ) ➔ จะได้ W/O emulsion</div></div>",
+      "answer": "<div class=\"fc-para\">▶ นิยามของ Emulsion:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ระบบกระจายตัวของของเหลว 2 ชนิดที่ไม่ผสมกัน (Immiscible liquids)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ของเหลวหนึ่งแตกกระจายเป็นหยดเล็กๆ (Dispersed phase / Internal phase) ในของเหลวอีกชนิดหนึ่ง (Continuous phase / External phase)</div></div><div class=\"fc-para\">▶ องค์ประกอบหลัก 3 ส่วน:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เฟสน้ำมัน (Oil phase):</span> Oils, fats, waxes, nonpolar actives</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เฟสน้ำ (Water phase):</span> Water, hydrophilic actives, preservatives</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">สารทำอิมัลชัน (Emulsifier / Emulsifying agent): ตัวประสานรอยต่อระหว่าง 2 เฟส</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::36",
-      "itemNo": "19",
+      "id": "7. Liquid & Semisolids::35",
+      "itemNo": "18",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90038,8 +89306,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::37",
-      "itemNo": "20",
+      "id": "7. Liquid & Semisolids::36",
+      "itemNo": "19",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90050,8 +89318,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::38",
-      "itemNo": "21",
+      "id": "7. Liquid & Semisolids::37",
+      "itemNo": "20",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90062,14 +89330,26 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::39",
-      "itemNo": "22",
+      "id": "7. Liquid & Semisolids::38",
+      "itemNo": "21",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
       "question": "[11] เปรียบเทียบข้อดี-ข้อจำกัดระหว่าง Acacia และ Tragacanth ในตำรับอิมัลชัน?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ 1. Acacia</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อดี:</span> สารทำอิมัลชันแท้ที่ดีที่สุดสำหรับยาน้ำรับประทาน รสชาติดี ปลอดภัย ไม่เป็นพิษ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อจำกัด:</span> ความหนืดต่ำมาก เกิด Creaming ได้ง่าย และเหนียวเหนอะหนะจึงไม่นิยมใช้ในยาทาภายนอก</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">Tragacanth:</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อดี:</span> ให้ความหนืดสูงกว่า Acacia ประมาณ 10 เท่า ใช้ได้ทั้งยาน้ำรับประทานและยาทาภายนอก นิยมใช้เป็น Secondary EA ร่วมกับ Acacia เพื่อป้องกัน Creaming</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อจำกัด:</span> หากใช้เดี่ยวๆ จะได้หยดอิมัลชันที่ค่อนข้างหยาบ</div></div>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::39",
+      "itemNo": "22",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "emulsion",
+      "track": "Product",
+      "question": "[12] Cellulose Derivatives (MC, Na CMC, HPMC) มีจุดเด่นเหนือกว่า Natural Gums อย่างไร?",
+      "questionImage": "",
+      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -90081,7 +89361,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "[12] Cellulose Derivatives (MC, Na CMC, HPMC) มีจุดเด่นเหนือกว่า Natural Gums อย่างไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
+      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -90091,9 +89371,9 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[14] Phospholipids (Lecithin) มีคุณสมบัติเด่นอย่างไร และทำไมจึงเป็นสารหลักใน IV Fat Emulsion?",
+      "question": "[15] Pickering Emulsion คืออะไร มีสารตัวอย่างอะไรบ้าง และชนิดของอิมัลชันขึ้นกับอะไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ คุณสมบัติเด่นของ Lecithin (Phosphatidylcholine):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารจากธรรมชาติ สกัดได้จากไข่แดง (Egg yolk) หรือถั่วเหลือง (Soybean)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารลดแรงตึงผิวชนิด Amphoteric (Zwitterion) มีทั้งขั้วบวกและลบในโมเลกุล ปลอดภัย ไม่ระคายเคือง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ย่อยสลายได้ทางชีวภาพ (Biodegradable) และร่างกายนำไปเผาผลาญในกระบวนการทางสรีรวิทยาได้ตามปกติ</div></div><div class=\"fc-para\">▶ เหตุผลที่ได้รับเลือกในยาฉีดทางหลอดเลือดดำ (IV Fat Emulsion):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารทำอิมัลชันที่ผ่านการรับรองจาก US FDA ให้ใช้ฉีดเข้าหลอดเลือดดำได้</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ให้หยดไขมันขนาดเล็กสม่ำเสมอ (&lt; 0.5 ไมโครเมตร) ไม่ทำให้เม็ดเลือดแตก (Non-hemolytic)</div></div>",
+      "answer": "<div class=\"fc-para\">▶ Pickering Emulsion:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">อิมัลชันที่ทำให้คงตัวด้วย &quot;ผงของแข็งขนาดเล็กละเอียดมาก&quot</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">(Finely divided solids) โดยไม่มีสารลดแรงตึงผิว (Surfactant-free emulsion)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">กลไก:</span> ผงของแข็งไปเรียงตัวที่ผิวประจัน กลายเป็น Mechanical barrier แข็งแกร่งขวางการรวมตัว</div></div><div class=\"fc-para\">▶ ชนิดของอิมัลชันขึ้นกับมุมสัมผัส (Contact angle: θ):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ผงของแข็งที่ชอบน้ำ (Hydrophilic, มุมสัมผัส θ &lt; 90°) ➔ ให้ O/W emulsion</div></div><div class=\"fc-para\"><span class=\"fc-lbl-blue\">✦ ตัวอย่าง:</span> Magnesium hydroxide, Aluminum hydroxide, Bentonite, Veegum, Kaolin</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ผงของแข็งที่ชอบน้ำมัน (Lipophilic, มุมสัมผัส θ &gt; 90°) ➔ ให้ W/O emulsion</div></div><div class=\"fc-para\"><span class=\"fc-lbl-blue\">✦ ตัวอย่าง:</span> Carbon black, Talc, Hydrophobic silica</div>",
       "answerImage": "",
       "note": ""
     },
@@ -90115,9 +89395,9 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[16] เปรียบเทียบสบู่โลหะประจุเดี่ยว (Monovalent soaps) กับสบู่โลหะประจุคู่ (Polyvalent soaps)?",
+      "question": "[17] Non-ionic Surfactants กลุ่ม Spans และ Tweens ต่างกันอย่างไรทั้งชื่อเคมีและชนิดอิมัลชันที่ได้?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ 1. Monovalent Soaps (สบู่ประจุเดี่ยว):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เกิดจากกรดไขมันทำปฏิกิริยากับเบสประจุเดี่ยว (Na+, K+, Triethanolamine [TEA]) เช่น Sodium stearate, Potassium oleate</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsion (เนื่องจากชอบน้ำมากกว่า)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ล้างน้ำออกง่าย pH เป็นด่าง ไม่ทนต่อกรด</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">Polyvalent / Metallic Soaps (สบู่ประจุคู่หรือหลายประจุ):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เกิดจากกรดไขมันทำปฏิกิริยากับเบสประจุคู่ (Ca2+, Mg2+, Zn2+, Al3+) เช่น Calcium oleate, Zinc stearate</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsion (เนื่องจากชอบน้ำมันมากกว่า)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ทนน้ำ ไม่ลอกหลุดง่าย นิยมในยาทาแผลไฟไหม้ ครีมกันน้ำ (Water-resistant creams)</div></div>",
+      "answer": "<div class=\"fc-para\">▶ 1. กลุ่ม Spans (Sorbitan Fatty Acid Esters):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำมัน (Lipophilic), ค่า HLB ต่ำ (1.8 - 8.6)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsifier (เช่น Span 20, Span 60, Span 80)</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">กลุ่ม Tweens / Polysorbates (Polyoxyethylene Sorbitan Esters):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำ (Hydrophilic), ค่า HLB สูง (9.6 - 16.7)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsifier (เช่น Tween 20, Tween 60, Tween 80)</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อดีร่วมกัน:</span> ปลอดภัย ไม่ระคายเคือง ไม่แตกตัวเป็นไอออน ทนต่อการเปลี่ยนแปลง pH และเกลือได้ดีเยี่ยม</div>",
       "answerImage": "",
       "note": ""
     },
@@ -90127,9 +89407,9 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[17] Non-ionic Surfactants กลุ่ม Spans และ Tweens ต่างกันอย่างไรทั้งชื่อเคมีและชนิดอิมัลชันที่ได้?",
+      "question": "[21] เหตุใดการใช้ Mixed Emulsifiers (เช่น Tween คู่กับ Span) จึงให้ผลดีกว่าการใช้ Surfactant เดี่ยว?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ 1. กลุ่ม Spans (Sorbitan Fatty Acid Esters):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำมัน (Lipophilic), ค่า HLB ต่ำ (1.8 - 8.6)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsifier (เช่น Span 20, Span 60, Span 80)</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">กลุ่ม Tweens / Polysorbates (Polyoxyethylene Sorbitan Esters):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำ (Hydrophilic), ค่า HLB สูง (9.6 - 16.7)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsifier (เช่น Tween 20, Tween 60, Tween 80)</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อดีร่วมกัน:</span> ปลอดภัย ไม่ระคายเคือง ไม่แตกตัวเป็นไอออน ทนต่อการเปลี่ยนแปลง pH และเกลือได้ดีเยี่ยม</div>",
+      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -90141,7 +89421,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "[21] เหตุใดการใช้ Mixed Emulsifiers (เช่น Tween คู่กับ Span) จึงให้ผลดีกว่าการใช้ Surfactant เดี่ยว?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -90153,7 +89433,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "<span class=\"fc-lbl-slate\">[23] สัดส่วน Primary Emulsion (Oil :</span> Water : Gum) ของน้ำมันประเภท Fixed oil, Mineral oil และ Volatile oil คือเท่าใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ สัดส่วนทองคำ Primary Emulsion (น้ำมัน :</span> น้ำ : กัม):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. Fixed Vegetable Oils (เช่น Castor oil, Almond oil, Cod liver oil): 4 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mineral Oil (Liquid Paraffin):</span> 3 : 2 : 1 หรือ 4 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Volatile Oils / Essential Oils (เช่น Peppermint oil, Turpentine oil): 2 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Oleoresin:</span> 1 : 2 : 1</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อสังเกต:</span> ปริมาณ Gum จะแปรผันตามพื้นที่ผิวและความยากง่ายในการกระจายตัวของน้ำมัน ยิ่งน้ำมันหนืดต่ำหรือระเหยง่ายต้องใช้กัมสัดส่วนสูงขึ้น</div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ สัดส่วนทองคำ Primary Emulsion (น้ำมัน :</span> น้ำ : กัม):</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Fixed Vegetable Oils (เช่น Castor oil, Almond oil, Cod liver oil): 4 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mineral Oil (Liquid Paraffin):</span> 3 : 2 : 1 หรือ 4 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Volatile Oils / Essential Oils (เช่น Peppermint oil, Turpentine oil): 2 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Oleoresin:</span> 1 : 2 : 1</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อสังเกต:</span> ปริมาณ Gum จะแปรผันตามพื้นที่ผิวและความยากง่ายในการกระจายตัวของน้ำมัน ยิ่งน้ำมันหนืดต่ำหรือระเหยง่ายต้องใช้กัมสัดส่วนสูงขึ้น</div>",
       "answerImage": "",
       "note": ""
     },
@@ -90165,7 +89445,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "[24] อธิบายขั้นตอนและเทคนิคสำคัญของ Dry Gum Method (Continental Method)?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Dry Gum Method:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. ใช้โกรกและสากที่ แห้งสนิท 100% บดผสมผง Acacia กับ น้ำมัน ทั้งหมดในโกรกจนผงกระจายตัวทั่ว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">เติมน้ำส่วน Primary Emulsion ทั้งหมดในคราวเดียว (รวดเดียว ห้ามแบ่งเติม)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">บดอย่างเร็ว แรง และสม่ำเสมอใน ทิศทางเดียวตลอด ด้วยแรงเหวี่ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">สังเกตเมื่อเกิด Primary Emulsion สมบูรณ์:</div></div><div class=\"fc-para\">✦ เกิดเสียงดังคลิก/เปรี๊ยะ (Clicking sound) ชัดเจน</div><div class=\"fc-para\">✦ เนื้อตำรับข้นเหนียวและเปลี่ยนเป็นสีขาวขุ่นทึบ</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">เติมสารอื่นๆ ที่ละลายน้ำหรือเจือจางน้ำแล้วลงไปทีละน้อย บดปรับปริมาตรจนครบ</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Dry Gum Method:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ใช้โกรกและสากที่ แห้งสนิท 100% บดผสมผง Acacia กับ น้ำมัน ทั้งหมดในโกรกจนผงกระจายตัวทั่ว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">เติมน้ำส่วน Primary Emulsion ทั้งหมดในคราวเดียว (รวดเดียว ห้ามแบ่งเติม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">บดอย่างเร็ว แรง และสม่ำเสมอใน ทิศทางเดียวตลอด ด้วยแรงเหวี่ยง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">สังเกตเมื่อเกิด Primary Emulsion สมบูรณ์:</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">✦ เกิดเสียงดังคลิก/เปรี๊ยะ (Clicking sound) ชัดเจน</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">✦ เนื้อตำรับข้นเหนียวและเปลี่ยนเป็นสีขาวขุ่นทึบ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">เติมสารอื่นๆ ที่ละลายน้ำหรือเจือจางน้ำแล้วลงไปทีละน้อย บดปรับปริมาตรจนครบ</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -90175,27 +89455,15 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[25] อธิบายขั้นตอน Wet Gum Method (English Method) และปรากฏการณ์ &quot;Ropy&quot; พร้อมวิธีแก้ไข?",
+      "question": "[25] อธิบายขั้นตอน Wet Gum Method และปรากฏการณ์ &quot;Ropy&quot; พร้อมวิธีแก้ไข?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Wet Gum Method:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. บดผง Acacia กับน้ำส่วน Primary Emulsion จนได้เนื้อ Mucilage เนียนพองตัวเต็มที่</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ค่อยๆ รินน้ำมันลงตรงกลาง ทีละน้อย (Portion-wise) บดให้เข้ากันเป็นเนื้อเดียวก่อนเติมส่วนต่อไป</div></div><div class=\"fc-para\">▶ ปรากฏการณ์ &quot;Ropy&quot</div><div class=\"fc-para\">(ข้อสอบออกบ่อย):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ลักษณะ:</span> อิมัลชันข้นเหนียวจัด เนื้อขาดๆ หรือผิวด้าน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สาเหตุ:</span> หยดน้ำมันแตกตัวละเอียดมากจนพื้นที่ผิวสูงเกินไป ทำให้อิมัลชันขาดน้ำหล่อเลี้ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">วิธีแก้ไข:</span> หยุดบดทันที ➔ เติมน้ำลงไปเล็กน้อย (2-3 หยด) แล้วบดต่อ เนื้ออิมัลชันจะกลับมาเนียนนุ่มทันที</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Wet Gum Method:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">บดผง Acacia กับน้ำส่วน Primary Emulsion จนได้เนื้อ Mucilage เนียนพองตัวเต็มที่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ค่อยๆ รินน้ำมันลงตรงกลาง ทีละน้อย (Portion-wise) บดให้เข้ากันเป็นเนื้อเดียวก่อนเติมส่วนต่อไป</div></div><div class=\"fc-para\">▶ ปรากฏการณ์ &quot;Ropy&quot;</div><div class=\"fc-para\">(ข้อสอบออกบ่อย):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ลักษณะ:</span> อิมัลชันข้นเหนียวจัด เนื้อขาดๆ หรือผิวด้าน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สาเหตุ:</span> หยดน้ำมันแตกตัวละเอียดมากจนพื้นที่ผิวสูงเกินไป ทำให้อิมัลชันขาดน้ำหล่อเลี้ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">วิธีแก้ไข:</span> หยุดบดทันที ➔ เติมน้ำลงไปเล็กน้อย (2-3 หยด) แล้วบดต่อ เนื้ออิมัลชันจะกลับมาเนียนนุ่มทันที</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
       "id": "7. Liquid & Semisolids::49",
       "itemNo": "32",
-      "group": "7. Liquid & Semisolids",
-      "subTopic": "emulsion",
-      "track": "Product",
-      "question": "[30] Creaming คืออะไร มีกี่แบบ และแตกต่างจาก Coalescence อย่างไรในแง่การคืนสภาพ?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ Creaming:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">การเคลื่อนที่แยกชั้นของหยดเฟสภายในตามแรงโน้มถ่วง (ความหนาแน่นต่างกัน)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. Upward Creaming:</span> หยดน้ำมันลอยขึ้นด้านบน (พบบ่อยใน O/W เพราะน้ำมันเบากว่าน้ำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Downward Creaming (Sedimentation):</span> หยดจมลงด้านล่าง (พบบ่อยใน W/O หรือน้ำมันหนักกว่าน้ำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">การคืนสภาพ:</span> ผันกลับได้ (Reversible) โดยการเขย่าขวดเบาๆ เพราะฟิล์มหุ้มหยดยังคงสมบูรณ์</div></div><div class=\"fc-para\">▶ จุดต่างจาก Coalescence / Breaking:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">Coalescence ฟิล์ม interfacial แตกทำลาย หยดน้ำมันหลอมรวมเป็นเนื้อเดียวกันอย่างถาวร ผันกลับไม่ได้ (Irreversible) เขย่าอย่างไรก็ไม่รวมตัว ต้องทิ้งตำรับ</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "7. Liquid & Semisolids::50",
-      "itemNo": "33",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90206,8 +89474,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::51",
-      "itemNo": "34",
+      "id": "7. Liquid & Semisolids::50",
+      "itemNo": "33",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90218,8 +89486,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::52",
-      "itemNo": "35",
+      "id": "7. Liquid & Semisolids::51",
+      "itemNo": "34",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90230,8 +89498,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::53",
-      "itemNo": "36",
+      "id": "7. Liquid & Semisolids::52",
+      "itemNo": "35",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90242,8 +89510,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::54",
-      "itemNo": "37",
+      "id": "7. Liquid & Semisolids::53",
+      "itemNo": "36",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90254,8 +89522,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::55",
-      "itemNo": "38",
+      "id": "7. Liquid & Semisolids::54",
+      "itemNo": "37",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90266,8 +89534,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::56",
-      "itemNo": "39",
+      "id": "7. Liquid & Semisolids::55",
+      "itemNo": "38",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90278,8 +89546,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::57",
-      "itemNo": "40",
+      "id": "7. Liquid & Semisolids::56",
+      "itemNo": "39",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -90290,8 +89558,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::58",
-      "itemNo": "41",
+      "id": "7. Liquid & Semisolids::57",
+      "itemNo": "40",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90302,8 +89570,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::59",
-      "itemNo": "42",
+      "id": "7. Liquid & Semisolids::58",
+      "itemNo": "41",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90314,8 +89582,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::60",
-      "itemNo": "43",
+      "id": "7. Liquid & Semisolids::59",
+      "itemNo": "42",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90326,8 +89594,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::61",
-      "itemNo": "44",
+      "id": "7. Liquid & Semisolids::60",
+      "itemNo": "43",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90338,8 +89606,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::62",
-      "itemNo": "45",
+      "id": "7. Liquid & Semisolids::61",
+      "itemNo": "44",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90350,8 +89618,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::63",
-      "itemNo": "46",
+      "id": "7. Liquid & Semisolids::62",
+      "itemNo": "45",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90362,8 +89630,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::64",
-      "itemNo": "47",
+      "id": "7. Liquid & Semisolids::63",
+      "itemNo": "46",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90374,8 +89642,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::65",
-      "itemNo": "48",
+      "id": "7. Liquid & Semisolids::64",
+      "itemNo": "47",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90386,8 +89654,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::66",
-      "itemNo": "49",
+      "id": "7. Liquid & Semisolids::65",
+      "itemNo": "48",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90398,8 +89666,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::67",
-      "itemNo": "50",
+      "id": "7. Liquid & Semisolids::66",
+      "itemNo": "49",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90410,8 +89678,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::68",
-      "itemNo": "51",
+      "id": "7. Liquid & Semisolids::67",
+      "itemNo": "50",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90422,8 +89690,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::69",
-      "itemNo": "52",
+      "id": "7. Liquid & Semisolids::68",
+      "itemNo": "51",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90434,8 +89702,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::70",
-      "itemNo": "53",
+      "id": "7. Liquid & Semisolids::69",
+      "itemNo": "52",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90446,8 +89714,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::71",
-      "itemNo": "54",
+      "id": "7. Liquid & Semisolids::70",
+      "itemNo": "53",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90458,8 +89726,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::72",
-      "itemNo": "55",
+      "id": "7. Liquid & Semisolids::71",
+      "itemNo": "54",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90470,8 +89738,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::73",
-      "itemNo": "56",
+      "id": "7. Liquid & Semisolids::72",
+      "itemNo": "55",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -90482,7 +89750,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::74",
+      "id": "7. Liquid & Semisolids::73",
       "itemNo": "72",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90494,7 +89762,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::75",
+      "id": "7. Liquid & Semisolids::74",
       "itemNo": "73",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90506,7 +89774,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::76",
+      "id": "7. Liquid & Semisolids::75",
       "itemNo": "74",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90518,7 +89786,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::77",
+      "id": "7. Liquid & Semisolids::76",
       "itemNo": "75",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90530,7 +89798,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::78",
+      "id": "7. Liquid & Semisolids::77",
       "itemNo": "76",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90542,7 +89810,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::79",
+      "id": "7. Liquid & Semisolids::78",
       "itemNo": "77",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90554,7 +89822,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::80",
+      "id": "7. Liquid & Semisolids::79",
       "itemNo": "78",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90566,7 +89834,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::81",
+      "id": "7. Liquid & Semisolids::80",
       "itemNo": "79",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90578,7 +89846,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::82",
+      "id": "7. Liquid & Semisolids::81",
       "itemNo": "80",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90590,7 +89858,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::83",
+      "id": "7. Liquid & Semisolids::82",
       "itemNo": "81",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90602,7 +89870,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::84",
+      "id": "7. Liquid & Semisolids::83",
       "itemNo": "82",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90614,7 +89882,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::85",
+      "id": "7. Liquid & Semisolids::84",
       "itemNo": "83",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90626,7 +89894,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::86",
+      "id": "7. Liquid & Semisolids::85",
       "itemNo": "84",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90638,7 +89906,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::87",
+      "id": "7. Liquid & Semisolids::86",
       "itemNo": "85",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90650,7 +89918,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::88",
+      "id": "7. Liquid & Semisolids::87",
       "itemNo": "86",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90662,7 +89930,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::89",
+      "id": "7. Liquid & Semisolids::88",
       "itemNo": "87",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90674,7 +89942,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::90",
+      "id": "7. Liquid & Semisolids::89",
       "itemNo": "88",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90686,7 +89954,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::91",
+      "id": "7. Liquid & Semisolids::90",
       "itemNo": "89",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -90698,7 +89966,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::92",
+      "id": "7. Liquid & Semisolids::91",
       "itemNo": "90",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -90710,7 +89978,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::93",
+      "id": "7. Liquid & Semisolids::92",
       "itemNo": "91",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -90722,7 +89990,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::94",
+      "id": "7. Liquid & Semisolids::93",
       "itemNo": "92",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -90734,7 +90002,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::95",
+      "id": "7. Liquid & Semisolids::94",
       "itemNo": "93",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90746,7 +90014,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::96",
+      "id": "7. Liquid & Semisolids::95",
       "itemNo": "94",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90758,7 +90026,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::97",
+      "id": "7. Liquid & Semisolids::96",
       "itemNo": "95",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90770,7 +90038,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::98",
+      "id": "7. Liquid & Semisolids::97",
       "itemNo": "96",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90782,7 +90050,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::99",
+      "id": "7. Liquid & Semisolids::98",
       "itemNo": "97",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90794,7 +90062,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::100",
+      "id": "7. Liquid & Semisolids::99",
       "itemNo": "98",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90806,7 +90074,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::101",
+      "id": "7. Liquid & Semisolids::100",
       "itemNo": "99",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90818,7 +90086,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::102",
+      "id": "7. Liquid & Semisolids::101",
       "itemNo": "100",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -90830,7 +90098,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::103",
+      "id": "7. Liquid & Semisolids::102",
       "itemNo": "101",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90842,7 +90110,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::104",
+      "id": "7. Liquid & Semisolids::103",
       "itemNo": "102",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90854,7 +90122,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::105",
+      "id": "7. Liquid & Semisolids::104",
       "itemNo": "103",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90866,7 +90134,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::106",
+      "id": "7. Liquid & Semisolids::105",
       "itemNo": "104",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90878,7 +90146,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::107",
+      "id": "7. Liquid & Semisolids::106",
       "itemNo": "105",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90890,7 +90158,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::108",
+      "id": "7. Liquid & Semisolids::107",
       "itemNo": "106",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -90902,7 +90170,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::109",
+      "id": "7. Liquid & Semisolids::108",
       "itemNo": "107",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90914,7 +90182,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::110",
+      "id": "7. Liquid & Semisolids::109",
       "itemNo": "108",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90926,7 +90194,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::111",
+      "id": "7. Liquid & Semisolids::110",
       "itemNo": "109",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90938,7 +90206,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::112",
+      "id": "7. Liquid & Semisolids::111",
       "itemNo": "110",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -90950,7 +90218,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::113",
+      "id": "7. Liquid & Semisolids::112",
       "itemNo": "111",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90962,7 +90230,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::114",
+      "id": "7. Liquid & Semisolids::113",
       "itemNo": "112",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90974,7 +90242,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::115",
+      "id": "7. Liquid & Semisolids::114",
       "itemNo": "113",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90986,7 +90254,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::116",
+      "id": "7. Liquid & Semisolids::115",
       "itemNo": "114",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -90998,7 +90266,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::117",
+      "id": "7. Liquid & Semisolids::116",
       "itemNo": "115",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -91010,7 +90278,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::118",
+      "id": "7. Liquid & Semisolids::117",
       "itemNo": "116",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -91022,7 +90290,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::119",
+      "id": "7. Liquid & Semisolids::118",
       "itemNo": "117",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91034,7 +90302,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::120",
+      "id": "7. Liquid & Semisolids::119",
       "itemNo": "118",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91046,7 +90314,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::121",
+      "id": "7. Liquid & Semisolids::120",
       "itemNo": "119",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91058,7 +90326,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::122",
+      "id": "7. Liquid & Semisolids::121",
       "itemNo": "120",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91070,7 +90338,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::123",
+      "id": "7. Liquid & Semisolids::122",
       "itemNo": "121",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91082,7 +90350,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::124",
+      "id": "7. Liquid & Semisolids::123",
       "itemNo": "122",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -91094,7 +90362,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::125",
+      "id": "7. Liquid & Semisolids::124",
       "itemNo": "123",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -91106,7 +90374,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::126",
+      "id": "7. Liquid & Semisolids::125",
       "itemNo": "124",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -91118,7 +90386,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::127",
+      "id": "7. Liquid & Semisolids::126",
       "itemNo": "125",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -91130,7 +90398,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::128",
+      "id": "7. Liquid & Semisolids::127",
       "itemNo": "126",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -91142,7 +90410,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::129",
+      "id": "7. Liquid & Semisolids::128",
       "itemNo": "127",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -91154,7 +90422,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::130",
+      "id": "7. Liquid & Semisolids::129",
       "itemNo": "128",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -91166,7 +90434,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::131",
+      "id": "7. Liquid & Semisolids::130",
       "itemNo": "129",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -91178,7 +90446,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::132",
+      "id": "7. Liquid & Semisolids::131",
       "itemNo": "130",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91190,7 +90458,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::133",
+      "id": "7. Liquid & Semisolids::132",
       "itemNo": "131",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91202,7 +90470,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::134",
+      "id": "7. Liquid & Semisolids::133",
       "itemNo": "132",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91214,7 +90482,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::135",
+      "id": "7. Liquid & Semisolids::134",
       "itemNo": "133",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -91226,7 +90494,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::136",
+      "id": "7. Liquid & Semisolids::135",
       "itemNo": "134",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -92331,18 +91599,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "9. Sterile & Special Forms::5",
-      "itemNo": "3",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "HEPA Filter ที่ใช้ในห้องสะอาดปราศจากเชื้อมีประสิทธิภาพในการกรองอนุภาคขนาด $0.3\\ \\mu\\text{m}$ อย่างน้อยกี่เปอร์เซ็นต์?",
-      "questionImage": "",
-      "answer": "อย่างน้อย $99.97\\%$ ของอนุภาคขนาด $0.3\\ \\mu\\text{m}$ (Most Penetrating Particle Size)",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::6",
       "itemNo": "4",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92354,7 +91610,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::7",
+      "id": "9. Sterile & Special Forms::6",
       "itemNo": "5",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92366,19 +91622,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::8",
-      "itemNo": "6",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "การทดสอบความเร็วลม (Airflow velocity) และ Air changes per hour (ACH) ใน Grade A ควรเป็นเท่าใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Unidirectional airflow (Grade A):</span> ความเร็วลม $0.36 - 0.54\\text{ m/s}$ (มาตรฐานทั่วไป $\\sim 0.45\\text{ m/s}$)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ISO Class 7 (Grade B/C) ต้องมี Air changes $\\geq 20 - 30$ ครั้ง/ชั่วโมง</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::9",
+      "id": "9. Sterile & Special Forms::7",
       "itemNo": "7",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92390,7 +91634,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::10",
+      "id": "9. Sterile & Special Forms::8",
       "itemNo": "8",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92402,7 +91646,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::11",
+      "id": "9. Sterile & Special Forms::9",
       "itemNo": "9",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92414,7 +91658,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::12",
+      "id": "9. Sterile & Special Forms::10",
       "itemNo": "10",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92426,7 +91670,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::13",
+      "id": "9. Sterile & Special Forms::11",
       "itemNo": "11",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92438,7 +91682,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::14",
+      "id": "9. Sterile & Special Forms::12",
       "itemNo": "12",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92450,7 +91694,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::15",
+      "id": "9. Sterile & Special Forms::13",
       "itemNo": "13",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92462,7 +91706,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::16",
+      "id": "9. Sterile & Special Forms::14",
       "itemNo": "14",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92474,19 +91718,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::17",
-      "itemNo": "15",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.2 Autoclave & Sterilization",
-      "track": "Product",
-      "question": "Biological Indicator (BI) ที่ใช้ตรวจสอบแต่ละวิธีฆ่าเชื้อคือเชื้อใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Moist heat (Autoclave) &amp</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">H2O2:</span> Geobacillus stearothermophilus</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Dry heat &amp</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ethylene oxide (EtO):</span> Bacillus atrophaeus (เดิม B. subtilis)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Radiation (Gamma):</span> Bacillus pumilus</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::18",
+      "id": "9. Sterile & Special Forms::15",
       "itemNo": "16",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92498,7 +91730,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::19",
+      "id": "9. Sterile & Special Forms::16",
       "itemNo": "17",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92510,7 +91742,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::20",
+      "id": "9. Sterile & Special Forms::17",
       "itemNo": "18",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92522,7 +91754,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::21",
+      "id": "9. Sterile & Special Forms::18",
       "itemNo": "19",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92534,7 +91766,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::22",
+      "id": "9. Sterile & Special Forms::19",
       "itemNo": "20",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92546,7 +91778,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::23",
+      "id": "9. Sterile & Special Forms::20",
       "itemNo": "21",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92558,7 +91790,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::24",
+      "id": "9. Sterile & Special Forms::21",
       "itemNo": "22",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92570,7 +91802,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::25",
+      "id": "9. Sterile & Special Forms::22",
       "itemNo": "23",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92582,7 +91814,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::26",
+      "id": "9. Sterile & Special Forms::23",
       "itemNo": "24",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92594,7 +91826,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::27",
+      "id": "9. Sterile & Special Forms::24",
       "itemNo": "25",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92606,7 +91838,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::28",
+      "id": "9. Sterile & Special Forms::25",
       "itemNo": "26",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92618,7 +91850,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::29",
+      "id": "9. Sterile & Special Forms::26",
       "itemNo": "27",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92630,7 +91862,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::30",
+      "id": "9. Sterile & Special Forms::27",
       "itemNo": "28",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92642,7 +91874,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::31",
+      "id": "9. Sterile & Special Forms::28",
       "itemNo": "29",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92654,7 +91886,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::32",
+      "id": "9. Sterile & Special Forms::29",
       "itemNo": "30",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92666,7 +91898,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::33",
+      "id": "9. Sterile & Special Forms::30",
       "itemNo": "31",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92678,7 +91910,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::34",
+      "id": "9. Sterile & Special Forms::31",
       "itemNo": "32",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92690,7 +91922,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::35",
+      "id": "9. Sterile & Special Forms::32",
       "itemNo": "33",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92702,7 +91934,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::36",
+      "id": "9. Sterile & Special Forms::33",
       "itemNo": "34",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -92714,7 +91946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::37",
+      "id": "9. Sterile & Special Forms::34",
       "itemNo": "35",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -92726,7 +91958,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::38",
+      "id": "9. Sterile & Special Forms::35",
       "itemNo": "36",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -92738,7 +91970,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::39",
+      "id": "9. Sterile & Special Forms::36",
       "itemNo": "37",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -92750,19 +91982,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::40",
-      "itemNo": "38",
+      "id": "9. Sterile & Special Forms::37",
+      "itemNo": "35",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
       "track": "Product",
-      "question": "การดูแลทำความสะอาด Spacer ที่ถูกต้องเพื่อป้องกันไฟฟ้าสถิตเกาะยาควรทำอย่างไร?",
+      "question": "<span class=\"fc-lbl-blue\">ขนาดอนุภาคของยาสูดพ่น (MMAD:</span> Mass Median Aerodynamic Diameter) ที่เหมาะสมจะไปตกสะสมที่ถุงลมปอดและหลอดลมส่วนปลายคือช่วงใด?",
       "questionImage": "",
-      "answer": "ล้างด้วยน้ำผสมน้ำยาล้างจานอ่อนๆ แล้ว ผึ่งลมให้แห้งเอง (Air dry) ห้ามเช็ดด้วยผ้าหรือกระดาษทิชชู เพราะจะเกิดไฟฟ้าสถิตดูดตัวยาติดผนังกระบอก",
+      "answer": "<div class=\"fc-para\">ช่วง $1 - 5\\ \\mu\\text{m}$:</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">&gt;5  ตกค้างที่ปากและลำคอ (Inertial impaction)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">1-5 เข้าสู่หลอดลมเล็กและถุงลม (Sedimentation)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">&lt;1 ลอยกลับออกมากับลมหายใจ</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::41",
+      "id": "9. Sterile & Special Forms::38",
       "itemNo": "39",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -92774,7 +92006,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::42",
+      "id": "9. Sterile & Special Forms::39",
       "itemNo": "40",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -92786,7 +92018,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::43",
+      "id": "9. Sterile & Special Forms::40",
       "itemNo": "41",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -92798,7 +92030,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::44",
+      "id": "9. Sterile & Special Forms::41",
       "itemNo": "42",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92810,7 +92042,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::45",
+      "id": "9. Sterile & Special Forms::42",
       "itemNo": "43",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92822,7 +92054,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::46",
+      "id": "9. Sterile & Special Forms::43",
       "itemNo": "44",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92834,7 +92066,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::47",
+      "id": "9. Sterile & Special Forms::44",
       "itemNo": "45",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92846,7 +92078,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::48",
+      "id": "9. Sterile & Special Forms::45",
       "itemNo": "46",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92858,7 +92090,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::49",
+      "id": "9. Sterile & Special Forms::46",
       "itemNo": "47",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92870,7 +92102,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::50",
+      "id": "9. Sterile & Special Forms::47",
       "itemNo": "48",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92882,7 +92114,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::51",
+      "id": "9. Sterile & Special Forms::48",
       "itemNo": "49",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -92894,7 +92126,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::52",
+      "id": "9. Sterile & Special Forms::49",
       "itemNo": "50",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92906,7 +92138,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::53",
+      "id": "9. Sterile & Special Forms::50",
       "itemNo": "51",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92918,7 +92150,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::54",
+      "id": "9. Sterile & Special Forms::51",
       "itemNo": "52",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92930,7 +92162,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::55",
+      "id": "9. Sterile & Special Forms::52",
       "itemNo": "53",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92942,7 +92174,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::56",
+      "id": "9. Sterile & Special Forms::53",
       "itemNo": "54",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92954,7 +92186,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::57",
+      "id": "9. Sterile & Special Forms::54",
       "itemNo": "55",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92966,7 +92198,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::58",
+      "id": "9. Sterile & Special Forms::55",
       "itemNo": "56",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -92978,7 +92210,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::59",
+      "id": "9. Sterile & Special Forms::56",
       "itemNo": "57",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -92990,7 +92222,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::60",
+      "id": "9. Sterile & Special Forms::57",
       "itemNo": "58",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -93002,7 +92234,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::61",
+      "id": "9. Sterile & Special Forms::58",
       "itemNo": "59",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -93014,7 +92246,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::62",
+      "id": "9. Sterile & Special Forms::59",
       "itemNo": "60",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -93026,7 +92258,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::63",
+      "id": "9. Sterile & Special Forms::60",
       "itemNo": "61",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93038,7 +92270,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::64",
+      "id": "9. Sterile & Special Forms::61",
       "itemNo": "62",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93050,7 +92282,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::65",
+      "id": "9. Sterile & Special Forms::62",
       "itemNo": "63",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93062,7 +92294,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::66",
+      "id": "9. Sterile & Special Forms::63",
       "itemNo": "64",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93074,19 +92306,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::67",
-      "itemNo": "65",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.4 Parenterals & Ophthalmic",
-      "track": "Product",
-      "question": "เหตุใดยาหยอดตาชนิดแขวนตะกอน (Ophthalmic Suspension เช่น <b class=\"fc-kw-blue\">Prednisolone</b> acetate) ต้องเขย่าขวดก่อนหยอดและมีขนาดอนุภาค $&lt; 10\\ \\mu\\text{m}$?",
-      "questionImage": "",
-      "answer": "เพื่อให้ได้ขนาดยาสม่ำเสมอและอนุภาคเล็กไม่ระคายเคืองหรือขูดกระจกตา",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::68",
+      "id": "9. Sterile & Special Forms::64",
       "itemNo": "66",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93098,7 +92318,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::69",
+      "id": "9. Sterile & Special Forms::65",
       "itemNo": "67",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93110,7 +92330,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::70",
+      "id": "9. Sterile & Special Forms::66",
       "itemNo": "68",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93122,7 +92342,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::71",
+      "id": "9. Sterile & Special Forms::67",
       "itemNo": "69",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -93134,7 +92354,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::72",
+      "id": "9. Sterile & Special Forms::68",
       "itemNo": "70",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -93146,7 +92366,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::73",
+      "id": "9. Sterile & Special Forms::69",
       "itemNo": "71",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -93158,7 +92378,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::74",
+      "id": "9. Sterile & Special Forms::70",
       "itemNo": "72",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -93170,7 +92390,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::75",
+      "id": "9. Sterile & Special Forms::71",
       "itemNo": "73",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -93182,19 +92402,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::76",
-      "itemNo": "74",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "<div class=\"fc-para\">เปรียบเทียบระดับห้องสะอาด (Grade A–D) ในขั้นตอนเตรียมและบรรจุระหว่าง &#039;Terminal Sterilization&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">vs &#039;Aseptic Technique&#039;?</div></div>",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Terminal Sterilization:</span> เตรียม/กรองใน Grade D $\\rightarrow$ บรรจุ/ปิดผนึกใน Grade C $\\rightarrow$ ฆ่าเชื้อ (Autoclave)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Aseptic Technique:</span> เตรียมใน Grade D/C $\\rightarrow$ กรอง 0.22 µm + บรรจุ + ปิดผนึกใน Grade A in B</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::77",
+      "id": "9. Sterile & Special Forms::72",
       "itemNo": "75",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93206,7 +92414,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::78",
+      "id": "9. Sterile & Special Forms::73",
       "itemNo": "76",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93218,7 +92426,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::79",
+      "id": "9. Sterile & Special Forms::74",
       "itemNo": "77",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -93230,7 +92438,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::80",
+      "id": "9. Sterile & Special Forms::75",
       "itemNo": "78",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -93310,7 +92518,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
       "note": ""
     },
     {
@@ -108487,18 +107695,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "4. Endocrine::145",
-      "itemNo": "143",
-      "group": "4. Endocrine",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "เหตุใด Desmopressin (DDAVP) จึงใช้รักษา Central Diabetes Insipidus (DI) แต่ไม่ได้ผลใน Nephrogenic DI?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">DDAVP เป็น Vasopressin $V_2$ agonist กระตุ้น Aquaporin-2 water channels ที่ Collecting duct <span class=\"fc-arrow\">→</span> ได้ผลดีใน Central DI (ขาด ADH)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ส่วน Nephrogenic DI ไตไม่ตอบสนองต่อ ADH (เช่น จาก <b class=\"fc-kw-blue\">Lithium</b>) ต้องรักษาด้วย Thiazide diuretic $\\pm$ Amiloride หรือ NSAID (Indomethacin)</div></div>",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "4. Endocrine::146",
       "itemNo": "144",
       "group": "4. Endocrine",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -108510,19 +107706,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "4. Endocrine::147",
-      "itemNo": "145",
-      "group": "4. Endocrine",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "Bexagliflozin หรือ <b class=\"fc-kw-blue\">Finerenone</b> (Non-steroidal MRA) มีบทบาทต่อผู้ป่วย T2DM ที่มี Diabetic Kidney Disease (DKD) อย่างไร?",
-      "questionImage": "",
-      "answer": "<b class=\"fc-kw-blue\">Finerenone</b> (Non-steroidal selective MRA) บล็อก Mineralocorticoid receptor ลดการอักเสบและพังผืดในไตและหัวใจ โดยเกิด <b class=\"fc-kw-red\">Hyperkalemia</b> และ Gynecomastia น้อยกว่า <b class=\"fc-kw-blue\">Spironolactone</b> <span class=\"fc-arrow\">→</span> แนะนำเพิ่มใน T2DM + CKD ($\\text{eGFR} \\geq 25$) ที่มี Albuminuria ($\\text{UACR} \\geq 30\\text{ mg/g}$) และ $\\text{K}^+ \\leq 4.8\\text{ mEq/L}$",
-      "answerImage": "images/struct_finerenone.png",
-      "note": "Pharmacology / KDIGO"
-    },
-    {
-      "id": "4. Endocrine::148",
+      "id": "4. Endocrine::146",
       "itemNo": "146",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108534,7 +107718,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::149",
+      "id": "4. Endocrine::147",
       "itemNo": "147",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108546,7 +107730,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::150",
+      "id": "4. Endocrine::148",
       "itemNo": "148",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108558,7 +107742,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::151",
+      "id": "4. Endocrine::149",
       "itemNo": "149",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108570,7 +107754,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::152",
+      "id": "4. Endocrine::150",
       "itemNo": "150",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108582,7 +107766,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::153",
+      "id": "4. Endocrine::151",
       "itemNo": "151",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108594,7 +107778,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::154",
+      "id": "4. Endocrine::152",
       "itemNo": "152",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108606,7 +107790,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai DM CPG 2566 (002)"
     },
     {
-      "id": "4. Endocrine::155",
+      "id": "4. Endocrine::153",
       "itemNo": "153",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108618,7 +107802,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::156",
+      "id": "4. Endocrine::154",
       "itemNo": "154",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108630,7 +107814,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::157",
+      "id": "4. Endocrine::155",
       "itemNo": "155",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108642,7 +107826,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::158",
+      "id": "4. Endocrine::156",
       "itemNo": "156",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108654,7 +107838,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::159",
+      "id": "4. Endocrine::157",
       "itemNo": "157",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108666,7 +107850,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::160",
+      "id": "4. Endocrine::158",
       "itemNo": "158",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108678,7 +107862,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::161",
+      "id": "4. Endocrine::159",
       "itemNo": "159",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108690,7 +107874,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid CPG 2568 (267)"
     },
     {
-      "id": "4. Endocrine::162",
+      "id": "4. Endocrine::160",
       "itemNo": "160",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108702,7 +107886,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Thyroid 2568 (267)"
     },
     {
-      "id": "4. Endocrine::163",
+      "id": "4. Endocrine::161",
       "itemNo": "161",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Thyroid & Adrenal Disorders (Thai 2568)",
@@ -108714,7 +107898,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Endocrine Society Guideline"
     },
     {
-      "id": "4. Endocrine::164",
+      "id": "4. Endocrine::162",
       "itemNo": "162",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Obesity (NICE 2025)",
@@ -108726,7 +107910,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "NICE Obesity 2025 (250) / Thai DM 2566"
     },
     {
-      "id": "4. Endocrine::165",
+      "id": "4. Endocrine::163",
       "itemNo": "163",
       "group": "4. Endocrine",
       "subTopic": "Guideline: Diabetes Mellitus & DKA (Thai 2566)",
@@ -108793,25 +107977,13 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span style=\"color:#2563eb; font-weight:600;\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)</span></div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
+      "answer": "<div class=\"fc-para\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
       "answerImage": "",
       "note": ""
     },
     {
       "id": "5. Gastrointestinal::8",
       "itemNo": "6",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "สูตรยากำจัดเชื้อ <b class=\"fc-kw-purple\"><i>H. pylori</i></b> ชนิด Concomitant Quadruple Therapy 14 วันประกอบด้วยยาใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">PPI (วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Amoxicillin</b> (1 g วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Clarithromycin</b> (500 mg วันละ 2 ครั้ง) +</div><div class=\"fc-para\"><b class=\"fc-kw-blue\">Metronidazole</b> (500 mg วันละ 2 ครั้ง)&amp;lt;/span&amp;gt;</div><div class=\"fc-para\">รับประทานต่อเนื่องนาน 14 วัน</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::9",
-      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108822,8 +107994,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::10",
-      "itemNo": "8",
+      "id": "5. Gastrointestinal::9",
+      "itemNo": "7",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108834,8 +108006,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::11",
-      "itemNo": "9",
+      "id": "5. Gastrointestinal::10",
+      "itemNo": "8",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108846,8 +108018,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::12",
-      "itemNo": "10",
+      "id": "5. Gastrointestinal::11",
+      "itemNo": "9",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108858,20 +108030,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::13",
-      "itemNo": "12",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "ปัจจัยเสี่ยงสำคัญที่ทำให้ผู้ใช้ยา NSAIDs เสี่ยงต่อการเกิดแผลและเลือดออกในทางเดินอาหารมีอะไรบ้าง?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">อายุเกิน 65 ปี,</div><div class=\"fc-para\">มีประวัติเคยเป็นแผลหรือเลือดออกในทางเดินอาหาร,</div><div class=\"fc-para\">ใช้ยา NSAID ขนาดสูง,</div><div class=\"fc-para\">และใช้ร่วมกับ <b class=\"fc-kw-blue\">Aspirin</b>, Anticoagulants, Antiplatelets, สเตียรอยด์ หรือยากลุ่ม SSRIs</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::14",
-      "itemNo": "12",
+      "id": "5. Gastrointestinal::12",
+      "itemNo": "10",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108882,20 +108042,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::15",
-      "itemNo": "13",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Peptic Ulcer Disease & H. pylori",
-      "track": "Clinic",
-      "question": "ข้อห้ามใช้อย่างเด็ดขาดและอาการไม่พึงประสงค์สำคัญของยา Misoprostol คืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ห้ามใช้ในหญิงตั้งครรภ์เด็ดขาดเพราะกระตุ้นการบีบตัวของมดลูกทำให้แท้งบุตรได้ (Abortifacient)</div><div class=\"fc-para\">และมักทำให้เกิดอาการท้องเสีย ถ่ายเหลว และปวดเกร็งท้องอย่างรุนแรง</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::16",
-      "itemNo": "14",
+      "id": "5. Gastrointestinal::13",
+      "itemNo": "11",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108906,8 +108054,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::17",
-      "itemNo": "15",
+      "id": "5. Gastrointestinal::14",
+      "itemNo": "12",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108918,8 +108066,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::18",
-      "itemNo": "16",
+      "id": "5. Gastrointestinal::15",
+      "itemNo": "13",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108930,8 +108078,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::19",
-      "itemNo": "17",
+      "id": "5. Gastrointestinal::16",
+      "itemNo": "14",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108942,8 +108090,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::20",
-      "itemNo": "18",
+      "id": "5. Gastrointestinal::17",
+      "itemNo": "15",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108954,8 +108102,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::21",
-      "itemNo": "19",
+      "id": "5. Gastrointestinal::18",
+      "itemNo": "16",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108966,8 +108114,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::22",
-      "itemNo": "20",
+      "id": "5. Gastrointestinal::19",
+      "itemNo": "17",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108978,8 +108126,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::23",
-      "itemNo": "21",
+      "id": "5. Gastrointestinal::20",
+      "itemNo": "18",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -108990,8 +108138,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::24",
-      "itemNo": "22",
+      "id": "5. Gastrointestinal::21",
+      "itemNo": "19",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -109002,8 +108150,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::25",
-      "itemNo": "23",
+      "id": "5. Gastrointestinal::22",
+      "itemNo": "20",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
       "track": "Clinic",
@@ -109014,7 +108162,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::26",
+      "id": "5. Gastrointestinal::23",
       "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Peptic Ulcer Disease & H. pylori",
@@ -109026,8 +108174,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::27",
-      "itemNo": "25",
+      "id": "5. Gastrointestinal::24",
+      "itemNo": "22",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109038,20 +108186,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::28",
-      "itemNo": "27",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "อาการแสดงแบบฉบับ (Typical symptoms) 2 ประการของโรคกรดไหลย้อนคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">อาการแสบร้อนกลางอก (Heartburn)</div><div class=\"fc-para\">อาการขย้อนน้ำรสเปรี้ยวหรือขมขึ้นมาที่คอ (Acid regurgitation)</div><div class=\"fc-para\">มักมีอาการมากขึ้นหลังมื้ออาหารหรือขณะนอนราบ</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::29",
-      "itemNo": "27",
+      "id": "5. Gastrointestinal::25",
+      "itemNo": "23",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109062,8 +108198,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::30",
-      "itemNo": "28",
+      "id": "5. Gastrointestinal::26",
+      "itemNo": "24",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109074,20 +108210,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::31",
-      "itemNo": "29",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "อาหารและเครื่องดื่มชนิดใดที่ทำให้หูรูดหลอดอาหารส่วนล่าง (LES) คลายตัวและควรหลีกเลี่ยง?",
-      "questionImage": "",
-      "answer": "ช็อกโกแลต, สารสกัดสะระแหน่ (Peppermint), อาหารไขมันสูงของทอด, แอลกอฮอล์, และกาแฟ",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::32",
-      "itemNo": "30",
+      "id": "5. Gastrointestinal::27",
+      "itemNo": "25",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109098,8 +108222,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::33",
-      "itemNo": "31",
+      "id": "5. Gastrointestinal::28",
+      "itemNo": "26",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109110,20 +108234,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::34",
-      "itemNo": "32",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Gastroesophageal Reflux Disease",
-      "track": "Clinic",
-      "question": "หากผู้ป่วยใช้ PPI วันละครั้งแล้วอาการกรดไหลย้อนยังไม่ดีขึ้น ควรปรับแผนการรักษาอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ตรวจสอบความร่วมมือและเวลาการกินยาก่อนมื้ออาหาร ปรับเป็น PPI วันละ 2 ครั้ง (ก่อนอาหารเช้าและเย็น)</div><div class=\"fc-para\">หรือเปลี่ยนไปใช้ยากลุ่ม PPI ตัวอื่น หรือยากลุ่ม P-CAB (Vonoprazan)</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::35",
-      "itemNo": "33",
+      "id": "5. Gastrointestinal::29",
+      "itemNo": "27",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109134,8 +108246,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::36",
-      "itemNo": "34",
+      "id": "5. Gastrointestinal::30",
+      "itemNo": "28",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109146,8 +108258,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::37",
-      "itemNo": "35",
+      "id": "5. Gastrointestinal::31",
+      "itemNo": "29",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109158,8 +108270,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::38",
-      "itemNo": "36",
+      "id": "5. Gastrointestinal::32",
+      "itemNo": "30",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109170,8 +108282,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::39",
-      "itemNo": "37",
+      "id": "5. Gastrointestinal::33",
+      "itemNo": "31",
       "group": "5. Gastrointestinal",
       "subTopic": "Gastroesophageal Reflux Disease",
       "track": "Clinic",
@@ -109182,8 +108294,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::40",
-      "itemNo": "38",
+      "id": "5. Gastrointestinal::34",
+      "itemNo": "32",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109194,8 +108306,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::41",
-      "itemNo": "39",
+      "id": "5. Gastrointestinal::35",
+      "itemNo": "33",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109206,8 +108318,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::42",
-      "itemNo": "40",
+      "id": "5. Gastrointestinal::36",
+      "itemNo": "34",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109218,8 +108330,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::43",
-      "itemNo": "41",
+      "id": "5. Gastrointestinal::37",
+      "itemNo": "35",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109230,8 +108342,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::44",
-      "itemNo": "42",
+      "id": "5. Gastrointestinal::38",
+      "itemNo": "36",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109242,8 +108354,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::45",
-      "itemNo": "43",
+      "id": "5. Gastrointestinal::39",
+      "itemNo": "37",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109254,8 +108366,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::46",
-      "itemNo": "44",
+      "id": "5. Gastrointestinal::40",
+      "itemNo": "38",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109266,8 +108378,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::47",
-      "itemNo": "45",
+      "id": "5. Gastrointestinal::41",
+      "itemNo": "39",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109278,8 +108390,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::48",
-      "itemNo": "46",
+      "id": "5. Gastrointestinal::42",
+      "itemNo": "40",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109290,8 +108402,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::49",
-      "itemNo": "47",
+      "id": "5. Gastrointestinal::43",
+      "itemNo": "41",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109302,8 +108414,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::50",
-      "itemNo": "48",
+      "id": "5. Gastrointestinal::44",
+      "itemNo": "42",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109314,8 +108426,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::51",
-      "itemNo": "49",
+      "id": "5. Gastrointestinal::45",
+      "itemNo": "43",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109326,8 +108438,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::52",
-      "itemNo": "50",
+      "id": "5. Gastrointestinal::46",
+      "itemNo": "44",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109338,8 +108450,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::53",
-      "itemNo": "51",
+      "id": "5. Gastrointestinal::47",
+      "itemNo": "45",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109350,8 +108462,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::54",
-      "itemNo": "52",
+      "id": "5. Gastrointestinal::48",
+      "itemNo": "46",
       "group": "5. Gastrointestinal",
       "subTopic": "Upper GI Bleeding & SUP",
       "track": "Clinic",
@@ -109362,8 +108474,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::55",
-      "itemNo": "53",
+      "id": "5. Gastrointestinal::49",
+      "itemNo": "47",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109374,8 +108486,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::56",
-      "itemNo": "54",
+      "id": "5. Gastrointestinal::50",
+      "itemNo": "48",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109386,8 +108498,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::57",
-      "itemNo": "55",
+      "id": "5. Gastrointestinal::51",
+      "itemNo": "49",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109398,8 +108510,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::58",
-      "itemNo": "56",
+      "id": "5. Gastrointestinal::52",
+      "itemNo": "50",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109410,8 +108522,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::59",
-      "itemNo": "57",
+      "id": "5. Gastrointestinal::53",
+      "itemNo": "51",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109422,8 +108534,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::60",
-      "itemNo": "58",
+      "id": "5. Gastrointestinal::54",
+      "itemNo": "52",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109434,8 +108546,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::61",
-      "itemNo": "59",
+      "id": "5. Gastrointestinal::55",
+      "itemNo": "53",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109446,8 +108558,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::62",
-      "itemNo": "60",
+      "id": "5. Gastrointestinal::56",
+      "itemNo": "54",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109458,8 +108570,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::63",
-      "itemNo": "61",
+      "id": "5. Gastrointestinal::57",
+      "itemNo": "55",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109470,8 +108582,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::64",
-      "itemNo": "62",
+      "id": "5. Gastrointestinal::58",
+      "itemNo": "56",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109482,8 +108594,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::65",
-      "itemNo": "63",
+      "id": "5. Gastrointestinal::59",
+      "itemNo": "57",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109494,8 +108606,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::66",
-      "itemNo": "64",
+      "id": "5. Gastrointestinal::60",
+      "itemNo": "58",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109506,8 +108618,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::67",
-      "itemNo": "65",
+      "id": "5. Gastrointestinal::61",
+      "itemNo": "59",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109518,8 +108630,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::68",
-      "itemNo": "66",
+      "id": "5. Gastrointestinal::62",
+      "itemNo": "60",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109530,8 +108642,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::69",
-      "itemNo": "67",
+      "id": "5. Gastrointestinal::63",
+      "itemNo": "61",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109542,8 +108654,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::70",
-      "itemNo": "68",
+      "id": "5. Gastrointestinal::64",
+      "itemNo": "62",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109554,8 +108666,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::71",
-      "itemNo": "69",
+      "id": "5. Gastrointestinal::65",
+      "itemNo": "63",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109566,8 +108678,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::72",
-      "itemNo": "70",
+      "id": "5. Gastrointestinal::66",
+      "itemNo": "64",
       "group": "5. Gastrointestinal",
       "subTopic": "Diarrhea & Constipation",
       "track": "Clinic",
@@ -109578,8 +108690,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::73",
-      "itemNo": "71",
+      "id": "5. Gastrointestinal::67",
+      "itemNo": "65",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109590,8 +108702,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::74",
-      "itemNo": "72",
+      "id": "5. Gastrointestinal::68",
+      "itemNo": "66",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109602,8 +108714,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::75",
-      "itemNo": "73",
+      "id": "5. Gastrointestinal::69",
+      "itemNo": "67",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109614,7 +108726,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::76",
+      "id": "5. Gastrointestinal::70",
       "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
@@ -109626,8 +108738,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::77",
-      "itemNo": "75",
+      "id": "5. Gastrointestinal::71",
+      "itemNo": "69",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109638,8 +108750,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::78",
-      "itemNo": "76",
+      "id": "5. Gastrointestinal::72",
+      "itemNo": "70",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109650,8 +108762,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::79",
-      "itemNo": "77",
+      "id": "5. Gastrointestinal::73",
+      "itemNo": "71",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109662,8 +108774,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::80",
-      "itemNo": "78",
+      "id": "5. Gastrointestinal::74",
+      "itemNo": "72",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109674,8 +108786,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::81",
-      "itemNo": "79",
+      "id": "5. Gastrointestinal::75",
+      "itemNo": "73",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109686,20 +108798,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::82",
-      "itemNo": "80",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Nausea & Vomiting",
-      "track": "Clinic",
-      "question": "แนวทางการรักษาทางเลือกแรกที่ปลอดภัยในหญิงตั้งครรภ์ที่มีอาการแพ้ท้อง (Morning sickness) คืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">วิตามินบี 6 (<b class=\"fc-kw-blue\">Pyridoxine</b> 10-25 mg วันละ 3-4 ครั้ง) ร่วมกับยา Doxylamine</div><div class=\"fc-para\">ได้รับการรับรองว่าปลอดภัยและมีประสิทธิผลในการลดอาการคลื่นไส้อาเจียนในหญิงตั้งครรภ์</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::83",
-      "itemNo": "81",
+      "id": "5. Gastrointestinal::76",
+      "itemNo": "74",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109710,20 +108810,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::84",
-      "itemNo": "82",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Nausea & Vomiting",
-      "track": "Clinic",
-      "question": "เวลาที่เหมาะสมในการบริหารยา Ondansetron IV เพื่อป้องกันภาวะ PONV ในห้องผ่าตัดคือเมื่อใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ฉีดเข้าหลอดเลือดดำในช่วง ท้ายของการผ่าตัด (ประมาณ 15-30 นาทีก่อนเสร็จสิ้นการผ่าตัด)</div><div class=\"fc-para\">เพื่อให้ได้ระดับยาสูงสุดขณะที่ผู้ป่วยฟื้นจากการดมยาสลบ</div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::85",
-      "itemNo": "83",
+      "id": "5. Gastrointestinal::77",
+      "itemNo": "75",
       "group": "5. Gastrointestinal",
       "subTopic": "Nausea & Vomiting",
       "track": "Clinic",
@@ -109734,8 +108822,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::86",
-      "itemNo": "84",
+      "id": "5. Gastrointestinal::78",
+      "itemNo": "76",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109746,8 +108834,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::87",
-      "itemNo": "85",
+      "id": "5. Gastrointestinal::79",
+      "itemNo": "77",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109758,8 +108846,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::88",
-      "itemNo": "86",
+      "id": "5. Gastrointestinal::80",
+      "itemNo": "78",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109770,8 +108858,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::89",
-      "itemNo": "87",
+      "id": "5. Gastrointestinal::81",
+      "itemNo": "79",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109782,8 +108870,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::90",
-      "itemNo": "88",
+      "id": "5. Gastrointestinal::82",
+      "itemNo": "80",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109794,8 +108882,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::91",
-      "itemNo": "89",
+      "id": "5. Gastrointestinal::83",
+      "itemNo": "81",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109806,8 +108894,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::92",
-      "itemNo": "90",
+      "id": "5. Gastrointestinal::84",
+      "itemNo": "82",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109818,8 +108906,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::93",
-      "itemNo": "91",
+      "id": "5. Gastrointestinal::85",
+      "itemNo": "83",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109830,8 +108918,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::94",
-      "itemNo": "92",
+      "id": "5. Gastrointestinal::86",
+      "itemNo": "84",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109842,8 +108930,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::95",
-      "itemNo": "93",
+      "id": "5. Gastrointestinal::87",
+      "itemNo": "85",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109854,8 +108942,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::96",
-      "itemNo": "94",
+      "id": "5. Gastrointestinal::88",
+      "itemNo": "86",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109866,8 +108954,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::97",
-      "itemNo": "95",
+      "id": "5. Gastrointestinal::89",
+      "itemNo": "87",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109878,8 +108966,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::98",
-      "itemNo": "96",
+      "id": "5. Gastrointestinal::90",
+      "itemNo": "88",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109890,8 +108978,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::99",
-      "itemNo": "97",
+      "id": "5. Gastrointestinal::91",
+      "itemNo": "89",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109902,8 +108990,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::100",
-      "itemNo": "98",
+      "id": "5. Gastrointestinal::92",
+      "itemNo": "90",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109914,8 +109002,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::101",
-      "itemNo": "99",
+      "id": "5. Gastrointestinal::93",
+      "itemNo": "91",
       "group": "5. Gastrointestinal",
       "subTopic": "Inflammatory Bowel Disease",
       "track": "Clinic",
@@ -109926,8 +109014,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::102",
-      "itemNo": "100",
+      "id": "5. Gastrointestinal::94",
+      "itemNo": "92",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -109938,8 +109026,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::103",
-      "itemNo": "101",
+      "id": "5. Gastrointestinal::95",
+      "itemNo": "93",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -109950,8 +109038,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::104",
-      "itemNo": "102",
+      "id": "5. Gastrointestinal::96",
+      "itemNo": "94",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -109962,8 +109050,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::105",
-      "itemNo": "103",
+      "id": "5. Gastrointestinal::97",
+      "itemNo": "95",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -109974,8 +109062,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::106",
-      "itemNo": "104",
+      "id": "5. Gastrointestinal::98",
+      "itemNo": "96",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -109986,8 +109074,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::107",
-      "itemNo": "105",
+      "id": "5. Gastrointestinal::99",
+      "itemNo": "97",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -109998,8 +109086,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::108",
-      "itemNo": "106",
+      "id": "5. Gastrointestinal::100",
+      "itemNo": "98",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -110010,8 +109098,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::109",
-      "itemNo": "107",
+      "id": "5. Gastrointestinal::101",
+      "itemNo": "99",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -110022,8 +109110,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::110",
-      "itemNo": "108",
+      "id": "5. Gastrointestinal::102",
+      "itemNo": "100",
       "group": "5. Gastrointestinal",
       "subTopic": "Viral Hepatitis & Cirrhosis",
       "track": "Clinic",
@@ -110034,91 +109122,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "5. Gastrointestinal::111",
-      "itemNo": "109",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยากลุ่มยับยั้งเอนไซม์โปรติเอส (NS3/4A Protease Inhibitors เช่น Glecaprevir) มีข้อห้ามใช้ในผู้ป่วยตับกลุ่มใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::112",
-      "itemNo": "110",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "อัตราส่วนของยาขับปัสสาวะ <b class=\"fc-kw-blue\">Spironolactone</b> ต่อ Furosemide ในการรักษาภาวะท้องมาน (Ascites) คือเท่าใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::113",
-      "itemNo": "111",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ข้อบ่งชี้ในการให้ยา IV Albumin ระหว่างการเจาะระบายน้ำในช่องท้องปริมาณมาก (LVP) คืออะไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::114",
-      "itemNo": "112",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "เกณฑ์การวินิจฉัยภาวะเยื่อบุช่องท้องอักเสบติดเชื้อเอง (Spontaneous Bacterial Peritonitis / SBP) คืออะไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::115",
-      "itemNo": "113",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาปฏิชีวนะทางเลือกแรกในการรักษาภาวะ SBP ในผู้ป่วยโรคตับแข็งคือยาใด?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::116",
-      "itemNo": "114",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยาทางเลือกแรกในการรักษาภาวะทางสมองจากโรคตับ (Hepatic Encephalopathy) คือยาใดและปรับขนาดอย่างไร?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::117",
-      "itemNo": "115",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Viral Hepatitis & Cirrhosis",
-      "track": "Clinic",
-      "question": "ยา Rifaximin (550 mg วันละ 2 ครั้ง) มีบทบาทอย่างไรใน Hepatic Encephalopathy?",
-      "questionImage": "",
-      "answer": "",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "5. Gastrointestinal::118",
+      "id": "5. Gastrointestinal::103",
       "itemNo": "116",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110130,19 +109134,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / SCCM"
     },
     {
-      "id": "5. Gastrointestinal::119",
-      "itemNo": "117",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Acute Upper GI Bleeding</span></div>ยาฉุกเฉิน 2 กลุ่มที่ต้องเริ่มทันทีเมื่อสงสัย Variceal Upper GI Bleeding ในผู้ป่วยตับแข็งคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Vasoactive drug:</span> Octreotide IV (หรือ Terlipressin/Somatostatin) ทันที 3–5 วัน เพื่อลด Portal pressure</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Prophylactic Antibiotics:</span> <b class=\"fc-kw-blue\">Ceftriaxone</b> 1 g IV วันละครั้ง นานสูงสุด 7 วัน เพื่อป้องกัน SBP และลดอัตราการตาย (ควบคู่ IV PPI ก่อนส่องกล้อง)</div></div>",
-      "answerImage": "",
-      "note": "Thai UGIB (073) / AASLD"
-    },
-    {
-      "id": "5. Gastrointestinal::120",
+      "id": "5. Gastrointestinal::104",
       "itemNo": "118",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110154,7 +109146,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::121",
+      "id": "5. Gastrointestinal::105",
       "itemNo": "119",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110166,7 +109158,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::122",
+      "id": "5. Gastrointestinal::106",
       "itemNo": "120",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110178,7 +109170,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::123",
+      "id": "5. Gastrointestinal::107",
       "itemNo": "121",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110190,7 +109182,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::124",
+      "id": "5. Gastrointestinal::108",
       "itemNo": "122",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110202,7 +109194,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::125",
+      "id": "5. Gastrointestinal::109",
       "itemNo": "123",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110214,7 +109206,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::126",
+      "id": "5. Gastrointestinal::110",
       "itemNo": "124",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110226,7 +109218,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::127",
+      "id": "5. Gastrointestinal::111",
       "itemNo": "125",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110238,7 +109230,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "5. Gastrointestinal::128",
+      "id": "5. Gastrointestinal::112",
       "itemNo": "126",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110250,7 +109242,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "5. Gastrointestinal::129",
+      "id": "5. Gastrointestinal::113",
       "itemNo": "127",
       "group": "5. Gastrointestinal",
       "subTopic": "Physiology & Pathophysiology",
@@ -110262,7 +109254,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology / PK"
     },
     {
-      "id": "5. Gastrointestinal::130",
+      "id": "5. Gastrointestinal::114",
       "itemNo": "128",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110274,7 +109266,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::131",
+      "id": "5. Gastrointestinal::115",
       "itemNo": "129",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110286,7 +109278,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::132",
+      "id": "5. Gastrointestinal::116",
       "itemNo": "130",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110298,7 +109290,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai GERD"
     },
     {
-      "id": "5. Gastrointestinal::133",
+      "id": "5. Gastrointestinal::117",
       "itemNo": "131",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110310,7 +109302,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::134",
+      "id": "5. Gastrointestinal::118",
       "itemNo": "132",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110322,7 +109314,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::135",
+      "id": "5. Gastrointestinal::119",
       "itemNo": "133",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110334,7 +109326,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::136",
+      "id": "5. Gastrointestinal::120",
       "itemNo": "134",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110346,7 +109338,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::137",
+      "id": "5. Gastrointestinal::121",
       "itemNo": "135",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110358,19 +109350,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::138",
+      "id": "5. Gastrointestinal::122",
       "itemNo": "136",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
       "question": "<span class=\"fc-lbl-blue\">กลไกของ Antiemetics:</span> Ondansetron ($5\\text{-HT}_3$), Aprepitant ($\\text{NK}_1$), Olanzapine และ Hyoscine ($M_1$)?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Ondansetron/Granisetron ($5\\text{-HT}_3$ antagonist): คุม Acute CINV และ PONV (ระวังปวดหัว ท้องผูก และ <b class=\"fc-kw-red\">QTc prolongation</b>!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Aprepitant/Fosaprepitant ($\\text{NK}_1$ antagonist): คุม Delayed CINV (ยับยั้งปานกลางและเหนี่ยวนำ <b class=\"fc-kw-purple\">CYP3A4</b> <span class=\"fc-arrow\">→</span> ต้องลดขนาด <b class=\"fc-kw-blue\">Dexamethasone</b> คู่ลง 50%!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Olanzapine ($D_2/5\\text{-HT}_2$):</span> เพิ่มเข้าสูตร CINV High emetogenic</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Scopolamine/Dimenhydrinate:</span> ป้องกันเมารถ</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Ondansetron/Granisetron ($5\\text{-HT}_3$ antagonist): คุม Acute CINV และ PONV (ระวังปวดหัว ท้องผูก และ <b class=\"fc-kw-red\">QTc prolongation</b>!)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">[Aprepitant/Fosaprepitant ($\\text{N] K}_1$ antagonist): คุม Delayed CINV (ยับยั้งปานกลางและเหนี่ยวนำ <b class=\"fc-kw-purple\">CYP3A4</b> <span class=\"fc-arrow\">→</span> ต้องลดขนาด <b class=\"fc-kw-blue\">Dexamethasone</b> คู่ลง 50%!)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Olanzapine ($D_2/5\\text{-HT}_2$):</span> เพิ่มเข้าสูตร CINV High emetogenic</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Scopolamine/Dimenhydrinate:</span> ป้องกันเมารถ</div></div>",
       "answerImage": "",
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::139",
+      "id": "5. Gastrointestinal::123",
       "itemNo": "137",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110382,19 +109374,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::140",
+      "id": "5. Gastrointestinal::124",
       "itemNo": "138",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
       "question": "<span class=\"fc-lbl-slate\">Antidiarrheals:</span> Loperamide vs Diphenoxylate/Atropine vs Racecadotril vs Bismuth ออกฤทธิ์ต่างกันอย่างไร และห้ามใช้ Loperamide เมื่อใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Loperamide ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ <span class=\"fc-arrow\">→</span> ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / <b class=\"fc-kw-purple\"><i>C. difficile</i></b>) เพราะกักเชื้อ/สารพิษ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Racecadotril:</span> Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Loperamide:</span> ($\\mu$-opioid ในลำไส้ ไม่ผ่าน BBB เพราะถูก P-gp ขับออก; กินขนาดสูงเกินเสี่ยง QTc/Torsades): ชะลอการบีบตัวลำไส้ <span class=\"fc-arrow\">→</span> ห้ามใช้ในท้องเสียติดเชื้อรุกลาม (มีไข้ ถ่ายเป็นมูกเลือด / <b class=\"fc-kw-purple\"><i>C. difficile</i></b>) เพราะกักเชื้อ/สารพิษ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Racecadotril:</span> Enkephalinase inhibitor (ลดการหลั่งน้ำ/อิเล็กโทรไลต์ในลำไส้ โดยไม่หยุดการบีบตัวลำไส้)</div></div>",
       "answerImage": "images/struct_loperamide.png",
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::141",
+      "id": "5. Gastrointestinal::125",
       "itemNo": "139",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110406,7 +109398,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Physiology"
     },
     {
-      "id": "5. Gastrointestinal::142",
+      "id": "5. Gastrointestinal::126",
       "itemNo": "140",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110418,7 +109410,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::143",
+      "id": "5. Gastrointestinal::127",
       "itemNo": "141",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110430,19 +109422,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / AASLD"
     },
     {
-      "id": "5. Gastrointestinal::144",
-      "itemNo": "142",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "การให้ยาขับปัสสาวะลดน้ำในช่องท้อง (Ascites ในตับแข็ง) ใช้อัตราส่วน <b class=\"fc-kw-blue\">Spironolactone</b> : Furosemide เท่าใดและเพราะเหตุใด?",
-      "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">อัตราส่วน 100 mg :</span> 40 mg (เช่น <b class=\"fc-kw-blue\">Spironolactone</b> 100 mg + Furosemide 40 mg วันละครั้งตอนเช้า สูงสุดไม่เกิน 400:160 mg) เพื่อต้านภาวะ Secondary hyperaldosteronism ที่สูงมากในตับแข็ง พร้อมรักษาสมดุลระดับ $\\text{K}^+$ ให้ปกติ (Normokalemia)",
-      "answerImage": "",
-      "note": "Pharmacology / AASLD"
-    },
-    {
-      "id": "5. Gastrointestinal::145",
+      "id": "5. Gastrointestinal::128",
       "itemNo": "143",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110454,7 +109434,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::146",
+      "id": "5. Gastrointestinal::129",
       "itemNo": "144",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110466,7 +109446,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::147",
+      "id": "5. Gastrointestinal::130",
       "itemNo": "145",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110478,7 +109458,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai IBS"
     },
     {
-      "id": "5. Gastrointestinal::148",
+      "id": "5. Gastrointestinal::131",
       "itemNo": "146",
       "group": "5. Gastrointestinal",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -110490,19 +109470,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "5. Gastrointestinal::149",
-      "itemNo": "147",
-      "group": "5. Gastrointestinal",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "กลุ่ม Pancreatic Enzyme Replacement Therapy (PERT เช่น Creon) ในผู้ป่วยตับอ่อนอักเสบเรื้อรังมีคำแนะนำการกินอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">ต้องกินพร้อมอาหารและของว่างทุกมื้อ (ห้ามเคี้ยวหรือบดเม็ด Enteric-coated microspheres เพื่อไม่ให้กรดทำลายเอนไซม์และระคายเคืองปาก) อาจเสริม PPI ลดกรดช่วยเพิ่มประสิทธิภาพ</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">หากลืมหลังกินอาหารไปแล้วมักไม่ช่วยย่อยมื้อนั้น</div></div>",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "5. Gastrointestinal::150",
+      "id": "5. Gastrointestinal::132",
       "itemNo": "148",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -110514,7 +109482,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai GERD 2020 (065)"
     },
     {
-      "id": "5. Gastrointestinal::151",
+      "id": "5. Gastrointestinal::133",
       "itemNo": "149",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -110526,7 +109494,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai GERD 2020 (065)"
     },
     {
-      "id": "5. Gastrointestinal::152",
+      "id": "5. Gastrointestinal::134",
       "itemNo": "150",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -110538,7 +109506,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Dyspepsia Guideline (035)"
     },
     {
-      "id": "5. Gastrointestinal::153",
+      "id": "5. Gastrointestinal::135",
       "itemNo": "151",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -110550,7 +109518,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai H. pylori / ACG (068)"
     },
     {
-      "id": "5. Gastrointestinal::154",
+      "id": "5. Gastrointestinal::136",
       "itemNo": "152",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -110562,7 +109530,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::155",
+      "id": "5. Gastrointestinal::137",
       "itemNo": "153",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -110574,7 +109542,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::156",
+      "id": "5. Gastrointestinal::138",
       "itemNo": "154",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -110586,7 +109554,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai IBS CPG 2565 (064)"
     },
     {
-      "id": "5. Gastrointestinal::157",
+      "id": "5. Gastrointestinal::139",
       "itemNo": "155",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -110598,7 +109566,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Constipation CPG 2564 (164)"
     },
     {
-      "id": "5. Gastrointestinal::158",
+      "id": "5. Gastrointestinal::140",
       "itemNo": "156",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -110610,7 +109578,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
-      "id": "5. Gastrointestinal::159",
+      "id": "5. Gastrointestinal::141",
       "itemNo": "157",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -110622,7 +109590,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai HBV/HCV 2567 (348)"
     },
     {
-      "id": "5. Gastrointestinal::160",
+      "id": "5. Gastrointestinal::142",
       "itemNo": "158",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -110634,7 +109602,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "AASLD / Fluid 2567"
     },
     {
-      "id": "5. Gastrointestinal::161",
+      "id": "5. Gastrointestinal::143",
       "itemNo": "159",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: GERD, Dyspepsia & H. pylori (Thai/ACG)",
@@ -110646,7 +109614,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACG NSAID Guideline"
     },
     {
-      "id": "5. Gastrointestinal::162",
+      "id": "5. Gastrointestinal::144",
       "itemNo": "160",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
@@ -110658,7 +109626,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ACG Pancreatitis Guideline"
     },
     {
-      "id": "5. Gastrointestinal::163",
+      "id": "5. Gastrointestinal::145",
       "itemNo": "161",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: UGIB & Pancreatitis (Thai/ESGE)",
@@ -110670,7 +109638,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai UGIB (073) / ESGE"
     },
     {
-      "id": "5. Gastrointestinal::164",
+      "id": "5. Gastrointestinal::146",
       "itemNo": "162",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -110682,7 +109650,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "AGA / ECCO IBD Guideline"
     },
     {
-      "id": "5. Gastrointestinal::165",
+      "id": "5. Gastrointestinal::147",
       "itemNo": "163",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -110694,7 +109662,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Ped Diarrhea 2562 (036)"
     },
     {
-      "id": "5. Gastrointestinal::166",
+      "id": "5. Gastrointestinal::148",
       "itemNo": "164",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: Viral Hepatitis & Cirrhosis (Thai 2567)",
@@ -110706,7 +109674,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "AASLD / Clinical Guidance"
     },
     {
-      "id": "5. Gastrointestinal::167",
+      "id": "5. Gastrointestinal::149",
       "itemNo": "165",
       "group": "5. Gastrointestinal",
       "subTopic": "Guideline: IBS, Constipation & Diarrhea (Thai)",
@@ -110725,7 +109693,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "นิยามภาวะโลหิตจาง (Anemia) ตามองค์การอนามัยโลก (WHO) ในผู้ใหญ่แบ่งตามค่า Hemoglobin (Hb) อย่างไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ชาย:</span> Hb &lt; 13 g/dL , หญิงวัยเจริญพันธุ์ (ไม่ตั้งครรภ์): Hb &lt</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">12 g/dL, หญิงตั้งครรภ์:</span> Hb &lt; 11 g/dL</div></div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ชาย:</span> Hb &lt; 13 g/dL ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">หญิงวัยเจริญพันธุ์ (ไม่ตั้งครรภ์):</span> Hb &lt;12 g/dL,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">หญิงตั้งครรภ์:</span> Hb &lt; 11 g/dL</div>",
       "answerImage": "",
       "note": ""
     },
@@ -110821,7 +109789,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงบอกสัดส่วนเปอร์เซ็นต์ Elemental Iron ของเกลือธาตุเหล็กกิน 3 ชนิดหลัก (Fumarate, Sulfate, Gluconate)",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">Ferrous fumarate:</span> 33% (200 mg มี Fe 66 mg)  ,  Ferrous sulfate: 20% (325 mg มี Fe 65 mg) , Ferrous gluconate: 11–12% (300–325 mg มี Fe 35–38 mg)",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous fumarate:</span> 33% (200 mg มี Fe 66 mg)  ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous sulfate:</span> 20% (325 mg มี Fe 65 mg) ,</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ferrous gluconate:</span> 11–12% (300–325 mg มี Fe 35–38 mg)</div>",
       "answerImage": "",
       "note": ""
     },
@@ -110857,7 +109825,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงบอกอาการข้างเคียงที่พบบ่อยของ Oral Iron พร้อมคำแนะนำในการจัดการแก่ผู้ป่วย",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">อุจจาระสีดำ:</span> เป็นเรื่องปกติจากการเกิด Iron sulfide ไม่ใช่อันตราย   คลื่นไส้/ท้องผูก/แน่นท้อง: ให้ดื่มน้ำและกินไฟเบอร์เพิ่ม ทานพร้อมอาหาร หรือปรับเกลือยาที่มี elemental iron ต่ำลง                                              ฟันติดสีดำ (ชนิดน้ำ): ใช้หลอดดูด เจือจางน้ำ และบ้วนปากหลังทาน",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">อุจจาระสีดำ:</span> เป็นเรื่องปกติจากการเกิด Iron sulfide ไม่ใช่อันตราย</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">คลื่นไส้/ท้องผูก/แน่นท้อง:</span> ให้ดื่มน้ำและกินไฟเบอร์เพิ่ม ทานพร้อมอาหาร หรือปรับเกลือยาที่มี elemental iron ต่ำลง</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ฟันติดสีดำ (ชนิดน้ำ):</span> ใช้หลอดดูด เจือจางน้ำ และบ้วนปากหลังทาน</div>",
       "answerImage": "",
       "note": ""
     },
@@ -110941,7 +109909,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงเปรียบเทียบข้อแตกต่างระหว่างการขาด Vitamin B12 และการขาด Folate",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">ขาด B12:</span> มีอาการทางระบบประสาทเด่น (ชาปลายมือปลายเท้า, เสียการทรงตัว), ค่า MMA สูง และ Homocysteine สูง                                     ขาด Folate: ไม่มีอาการทางระบบประสาท, ค่า MMA ปกติ แต่ Homocysteine สูง",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">ขาด B12:</span> มีอาการทางระบบประสาทเด่น (ชาปลายมือปลายเท้า, เสียการทรงตัว), ค่า MMA สูง และ Homocysteine สูง</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ขาด Folate:</span> ไม่มีอาการทางระบบประสาท, ค่า MMA ปกติ แต่ Homocysteine สูง</div>",
       "answerImage": "",
       "note": ""
     },
@@ -111049,7 +110017,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Clinic",
       "question": "จงเปรียบเทียบ Half-life และความถี่ในการบริหารยาของ Epoetin alfa, Darbepoetin alfa และ CERA",
       "questionImage": "",
-      "answer": "<span class=\"fc-lbl-slate\">Epoetin alfa:</span> t1/2สั้น ให้ 2–3 ครั้งต่อสัปดาห์                      Darbepoetin alfa: t1/2ยาวขึ้น (มีสายน้ำตาล N-linked 5 สาย) ให้ สัปดาห์ละครั้ง หรือ ทุก 2 สัปดาห์                                                           CERA (Pegylated): t1/2ยาวมาก (~130 ชม.) ให้ ทุก 2 สัปดาห์ หรือ เดือนละครั้ง",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">Epoetin alfa:</span> t1/2สั้น ให้ 2–3 ครั้งต่อสัปดาห์</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Darbepoetin alfa:</span> t1/2ยาวขึ้น (มีสายน้ำตาล N-linked 5 สาย) ให้ สัปดาห์ละครั้ง หรือ ทุก 2 สัปดาห์</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">CERA (Pegylated):</span> t1/2ยาวมาก (~130 ชม.) ให้ ทุก 2 สัปดาห์ หรือ เดือนละครั้ง</div>",
       "answerImage": "",
       "note": ""
     },
@@ -111081,18 +110049,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "id": "6. Hematologic::33",
       "itemNo": "31",
       "group": "6. Hematologic",
-      "subTopic": "Anemia of CKD",
-      "track": "Clinic",
-      "question": "ยานวัตกรรมกลุ่ม HIF-Prolyl Hydroxylase Inhibitors (HIF-PHIs) เช่น Roxadustat, Daprodustat มีกลไกการทำงานอย่างไร?",
-      "questionImage": "",
-      "answer": "ยับยั้งเอนไซม์ Prolyl Hydroxylase (PHD) ทำให้ HIF-alpha ไม่ถูกทำลาย ยาจึงออกฤทธิ์เลียนแบบภาวะขาดออกซิเจน (Hypoxia mimicking) กระตุ้นการสร้าง EPO ตามธรรมชาติ เพิ่มการดูดซึมเหล็ก (เพิ่ม DMT1) และช่วยลดระดับ Hepcidin",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "6. Hematologic::34",
-      "itemNo": "32",
-      "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
       "question": "เพราะเหตุใดจึงไม่ควรตรวจระดับเอนไซม์ <b class=\"fc-kw-purple\">G6PD</b> ทันทีในขณะที่มีภาวะเม็ดเลือดแดงแตกเฉียบพลัน?",
@@ -111102,8 +110058,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::35",
-      "itemNo": "33",
+      "id": "6. Hematologic::34",
+      "itemNo": "32",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111114,8 +110070,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::36",
-      "itemNo": "34",
+      "id": "6. Hematologic::35",
+      "itemNo": "33",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111126,8 +110082,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::37",
-      "itemNo": "35",
+      "id": "6. Hematologic::36",
+      "itemNo": "34",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111138,8 +110094,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::38",
-      "itemNo": "36",
+      "id": "6. Hematologic::37",
+      "itemNo": "35",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111150,8 +110106,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::39",
-      "itemNo": "37",
+      "id": "6. Hematologic::38",
+      "itemNo": "36",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111162,8 +110118,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::40",
-      "itemNo": "38",
+      "id": "6. Hematologic::39",
+      "itemNo": "37",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111174,8 +110130,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::41",
-      "itemNo": "39",
+      "id": "6. Hematologic::40",
+      "itemNo": "38",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111186,8 +110142,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::42",
-      "itemNo": "40",
+      "id": "6. Hematologic::41",
+      "itemNo": "39",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111198,8 +110154,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::43",
-      "itemNo": "41",
+      "id": "6. Hematologic::42",
+      "itemNo": "40",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111210,8 +110166,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::44",
-      "itemNo": "42",
+      "id": "6. Hematologic::43",
+      "itemNo": "41",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111222,8 +110178,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::45",
-      "itemNo": "43",
+      "id": "6. Hematologic::44",
+      "itemNo": "42",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111234,8 +110190,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::46",
-      "itemNo": "44",
+      "id": "6. Hematologic::45",
+      "itemNo": "43",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111246,8 +110202,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::47",
-      "itemNo": "45",
+      "id": "6. Hematologic::46",
+      "itemNo": "44",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111258,8 +110214,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::48",
-      "itemNo": "46",
+      "id": "6. Hematologic::47",
+      "itemNo": "45",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111270,8 +110226,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::49",
-      "itemNo": "47",
+      "id": "6. Hematologic::48",
+      "itemNo": "46",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111282,8 +110238,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::50",
-      "itemNo": "48",
+      "id": "6. Hematologic::49",
+      "itemNo": "47",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111294,8 +110250,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::51",
-      "itemNo": "49",
+      "id": "6. Hematologic::50",
+      "itemNo": "48",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111306,8 +110262,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::52",
-      "itemNo": "50",
+      "id": "6. Hematologic::51",
+      "itemNo": "49",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111318,8 +110274,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::53",
-      "itemNo": "51",
+      "id": "6. Hematologic::52",
+      "itemNo": "50",
       "group": "6. Hematologic",
       "subTopic": "Hemolytic Anemias & Coagulation",
       "track": "Clinic",
@@ -111330,8 +110286,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::54",
-      "itemNo": "52",
+      "id": "6. Hematologic::53",
+      "itemNo": "51",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111342,8 +110298,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::55",
-      "itemNo": "53",
+      "id": "6. Hematologic::54",
+      "itemNo": "52",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111354,8 +110310,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::56",
-      "itemNo": "54",
+      "id": "6. Hematologic::55",
+      "itemNo": "53",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111366,8 +110322,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::57",
-      "itemNo": "55",
+      "id": "6. Hematologic::56",
+      "itemNo": "54",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111378,8 +110334,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::58",
-      "itemNo": "56",
+      "id": "6. Hematologic::57",
+      "itemNo": "55",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111390,8 +110346,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::59",
-      "itemNo": "57",
+      "id": "6. Hematologic::58",
+      "itemNo": "56",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111402,8 +110358,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::60",
-      "itemNo": "58",
+      "id": "6. Hematologic::59",
+      "itemNo": "57",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111414,8 +110370,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::61",
-      "itemNo": "59",
+      "id": "6. Hematologic::60",
+      "itemNo": "58",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111426,8 +110382,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::62",
-      "itemNo": "60",
+      "id": "6. Hematologic::61",
+      "itemNo": "59",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111438,8 +110394,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::63",
-      "itemNo": "61",
+      "id": "6. Hematologic::62",
+      "itemNo": "60",
       "group": "6. Hematologic",
       "subTopic": "Anticoagulation & Hemostasis",
       "track": "Clinic",
@@ -111450,7 +110406,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::64",
+      "id": "6. Hematologic::63",
       "itemNo": "62",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -111462,7 +110418,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::65",
+      "id": "6. Hematologic::64",
       "itemNo": "63",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -111474,7 +110430,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::66",
+      "id": "6. Hematologic::65",
       "itemNo": "64",
       "group": "6. Hematologic",
       "subTopic": "Anemia of CKD",
@@ -111486,7 +110442,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "6. Hematologic::67",
+      "id": "6. Hematologic::66",
       "itemNo": "65",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111498,7 +110454,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Clinical PGx / Malaria 2025"
     },
     {
-      "id": "6. Hematologic::68",
+      "id": "6. Hematologic::67",
       "itemNo": "66",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111510,7 +110466,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::69",
+      "id": "6. Hematologic::68",
       "itemNo": "67",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111522,7 +110478,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / Pathophysiology"
     },
     {
-      "id": "6. Hematologic::70",
+      "id": "6. Hematologic::69",
       "itemNo": "68",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111534,7 +110490,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::71",
+      "id": "6. Hematologic::70",
       "itemNo": "69",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111546,7 +110502,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::72",
+      "id": "6. Hematologic::71",
       "itemNo": "70",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111558,7 +110514,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::73",
+      "id": "6. Hematologic::72",
       "itemNo": "71",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111570,7 +110526,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::74",
+      "id": "6. Hematologic::73",
       "itemNo": "72",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111582,7 +110538,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "6. Hematologic::75",
+      "id": "6. Hematologic::74",
       "itemNo": "73",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111594,7 +110550,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::76",
+      "id": "6. Hematologic::75",
       "itemNo": "74",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111606,7 +110562,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology / Thai Thal 2568"
     },
     {
-      "id": "6. Hematologic::77",
+      "id": "6. Hematologic::76",
       "itemNo": "75",
       "group": "6. Hematologic",
       "subTopic": "Physiology & Pathophysiology",
@@ -111618,7 +110574,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "6. Hematologic::78",
+      "id": "6. Hematologic::77",
       "itemNo": "76",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111630,7 +110586,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai Anemia"
     },
     {
-      "id": "6. Hematologic::79",
+      "id": "6. Hematologic::78",
       "itemNo": "77",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111642,7 +110598,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::80",
+      "id": "6. Hematologic::79",
       "itemNo": "78",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111654,7 +110610,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::81",
+      "id": "6. Hematologic::80",
       "itemNo": "79",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111666,7 +110622,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Thai Thal 2568"
     },
     {
-      "id": "6. Hematologic::82",
+      "id": "6. Hematologic::81",
       "itemNo": "80",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111678,7 +110634,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::83",
+      "id": "6. Hematologic::82",
       "itemNo": "81",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111690,7 +110646,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::84",
+      "id": "6. Hematologic::83",
       "itemNo": "82",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111702,7 +110658,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::85",
+      "id": "6. Hematologic::84",
       "itemNo": "83",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111714,7 +110670,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::86",
+      "id": "6. Hematologic::85",
       "itemNo": "84",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111726,7 +110682,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::87",
+      "id": "6. Hematologic::86",
       "itemNo": "85",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111738,7 +110694,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::88",
+      "id": "6. Hematologic::87",
       "itemNo": "86",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111750,7 +110706,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::89",
+      "id": "6. Hematologic::88",
       "itemNo": "87",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111762,7 +110718,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::90",
+      "id": "6. Hematologic::89",
       "itemNo": "88",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111774,7 +110730,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::91",
+      "id": "6. Hematologic::90",
       "itemNo": "89",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111786,7 +110742,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::92",
+      "id": "6. Hematologic::91",
       "itemNo": "90",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111798,7 +110754,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::93",
+      "id": "6. Hematologic::92",
       "itemNo": "91",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111810,7 +110766,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::94",
+      "id": "6. Hematologic::93",
       "itemNo": "92",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111822,7 +110778,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::95",
+      "id": "6. Hematologic::94",
       "itemNo": "93",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111834,7 +110790,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::96",
+      "id": "6. Hematologic::95",
       "itemNo": "94",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111846,7 +110802,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::97",
+      "id": "6. Hematologic::96",
       "itemNo": "95",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111858,7 +110814,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::98",
+      "id": "6. Hematologic::97",
       "itemNo": "96",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111870,7 +110826,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "6. Hematologic::99",
+      "id": "6. Hematologic::98",
       "itemNo": "97",
       "group": "6. Hematologic",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -111882,7 +110838,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Pediatrics"
     },
     {
-      "id": "6. Hematologic::100",
+      "id": "6. Hematologic::99",
       "itemNo": "98",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -111894,19 +110850,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::101",
-      "itemNo": "99",
+      "id": "6. Hematologic::100",
+      "itemNo": "98",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
       "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai Anemia &amp; Thalassemia 2568</span></div>ความแตกต่างในการวินิจฉัยแยก Iron Deficiency Anemia (IDA) ออกจาก Thalassemia Trait ด้วย Mentzer Index และ Ferritin?",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai Anemia &amp; Thalassemia 2568</span></div>วิธีตรวจคัดกรองเบื้องต้น (OF/KKU-OF และ DCIP) ใช้คัดกรองพาหะธาลัสซีเมียชนิดใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mentzer Index ($\\text{MCV} / \\text{RBC}$):</span> Thalassemia trait $&lt; 13$ (RBC มักสูง $&gt;5$ ล้าน, RDW ปกติ), IDA $&gt; 13$ (RBC ต่ำ, RDW สูง!)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Serum Ferritin:</span> IDA $&lt; 30\\text{ ng/mL}$ (จำเพาะที่สุด!), Thalassemia มักปกติหรือสูง (ห้ามจ่ายธาตุเหล็กให้ผู้ป่วย Thalassemia หากไม่ได้ตรวจพบ IDA ร่วมด้วย!)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">OF test (Osmotic Fragility) / MCV $\\alpha$lt;80\\text{ fL}$: คัดกรองพาหะ alpha-thalassemia-1</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">DCIP test:</span> คัดกรองพาหะ Hemoglobin E (HbE) โดยตรง<span style=\"color:#ea580c; font-weight:600;\"> (พบมากในภาคอีสาน) </span>— จากนั้นส่งตรวจยืนยันด้วย Hb typing และ PCR $\\alpha$-thal</div></div>",
       "answerImage": "",
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::102",
+      "id": "6. Hematologic::101",
       "itemNo": "100",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -111918,7 +110874,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::103",
+      "id": "6. Hematologic::102",
       "itemNo": "101",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -111930,7 +110886,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::104",
+      "id": "6. Hematologic::103",
       "itemNo": "102",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -111942,7 +110898,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Anemia & Thalassemia 2568 (367)"
     },
     {
-      "id": "6. Hematologic::105",
+      "id": "6. Hematologic::104",
       "itemNo": "103",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -111954,7 +110910,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "RTCOG Anemia in Pregnancy 2568 (218)"
     },
     {
-      "id": "6. Hematologic::106",
+      "id": "6. Hematologic::105",
       "itemNo": "104",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anemia & Thalassemia (Thai 2568/RTCOG)",
@@ -111966,7 +110922,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "RTCOG Anemia in Pregnancy 2568 (218)"
     },
     {
-      "id": "6. Hematologic::107",
+      "id": "6. Hematologic::106",
       "itemNo": "105",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -111978,7 +110934,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH / ACCP Anticoagulation"
     },
     {
-      "id": "6. Hematologic::108",
+      "id": "6. Hematologic::107",
       "itemNo": "106",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -111990,7 +110946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH / ACCP Anticoagulation"
     },
     {
-      "id": "6. Hematologic::109",
+      "id": "6. Hematologic::108",
       "itemNo": "107",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -112002,7 +110958,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH HIT Guideline"
     },
     {
-      "id": "6. Hematologic::110",
+      "id": "6. Hematologic::109",
       "itemNo": "108",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -112014,7 +110970,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "PAUSE / CHEST Perioperative"
     },
     {
-      "id": "6. Hematologic::111",
+      "id": "6. Hematologic::110",
       "itemNo": "109",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -112026,7 +110982,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASCO / ASH VTE Guideline"
     },
     {
-      "id": "6. Hematologic::112",
+      "id": "6. Hematologic::111",
       "itemNo": "110",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -112038,7 +110994,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH Sickle Cell Guideline"
     },
     {
-      "id": "6. Hematologic::113",
+      "id": "6. Hematologic::112",
       "itemNo": "111",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -112050,7 +111006,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Leukemia 2569 (296)"
     },
     {
-      "id": "6. Hematologic::114",
+      "id": "6. Hematologic::113",
       "itemNo": "112",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -112062,7 +111018,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Leukemia 2569 (296)"
     },
     {
-      "id": "6. Hematologic::115",
+      "id": "6. Hematologic::114",
       "itemNo": "113",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -112074,7 +111030,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "ASH ITP Guideline"
     },
     {
-      "id": "6. Hematologic::116",
+      "id": "6. Hematologic::115",
       "itemNo": "114",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Bleeding, Leukemia & Sickle Cell (Thai 2569)",
@@ -112086,7 +111042,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "WFH Hemophilia Guideline"
     },
     {
-      "id": "6. Hematologic::117",
+      "id": "6. Hematologic::116",
       "itemNo": "115",
       "group": "6. Hematologic",
       "subTopic": "Guideline: Anticoagulation, VTE & HIT (ASH/CHEST)",
@@ -119822,7 +118778,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "กลไกการเกิดภาวะติดบุหรี่ (Nicotine Dependence) ในสมองเกิดขึ้นได้อย่างไร?",
       "questionImage": "",
       "answer": "นิโคตินในควันบุหรี่เข้าสู่สมองใน 7-10 วินาที ไปจับกับ α4β2 Nicotinic Acetylcholine Receptor (nAChR) ใน Ventral Tegmental Area (VTA) กระตุ้นการปลดปล่อย Dopamine ที่ Nucleus Accumbens ทำให้เกิดความรู้สึกพึงพอใจและผ่อนคลาย",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r3_c4.png",
       "note": ""
     },
     {
@@ -119846,7 +118802,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรการคำนวณ Pack-Year มีวิธีคำนวณอย่างไร?",
       "questionImage": "",
       "answer": "Pack-Year = (จำนวนมวนที่สูบต่อวัน / 20) x จำนวนปีที่สูบ (โดยบุหรี่ 1 ซองมาตรฐาน = 20 มวน)",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r5_c4.png",
       "note": ""
     },
     {
@@ -119870,7 +118826,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดยาเริ่มต้นของ Nicotine Patch อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Patch 25 mg/day (หรือ 21 mg/day) นาน 8 สัปดาห์ แล้วค่อยๆ ปรับลดขนาดลง</div><div class=\"fc-para\">▶ สูบ ≤ 20 มวน/วัน (หรือ ≤ 10 มวน/วัน หรือน้ำหนัก &lt; 45 kg) → เริ่มต้น Nicotine Patch 15 mg/day (หรือ 14 mg/day)</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r7_c4.png",
       "note": ""
     },
     {
@@ -119882,7 +118838,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "การประเมินจำนวนมวนต่อวัน (CPD) ส่งผลต่อการเลือกขนาดและจำนวนสูงสุดของ Nicotine Gum อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ สูบ &gt; 20 มวน/วัน → เริ่มต้น Nicotine Gum 4 mg (ใช้ไม่เกิน 15 ชิ้น/วัน)</div><div class=\"fc-para\">▶ สูบ ≤ 20 มวน/วัน → เริ่มต้น Nicotine Gum 2 mg (ใช้ไม่เกิน 30 ชิ้น/วัน)</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r8_c4.png",
       "note": ""
     },
     {
@@ -119990,7 +118946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Patch มีคุณลักษณะการดูดซึม และวิธีแปะที่ถูกต้องอย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">ดูดซึมช้าๆ ให้ระดับยาคงที่ต่อเนื่อง 16 หรือ 24 ชั่วโมง</div><div class=\"fc-para\">แปะวันละ 1 ครั้ง บนผิวสะอาด แห้ง ไม่มีขน/แผล (ต้นแขน หน้าอก สะบัก) หมุนเวียนจุดแปะไม่ซ้ำที่เดิมใน 7 วัน กดแน่น 10-20 วินาที ห้ามตัดแบ่งแผ่นแปะ</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r17_c4.png",
       "note": ""
     },
     {
@@ -120014,7 +118970,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nicotine Gum มีเทคนิคการเคี้ยวที่ถูกต้อง (Chew and Park) อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">เคี้ยวช้าๆ จนกระทั่งได้ &#039;รสเผ็ดซ่า&#039; (Peppery taste)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">นำไปพัก/เหน็บไว้ข้างกระพุ้งแก้มเพื่อให้ดูดซึมผ่านเยื่อบุช่องปาก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เมื่อรสซ่าจางลง นำมาเคี้ยวใหม่อีกครั้งจนได้รสซ่าแล้วนำไปพัก ทำซ้ำวนไปประมาณ 30 นาทีแล้วคายทิ้ง</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r19_c4.png",
       "note": ""
     },
     {
@@ -120062,7 +119018,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Bupropion SR มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน Target Quit Date (TQD) 1-2 สัปดาห์ </b></span>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r23_c4.png",
       "note": ""
     },
     {
@@ -120098,7 +119054,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Cytisine มีกำหนด Target Quit Date (TQD) วันใด และมีคอร์สการรักษาอย่างไร?",
       "questionImage": "",
       "answer": "▶ TQD:<b> </b><span style=\"color:#dc2626\"><b>ต้องหยุดสูบบุหรี่เด็ดขาดใน &#039;วันที่ 5&#039; ของการเริ่มยา</b></span><b> </b>(คอร์สรวม 25 วัน)",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r26_c4.png",
       "note": ""
     },
     {
@@ -120134,7 +119090,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Varenicline มีการบริหารยา (TQD) อย่างไร?",
       "questionImage": "",
       "answer": "▶ Dosing &amp; TQD:<span style=\"color:#dc2626\"><b> เริ่มทานก่อน TQD 1 สัปดาห์</b></span> ",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r29_c4.png",
       "note": ""
     },
     {
@@ -120170,7 +119126,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "Nortriptyline มีการเริ่มยา (TQD) สำหรับช่วยเลิกบุหรี่อย่างไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ TQD:</span> เริ่มทานก่อนวันเลิกบุหรี่ (TQD) 2-4 สัปดาห์ (10-28 วัน) เพื่อให้ระดับยาสะสมถึง Steady-state</div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r32_c4.png",
       "note": ""
     },
     {
@@ -120218,7 +119174,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ข้อควรระวังสำคัญในการใช้ชาหญ้าดอกขาวคืออะไร?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">⚠️ ระวังในผู้ป่วย &#039;โรคหัวใจ&#039; และ &#039;โรคไต&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">เนื่องจากหญ้าดอกขาวมีปริมาณโพแทสเซียม (Potassium) สูง</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Psychiatric_r36_c4.png",
       "note": ""
     },
     {
@@ -121524,7 +120480,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 1 (Preferred Strategy) ตั้งแต่ Step 1 ถึง Step 5 มีหลักการเลือกยาอย่างไร?",
-      "questionImage": "",
+      "questionImage": "images/extracted_11__Pulmonary_r20_c2.png",
       "answer": "<div class=\"fc-para\">▶ GINA Track 1 (Reliever คือ As-needed Low-dose ICS-<b class=\"fc-kw-blue\">Formoterol</b>):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 1-2:</span> สูด Low-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เมื่อมีอาการเท่านั้น (As-needed only ไม่มีประจำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 3:</span> สูด Low-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เป็นประจำทุกวัน (Maintenance) + สูดตัวเดิมเมื่อมีอาการ (MART)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 4:</span> สูด Medium-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> เป็นประจำทุกวัน + สูดตัวเดิมเมื่อมีอาการ (MART)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 5:</span> สูด High-dose ICS-<b class=\"fc-kw-blue\">formoterol</b> (MART) + Add-on LAMA / Biologics</div></div>",
       "answerImage": "",
       "note": ""
@@ -121536,7 +120492,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "Asthma",
       "track": "Clinic",
       "question": "แนวทางการรักษา GINA Track 2 (Alternative Strategy) มีขั้นตอนการรักษาอย่างไร และมีข้อกำหนดสำคัญอะไร?",
-      "questionImage": "",
+      "questionImage": "images/extracted_11__Pulmonary_r21_c2.png",
       "answer": "<div class=\"fc-para\">▶ GINA Track 2 (Reliever คือ Inhaled SABA เมื่อมีอาการ):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 1:</span> สูด SABA เมื่อมีอาการ + สูด Low-dose ICS ทันทีทุกครั้งที่ใช้ SABA</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 2:</span> สูด Low-dose ICS เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 3:</span> สูด Low-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 4:</span> สูด Medium/High-dose ICS-LABA เป็นประจำทุกวัน + SABA เมื่อมีอาการ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Step 5:</span> สูด High-dose ICS-LABA + Add-on LAMA / Biologics + SABA เมื่อมีอาการ</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ ข้อกำหนดสำคัญ:</span> ต้องมั่นใจว่าผู้ป่วยมี Adherence ต่อยาพ่นป้องกันทุกวันดีเยี่ยม</div>",
       "answerImage": "",
       "note": ""
@@ -121987,18 +120943,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "11. Pulmonary::59",
-      "itemNo": "57",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "กลไกการเกิด ARDS (Acute Respiratory Distress Syndrome) แบ่งเป็นกี่ระยะ และเหตุใดจึงเกิด Severe hypoxemia ที่ไม่ตอบสนองต่อ $\\text{O}_2$?",
-      "questionImage": "",
-      "answer": "Cytokine ทำลาย Alveolar-capillary membrane <span class=\"fc-arrow\">→</span> Capillary leak น้ำท่วมถุงลม (Non-cardiogenic pulmonary edema) + ทำลาย Surfactant ทำให้ถุงลมแฟบ <span class=\"fc-arrow\">→</span> เกิด Intrapulmonary shunt ($\\text{V/Q} = 0$) จึงไม่ดีขึ้นแม้เพิ่ม $\\text{FiO}_2$",
-      "answerImage": "",
-      "note": "Physiology / ARDS"
-    },
-    {
-      "id": "11. Pulmonary::60",
       "itemNo": "58",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122010,19 +120954,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::61",
-      "itemNo": "59",
-      "group": "11. Pulmonary",
-      "subTopic": "Guideline: ARDS (Thai 2569)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai ARDS 2569</span></div>เกณฑ์ความรุนแรงของ ARDS ตามระดับค่า $\\text{PaO}_2/\\text{FiO}_2$ (เมื่อ PEEP $\\geq 5\\text{ cmH}_2\\text{O}$) แบ่งอย่างไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mild ARDS:</span> $200 &lt; \\text{PaO}_2/\\text{FiO}_2 \\leq 300$ mmHg</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Moderate ARDS:</span> $100 &lt; \\text{PaO}_2/\\text{FiO}_2 \\leq 200$ mmHg</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Severe ARDS:</span> $\\text{PaO}_2/\\text{FiO}_2 \\leq 100$ mmHg</div></div>",
-      "answerImage": "",
-      "note": "Thai ARDS CPG 2569 (377)"
-    },
-    {
-      "id": "11. Pulmonary::62",
+      "id": "11. Pulmonary::60",
       "itemNo": "60",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: ARDS (Thai 2569)",
@@ -122034,19 +120966,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai ARDS CPG 2569 (377)"
     },
     {
-      "id": "11. Pulmonary::63",
-      "itemNo": "61",
-      "group": "11. Pulmonary",
-      "subTopic": "Guideline: ARDS (Thai 2569)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">Thai ARDS 2569</span></div>การนอนคว่ำ (Prone positioning) และ Neuromuscular blockers มีข้อบ่งชี้ในผู้ป่วย ARDS ระดับใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Prone positioning:</span> แนะนำทำอย่างน้อย 12–16 ชม./วัน ใน Moderate-to-Severe ARDS ($\\text{PaO}_2/\\text{FiO}_2 &lt; 150$ mmHg)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">NMBA (Cisatracurium) และ Systemic Corticosteroids พิจารณาเฉพาะกรณี Severe ARDS / Early refractory hypoxemia</div></div>",
-      "answerImage": "",
-      "note": "Thai ARDS CPG 2569 (377)"
-    },
-    {
-      "id": "11. Pulmonary::64",
+      "id": "11. Pulmonary::61",
       "itemNo": "62",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: ARDS (Thai 2569)",
@@ -122058,19 +120978,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai ARDS CPG 2569 (377)"
     },
     {
-      "id": "11. Pulmonary::65",
-      "itemNo": "63",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "เกณฑ์ Spirometry ในการแยกลักษณะ Obstructive lung disease ออกจาก Restrictive lung disease ดูจากค่าใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Obstructive (Asthma, COPD):</span> ค่า $\\text{FEV}_1/\\text{FVC} &lt; 0.70$ (หรือ $&lt;$ LLN) หลังพ่นยาขยายหลอดลม</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Restrictive (Pulmonary fibrosis, กายวิภาคทรวงอก): FVC ลดลงมาก แต่สัดส่วน $\\text{FEV}_1/\\text{FVC}$ ปกติหรือสูง ($\\geq 0.70\\text{–}0.80$)</div></div>",
-      "answerImage": "",
-      "note": "Physiology"
-    },
-    {
-      "id": "11. Pulmonary::66",
+      "id": "11. Pulmonary::62",
       "itemNo": "64",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122082,19 +120990,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / GINA"
     },
     {
-      "id": "11. Pulmonary::67",
-      "itemNo": "65",
-      "group": "11. Pulmonary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "กลไกการอักเสบของหลอดลมในโรคหืด (Type 2 Airway Inflammation) เกี่ยวข้องกับเซลล์และ Cytokines ใดบ้าง?",
-      "questionImage": "",
-      "answer": "Allergen กระตุ้น $\\text{Th}_2$ และ ILC2 หลั่ง IL-4/IL-13 (กระตุ้น B-cell สร้าง IgE เกาะ Mast cell และเพิ่ม Goblet cell/iNOS/FeNO) และ IL-5 (กระตุ้น Eosinophils ทำลายเยื่อบุหลอดลมและเกิด Bronchial hyperresponsiveness)",
-      "answerImage": "",
-      "note": "Pathophysiology"
-    },
-    {
-      "id": "11. Pulmonary::68",
+      "id": "11. Pulmonary::63",
       "itemNo": "66",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122106,7 +121002,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pathophysiology"
     },
     {
-      "id": "11. Pulmonary::69",
+      "id": "11. Pulmonary::64",
       "itemNo": "67",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122118,7 +121014,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::70",
+      "id": "11. Pulmonary::65",
       "itemNo": "68",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122130,7 +121026,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::71",
+      "id": "11. Pulmonary::66",
       "itemNo": "69",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122142,7 +121038,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / GOLD"
     },
     {
-      "id": "11. Pulmonary::72",
+      "id": "11. Pulmonary::67",
       "itemNo": "70",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122154,7 +121050,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::73",
+      "id": "11. Pulmonary::68",
       "itemNo": "71",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122166,7 +121062,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology"
     },
     {
-      "id": "11. Pulmonary::74",
+      "id": "11. Pulmonary::69",
       "itemNo": "72",
       "group": "11. Pulmonary",
       "subTopic": "Physiology & Pathophysiology",
@@ -122178,7 +121074,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Physiology / Biopharm"
     },
     {
-      "id": "11. Pulmonary::75",
+      "id": "11. Pulmonary::70",
       "itemNo": "73",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122190,7 +121086,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::76",
+      "id": "11. Pulmonary::71",
       "itemNo": "74",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122202,19 +121098,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::77",
-      "itemNo": "75",
-      "group": "11. Pulmonary",
-      "subTopic": "Pharmacology (All Drug Classes)",
-      "track": "Clinic",
-      "question": "<div class=\"fc-para\">เหตุใดจึง &#039;<b class=\"fc-kw-red\">ห้ามใช้</b> LABA เดี่ยว (Monotherapy) โดยไม่มี ICS&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ในผู้ป่วยโรคหืด (Asthma) แต่ใช้ใน COPD ได้?</div></div>",
-      "questionImage": "",
-      "answer": "ใน Asthma การใช้ LABA เดี่ยวเพิ่มความเสี่ยง Asthma-related death และ Severe exacerbations (จาก $\\beta_2$ downregulation และปิดบังอาการอักเสบที่แย่ลง) จึงต้องใช้คู่กับ ICS เสมอ ต่างจาก COPD ที่ใช้ LAMA/LABA เป็นยาหลัก",
-      "answerImage": "",
-      "note": "Pharmacology"
-    },
-    {
-      "id": "11. Pulmonary::78",
+      "id": "11. Pulmonary::72",
       "itemNo": "76",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122226,7 +121110,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::79",
+      "id": "11. Pulmonary::73",
       "itemNo": "77",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122238,7 +121122,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::80",
+      "id": "11. Pulmonary::74",
       "itemNo": "78",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122250,7 +121134,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::81",
+      "id": "11. Pulmonary::75",
       "itemNo": "79",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122262,19 +121146,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::82",
-      "itemNo": "80",
+      "id": "11. Pulmonary::76",
+      "itemNo": "76",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
       "track": "Clinic",
-      "question": "Leukotriene Receptor Antagonist (Montelukast) และ 5-LO inhibitor (Zileuton) มีกลไกและ Black-box warning ใด?",
+      "question": "กลไกและตัวอย่างยา SAMA vs LAMA และข้อควรระวังเฉพาะเมื่อพ่น/พ่นละอองฝอยเข้าตาคืออะไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Montelukast:</span> ปิดกั้นตัวรับ CysLT1 (ลดหลอดลมตีบ/บวม) เด่นใน Exercise-induced, <b class=\"fc-kw-blue\">Aspirin</b>-exacerbated respiratory disease (AERD) และ Asthma + Allergic rhinitis</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\"><b class=\"fc-kw-red\">FDA Boxed Warning</b>:</span> Neuropsychiatric events (อารมณ์เปลี่ยนแปลง ฝันร้าย ซึมเศร้า ฆ่าตัวตาย <span class=\"fc-arrow\">→</span> แจ้งผู้ป่วย/ผู้ปกครองเฝ้าระวัง)</div></div>",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ปิดกั้น $M_3$ muscarinic receptors ลดหลอดลมตีบและเมือก</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">SAMA:</span> Ipratropium นาน 6 ชม.</div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">LAMA:</span> Tiotropium, Umeclidinium, Glycopyrronium นาน 24 ชม.)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\">ADR:</span> ปากแห้ง (พบบ่อย), ปัสสาวะคั่งใน BPH, และหากพ่นละอองฝอยเข้าตาเสี่ยง Acute angle-closure glaucoma (ใช้ Mouthpiece แทน Mask ได้ยิ่งดี)</div></div>",
       "answerImage": "",
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::83",
+      "id": "11. Pulmonary::77",
       "itemNo": "81",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122286,7 +121170,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::84",
+      "id": "11. Pulmonary::78",
       "itemNo": "82",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122298,7 +121182,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::85",
+      "id": "11. Pulmonary::79",
       "itemNo": "83",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122310,7 +121194,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / GINA 2026"
     },
     {
-      "id": "11. Pulmonary::86",
+      "id": "11. Pulmonary::80",
       "itemNo": "84",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122322,7 +121206,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::87",
+      "id": "11. Pulmonary::81",
       "itemNo": "85",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122334,7 +121218,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Device"
     },
     {
-      "id": "11. Pulmonary::88",
+      "id": "11. Pulmonary::82",
       "itemNo": "86",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122346,7 +121230,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::89",
+      "id": "11. Pulmonary::83",
       "itemNo": "87",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122358,7 +121242,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology / Device"
     },
     {
-      "id": "11. Pulmonary::90",
+      "id": "11. Pulmonary::84",
       "itemNo": "88",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122370,7 +121254,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::91",
+      "id": "11. Pulmonary::85",
       "itemNo": "89",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122382,7 +121266,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::92",
+      "id": "11. Pulmonary::86",
       "itemNo": "90",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122394,7 +121278,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::93",
+      "id": "11. Pulmonary::87",
       "itemNo": "91",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122406,7 +121290,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::94",
+      "id": "11. Pulmonary::88",
       "itemNo": "92",
       "group": "11. Pulmonary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -122418,7 +121302,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Pharmacology"
     },
     {
-      "id": "11. Pulmonary::95",
+      "id": "11. Pulmonary::89",
       "itemNo": "93",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122430,7 +121314,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264) / Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::96",
+      "id": "11. Pulmonary::90",
       "itemNo": "94",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122442,7 +121326,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264) / Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::97",
+      "id": "11. Pulmonary::91",
       "itemNo": "95",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122454,7 +121338,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::98",
+      "id": "11. Pulmonary::92",
       "itemNo": "96",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122466,7 +121350,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::99",
+      "id": "11. Pulmonary::93",
       "itemNo": "97",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122478,7 +121362,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::100",
+      "id": "11. Pulmonary::94",
       "itemNo": "98",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122490,7 +121374,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003) / GINA 2026"
     },
     {
-      "id": "11. Pulmonary::101",
+      "id": "11. Pulmonary::95",
       "itemNo": "99",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122502,7 +121386,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::102",
+      "id": "11. Pulmonary::96",
       "itemNo": "100",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122514,7 +121398,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::103",
+      "id": "11. Pulmonary::97",
       "itemNo": "101",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122526,7 +121410,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::104",
+      "id": "11. Pulmonary::98",
       "itemNo": "102",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122538,7 +121422,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::105",
+      "id": "11. Pulmonary::99",
       "itemNo": "103",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122550,7 +121434,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 / Thai COPD (004)"
     },
     {
-      "id": "11. Pulmonary::106",
+      "id": "11. Pulmonary::100",
       "itemNo": "104",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122562,7 +121446,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::107",
+      "id": "11. Pulmonary::101",
       "itemNo": "105",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122574,7 +121458,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 Report (376)"
     },
     {
-      "id": "11. Pulmonary::108",
+      "id": "11. Pulmonary::102",
       "itemNo": "106",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122586,7 +121470,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::109",
+      "id": "11. Pulmonary::103",
       "itemNo": "107",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122598,7 +121482,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Asthma 2568 (003)"
     },
     {
-      "id": "11. Pulmonary::110",
+      "id": "11. Pulmonary::104",
       "itemNo": "108",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: Asthma (GINA 2026 / Thai 2568)",
@@ -122610,7 +121494,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GINA 2026 (264)"
     },
     {
-      "id": "11. Pulmonary::111",
+      "id": "11. Pulmonary::105",
       "itemNo": "109",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122622,7 +121506,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "Thai Nicotine Guideline (374/182)"
     },
     {
-      "id": "11. Pulmonary::112",
+      "id": "11. Pulmonary::106",
       "itemNo": "110",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122634,7 +121518,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "GOLD 2026 / Thai COPD (004)"
     },
     {
-      "id": "11. Pulmonary::113",
+      "id": "11. Pulmonary::107",
       "itemNo": "111",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -122646,7 +121530,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": "BTS / ERS Bronchiectasis"
     },
     {
-      "id": "11. Pulmonary::114",
+      "id": "11. Pulmonary::108",
       "itemNo": "112",
       "group": "11. Pulmonary",
       "subTopic": "Guideline: COPD & Bronchiectasis (GOLD 2026/Thai)",
@@ -133583,7 +132467,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "3. Spectroscopy & Optics",
       "subTopic": "UV",
       "track": "Product",
-      "question": "<div class=\"fc-para\">Isosbestic point มีความสำคัญในการวิเคราะห์ด้านใดมากที่สุด? ก. หาค่า Molecular weight ของสาร</div><div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ค.</span><div class=\"fc-li-body\">หาค่า Limit of detection (LOD)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ง.</span><div class=\"fc-li-body\">หาค่า Refractive index ของตัวทำละลาย&quot;</div></div>",
+      "question": "<div class=\"fc-para\">Isosbestic point มีความสำคัญในการวิเคราะห์ด้านใดมากที่สุด?</div><div class=\"fc-li\"><span class=\"fc-num-pill\">ก.</span><div class=\"fc-li-body\">หาค่า Molecular weight ของสาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ค.</span><div class=\"fc-li-body\">หาค่า Limit of detection (LOD)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">ง.</span><div class=\"fc-li-body\">หาค่า Refractive index ของตัวทำละลาย&quot;</div></div>",
       "questionImage": "",
       "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">ข.</span><div class=\"fc-li-body\">หาค่า pKa ของยาโดยอาศัยสมดุลระหว่างฟอร์ม ionized และ un-ionized</div></div>",
       "answerImage": "",
@@ -133668,7 +132552,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันเด่นที่สุดของสาร และระบุบริเวณ peak ที่ใช้ตัดสิน",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r11_c2.png",
       "answer": "Carbonyl ของ ketone, ดู strong C=O stretching บริเวณประมาณ 1715 cm⁻¹ และไม่มี broad O–H",
       "answerImage": "",
       "note": ""
@@ -133680,7 +132564,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันหลักของสาร และอธิบายว่าจุดใดใน spectrum ช่วยแยกสารนี้ออกจาก carboxylic acid",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r12_c2.png",
       "answer": "Alcohol, มี broad O–H stretching แถวประมาณ 3200–3600 cm⁻¹ แต่ไม่มี strong C=O แถวประมาณ 1700 cm⁻¹ จึงไม่เข้า pattern ของ carboxylic acid",
       "answerImage": "",
       "note": ""
@@ -133692,7 +132576,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงสรุปว่าสารนี้มีหมู่ฟังก์ชันใด โดยใช้ลักษณะของ peak อย่างน้อย 2 บริเวณประกอบคำตอบ",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r13_c2.png",
       "answer": "Carboxylic acid, มี broad O–H ของกรดประมาณ 2500–3300 cm⁻¹ ร่วมกับ strong C=O ประมาณ 1700–1725 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -133704,7 +132588,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป มี peak หนึ่งที่ใช้บ่งชี้หมู่ฟังก์ชันได้ค่อนข้างจำเพาะ จงระบุหมู่ฟังก์ชันนั้นและช่วง wavenumber ที่ควรพบ",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r14_c2.png",
       "answer": "Nitrile (C≡N), ให้ sharp absorption บริเวณประมาณ 2210–2260 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -133716,7 +132600,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุว่าหมู่ amino ในสารนี้มีแนวโน้มเป็น primary หรือ secondary amine พร้อมบอกหลักฐานจาก spectrum",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r15_c2.png",
       "answer": "Primary amine, N–H stretching บริเวณประมาณ 3300–3500 cm⁻¹ มักเห็นเป็น 2 bands จาก asymmetric และ symmetric N–H stretching",
       "answerImage": "",
       "note": ""
@@ -133728,7 +132612,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป หากต้องแยกว่า carbonyl ในสารนี้เป็น aldehyde หรือ ketone ควรใช้ peak ใดประกอบการตัดสิน และสรุปว่าสารนี้เข้ากับชนิดใด",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r16_c2.png",
       "answer": "เข้ากับ aldehyde, นอกจาก C=O แล้วพบ aldehydic C–H stretching มักอยู่ใกล้ประมาณ 2720 และ 2820 cm⁻¹ ซึ่งช่วยแยกจาก ketone",
       "answerImage": "",
       "note": ""
@@ -133740,7 +132624,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุชนิดของ carbonyl compound ที่สอดคล้องที่สุด โดยใช้ข้อมูลจากทั้ง carbonyl region และ fingerprint region",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r17_c2.png",
       "answer": "Ester, มี strong ester C=O แถวประมาณ 1735–1750 cm⁻¹ และมี strong C–O stretching หลายแถบในช่วงประมาณ 1050–1300 cm⁻¹",
       "answerImage": "",
       "note": ""
@@ -133752,7 +132636,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "subTopic": "IR",
       "track": "Product",
       "question": "จาก IR spectrum ในรูป จงระบุหมู่ฟังก์ชันสำคัญที่พบอย่างน้อย 3 กลุ่ม และอธิบายว่าข้อมูลดังกล่าวสอดคล้องกับโครงสร้างของ acetaminophen อย่างไร",
-      "questionImage": "",
+      "questionImage": "images/extracted_3__Spectroscopy___Optics_r18_c2.png",
       "answer": "พบ O–H/N–H stretching บริเวณประมาณ 3100–3500 cm⁻¹, amide C=O แถวประมาณ 1650 cm⁻¹ และ aromatic ring bands แถวประมาณ 1500–1600 cm⁻¹ จึงสอดคล้องกับ phenolic OH + amide + aromatic ring ของ acetaminophen",
       "answerImage": "",
       "note": ""
@@ -133958,7 +132842,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "สูตรคำนวณ Specific rotation",
       "questionImage": "",
       "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">สมการ Specific Rotation:</span> $[\\alpha]^T_\\lambda = \\frac{\\alpha}{l \\times c}$</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$\\alpha$ = observed rotation (องศา)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$l$ = ความยาวหลอด (dm, decimeter = 10 cm)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">$c$ = ความเข้มข้น (g/mL หรือ g/100 mL ถ้าใช้สูตร $\\frac{100 \\times \\alpha}{l \\times c}$)</div></div>",
-      "answerImage": "",
+      "answerImage": "images/extracted_3__Spectroscopy___Optics_r35_c4.png",
       "note": ""
     },
     {
@@ -138295,18 +137179,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "7. Liquid & Semisolids::14",
-      "itemNo": "4",
-      "group": "7. Liquid & Semisolids",
-      "subTopic": "suspension",
-      "track": "Product",
-      "question": "ระบบ deflocculated และ flocculated ต่างกันอย่างไรในด้านอัตราการตกตะกอน ลักษณะตะกอน และน้ำใสด้านบน?",
-      "questionImage": "",
-      "answer": "ระบบ deflocculated และ flocculated ต่างกันอย่างไรในด้านอัตราการตกตะกอน ลักษณะตะกอน และน้ำใสด้านบน?",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "7. Liquid & Semisolids::15",
       "itemNo": "5",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -138318,7 +137190,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::16",
+      "id": "7. Liquid & Semisolids::15",
       "itemNo": "6",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -138330,7 +137202,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::17",
+      "id": "7. Liquid & Semisolids::16",
       "itemNo": "7",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -138342,7 +137214,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::18",
+      "id": "7. Liquid & Semisolids::17",
       "itemNo": "8",
       "group": "7. Liquid & Semisolids",
       "subTopic": "suspension",
@@ -138354,8 +137226,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::34",
-      "itemNo": "17",
+      "id": "7. Liquid & Semisolids::33",
+      "itemNo": "16",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138366,20 +137238,20 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::35",
-      "itemNo": "18",
+      "id": "7. Liquid & Semisolids::34",
+      "itemNo": "17",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "กฎของแบนครอฟต์ (Bancroft’s Rule) กล่าวไว้อย่างไร และนำไปใช้อย่างไร?",
+      "question": "นิยามของ Emulsion ทางเภสัชกรรมคืออะไร และมีองค์ประกอบหลักกี่ส่วน?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ กฎของแบนครอฟต์ (Bancroft’s Rule):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">&quot;เฟสที่สารทำอิมัลชัน (Emulsifier) ละลายได้ดีกว่า จะกลายเป็น External phase (Continuous phase) เสมอ&quot;</div></div><div class=\"fc-para\">▶ การนำไปประยุกต์ใช้:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">สารทำอิมัลชันที่ชอบน้ำ (Hydrophilic, ละลายในน้ำได้ดีกว่า, HLB สูง) ➔ จะได้ O/W emulsion</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">สารทำอิมัลชันที่ชอบน้ำมัน (Lipophilic, ละลายในน้ำมันได้ดีกว่า, HLB ต่ำ) ➔ จะได้ W/O emulsion</div></div>",
+      "answer": "<div class=\"fc-para\">▶ นิยามของ Emulsion:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ระบบกระจายตัวของของเหลว 2 ชนิดที่ไม่ผสมกัน (Immiscible liquids)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ของเหลวหนึ่งแตกกระจายเป็นหยดเล็กๆ (Dispersed phase / Internal phase) ในของเหลวอีกชนิดหนึ่ง (Continuous phase / External phase)</div></div><div class=\"fc-para\">▶ องค์ประกอบหลัก 3 ส่วน:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เฟสน้ำมัน (Oil phase):</span> Oils, fats, waxes, nonpolar actives</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เฟสน้ำ (Water phase):</span> Water, hydrophilic actives, preservatives</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">สารทำอิมัลชัน (Emulsifier / Emulsifying agent): ตัวประสานรอยต่อระหว่าง 2 เฟส</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::36",
-      "itemNo": "19",
+      "id": "7. Liquid & Semisolids::35",
+      "itemNo": "18",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138390,8 +137262,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::37",
-      "itemNo": "20",
+      "id": "7. Liquid & Semisolids::36",
+      "itemNo": "19",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138402,8 +137274,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::38",
-      "itemNo": "21",
+      "id": "7. Liquid & Semisolids::37",
+      "itemNo": "20",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138414,14 +137286,26 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::39",
-      "itemNo": "22",
+      "id": "7. Liquid & Semisolids::38",
+      "itemNo": "21",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
       "question": "[11] เปรียบเทียบข้อดี-ข้อจำกัดระหว่าง Acacia และ Tragacanth ในตำรับอิมัลชัน?",
       "questionImage": "",
       "answer": "<div class=\"fc-para\">▶ 1. Acacia</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อดี:</span> สารทำอิมัลชันแท้ที่ดีที่สุดสำหรับยาน้ำรับประทาน รสชาติดี ปลอดภัย ไม่เป็นพิษ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อจำกัด:</span> ความหนืดต่ำมาก เกิด Creaming ได้ง่าย และเหนียวเหนอะหนะจึงไม่นิยมใช้ในยาทาภายนอก</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">Tragacanth:</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อดี:</span> ให้ความหนืดสูงกว่า Acacia ประมาณ 10 เท่า ใช้ได้ทั้งยาน้ำรับประทานและยาทาภายนอก นิยมใช้เป็น Secondary EA ร่วมกับ Acacia เพื่อป้องกัน Creaming</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ข้อจำกัด:</span> หากใช้เดี่ยวๆ จะได้หยดอิมัลชันที่ค่อนข้างหยาบ</div></div>",
+      "answerImage": "",
+      "note": ""
+    },
+    {
+      "id": "7. Liquid & Semisolids::39",
+      "itemNo": "22",
+      "group": "7. Liquid & Semisolids",
+      "subTopic": "emulsion",
+      "track": "Product",
+      "question": "[12] Cellulose Derivatives (MC, Na CMC, HPMC) มีจุดเด่นเหนือกว่า Natural Gums อย่างไร?",
+      "questionImage": "",
+      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -138433,7 +137317,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "[12] Cellulose Derivatives (MC, Na CMC, HPMC) มีจุดเด่นเหนือกว่า Natural Gums อย่างไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
+      "answer": "<div class=\"fc-para\">▶ จุดเด่นของ Cellulose Derivatives:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ความบริสุทธิ์สม่ำเสมอ:</span> เป็นสารกึ่งสังเคราะห์ (Semi-synthetic) คุณภาพคงที่ในทุกล็อตผลิต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ทนทานต่อสภาวะกรด-ด่าง:</span> ไม่ตกตะกอนง่ายในช่วง pH กว้าง และทนต่อ Electrolytes ได้ดีกว่า Acacia</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ไม่เป็นแหล่งอาหารของจุลินทรีย์:</span> โอกาสบูดเสียหรือขึ้นราน้อยกว่า Natural gums อย่างมาก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สารกลุ่มไม่มีประจุ (Non-ionic เช่น MC, HPMC):</span> เข้ากันได้กับสารอื่นหลากหลาย ไม่เกิดอันตรกิริยากับประจุตรงข้าม</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -138443,9 +137327,9 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[14] Phospholipids (Lecithin) มีคุณสมบัติเด่นอย่างไร และทำไมจึงเป็นสารหลักใน IV Fat Emulsion?",
+      "question": "[15] Pickering Emulsion คืออะไร มีสารตัวอย่างอะไรบ้าง และชนิดของอิมัลชันขึ้นกับอะไร?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ คุณสมบัติเด่นของ Lecithin (Phosphatidylcholine):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารจากธรรมชาติ สกัดได้จากไข่แดง (Egg yolk) หรือถั่วเหลือง (Soybean)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารลดแรงตึงผิวชนิด Amphoteric (Zwitterion) มีทั้งขั้วบวกและลบในโมเลกุล ปลอดภัย ไม่ระคายเคือง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ย่อยสลายได้ทางชีวภาพ (Biodegradable) และร่างกายนำไปเผาผลาญในกระบวนการทางสรีรวิทยาได้ตามปกติ</div></div><div class=\"fc-para\">▶ เหตุผลที่ได้รับเลือกในยาฉีดทางหลอดเลือดดำ (IV Fat Emulsion):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เป็นสารทำอิมัลชันที่ผ่านการรับรองจาก US FDA ให้ใช้ฉีดเข้าหลอดเลือดดำได้</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ให้หยดไขมันขนาดเล็กสม่ำเสมอ (&lt; 0.5 ไมโครเมตร) ไม่ทำให้เม็ดเลือดแตก (Non-hemolytic)</div></div>",
+      "answer": "<div class=\"fc-para\">▶ Pickering Emulsion:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">อิมัลชันที่ทำให้คงตัวด้วย &quot;ผงของแข็งขนาดเล็กละเอียดมาก&quot</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">(Finely divided solids) โดยไม่มีสารลดแรงตึงผิว (Surfactant-free emulsion)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">กลไก:</span> ผงของแข็งไปเรียงตัวที่ผิวประจัน กลายเป็น Mechanical barrier แข็งแกร่งขวางการรวมตัว</div></div><div class=\"fc-para\">▶ ชนิดของอิมัลชันขึ้นกับมุมสัมผัส (Contact angle: θ):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ผงของแข็งที่ชอบน้ำ (Hydrophilic, มุมสัมผัส θ &lt; 90°) ➔ ให้ O/W emulsion</div></div><div class=\"fc-para\"><span class=\"fc-lbl-blue\">✦ ตัวอย่าง:</span> Magnesium hydroxide, Aluminum hydroxide, Bentonite, Veegum, Kaolin</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">ผงของแข็งที่ชอบน้ำมัน (Lipophilic, มุมสัมผัส θ &gt; 90°) ➔ ให้ W/O emulsion</div></div><div class=\"fc-para\"><span class=\"fc-lbl-blue\">✦ ตัวอย่าง:</span> Carbon black, Talc, Hydrophobic silica</div>",
       "answerImage": "",
       "note": ""
     },
@@ -138467,9 +137351,9 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[16] เปรียบเทียบสบู่โลหะประจุเดี่ยว (Monovalent soaps) กับสบู่โลหะประจุคู่ (Polyvalent soaps)?",
+      "question": "[17] Non-ionic Surfactants กลุ่ม Spans และ Tweens ต่างกันอย่างไรทั้งชื่อเคมีและชนิดอิมัลชันที่ได้?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ 1. Monovalent Soaps (สบู่ประจุเดี่ยว):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เกิดจากกรดไขมันทำปฏิกิริยากับเบสประจุเดี่ยว (Na+, K+, Triethanolamine [TEA]) เช่น Sodium stearate, Potassium oleate</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsion (เนื่องจากชอบน้ำมากกว่า)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ล้างน้ำออกง่าย pH เป็นด่าง ไม่ทนต่อกรด</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">Polyvalent / Metallic Soaps (สบู่ประจุคู่หรือหลายประจุ):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">เกิดจากกรดไขมันทำปฏิกิริยากับเบสประจุคู่ (Ca2+, Mg2+, Zn2+, Al3+) เช่น Calcium oleate, Zinc stearate</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsion (เนื่องจากชอบน้ำมันมากกว่า)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ทนน้ำ ไม่ลอกหลุดง่าย นิยมในยาทาแผลไฟไหม้ ครีมกันน้ำ (Water-resistant creams)</div></div>",
+      "answer": "<div class=\"fc-para\">▶ 1. กลุ่ม Spans (Sorbitan Fatty Acid Esters):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำมัน (Lipophilic), ค่า HLB ต่ำ (1.8 - 8.6)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsifier (เช่น Span 20, Span 60, Span 80)</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">กลุ่ม Tweens / Polysorbates (Polyoxyethylene Sorbitan Esters):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำ (Hydrophilic), ค่า HLB สูง (9.6 - 16.7)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsifier (เช่น Tween 20, Tween 60, Tween 80)</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อดีร่วมกัน:</span> ปลอดภัย ไม่ระคายเคือง ไม่แตกตัวเป็นไอออน ทนต่อการเปลี่ยนแปลง pH และเกลือได้ดีเยี่ยม</div>",
       "answerImage": "",
       "note": ""
     },
@@ -138479,9 +137363,9 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[17] Non-ionic Surfactants กลุ่ม Spans และ Tweens ต่างกันอย่างไรทั้งชื่อเคมีและชนิดอิมัลชันที่ได้?",
+      "question": "[21] เหตุใดการใช้ Mixed Emulsifiers (เช่น Tween คู่กับ Span) จึงให้ผลดีกว่าการใช้ Surfactant เดี่ยว?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ 1. กลุ่ม Spans (Sorbitan Fatty Acid Esters):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำมัน (Lipophilic), ค่า HLB ต่ำ (1.8 - 8.6)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> W/O emulsifier (เช่น Span 20, Span 60, Span 80)</div></div><div class=\"fc-para\">▶</div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">กลุ่ม Tweens / Polysorbates (Polyoxyethylene Sorbitan Esters):</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">คุณสมบัติ:</span> ชอบน้ำ (Hydrophilic), ค่า HLB สูง (9.6 - 16.7)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ชนิดอิมัลชัน:</span> O/W emulsifier (เช่น Tween 20, Tween 60, Tween 80)</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อดีร่วมกัน:</span> ปลอดภัย ไม่ระคายเคือง ไม่แตกตัวเป็นไอออน ทนต่อการเปลี่ยนแปลง pH และเกลือได้ดีเยี่ยม</div>",
+      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -138493,7 +137377,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "[21] เหตุใดการใช้ Mixed Emulsifiers (เช่น Tween คู่กับ Span) จึงให้ผลดีกว่าการใช้ Surfactant เดี่ยว?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ประโยชน์ของการใช้ Mixed Emulsifiers:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เกิด Complex Film ที่แน่นหนา:</span> ส่วนชอบน้ำมันของ Span และ Tween จะแทรกสลับกันที่รอยต่อ ทำให้อนุภาคเรียงตัวชิดกันอย่างแน่นหนา (Rigid &amp; tightly packed film)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ลดแรงตึงผิวประจันได้ต่ำกว่าการใช้ตัวเดียวเดี่ยวๆ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">เกิดชั้น Liquid crystalline lamellar layers ที่ช่วยเสริมความคงตัว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">ป้องกันการแพร่ออก (Desorption) ของสารทำอิมัลชันออกจากผิวประจัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">ปรับค่าความหนืดและความคงตัวต่ออุณหภูมิและการเติมเกลือได้ดีกว่า</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -138505,7 +137389,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "<span class=\"fc-lbl-slate\">[23] สัดส่วน Primary Emulsion (Oil :</span> Water : Gum) ของน้ำมันประเภท Fixed oil, Mineral oil และ Volatile oil คือเท่าใด?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ สัดส่วนทองคำ Primary Emulsion (น้ำมัน :</span> น้ำ : กัม):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. Fixed Vegetable Oils (เช่น Castor oil, Almond oil, Cod liver oil): 4 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mineral Oil (Liquid Paraffin):</span> 3 : 2 : 1 หรือ 4 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Volatile Oils / Essential Oils (เช่น Peppermint oil, Turpentine oil): 2 : 2 : 1</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Oleoresin:</span> 1 : 2 : 1</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อสังเกต:</span> ปริมาณ Gum จะแปรผันตามพื้นที่ผิวและความยากง่ายในการกระจายตัวของน้ำมัน ยิ่งน้ำมันหนืดต่ำหรือระเหยง่ายต้องใช้กัมสัดส่วนสูงขึ้น</div>",
+      "answer": "<div class=\"fc-para\"><span class=\"fc-lbl-slate\">▶ สัดส่วนทองคำ Primary Emulsion (น้ำมัน :</span> น้ำ : กัม):</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">Fixed Vegetable Oils (เช่น Castor oil, Almond oil, Cod liver oil): 4 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Mineral Oil (Liquid Paraffin):</span> 3 : 2 : 1 หรือ 4 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">Volatile Oils / Essential Oils (เช่น Peppermint oil, Turpentine oil): 2 : 2 : 1</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Oleoresin:</span> 1 : 2 : 1</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">✦ ข้อสังเกต:</span> ปริมาณ Gum จะแปรผันตามพื้นที่ผิวและความยากง่ายในการกระจายตัวของน้ำมัน ยิ่งน้ำมันหนืดต่ำหรือระเหยง่ายต้องใช้กัมสัดส่วนสูงขึ้น</div>",
       "answerImage": "",
       "note": ""
     },
@@ -138517,7 +137401,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "track": "Product",
       "question": "[24] อธิบายขั้นตอนและเทคนิคสำคัญของ Dry Gum Method (Continental Method)?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Dry Gum Method:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. ใช้โกรกและสากที่ แห้งสนิท 100% บดผสมผง Acacia กับ น้ำมัน ทั้งหมดในโกรกจนผงกระจายตัวทั่ว</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">เติมน้ำส่วน Primary Emulsion ทั้งหมดในคราวเดียว (รวดเดียว ห้ามแบ่งเติม)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">บดอย่างเร็ว แรง และสม่ำเสมอใน ทิศทางเดียวตลอด ด้วยแรงเหวี่ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">สังเกตเมื่อเกิด Primary Emulsion สมบูรณ์:</div></div><div class=\"fc-para\">✦ เกิดเสียงดังคลิก/เปรี๊ยะ (Clicking sound) ชัดเจน</div><div class=\"fc-para\">✦ เนื้อตำรับข้นเหนียวและเปลี่ยนเป็นสีขาวขุ่นทึบ</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">เติมสารอื่นๆ ที่ละลายน้ำหรือเจือจางน้ำแล้วลงไปทีละน้อย บดปรับปริมาตรจนครบ</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Dry Gum Method:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ใช้โกรกและสากที่ แห้งสนิท 100% บดผสมผง Acacia กับ น้ำมัน ทั้งหมดในโกรกจนผงกระจายตัวทั่ว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">เติมน้ำส่วน Primary Emulsion ทั้งหมดในคราวเดียว (รวดเดียว ห้ามแบ่งเติม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">บดอย่างเร็ว แรง และสม่ำเสมอใน ทิศทางเดียวตลอด ด้วยแรงเหวี่ยง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">4</span><div class=\"fc-li-body\">สังเกตเมื่อเกิด Primary Emulsion สมบูรณ์:</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">✦ เกิดเสียงดังคลิก/เปรี๊ยะ (Clicking sound) ชัดเจน</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">✦ เนื้อตำรับข้นเหนียวและเปลี่ยนเป็นสีขาวขุ่นทึบ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">5</span><div class=\"fc-li-body\">เติมสารอื่นๆ ที่ละลายน้ำหรือเจือจางน้ำแล้วลงไปทีละน้อย บดปรับปริมาตรจนครบ</div></div>",
       "answerImage": "",
       "note": ""
     },
@@ -138527,27 +137411,15 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
-      "question": "[25] อธิบายขั้นตอน Wet Gum Method (English Method) และปรากฏการณ์ &quot;Ropy&quot; พร้อมวิธีแก้ไข?",
+      "question": "[25] อธิบายขั้นตอน Wet Gum Method และปรากฏการณ์ &quot;Ropy&quot; พร้อมวิธีแก้ไข?",
       "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Wet Gum Method:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">1. บดผง Acacia กับน้ำส่วน Primary Emulsion จนได้เนื้อ Mucilage เนียนพองตัวเต็มที่</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ค่อยๆ รินน้ำมันลงตรงกลาง ทีละน้อย (Portion-wise) บดให้เข้ากันเป็นเนื้อเดียวก่อนเติมส่วนต่อไป</div></div><div class=\"fc-para\">▶ ปรากฏการณ์ &quot;Ropy&quot</div><div class=\"fc-para\">(ข้อสอบออกบ่อย):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ลักษณะ:</span> อิมัลชันข้นเหนียวจัด เนื้อขาดๆ หรือผิวด้าน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สาเหตุ:</span> หยดน้ำมันแตกตัวละเอียดมากจนพื้นที่ผิวสูงเกินไป ทำให้อิมัลชันขาดน้ำหล่อเลี้ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">วิธีแก้ไข:</span> หยุดบดทันที ➔ เติมน้ำลงไปเล็กน้อย (2-3 หยด) แล้วบดต่อ เนื้ออิมัลชันจะกลับมาเนียนนุ่มทันที</div></div>",
+      "answer": "<div class=\"fc-para\">▶ ขั้นตอนของ Wet Gum Method:</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">บดผง Acacia กับน้ำส่วน Primary Emulsion จนได้เนื้อ Mucilage เนียนพองตัวเต็มที่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\">ค่อยๆ รินน้ำมันลงตรงกลาง ทีละน้อย (Portion-wise) บดให้เข้ากันเป็นเนื้อเดียวก่อนเติมส่วนต่อไป</div></div><div class=\"fc-para\">▶ ปรากฏการณ์ &quot;Ropy&quot;</div><div class=\"fc-para\">(ข้อสอบออกบ่อย):</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ลักษณะ:</span> อิมัลชันข้นเหนียวจัด เนื้อขาดๆ หรือผิวด้าน</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">สาเหตุ:</span> หยดน้ำมันแตกตัวละเอียดมากจนพื้นที่ผิวสูงเกินไป ทำให้อิมัลชันขาดน้ำหล่อเลี้ยง</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-blue\">วิธีแก้ไข:</span> หยุดบดทันที ➔ เติมน้ำลงไปเล็กน้อย (2-3 หยด) แล้วบดต่อ เนื้ออิมัลชันจะกลับมาเนียนนุ่มทันที</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
       "id": "7. Liquid & Semisolids::49",
       "itemNo": "32",
-      "group": "7. Liquid & Semisolids",
-      "subTopic": "emulsion",
-      "track": "Product",
-      "question": "[30] Creaming คืออะไร มีกี่แบบ และแตกต่างจาก Coalescence อย่างไรในแง่การคืนสภาพ?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">▶ Creaming:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">การเคลื่อนที่แยกชั้นของหยดเฟสภายในตามแรงโน้มถ่วง (ความหนาแน่นต่างกัน)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">1. Upward Creaming:</span> หยดน้ำมันลอยขึ้นด้านบน (พบบ่อยใน O/W เพราะน้ำมันเบากว่าน้ำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Downward Creaming (Sedimentation):</span> หยดจมลงด้านล่าง (พบบ่อยใน W/O หรือน้ำมันหนักกว่าน้ำ)</div></div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">การคืนสภาพ:</span> ผันกลับได้ (Reversible) โดยการเขย่าขวดเบาๆ เพราะฟิล์มหุ้มหยดยังคงสมบูรณ์</div></div><div class=\"fc-para\">▶ จุดต่างจาก Coalescence / Breaking:</div><div class=\"fc-sub-li\"><span class=\"fc-sub-mark\">↳</span><div class=\"fc-li-body\">Coalescence ฟิล์ม interfacial แตกทำลาย หยดน้ำมันหลอมรวมเป็นเนื้อเดียวกันอย่างถาวร ผันกลับไม่ได้ (Irreversible) เขย่าอย่างไรก็ไม่รวมตัว ต้องทิ้งตำรับ</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "7. Liquid & Semisolids::50",
-      "itemNo": "33",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138558,8 +137430,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::51",
-      "itemNo": "34",
+      "id": "7. Liquid & Semisolids::50",
+      "itemNo": "33",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138570,8 +137442,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::52",
-      "itemNo": "35",
+      "id": "7. Liquid & Semisolids::51",
+      "itemNo": "34",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138582,8 +137454,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::53",
-      "itemNo": "36",
+      "id": "7. Liquid & Semisolids::52",
+      "itemNo": "35",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138594,8 +137466,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::54",
-      "itemNo": "37",
+      "id": "7. Liquid & Semisolids::53",
+      "itemNo": "36",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138606,8 +137478,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::55",
-      "itemNo": "38",
+      "id": "7. Liquid & Semisolids::54",
+      "itemNo": "37",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138618,8 +137490,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::56",
-      "itemNo": "39",
+      "id": "7. Liquid & Semisolids::55",
+      "itemNo": "38",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138630,8 +137502,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::57",
-      "itemNo": "40",
+      "id": "7. Liquid & Semisolids::56",
+      "itemNo": "39",
       "group": "7. Liquid & Semisolids",
       "subTopic": "emulsion",
       "track": "Product",
@@ -138642,8 +137514,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::58",
-      "itemNo": "41",
+      "id": "7. Liquid & Semisolids::57",
+      "itemNo": "40",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138654,8 +137526,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::59",
-      "itemNo": "42",
+      "id": "7. Liquid & Semisolids::58",
+      "itemNo": "41",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138666,8 +137538,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::60",
-      "itemNo": "43",
+      "id": "7. Liquid & Semisolids::59",
+      "itemNo": "42",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138678,8 +137550,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::61",
-      "itemNo": "44",
+      "id": "7. Liquid & Semisolids::60",
+      "itemNo": "43",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138690,8 +137562,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::62",
-      "itemNo": "45",
+      "id": "7. Liquid & Semisolids::61",
+      "itemNo": "44",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138702,8 +137574,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::63",
-      "itemNo": "46",
+      "id": "7. Liquid & Semisolids::62",
+      "itemNo": "45",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138714,8 +137586,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::64",
-      "itemNo": "47",
+      "id": "7. Liquid & Semisolids::63",
+      "itemNo": "46",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138726,8 +137598,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::65",
-      "itemNo": "48",
+      "id": "7. Liquid & Semisolids::64",
+      "itemNo": "47",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138738,8 +137610,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::66",
-      "itemNo": "49",
+      "id": "7. Liquid & Semisolids::65",
+      "itemNo": "48",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138750,8 +137622,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::67",
-      "itemNo": "50",
+      "id": "7. Liquid & Semisolids::66",
+      "itemNo": "49",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138762,8 +137634,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::68",
-      "itemNo": "51",
+      "id": "7. Liquid & Semisolids::67",
+      "itemNo": "50",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138774,8 +137646,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::69",
-      "itemNo": "52",
+      "id": "7. Liquid & Semisolids::68",
+      "itemNo": "51",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138786,8 +137658,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::70",
-      "itemNo": "53",
+      "id": "7. Liquid & Semisolids::69",
+      "itemNo": "52",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138798,8 +137670,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::71",
-      "itemNo": "54",
+      "id": "7. Liquid & Semisolids::70",
+      "itemNo": "53",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138810,8 +137682,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::72",
-      "itemNo": "55",
+      "id": "7. Liquid & Semisolids::71",
+      "itemNo": "54",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138822,8 +137694,8 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::73",
-      "itemNo": "56",
+      "id": "7. Liquid & Semisolids::72",
+      "itemNo": "55",
       "group": "7. Liquid & Semisolids",
       "subTopic": "Emulsion Quiz",
       "track": "Product",
@@ -138834,7 +137706,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::74",
+      "id": "7. Liquid & Semisolids::73",
       "itemNo": "72",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -138846,7 +137718,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::75",
+      "id": "7. Liquid & Semisolids::74",
       "itemNo": "73",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -138858,7 +137730,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::76",
+      "id": "7. Liquid & Semisolids::75",
       "itemNo": "74",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -138870,7 +137742,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::77",
+      "id": "7. Liquid & Semisolids::76",
       "itemNo": "75",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -138882,7 +137754,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::78",
+      "id": "7. Liquid & Semisolids::77",
       "itemNo": "76",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -138894,7 +137766,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::79",
+      "id": "7. Liquid & Semisolids::78",
       "itemNo": "77",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -138906,7 +137778,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::80",
+      "id": "7. Liquid & Semisolids::79",
       "itemNo": "78",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -138918,7 +137790,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::81",
+      "id": "7. Liquid & Semisolids::80",
       "itemNo": "79",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -138930,7 +137802,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::82",
+      "id": "7. Liquid & Semisolids::81",
       "itemNo": "80",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -138942,7 +137814,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::83",
+      "id": "7. Liquid & Semisolids::82",
       "itemNo": "81",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -138954,7 +137826,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::84",
+      "id": "7. Liquid & Semisolids::83",
       "itemNo": "82",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -138966,7 +137838,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::85",
+      "id": "7. Liquid & Semisolids::84",
       "itemNo": "83",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -138978,7 +137850,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::86",
+      "id": "7. Liquid & Semisolids::85",
       "itemNo": "84",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -138990,7 +137862,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::87",
+      "id": "7. Liquid & Semisolids::86",
       "itemNo": "85",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139002,7 +137874,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::88",
+      "id": "7. Liquid & Semisolids::87",
       "itemNo": "86",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139014,7 +137886,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::89",
+      "id": "7. Liquid & Semisolids::88",
       "itemNo": "87",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139026,7 +137898,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::90",
+      "id": "7. Liquid & Semisolids::89",
       "itemNo": "88",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139038,7 +137910,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::91",
+      "id": "7. Liquid & Semisolids::90",
       "itemNo": "89",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139050,7 +137922,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::92",
+      "id": "7. Liquid & Semisolids::91",
       "itemNo": "90",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139062,7 +137934,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::93",
+      "id": "7. Liquid & Semisolids::92",
       "itemNo": "91",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139074,7 +137946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::94",
+      "id": "7. Liquid & Semisolids::93",
       "itemNo": "92",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139086,7 +137958,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::95",
+      "id": "7. Liquid & Semisolids::94",
       "itemNo": "93",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139098,7 +137970,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::96",
+      "id": "7. Liquid & Semisolids::95",
       "itemNo": "94",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139110,7 +137982,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::97",
+      "id": "7. Liquid & Semisolids::96",
       "itemNo": "95",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139122,7 +137994,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::98",
+      "id": "7. Liquid & Semisolids::97",
       "itemNo": "96",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139134,7 +138006,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::99",
+      "id": "7. Liquid & Semisolids::98",
       "itemNo": "97",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139146,7 +138018,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::100",
+      "id": "7. Liquid & Semisolids::99",
       "itemNo": "98",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139158,7 +138030,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::101",
+      "id": "7. Liquid & Semisolids::100",
       "itemNo": "99",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139170,7 +138042,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::102",
+      "id": "7. Liquid & Semisolids::101",
       "itemNo": "100",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139182,7 +138054,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::103",
+      "id": "7. Liquid & Semisolids::102",
       "itemNo": "101",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139194,7 +138066,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::104",
+      "id": "7. Liquid & Semisolids::103",
       "itemNo": "102",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139206,7 +138078,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::105",
+      "id": "7. Liquid & Semisolids::104",
       "itemNo": "103",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139218,7 +138090,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::106",
+      "id": "7. Liquid & Semisolids::105",
       "itemNo": "104",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139230,7 +138102,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::107",
+      "id": "7. Liquid & Semisolids::106",
       "itemNo": "105",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139242,7 +138114,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::108",
+      "id": "7. Liquid & Semisolids::107",
       "itemNo": "106",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139254,7 +138126,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::109",
+      "id": "7. Liquid & Semisolids::108",
       "itemNo": "107",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -139266,7 +138138,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::110",
+      "id": "7. Liquid & Semisolids::109",
       "itemNo": "108",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -139278,7 +138150,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::111",
+      "id": "7. Liquid & Semisolids::110",
       "itemNo": "109",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -139290,7 +138162,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::112",
+      "id": "7. Liquid & Semisolids::111",
       "itemNo": "110",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -139302,7 +138174,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::113",
+      "id": "7. Liquid & Semisolids::112",
       "itemNo": "111",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139314,7 +138186,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::114",
+      "id": "7. Liquid & Semisolids::113",
       "itemNo": "112",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139326,7 +138198,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::115",
+      "id": "7. Liquid & Semisolids::114",
       "itemNo": "113",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139338,7 +138210,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::116",
+      "id": "7. Liquid & Semisolids::115",
       "itemNo": "114",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139350,7 +138222,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::117",
+      "id": "7. Liquid & Semisolids::116",
       "itemNo": "115",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139362,7 +138234,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::118",
+      "id": "7. Liquid & Semisolids::117",
       "itemNo": "116",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139374,7 +138246,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::119",
+      "id": "7. Liquid & Semisolids::118",
       "itemNo": "117",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139386,7 +138258,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::120",
+      "id": "7. Liquid & Semisolids::119",
       "itemNo": "118",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139398,7 +138270,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::121",
+      "id": "7. Liquid & Semisolids::120",
       "itemNo": "119",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139410,7 +138282,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::122",
+      "id": "7. Liquid & Semisolids::121",
       "itemNo": "120",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139422,7 +138294,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::123",
+      "id": "7. Liquid & Semisolids::122",
       "itemNo": "121",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139434,7 +138306,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::124",
+      "id": "7. Liquid & Semisolids::123",
       "itemNo": "122",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139446,7 +138318,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::125",
+      "id": "7. Liquid & Semisolids::124",
       "itemNo": "123",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.1 Solutions, Syrups & Elixirs",
@@ -139458,7 +138330,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::126",
+      "id": "7. Liquid & Semisolids::125",
       "itemNo": "124",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139470,7 +138342,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::127",
+      "id": "7. Liquid & Semisolids::126",
       "itemNo": "125",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.2 Suspensions",
@@ -139482,7 +138354,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::128",
+      "id": "7. Liquid & Semisolids::127",
       "itemNo": "126",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -139494,7 +138366,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::129",
+      "id": "7. Liquid & Semisolids::128",
       "itemNo": "127",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.4 Gels",
@@ -139506,7 +138378,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::130",
+      "id": "7. Liquid & Semisolids::129",
       "itemNo": "128",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139518,7 +138390,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::131",
+      "id": "7. Liquid & Semisolids::130",
       "itemNo": "129",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.5 Creams & Ointments",
@@ -139530,7 +138402,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::132",
+      "id": "7. Liquid & Semisolids::131",
       "itemNo": "130",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139542,7 +138414,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::133",
+      "id": "7. Liquid & Semisolids::132",
       "itemNo": "131",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139554,7 +138426,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::134",
+      "id": "7. Liquid & Semisolids::133",
       "itemNo": "132",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139566,7 +138438,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::135",
+      "id": "7. Liquid & Semisolids::134",
       "itemNo": "133",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -139578,7 +138450,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "7. Liquid & Semisolids::136",
+      "id": "7. Liquid & Semisolids::135",
       "itemNo": "134",
       "group": "7. Liquid & Semisolids",
       "subTopic": "7.6 Suppositories",
@@ -140683,18 +139555,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "9. Sterile & Special Forms::5",
-      "itemNo": "3",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "HEPA Filter ที่ใช้ในห้องสะอาดปราศจากเชื้อมีประสิทธิภาพในการกรองอนุภาคขนาด $0.3\\ \\mu\\text{m}$ อย่างน้อยกี่เปอร์เซ็นต์?",
-      "questionImage": "",
-      "answer": "อย่างน้อย $99.97\\%$ ของอนุภาคขนาด $0.3\\ \\mu\\text{m}$ (Most Penetrating Particle Size)",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::6",
       "itemNo": "4",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -140706,7 +139566,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::7",
+      "id": "9. Sterile & Special Forms::6",
       "itemNo": "5",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -140718,19 +139578,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::8",
-      "itemNo": "6",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "การทดสอบความเร็วลม (Airflow velocity) และ Air changes per hour (ACH) ใน Grade A ควรเป็นเท่าใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Unidirectional airflow (Grade A):</span> ความเร็วลม $0.36 - 0.54\\text{ m/s}$ (มาตรฐานทั่วไป $\\sim 0.45\\text{ m/s}$)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">ISO Class 7 (Grade B/C) ต้องมี Air changes $\\geq 20 - 30$ ครั้ง/ชั่วโมง</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::9",
+      "id": "9. Sterile & Special Forms::7",
       "itemNo": "7",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -140742,7 +139590,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::10",
+      "id": "9. Sterile & Special Forms::8",
       "itemNo": "8",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -140754,7 +139602,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::11",
+      "id": "9. Sterile & Special Forms::9",
       "itemNo": "9",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140766,7 +139614,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::12",
+      "id": "9. Sterile & Special Forms::10",
       "itemNo": "10",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140778,7 +139626,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::13",
+      "id": "9. Sterile & Special Forms::11",
       "itemNo": "11",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140790,7 +139638,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::14",
+      "id": "9. Sterile & Special Forms::12",
       "itemNo": "12",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140802,7 +139650,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::15",
+      "id": "9. Sterile & Special Forms::13",
       "itemNo": "13",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140814,7 +139662,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::16",
+      "id": "9. Sterile & Special Forms::14",
       "itemNo": "14",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140826,19 +139674,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::17",
-      "itemNo": "15",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.2 Autoclave & Sterilization",
-      "track": "Product",
-      "question": "Biological Indicator (BI) ที่ใช้ตรวจสอบแต่ละวิธีฆ่าเชื้อคือเชื้อใด?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Moist heat (Autoclave) &amp</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">H2O2:</span> Geobacillus stearothermophilus</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Dry heat &amp</div></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">Ethylene oxide (EtO):</span> Bacillus atrophaeus (เดิม B. subtilis)</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Radiation (Gamma):</span> Bacillus pumilus</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::18",
+      "id": "9. Sterile & Special Forms::15",
       "itemNo": "16",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140850,7 +139686,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::19",
+      "id": "9. Sterile & Special Forms::16",
       "itemNo": "17",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -140862,7 +139698,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::20",
+      "id": "9. Sterile & Special Forms::17",
       "itemNo": "18",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -140874,7 +139710,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::21",
+      "id": "9. Sterile & Special Forms::18",
       "itemNo": "19",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -140886,7 +139722,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::22",
+      "id": "9. Sterile & Special Forms::19",
       "itemNo": "20",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -140898,7 +139734,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::23",
+      "id": "9. Sterile & Special Forms::20",
       "itemNo": "21",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -140910,7 +139746,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::24",
+      "id": "9. Sterile & Special Forms::21",
       "itemNo": "22",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -140922,7 +139758,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::25",
+      "id": "9. Sterile & Special Forms::22",
       "itemNo": "23",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -140934,7 +139770,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::26",
+      "id": "9. Sterile & Special Forms::23",
       "itemNo": "24",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -140946,7 +139782,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::27",
+      "id": "9. Sterile & Special Forms::24",
       "itemNo": "25",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -140958,7 +139794,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::28",
+      "id": "9. Sterile & Special Forms::25",
       "itemNo": "26",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -140970,7 +139806,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::29",
+      "id": "9. Sterile & Special Forms::26",
       "itemNo": "27",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -140982,7 +139818,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::30",
+      "id": "9. Sterile & Special Forms::27",
       "itemNo": "28",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -140994,7 +139830,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::31",
+      "id": "9. Sterile & Special Forms::28",
       "itemNo": "29",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141006,7 +139842,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::32",
+      "id": "9. Sterile & Special Forms::29",
       "itemNo": "30",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141018,7 +139854,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::33",
+      "id": "9. Sterile & Special Forms::30",
       "itemNo": "31",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141030,7 +139866,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::34",
+      "id": "9. Sterile & Special Forms::31",
       "itemNo": "32",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141042,7 +139878,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::35",
+      "id": "9. Sterile & Special Forms::32",
       "itemNo": "33",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141054,7 +139890,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::36",
+      "id": "9. Sterile & Special Forms::33",
       "itemNo": "34",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141066,7 +139902,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::37",
+      "id": "9. Sterile & Special Forms::34",
       "itemNo": "35",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141078,7 +139914,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::38",
+      "id": "9. Sterile & Special Forms::35",
       "itemNo": "36",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141090,7 +139926,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::39",
+      "id": "9. Sterile & Special Forms::36",
       "itemNo": "37",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141102,19 +139938,19 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::40",
-      "itemNo": "38",
+      "id": "9. Sterile & Special Forms::37",
+      "itemNo": "35",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
       "track": "Product",
-      "question": "การดูแลทำความสะอาด Spacer ที่ถูกต้องเพื่อป้องกันไฟฟ้าสถิตเกาะยาควรทำอย่างไร?",
+      "question": "<span class=\"fc-lbl-blue\">ขนาดอนุภาคของยาสูดพ่น (MMAD:</span> Mass Median Aerodynamic Diameter) ที่เหมาะสมจะไปตกสะสมที่ถุงลมปอดและหลอดลมส่วนปลายคือช่วงใด?",
       "questionImage": "",
-      "answer": "ล้างด้วยน้ำผสมน้ำยาล้างจานอ่อนๆ แล้ว ผึ่งลมให้แห้งเอง (Air dry) ห้ามเช็ดด้วยผ้าหรือกระดาษทิชชู เพราะจะเกิดไฟฟ้าสถิตดูดตัวยาติดผนังกระบอก",
+      "answer": "<div class=\"fc-para\">ช่วง $1 - 5\\ \\mu\\text{m}$:</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">&gt;5  ตกค้างที่ปากและลำคอ (Inertial impaction)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">1-5 เข้าสู่หลอดลมเล็กและถุงลม (Sedimentation)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">&lt;1 ลอยกลับออกมากับลมหายใจ</div></div>",
       "answerImage": "",
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::41",
+      "id": "9. Sterile & Special Forms::38",
       "itemNo": "39",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141126,7 +139962,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::42",
+      "id": "9. Sterile & Special Forms::39",
       "itemNo": "40",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141138,7 +139974,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::43",
+      "id": "9. Sterile & Special Forms::40",
       "itemNo": "41",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141150,7 +139986,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::44",
+      "id": "9. Sterile & Special Forms::41",
       "itemNo": "42",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141162,7 +139998,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::45",
+      "id": "9. Sterile & Special Forms::42",
       "itemNo": "43",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141174,7 +140010,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::46",
+      "id": "9. Sterile & Special Forms::43",
       "itemNo": "44",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141186,7 +140022,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::47",
+      "id": "9. Sterile & Special Forms::44",
       "itemNo": "45",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141198,7 +140034,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::48",
+      "id": "9. Sterile & Special Forms::45",
       "itemNo": "46",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141210,7 +140046,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::49",
+      "id": "9. Sterile & Special Forms::46",
       "itemNo": "47",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141222,7 +140058,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::50",
+      "id": "9. Sterile & Special Forms::47",
       "itemNo": "48",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141234,7 +140070,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::51",
+      "id": "9. Sterile & Special Forms::48",
       "itemNo": "49",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.1 Sterile Cleanroom specs",
@@ -141246,7 +140082,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::52",
+      "id": "9. Sterile & Special Forms::49",
       "itemNo": "50",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -141258,7 +140094,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::53",
+      "id": "9. Sterile & Special Forms::50",
       "itemNo": "51",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -141270,7 +140106,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::54",
+      "id": "9. Sterile & Special Forms::51",
       "itemNo": "52",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -141282,7 +140118,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::55",
+      "id": "9. Sterile & Special Forms::52",
       "itemNo": "53",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -141294,7 +140130,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::56",
+      "id": "9. Sterile & Special Forms::53",
       "itemNo": "54",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -141306,7 +140142,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::57",
+      "id": "9. Sterile & Special Forms::54",
       "itemNo": "55",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -141318,7 +140154,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::58",
+      "id": "9. Sterile & Special Forms::55",
       "itemNo": "56",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.2 Autoclave & Sterilization",
@@ -141330,7 +140166,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::59",
+      "id": "9. Sterile & Special Forms::56",
       "itemNo": "57",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -141342,7 +140178,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::60",
+      "id": "9. Sterile & Special Forms::57",
       "itemNo": "58",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -141354,7 +140190,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::61",
+      "id": "9. Sterile & Special Forms::58",
       "itemNo": "59",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -141366,7 +140202,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::62",
+      "id": "9. Sterile & Special Forms::59",
       "itemNo": "60",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -141378,7 +140214,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::63",
+      "id": "9. Sterile & Special Forms::60",
       "itemNo": "61",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141390,7 +140226,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::64",
+      "id": "9. Sterile & Special Forms::61",
       "itemNo": "62",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141402,7 +140238,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::65",
+      "id": "9. Sterile & Special Forms::62",
       "itemNo": "63",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141414,7 +140250,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::66",
+      "id": "9. Sterile & Special Forms::63",
       "itemNo": "64",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141426,19 +140262,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::67",
-      "itemNo": "65",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.4 Parenterals & Ophthalmic",
-      "track": "Product",
-      "question": "เหตุใดยาหยอดตาชนิดแขวนตะกอน (Ophthalmic Suspension เช่น <b class=\"fc-kw-blue\">Prednisolone</b> acetate) ต้องเขย่าขวดก่อนหยอดและมีขนาดอนุภาค $&lt; 10\\ \\mu\\text{m}$?",
-      "questionImage": "",
-      "answer": "เพื่อให้ได้ขนาดยาสม่ำเสมอและอนุภาคเล็กไม่ระคายเคืองหรือขูดกระจกตา",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::68",
+      "id": "9. Sterile & Special Forms::64",
       "itemNo": "66",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141450,7 +140274,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::69",
+      "id": "9. Sterile & Special Forms::65",
       "itemNo": "67",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141462,7 +140286,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::70",
+      "id": "9. Sterile & Special Forms::66",
       "itemNo": "68",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141474,7 +140298,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::71",
+      "id": "9. Sterile & Special Forms::67",
       "itemNo": "69",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141486,7 +140310,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::72",
+      "id": "9. Sterile & Special Forms::68",
       "itemNo": "70",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141498,7 +140322,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::73",
+      "id": "9. Sterile & Special Forms::69",
       "itemNo": "71",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141510,7 +140334,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::74",
+      "id": "9. Sterile & Special Forms::70",
       "itemNo": "72",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141522,7 +140346,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::75",
+      "id": "9. Sterile & Special Forms::71",
       "itemNo": "73",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.5 Inhalation devices",
@@ -141534,19 +140358,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::76",
-      "itemNo": "74",
-      "group": "9. Sterile & Special Forms",
-      "subTopic": "9.1 Sterile Cleanroom specs",
-      "track": "Product",
-      "question": "<div class=\"fc-para\">เปรียบเทียบระดับห้องสะอาด (Grade A–D) ในขั้นตอนเตรียมและบรรจุระหว่าง &#039;Terminal Sterilization&#039</div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">vs &#039;Aseptic Technique&#039;?</div></div>",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Terminal Sterilization:</span> เตรียม/กรองใน Grade D $\\rightarrow$ บรรจุ/ปิดผนึกใน Grade C $\\rightarrow$ ฆ่าเชื้อ (Autoclave)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Aseptic Technique:</span> เตรียมใน Grade D/C $\\rightarrow$ กรอง 0.22 µm + บรรจุ + ปิดผนึกใน Grade A in B</div></div>",
-      "answerImage": "",
-      "note": ""
-    },
-    {
-      "id": "9. Sterile & Special Forms::77",
+      "id": "9. Sterile & Special Forms::72",
       "itemNo": "75",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141558,7 +140370,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::78",
+      "id": "9. Sterile & Special Forms::73",
       "itemNo": "76",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141570,7 +140382,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::79",
+      "id": "9. Sterile & Special Forms::74",
       "itemNo": "77",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.4 Parenterals & Ophthalmic",
@@ -141582,7 +140394,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "note": ""
     },
     {
-      "id": "9. Sterile & Special Forms::80",
+      "id": "9. Sterile & Special Forms::75",
       "itemNo": "78",
       "group": "9. Sterile & Special Forms",
       "subTopic": "9.3 Sterility & Pyrogen testing",
@@ -141662,7 +140474,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "question": "ใบพัด (Impeller) ชนิดใดที่ถูกนำมาใช้บ่อยที่สุดเพื่อกระจายอากาศในถังปฏิกรณ์ชีวภาพแบบกวน (Stirred tank bioreactor)?",
       "questionImage": "",
       "answer": "Disc turbine - เพราะสามารถตีฟองอากาศให้แตกเป็นขนาดเล็กและกระจายในแนวรัศมีได้ดีมากโดยไม่เกิดปัญหาฟองท่วมใบพัด",
-      "answerImage": "",
+      "answerImage": "images/extracted_10__Biotech_Products_r8_c4.jpg",
       "note": ""
     },
     {
