@@ -131,12 +131,33 @@ def parse_febuilder_script(txt_path: Path) -> dict:
     return modes
 
 
-def compile_sprite_animation(sprite_id: str, rel_category: str, folder_patterns: list[str], preferred_weapons: list[str]) -> dict | None:
+def find_matching_weapon_subfolder(anim_dir: Path, wtype: str) -> Path | None:
+    subs = sorted([d for d in anim_dir.iterdir() if d.is_dir() and "unarmed" not in d.name.lower()], key=lambda x: x.name.lower())
+    if not subs:
+        return None
+    kw_map = {
+        "sword": ["sword", "blade", "knife", "dagger"],
+        "lance": ["lance", "spear", "scythe"],
+        "axe": ["axe", "hammer", "handaxe"],
+        "bow": ["bow", "crossbow", "ballista"],
+        "anima": ["anima", "magic", "fire", "thunder", "wind"],
+        "light": ["light", "magic", "staff"],
+        "dark": ["dark", "magic"],
+    }
+    kws = kw_map.get(wtype, [wtype])
+    for kw in kws:
+        for s in subs:
+            if kw in s.name.lower() and any(s.glob("*.txt")):
+                return s
+    return None
+
+
+def compile_sprite_animation(sprite_id: str, rel_category: str, folder_patterns: list[str], preferred_weapons: list[str], save_idle: bool = True, explicit_w_dir: Path | None = None) -> dict | None:
     anim_dir = find_anim_folder(rel_category, folder_patterns)
     if not anim_dir:
         print(f"  [MISS] Category/folder not found for {sprite_id}: {rel_category} {folder_patterns}")
         return None
-    w_dir = find_weapon_subfolder(anim_dir, preferred_weapons)
+    w_dir = explicit_w_dir or find_weapon_subfolder(anim_dir, preferred_weapons)
     if not w_dir:
         print(f"  [MISS] Weapon subfolder not found for {sprite_id} in {anim_dir.name}")
         return None
@@ -240,9 +261,10 @@ def compile_sprite_animation(sprite_id: str, rel_category: str, folder_patterns:
 
     strip.save(SPRITES_DIR / f"{sprite_id}.png", optimize=True)
 
-    idle_tight_bb = idle_cropped.getbbox()
-    idle_only = idle_cropped.crop(idle_tight_bb) if idle_tight_bb else idle_cropped
-    idle_only.save(IDLE_DIR / f"{sprite_id}.png", optimize=True)
+    if save_idle:
+        idle_tight_bb = idle_cropped.getbbox()
+        idle_only = idle_cropped.crop(idle_tight_bb) if idle_tight_bb else idle_cropped
+        idle_only.save(IDLE_DIR / f"{sprite_id}.png", optimize=True)
 
     def encode_seq(mode_obj):
         seq = []
@@ -282,7 +304,9 @@ def compile_sprite_animation(sprite_id: str, rel_category: str, folder_patterns:
         "syntheticCrit": synthetic_crit,
         "syntheticDodge": synthetic_dodge,
     }
-    (SPRITES_DIR / f"{sprite_id}.json").write_text(json.dumps(meta, separators=(",", ":")), encoding="utf-8")
+    meta["_wdir"] = str(w_dir)
+    meta["_animdir"] = str(anim_dir)
+    (SPRITES_DIR / f"{sprite_id}.json").write_text(json.dumps({k: v for k, v in meta.items() if not k.startswith("_")}, separators=(",", ":")), encoding="utf-8")
     add_credit("Battle Animations", f"{sprite_id} ({anim_dir.name})", anim_dir)
     return meta
 
@@ -698,11 +722,41 @@ def build_all():
     ]
 
     classes_dict = {}
+    weapon_variant_count = 0
     for cid, cname, tier, cat, pats, weaps, wtypes, promos, skill_id, base_stats, growths in CLASS_SPECS:
         meta = compile_sprite_animation(cid, cat, pats, weaps)
         if not meta:
             continue
+        anim_dir_path = Path(meta.pop("_animdir"))
+        primary_wdir_str = meta.pop("_wdir")
         cc_img = compile_class_card(cid, [cname, cid.replace("_", " ")])
+
+        weapon_sprites = {}
+        if wtypes:
+            weapon_sprites[wtypes[0]] = {
+                "sprite": f"assets/fe/sprites/{cid}.png",
+                "spriteMeta": f"assets/fe/sprites/{cid}.json",
+                "fw": meta["fw"],
+                "fh": meta["fh"],
+            }
+        used_wdirs = {primary_wdir_str}
+        for wt in wtypes[1:]:
+            w_sub = find_matching_weapon_subfolder(anim_dir_path, wt)
+            if w_sub and str(w_sub) not in used_wdirs:
+                var_id = f"{cid}__{wt}"
+                vmeta = compile_sprite_animation(var_id, cat, pats, weaps, save_idle=False, explicit_w_dir=w_sub)
+                if vmeta:
+                    vmeta.pop("_animdir", None)
+                    vmeta.pop("_wdir", None)
+                    used_wdirs.add(str(w_sub))
+                    weapon_sprites[wt] = {
+                        "sprite": f"assets/fe/sprites/{var_id}.png",
+                        "spriteMeta": f"assets/fe/sprites/{var_id}.json",
+                        "fw": vmeta["fw"],
+                        "fh": vmeta["fh"],
+                    }
+                    weapon_variant_count += 1
+
         classes_dict[cid] = {
             "id": cid,
             "name": cname,
@@ -719,9 +773,10 @@ def build_all():
             "classCard": cc_img or "",
             "fw": meta["fw"],
             "fh": meta["fh"],
+            "weaponSprites": weapon_sprites,
         }
 
-    print(f"Compiled {len(classes_dict)} classes/animations successfully!")
+    print(f"Compiled {len(classes_dict)} classes/animations + {weapon_variant_count} secondary weapon spritesheets successfully!")
 
     # 2. 100 Unique Recruitable Heroes (100% Distinct Class Each!)
     HERO_SPECS = [

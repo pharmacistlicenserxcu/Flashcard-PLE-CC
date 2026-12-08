@@ -716,8 +716,10 @@
       biome,
       playerClassId: unit.classId,
       playerVariantIdx: unit.variantIdx || 0,
+      playerWeaponType: fc?.pWeapon?.type || null,
       enemyClassId: enemy?.classId,
       enemyVariantIdx: enemy?.variantIdx || 0,
+      enemyWeaponType: enemy?.weaponType || null,
       enemyEntranceType: enemy?.entranceType,
       playerHpRatio: unit.hp / unit.stats.hp,
       enemyHpRatio: enemy ? enemy.hp / enemy.maxHp : 1,
@@ -1446,7 +1448,7 @@
       `;
       if (!statusShowAttack) {
         const sc = bodyEl.querySelector('canvas[data-status-idle]');
-        if (sc) window.FEEngine?.registerIdleCanvas?.(sc, sc.getAttribute('data-status-idle'), sc.getAttribute('data-move-type'));
+        if (sc) window.FEEngine?.registerIdleCanvas?.(sc, sc.getAttribute('data-status-idle'), sc.getAttribute('data-move-type'), unit.variantIdx || 0, eq?.def?.type || null);
       }
       return;
     }
@@ -1865,6 +1867,13 @@
         }
         unit.inv.splice(slotIdx, 1);
         unit.inv.unshift(slot);
+        if (String(unit.classId).startsWith('repo_')) {
+          const entry = window.FE_FULL_REPO?.entries?.find((e) => e.id === unit.id);
+          if (entry?.v?.length) {
+            const mIdx = entry.v.findIndex((vv) => String(vv[0] || '').toLowerCase().includes(def.type) || (['anima', 'light', 'dark'].includes(def.type) && /magic/i.test(vv[0])));
+            if (mIdx >= 0) unit.variantIdx = mIdx;
+          }
+        }
         ctxRef.saveAndRefresh();
       } else {
         const res = window.FEProgression.useConsumable(ctxRef.catalog, st, unit, slotIdx, false);
@@ -1891,6 +1900,13 @@
         }
         unit.inv.splice(idx, 1);
         unit.inv.unshift(slot);
+        if (String(unit.classId).startsWith('repo_')) {
+          const entry = window.FE_FULL_REPO?.entries?.find((e) => e.id === unit.id);
+          if (entry?.v?.length) {
+            const mIdx = entry.v.findIndex((vv) => String(vv[0] || '').toLowerCase().includes(def.type) || (['anima', 'light', 'dark'].includes(def.type) && /magic/i.test(vv[0])));
+            if (mIdx >= 0) unit.variantIdx = mIdx;
+          }
+        }
       } else {
         const res = window.FEProgression.useConsumable(ctxRef.catalog, st, unit, idx, false);
         if (res.ok && window.FEAudio) window.FEAudio.play('heal');

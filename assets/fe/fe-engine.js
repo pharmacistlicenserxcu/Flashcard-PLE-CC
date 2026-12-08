@@ -39,8 +39,10 @@
     biome: null,
     playerClassId: null,
     playerVariantIdx: 0,
+    playerWeaponType: null,
     enemyClassId: null,
     enemyVariantIdx: 0,
+    enemyWeaponType: null,
     enemyEntranceType: 'humanoid',
     playerHpRatio: 1,
     enemyHpRatio: 1,
@@ -165,19 +167,34 @@
     return p;
   }
 
-  function loadSpriteMeta(classId) {
-    if (!classId || !catalog?.classes?.[classId]) return Promise.resolve(null);
-    const cls = catalog.classes[classId];
-    if (metaCache.has(classId)) return metaCache.get(classId);
-    const bundledMeta = window.FE_SPRITE_META?.[classId];
+  function resolveSpriteKey(classId, weaponType) {
+    if (!classId || !weaponType) return classId;
+    const cls = catalog?.classes?.[classId];
+    if (cls?.weaponSprites?.[weaponType]) return `${classId}__${weaponType}`;
+    return classId;
+  }
+
+  function getSpriteBundle(classId, weaponType) {
+    const key = resolveSpriteKey(classId, weaponType);
+    return syncSprites.get(key) || syncSprites.get(classId) || null;
+  }
+
+  function loadSpriteMeta(spriteKey) {
+    if (!spriteKey) return Promise.resolve(null);
+    const [baseCid, wt] = String(spriteKey).split('__');
+    const cls = catalog?.classes?.[baseCid];
+    if (!cls) return Promise.resolve(null);
+    if (metaCache.has(spriteKey)) return metaCache.get(spriteKey);
+    const ws = (wt && cls.weaponSprites?.[wt]) ? cls.weaponSprites[wt] : cls;
+    const bundledMeta = window.FE_SPRITE_META?.[spriteKey] || (!wt ? window.FE_SPRITE_META?.[baseCid] : null);
     const metaPromise = bundledMeta
       ? Promise.resolve(bundledMeta)
-      : fetch(cls.spriteMeta).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    const p = Promise.all([metaPromise, loadImageWithFallback(cls.sprite)]).then(([meta, img]) => {
+      : fetch(ws.spriteMeta).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const p = Promise.all([metaPromise, loadImageWithFallback(ws.sprite)]).then(([meta, img]) => {
       if (!meta || !img) return null;
       return { meta, img };
     });
-    metaCache.set(classId, p);
+    metaCache.set(spriteKey, p);
     return p;
   }
 
@@ -222,12 +239,18 @@
     });
   }
 
-  function ensureSprite(classId, variantIdx = 0) {
+  function ensureSprite(classId, variantIdx = 0, weaponType = null) {
     if (!classId) return;
     if (catalog?.classes?.[classId]) {
-      if (syncSprites.has(classId)) return;
-      syncSprites.set(classId, null);
-      loadSpriteMeta(classId).then((res) => syncSprites.set(classId, res));
+      const key = resolveSpriteKey(classId, weaponType);
+      if (!syncSprites.has(key)) {
+        syncSprites.set(key, null);
+        loadSpriteMeta(key).then((res) => syncSprites.set(key, res));
+      }
+      if (key !== classId && !syncSprites.has(classId)) {
+        syncSprites.set(classId, null);
+        loadSpriteMeta(classId).then((res) => syncSprites.set(classId, res));
+      }
     } else if (String(classId).startsWith('repo_')) {
       ensureRepoIdle(classId, variantIdx);
     }
@@ -631,7 +654,8 @@
 
   function advanceSide(side, dtMs) {
     const classId = side === 'player' ? state.playerClassId : state.enemyClassId;
-    const bundle = syncSprites.get(classId);
+    const wType = side === 'player' ? state.playerWeaponType : state.enemyWeaponType;
+    const bundle = getSpriteBundle(classId, wType);
     if (!bundle) return;
     const animName = side === 'player' ? state.playerAnim : state.enemyAnim;
     const seq = bundle.meta.anims[animName] || bundle.meta.anims.idle;
@@ -785,7 +809,8 @@
       showSkillCutIn(next.side, next.skillData, next.portrait);
     }
     const classId = next.side === 'player' ? state.playerClassId : state.enemyClassId;
-    const bundle = syncSprites.get(classId);
+    const wType = next.side === 'player' ? state.playerWeaponType : state.enemyWeaponType;
+    const bundle = getSpriteBundle(classId, wType);
 
     if (bundle) {
       resetAnim(next.side, next.isCrit ? 'crit' : 'attack');
@@ -907,7 +932,8 @@
     const totalX = baseX + lunge.x + knockX + ent.x + idleMo.x;
     const totalY = baseY + lunge.y + ent.y + idleMo.y + defeatY;
 
-    const bundle = syncSprites.get(classId);
+    const wType = side === 'player' ? state.playerWeaponType : state.enemyWeaponType;
+    const bundle = getSpriteBundle(classId, wType);
     if (bundle) {
       const animName = side === 'player' ? state.playerAnim : state.enemyAnim;
       const seq = bundle.meta.anims[animName] || bundle.meta.anims.idle;
@@ -1024,9 +1050,9 @@
         idleCanvasRegistry.delete(cv);
         continue;
       }
-      const bundle = syncSprites.get(info.classId);
+      const bundle = getSpriteBundle(info.classId, info.weaponType);
       if (!bundle) {
-        ensureSprite(info.classId, info.variantIdx || 0);
+        ensureSprite(info.classId, info.variantIdx || 0, info.weaponType);
         continue;
       }
       const { fw, fh, anims } = bundle.meta;
@@ -1408,23 +1434,26 @@
         rafId = requestAnimationFrame(renderFrame);
       }
     },
-    setScene({ biome, playerClassId, playerVariantIdx, enemyClassId, enemyVariantIdx, enemyEntranceType, playerHpRatio, enemyHpRatio }) {
+    setScene({ biome, playerClassId, playerVariantIdx, playerWeaponType, enemyClassId, enemyVariantIdx, enemyWeaponType, enemyEntranceType, playerHpRatio, enemyHpRatio }) {
       if (biome) {
         state.biome = biome;
         preloadBiome(biome);
       }
       if (typeof playerVariantIdx === 'number') state.playerVariantIdx = playerVariantIdx;
+      if (playerWeaponType !== undefined) state.playerWeaponType = playerWeaponType || null;
       if (playerClassId) {
         state.playerClassId = playerClassId;
-        ensureSprite(playerClassId, state.playerVariantIdx);
+        ensureSprite(playerClassId, state.playerVariantIdx, state.playerWeaponType);
       }
       if (enemyClassId) {
         const nextVarIdx = typeof enemyVariantIdx === 'number' ? enemyVariantIdx : 0;
+        const nextEWep = enemyWeaponType !== undefined ? (enemyWeaponType || null) : state.enemyWeaponType;
         const enemyChanged = state.enemyClassId !== enemyClassId || state.enemyVariantIdx !== nextVarIdx;
         state.enemyClassId = enemyClassId;
         state.enemyVariantIdx = nextVarIdx;
+        state.enemyWeaponType = nextEWep;
         if (enemyEntranceType) state.enemyEntranceType = enemyEntranceType;
-        ensureSprite(enemyClassId, state.enemyVariantIdx);
+        ensureSprite(enemyClassId, state.enemyVariantIdx, state.enemyWeaponType);
         if (enemyChanged) {
           triggerEnemyEntrance(enemyEntranceType || state.enemyEntranceType);
         }
@@ -1441,13 +1470,14 @@
     triggerEnemyEntrance,
     triggerEnemyDefeat,
     triggerLevelUpVfx,
-    registerIdleCanvas(canvasEl, classId, moveType, variantIdx = 0) {
+    registerIdleCanvas(canvasEl, classId, moveType, variantIdx = 0, weaponType = null) {
       if (!canvasEl || !classId) return;
-      ensureSprite(classId, variantIdx);
+      ensureSprite(classId, variantIdx, weaponType);
       idleCanvasRegistry.set(canvasEl, {
         classId,
         moveType: moveType || getMoveType(classId),
         variantIdx,
+        weaponType,
         hoverSeed: Math.floor(Math.random() * 1400),
       });
     },

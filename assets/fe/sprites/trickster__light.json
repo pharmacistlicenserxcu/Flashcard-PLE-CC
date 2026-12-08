@@ -1,0 +1,1 @@
+{"id":"trickster__light","fw":46,"fh":42,"frameCount":5,"anchorX":19,"anchorY":40,"anims":{"idle":[[0,3]],"attack":[[0,7],[0,6],[1,2],[2,5],[2,5],[1,3],[0,6],[0,7]],"crit":[[0,7],[0,6],[1,2],[2,2],[2,5],[2,5],[1,3],[0,6],[0,7]],"dodge":[[0,3],[3,3],[4,3],[3,3],[0,3]]},"hitStep":3,"critHitStep":4,"syntheticCrit":false,"syntheticDodge":false}

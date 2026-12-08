@@ -6,6 +6,7 @@ All original spriters and creators retain credit for their respective works:
 ## Battle Animations
 - **angel ([Custom Magi] [F] Angel by GabrielKnight)**: Made by GabrielKnight.
 - **arbalest ([Griffon] [U] Arbalest v1 by Ayr)**: Arbalest Bow by Ayr.
+- **arbalest__lance ([Griffon] [U] Arbalest v1 by Ayr)**: Arbalest Bow by Ayr.
 - **arcanist ([Devisian-Custom] [M] Arcanist by Devisian_Nights)**: OG art by Devisian_Nights
 - **archer ([Archer-Base] Vanilla FE7 Rebecca [F])**: F2U/F2E
 - **archsage ([Sage-Custom] Fire Sage [F] by RedBean)**: F2U/F2E
@@ -23,14 +24,18 @@ All original spriters and creators retain credit for their respective works:
 - **boss_ice_dragon ([Dragon-Custom] [U] Elibian Nights Ice Dragon by SqRtOfPi)**: SqRtOfPi, shadowofchaos, Marlon0024
 - **boss_idunn ([Boss-Base] [U] Vanilla FE6 Idunn +FE7-8)**: IS, Marlon0024, SHYUTERz
 - **brave_nomad ([FE7 Lyn-Style] Brave Lyn Nomad [F] by RedBean)**: F2U/F2E
+- **brave_nomad__sword ([FE7 Lyn-Style] Brave Lyn Nomad [F] by RedBean)**: F2U/F2E
 - **brawler ([Brawler] Martial Monk [F] by SteamingTofu)**: F2U/F2E
 - **brighid_lord ([Custom-Lord] Halberd Brighid [F] by Sphealnuke)**: F2U/F2E
 - **bushido_zerker ([Berserker-Custom] Bushido Swordzerker [M] by Intestine)**: F2U/F2E
 - **cavalier ([Cavalier-Base] [M] Vanilla +Weapons)**: Vanilla Cavalier by IS.
+- **cavalier__sword ([Cavalier-Base] [M] Vanilla +Weapons)**: Vanilla Cavalier by IS.
 - **chocobo_rider ([Cavalier-Custom] [F] Chocobo Rider by SkidMarc25)**: Animation by SkidMarc25.
 - **cleric ([T1 Cleric-Base] Vanilla FE7 Serra +Sword [F])**: F2U/F2E
+- **cleric__sword ([T1 Cleric-Base] Vanilla FE7 Serra +Sword [F])**: F2U/F2E
 - **court_mage ([FE6 Roy-Variant] Court Mage [U] by Cynon)**: F2U/F2E
 - **dark_flier ([Peg T2 Reskin] [M] Dark Flier by LJ_Reflet)**: Lance ("Black Beauty" Reskin) by TBA.
+- **dark_flier__lance ([Peg T2 Reskin] [M] Dark Flier by LJ_Reflet)**: Lance ("Black Beauty" Reskin) by TBA.
 - **dark_knight ([Dark Knight] Mageknight-Style [M] by Teraspark)**: F2U/F2E
 - **dark_mage ([Custom DM] Dark Mage Tharja [F] by SteamingTofu)**: F2U/F2E
 - **deva ([Peg Custom] [F] Deva by Ayr)**: Ayr
@@ -39,6 +44,7 @@ All original spriters and creators retain credit for their respective works:
 - **dragon_mage ([Dragon-Custom] Dragon Mage V3 [U] by zephyr_atw)**: F2U/F2E
 - **dragoon ([Dragoon] Dragoon [U] by Mercenary Lord)**: F2U/F2E
 - **dread_fighter ([Sword FE16 Custom] Dread Fighter [M] by Nuramon)**: F2U/F2E
+- **dread_fighter__anima ([Sword FE16 Custom] Dread Fighter [M] by Nuramon)**: F2U/F2E
 - **druid ([Druid-Reskin] [M] Horned Druid by Dejais)**: F2U/F2E
 - **enemy_bael ([Spider-Base] [U] Vanilla FE8 Bael)**: Made by IS.
 - **enemy_bonewalker ([Skeleton-Base] [U] Bonewalker Vanilla +Weapons)**: Vanilla animation by IS.
@@ -53,10 +59,14 @@ All original spriters and creators retain credit for their respective works:
 - **enemy_revenant ([Zombie-Base] [U] Revenant Vanilla +Weapons)**: Vanilla animation by IS.
 - **enemy_wight ([Skeleton-Base] [U] Wight Repal by Teraspark +Weapons)**: Made by Teraspark, Wan.
 - **esper_knight ([Custom Lance] Infantry Esper Knight [M] by MeatOfJustice)**: F2U/F2E
+- **esper_knight__light ([Custom Lance] Infantry Esper Knight [M] by MeatOfJustice)**: F2U/F2E
 - **falcoknight ([Peg T2 Variant] [F] Falcoknight v2 +Weapons)**: Improved Falcoknight by Flasuban.
+- **falcoknight__sword ([Peg T2 Variant] [F] Falcoknight v2 +Weapons)**: Improved Falcoknight by Flasuban.
 - **fan_bard ([Bard-Style] [M] Elffin Sonneteer by Marlon0024)**: Animation by Marlon0024.
 - **fan_beatrix ([Custom-Lord] FF9 Beatrix [F] by Sphealnuke)**: F2U/F2E
+- **fan_beatrix__light ([Custom-Lord] FF9 Beatrix [F] by Sphealnuke)**: F2U/F2E
 - **fan_dancer ([Dancer-Base] [F] Vanilla FE8 Tethys +Weapons)**: Vanilla animation by IS
+- **fan_dancer__light ([Dancer-Base] [F] Vanilla FE8 Tethys +Weapons)**: Vanilla animation by IS
 - **fan_moogle ([Dancer-Custom] [Soldier-Reskin] FF6 - Moogle by Warren)**: Unarmed (Dance) by Warren with input from Klokinator.
 - **fan_muse ([Dancer-Custom] [F] Gypsy-Muse by Alexsplode)**: Muse animations by Alexsplode.
 - **fan_sephiroth ([Swordmaster-Custom] [M] FF7 - Sephiroth by SHYUTERz)**: F2U/F2E
@@ -64,68 +74,102 @@ All original spriters and creators retain credit for their respective works:
 - **fan_youli ([Custom-Lord] T2 Mahou Shoujo Princess Youli [F] by Redbean)**: F2U/F2E
 - **fighter ([Fighter-Base] Vanilla + Weapons [M])**: F2U/F2E
 - **general ([General-Base] Vanilla +Weapons [U])**: F2U/F2E
+- **general__axe ([General-Base] Vanilla +Weapons [U])**: F2U/F2E
+- **general__sword ([General-Base] Vanilla +Weapons [U])**: F2U/F2E
 - **gladiator ([Fighter-Custom] Gladiator Fergus [M] by ZoramineFae)**: F2U/F2E
 - **gold_knight ([Paladin-Custom] [M] Helmetless Gold Knight by Nuramon and CranJam)**: Original animation made by Nuramon.
+- **gold_knight__axe ([Paladin-Custom] [M] Helmetless Gold Knight by Nuramon and CranJam)**: Original animation made by Nuramon.
+- **gold_knight__sword ([Paladin-Custom] [M] Helmetless Gold Knight by Nuramon and CranJam)**: Original animation made by Nuramon.
 - **grand_mahout ([Cavalry-Custom] [U] Grand Mahout by Orihara_Saki)**: 制作者/Creator
 - **grappler ([Brawler] Claw Grappler [F] by Dora Drago)**: F2U/F2E
 - **great_knight ([Paladin-Custom] [M] Leo's Great Knight by Leo_Link)**: Animation by Leo_Link.
+- **great_knight__sword ([Paladin-Custom] [M] Leo's Great Knight by Leo_Link)**: Animation by Leo_Link.
 - **greil_hero ([FE9 Lord Custom] Greil Hero [M] by Cipher Lee)**: F2U/F2E
+- **greil_hero__sword ([FE9 Lord Custom] Greil Hero [M] by Cipher Lee)**: F2U/F2E
 - **griffon_lord ([Griffon] [U] Griffon v2 SoA by Ayr)**: Hi! Ayr here. You probably don't know me, but I made this animation for use in the romhack Staff Of Ages.
 - **grima_vessel ([Dragon-Custom] [F] Grima and Robin by Dejais)**: F2U/F2E
 - **halberdier ([Custom Halb] Halberdier [F] by Black Mage)**: F2U/F2E
 - **harbinger ([FE7 Hector-Variant] T2 Harbinger [U] by Nuramon)**: F2U/F2E
+- **harbinger__dark ([FE7 Hector-Variant] T2 Harbinger [U] by Nuramon)**: F2U/F2E
 - **harrier ([Peg Custom] [F] Harrier by Ayr)**: Ayr - Animation + Script.
+- **harrier__anima ([Peg Custom] [F] Harrier by Ayr)**: Ayr - Animation + Script.
 - **hawk_zerker ([Berserker-Hawkeye] Hawkzerker [F] by Maiser6)**: F2U/F2E
 - **heavy_infantry ([FE8 Ephraim-Custom] T2 Heavy Infantry [M] by Nuramon)**: F2U/F2E
+- **heavy_infantry__axe ([FE8 Ephraim-Custom] T2 Heavy Infantry [M] by Nuramon)**: F2U/F2E
 - **heracles ([Berserker-Custom] Fate Berserker Heracles [M] by Sphealnuke)**: Animation by Sphealnuke
 - **hero ([Hero-Base] Vanilla FE7-8 +Weapons [M])**: F2U/F2E
+- **hero__axe ([Hero-Base] Vanilla FE7-8 +Weapons [M])**: F2U/F2E
 - **hero_f ([Hero-Base] Vanilla FE6 Echidna +Lance [F])**: F2U/F2E
+- **hero_f__axe ([Hero-Base] Vanilla FE6 Echidna +Lance [F])**: F2U/F2E
 - **kitsune ([Kitsune-Custom] [U] Heroes Selkie by Norikins)**: Animation by Norikins.
 - **knight ([Knight-Base] Vanilla +Weapons [U])**: F2U/F2E
+- **knight__axe ([Knight-Base] Vanilla +Weapons [U])**: F2U/F2E
 - **lord_alm ([FE15 Lord Custom] Alm T2 [M] by Nuramon)**: F2U/F2E
+- **lord_alm__bow ([FE15 Lord Custom] Alm T2 [M] by Nuramon)**: F2U/F2E
 - **lord_camilla ([FE14 Lord Custom] Camilla Malig Knight [F] by SteamingTofu)**: F2U/F2E
+- **lord_camilla__dark ([FE14 Lord Custom] Camilla Malig Knight [F] by SteamingTofu)**: F2U/F2E
 - **lord_celica ([FE8 Eirika-Variant] Priestess Celica T2 [F] by RedBean)**: F2U/F2E
+- **lord_celica__anima ([FE8 Eirika-Variant] Priestess Celica T2 [F] by RedBean)**: F2U/F2E
 - **lord_chrom ([FE13 Lord Custom] Chrom [M] by Blaze King)**: F2U/F2E
 - **lord_edelgard ([FE16 Lord Custom] Edelgard by Obsidian_Daddy)**: F2U/F2E
+- **lord_edelgard__anima ([FE16 Lord Custom] Edelgard by Obsidian_Daddy)**: F2U/F2E
 - **lord_eirika ([FE8 Eirika-Base] T2 Vanilla +Weapons [F])**: F2U/F2E
 - **lord_eliwood ([FE7 Eliwood-Base] T2 Vanilla +Weapons [M])**: F2U/F2E
+- **lord_eliwood__lance ([FE7 Eliwood-Base] T2 Vanilla +Weapons [M])**: F2U/F2E
 - **lord_ephraim ([FE8 Ephraim-Base] T2 Vanilla +Weapons [M])**: F2U/F2E
 - **lord_hector ([FE7 Hector-Base] T2 Repal [M] by Temp)**: Vanilla animation by IS.
+- **lord_hector__sword ([FE7 Hector-Base] T2 Repal [M] by Temp)**: Vanilla animation by IS.
 - **lord_leif ([FE5 Lord Custom] Leif Lord [M] by Obsidian Daddy)**: F2U/F2E
 - **lord_lucina ([FE7 Eliwood-Variant] T1 Lucina Slash [F] by Caim Van Fang)**: F2U/F2E
 - **lord_lyn ([FE7 Lyn-Base] T2 Vanilla +Weapons [F])**: F2U/F2E
+- **lord_lyn__bow ([FE7 Lyn-Base] T2 Vanilla +Weapons [F])**: F2U/F2E
 - **lord_marth ([FE7 Eliwood-Variant] T1 Marth Slash [M] by Caim Van Fang)**: F2U/F2E
 - **lord_micaiah ([FE10 Lord Custom] Light Mage Micaiah [F] by Cipher Lee)**: F2U/F2E
 - **lord_roy ([FE6 Roy-Reskin] Master Lord [M] by UltraFenix)**: F2U/F2E
+- **lord_roy__anima ([FE6 Roy-Reskin] Master Lord [M] by UltraFenix)**: F2U/F2E
 - **lord_seliph ([FE4 Lord Custom] Seliph Repalette [M])**: F2U/F2E
 - **lord_sigurd ([FE4 Lord Custom] Sigurd [M] by Obsidian Daddy)**: F2U/F2E
 - **lord_zephiel ([FE7 Eliwood-Variant] T1 Prince Zephiel [M] by Teraspark)**: F2U/F2E
 - **mage ([Mage-Base] Vanilla FE7-8 +Fix [F] by Shin19)**: F2U/F2E
 - **mage_knight ([MK-Base] Vanilla +Weapons [F])**: F2U/F2E
 - **magus_lord ([FE8 Eirika-Variant] T2 Magus Lord [F] by Sirknite031)**: F2U/F2E
+- **magus_lord__anima ([FE8 Eirika-Variant] T2 Magus Lord [F] by Sirknite031)**: F2U/F2E
 - **maid ([Assassin-Custom] Maid [F] by SteamingTofu)**: Created by SteamingTofu.
+- **maid__light ([Assassin-Custom] Maid [F] by SteamingTofu)**: Created by SteamingTofu.
 - **malig_queen ([WK Custom] [F] Malig Queen by DatonDemand, Leo_Link Alt)**: Animation by Leo_Link.
+- **malig_queen__dark ([WK Custom] [F] Malig Queen by DatonDemand, Leo_Link Alt)**: Animation by Leo_Link.
 - **manakete ([Manakete-Base] [F] FE8 Myrrh Repal Teraspark)**: Made by .
 - **marksman ([Ballista] Sniper [F] by St Jack)**: F2U/F2E
 - **master_knight ([Great Lord-Custom] Master Knight [F] by tatata)**: F2U/F2E
+- **master_knight__anima ([Great Lord-Custom] Master Knight [F] by tatata)**: F2U/F2E
+- **master_knight__axe ([Great Lord-Custom] Master Knight [F] by tatata)**: F2U/F2E
+- **master_knight__lance ([Great Lord-Custom] Master Knight [F] by tatata)**: F2U/F2E
 - **mercenary ([Mercenary-Base] Repal v2 [M] by Eldritch)**: F2U/F2E
 - **miko ([Custom Magi] [F] Miko V.2 by RedBean)**: Made by Red Bean.
 - **miku ([FE7 Lyn-Reskin] T2 Hatsune Miku [F])**: F2U/F2E
 - **monk ([Monk-Base] Vanilla FE6-8 [M])**: F2U/F2E
 - **myrmidon ([Myrmidon-Base] Vanilla FE6-8 Generic [M])**: F2U/F2E
 - **mystic_knight ([FE6 Roy-Variant] Mystic Knight [F] by Linkain)**: F2U/F2E
+- **mystic_knight__light ([FE6 Roy-Variant] Mystic Knight [F] by Linkain)**: F2U/F2E
 - **necromancer ([T3 Necromancer-Base] Vanilla FE8 Lyon +Weapons [M])**: F2U/F2E
 - **nephilim ([Peg Custom] [F] Nephilim by Ayr)**: Ayr
 - **oni_chieftain ([Axe-Custom] Oni Chieftain [F] by Dora Drago)**: F2U/F2E
+- **oni_chieftain__anima ([Axe-Custom] Oni Chieftain [F] by Dora Drago)**: F2U/F2E
 - **oracle ([Custom Oracle] [M] Oracle by GabrielKnight)**: Made by GabrielKnight. 
 - **paladin ([Paladin-Base] [M] Vanilla +Weapons)**: Vanilla animation by IS.
+- **paladin__axe ([Paladin-Base] [M] Vanilla +Weapons)**: Vanilla animation by IS.
+- **paladin__sword ([Paladin-Base] [M] Vanilla +Weapons)**: Vanilla animation by IS.
 - **paladin_f ([Paladin-Base] [F] Vanilla +Weapons)**: Vanilla animation by IS.
+- **paladin_f__axe ([Paladin-Base] [F] Vanilla +Weapons)**: Vanilla animation by IS.
+- **paladin_f__sword ([Paladin-Base] [F] Vanilla +Weapons)**: Vanilla animation by IS.
 - **pegasus_knight ([Peg Custom] [F] Pegasus Knight by RedBean)**: F2U/F2E
 - **pirate ([Pirate-Base] Repal [M] by Skitty)**: F2U/F2E
 - **ranger ([Ranger-Base] [F] Vanilla)**: Vanilla animation by IS.
+- **ranger__sword ([Ranger-Base] [F] Vanilla)**: Vanilla animation by IS.
 - **rogue ([Rogue-Base] Repal +Staff (Community Effort) [M])**: F2U/F2E
 - **ronin ([FE7 Lyn-Reskin] T2 Ronin [M] by Seliost1)**: F2U/F2E
 - **rose_lord ([FE7 Lyn-Variant] Rose Mage Lord [F] by VelevetKitsune)**: F2U/F2E
+- **rose_lord__anima ([FE7 Lyn-Variant] Rose Mage Lord [F] by VelevetKitsune)**: F2U/F2E
 - **sage ([Sage-Base] Vanilla FE6 +Fixes [M])**: F2U/F2E
 - **sage_f ([Mage-Base] Vanilla FE6 Lilina +Staff [F])**: F2U/F2E
 - **samurai_rogue ([Rogue-Variant] Samurai - Iaijutsu Rogue [F])**: F2U/F2E
@@ -136,25 +180,35 @@ All original spriters and creators retain credit for their respective works:
 - **sniper_f ([Ballista] Louise [F] by St Jack)**: F2U/F2E
 - **soldier ([Custom Lance] Nephenee [F] by RedBean)**: F2U/F2E
 - **spartan ([Custom Lance] Spartan [M] by Vilkalizer)**: F2U/F2E
+- **spartan__sword ([Custom Lance] Spartan [M] by Vilkalizer)**: F2U/F2E
 - **summoner ([T2 Summoner-Base] Vanilla +Axes [M])**: F2U/F2E
+- **summoner__axe ([T2 Summoner-Base] Vanilla +Axes [M])**: F2U/F2E
 - **swashbuckler ([Axe-Custom] Swashbuckler [M] by Yellowtoad)**: F2U/F2E
+- **swashbuckler__sword ([Axe-Custom] Swashbuckler [M] by Yellowtoad)**: F2U/F2E
 - **swordmaster ([Swordmaster-Base] Vanilla FE7 Guy [M])**: F2U/F2E
 - **swordmaster_f ([Swordmaster-Base] Pants [F])**: F2U/F2E
 - **tactician ([Custom Magi] [F] Grima Robin by MeatofJustice)**: F2U/F2E
 - **tamamo ([Custom Magi] Tamamo (FEShadows) [F] by UltraFenix)**: F2U/F2E
 - **thief ([Thief-Base] Cath Custom [F] by RedBean)**: F2U/F2E
 - **trickster ([Rogue-Reskin] Trickster [M] by Leo_Link)**: F2U/F2E
+- **trickster__light ([Rogue-Reskin] Trickster [M] by Leo_Link)**: F2U/F2E
 - **troubadour ([Troubadour-Base] Vanilla FE7 +Swords [F] by TBA)**: F2U/F2E
 - **trueblade ([Swordmaster-Custom] Ryoma [M] by Dejais)**: F2U/F2E
 - **valkyr_griffon ([Griffon] Valkyr [F] by DatonDemand, Ayr, What's anAubin)**: F2U/F2E
+- **valkyr_griffon__light ([Griffon] Valkyr [F] by DatonDemand, Ayr, What's anAubin)**: F2U/F2E
 - **valkyrie ([Valkyrie-Base] Vanilla +Alt [F])**: F2U/F2E
 - **vanguard ([FE10 Lord Custom] Ike Vanguard [M] by FlyingAce24)**: F2U/F2E
+- **vanguard__axe ([FE10 Lord Custom] Ike Vanguard [M] by FlyingAce24)**: F2U/F2E
 - **war_cleric ([Custom Magi] [F] War Cleric by SkidMarc25)**: Animation by SkidMarc25.
+- **war_cleric__light ([Custom Magi] [F] War Cleric by SkidMarc25)**: Animation by SkidMarc25.
 - **warrior ([Warrior-Base] Repal Bandana [M] by Pushwall)**: F2U/F2E
+- **warrior__bow ([Warrior-Base] Repal Bandana [M] by Pushwall)**: F2U/F2E
 - **wolf_laguz ([Manakete-Custom] [F] Wolf-Laguz by DatonDemand)**: Unarmed by DatonDemand
 - **wyvern_knight ([Peg T2 Reskin] [F] Falcoknight with Wyvern Knight Motions by Redbean)**: F2U/F2E
 - **wyvern_lord ([WL Variant] [U] Armless Wyvern by Leo_Link)**: Animation by Leo_Link.
+- **wyvern_lord__axe ([WL Variant] [U] Armless Wyvern by Leo_Link)**: Animation by Leo_Link.
 - **wyvern_rider ([WR Reskin] [F] Helmetless by eCut)**: Animation by eCut.
+- **wyvern_rider__axe ([WR Reskin] [F] Helmetless by eCut)**: Animation by eCut.
 
 ## Portraits
 - **anna_shop (Anna (Enhanced Shopkeeper) {Alice, Plant Academy} [F2E].png)**: Cameo Characters (Anna and Jake)
