@@ -1407,6 +1407,50 @@
       }
     }
 
+    /* ══ BROWSE ADMIN MODE ══ */
+    .btn-browse-admin-toggle {
+      padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--ink-soft); font-family: inherit;
+      font-size: 12px; font-weight: 600; cursor: pointer;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease);
+    }
+    .btn-browse-admin-toggle:hover { border-color: var(--border-dark); color: var(--ink); }
+    .btn-browse-admin-toggle.active {
+      background: var(--accent); border-color: var(--accent); color: #ffffff;
+    }
+    .browse-admin-bar {
+      display: none; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      background: var(--card); border: 1px solid var(--accent); border-radius: 10px;
+      padding: 8px 12px; margin-bottom: 12px; box-shadow: var(--shadow-sm);
+    }
+    .browse-admin-bar.show { display: flex; }
+    .browse-admin-bar-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .browse-admin-badge {
+      font-size: 11.5px; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+      padding: 3px 8px; border-radius: 6px; border: 1px solid var(--clinic-border);
+    }
+    .browse-admin-btn {
+      padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--ink); font-family: inherit;
+      font-size: 12px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
+      transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease);
+    }
+    .browse-admin-btn:hover { background: var(--bg); border-color: var(--border-dark); }
+    .browse-admin-btn.primary { background: var(--confident); border-color: var(--confident); color: #ffffff; }
+    .browse-admin-btn.primary:hover { background: #15803d; border-color: #15803d; }
+    .btn-admin-insert-browse {
+      background: var(--accent-soft); border: 1px solid var(--clinic-border); color: var(--accent);
+      border-radius: 6px; padding: 2px 7px; font-size: 11px; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 3px;
+    }
+    .btn-admin-insert-browse:hover { background: #cffafe; }
+    .btn-admin-del-browse {
+      background: var(--unsure-soft); border: 1px solid var(--unsure-border); color: var(--unsure);
+      border-radius: 6px; padding: 2px 7px; font-size: 11px; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 3px;
+    }
+    .btn-admin-del-browse:hover { background: var(--unsure-hover); }
+
     /* ══ QUICK SEARCH & CARD NAVIGATOR MODAL ══ */
     .cnav-status-strip {
       display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
@@ -1919,10 +1963,20 @@
         <div class="deck-sub" id="browseResultCount">0 ข้อ</div>
       </div>
       <div class="topbar-right">
+        <button class="btn-browse-admin-toggle" id="btnToggleBrowseAdmin" onclick="toggleBrowseAdminMode()" style="display:none;" title="เปิด/ปิดโหมด Admin จัดการการ์ด">Admin</button>
         <button class="icon-btn" onclick="toggleAllBrowseAnswers()" title="แสดง/ซ่อน เฉลยทั้งหมด">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
         </button>
       </div>
+    </div>
+
+    <div class="browse-admin-bar" id="browseAdminBar">
+      <div class="browse-admin-bar-left">
+        <span class="browse-admin-badge">โหมด Admin</span>
+        <button class="browse-admin-btn primary" onclick="openCreateCardPaperFromBrowse()">+ เพิ่มการ์ดใหม่</button>
+        <button class="browse-admin-btn" onclick="clearAdminFCLocalOverridesAndRefresh()" title="ล้างแคชแก้ไขชั่วคราวในเครื่องเพื่อให้ตรงกับไฟล์ที่ Compile ล่าสุด">ล้างแคชแก้ไข</button>
+      </div>
+      <span style="font-size:11.5px; color:var(--ink-soft);">กดปุ่ม แทรกต่อ บนข้อใดก็ได้เพื่อแทรกการ์ดถัดจากข้อนั้น</span>
     </div>
 
     <div class="browse-search-bar">
@@ -2519,6 +2573,10 @@
               <option value="SAP">SAP</option>
             </select>
           </div>
+        </div>
+        <div style="margin-top:10px;">
+          <label class="paper-label">หมวดใหญ่ (Column I — คั่นด้วย , หากต้องการให้แสดงหลายหมวด)</label>
+          <input type="text" class="paper-input" id="peCategoryInput" placeholder="เช่น 1. Musculoskeleton, 7. Immunologic">
         </div>
         <div style="margin-top:10px;">
           <label class="paper-label">หมายเหตุ</label>
@@ -3314,15 +3372,30 @@ window.google.script.run = (function() {
 
       if (deletedSet.size === 0 && editedIds.length === 0) return;
 
+      const insertOrAppendCard = (arr, cardObj) => {
+        if (!Array.isArray(arr) || !cardObj) return;
+        const existing = arr.find(c => c && (c.id === cardObj.id || String(c.id) === String(cardObj.id)));
+        if (existing) {
+          Object.assign(existing, cardObj);
+          return;
+        }
+        if (cardObj.insertAfterId) {
+          const afterIdx = arr.findIndex(c => c && (c.id === cardObj.insertAfterId || String(c.id) === String(cardObj.insertAfterId)));
+          if (afterIdx !== -1) {
+            arr.splice(afterIdx + 1, 0, cardObj);
+            return;
+          }
+        }
+        arr.push(cardObj);
+      };
+
       // 1. Apply to window.OFFLINE_CARDS (Deck-by-Deck map)
       if (window.OFFLINE_CARDS && typeof window.OFFLINE_CARDS === 'object') {
         for (const cat in window.OFFLINE_CARDS) {
           if (Array.isArray(window.OFFLINE_CARDS[cat])) {
-            // A. Remove deleted cards
             if (deletedSet.size > 0) {
               window.OFFLINE_CARDS[cat] = window.OFFLINE_CARDS[cat].filter(c => c && !deletedSet.has(c.id) && !deletedSet.has(String(c.id)));
             }
-            // B. Patch edited cards
             window.OFFLINE_CARDS[cat].forEach(c => {
               if (c && editsMap[c.id]) {
                 Object.assign(c, editsMap[c.id]);
@@ -3331,17 +3404,14 @@ window.google.script.run = (function() {
           }
         }
 
-        // C. Inject newly added cards
+        // C. Inject ONLY newly created/inserted cards (never push edited existing cards as duplicates!)
         for (const cId of editedIds) {
           const editedCard = editsMap[cId];
-          if (!editedCard || !editedCard.group) continue;
+          if (!editedCard || !editedCard.isNew || !editedCard.group) continue;
           if (!window.OFFLINE_CARDS[editedCard.group]) {
             window.OFFLINE_CARDS[editedCard.group] = [];
           }
-          const existing = window.OFFLINE_CARDS[editedCard.group].find(c => c && (c.id === cId || String(c.id) === String(cId)));
-          if (!existing) {
-            window.OFFLINE_CARDS[editedCard.group].push(editedCard);
-          }
+          insertOrAppendCard(window.OFFLINE_CARDS[editedCard.group], editedCard);
         }
       }
 
@@ -3359,6 +3429,18 @@ window.google.script.run = (function() {
             });
           }
         }
+        // Inject newly created cards into 'all' and matching track
+        for (const cId of editedIds) {
+          const editedCard = editsMap[cId];
+          if (!editedCard || !editedCard.isNew) continue;
+          const trk = (editedCard.track || 'clinic').toLowerCase();
+          if (Array.isArray(window.OFFLINE_ALL_CARDS_BY_TRACK['all'])) {
+            insertOrAppendCard(window.OFFLINE_ALL_CARDS_BY_TRACK['all'], editedCard);
+          }
+          if (Array.isArray(window.OFFLINE_ALL_CARDS_BY_TRACK[trk])) {
+            insertOrAppendCard(window.OFFLINE_ALL_CARDS_BY_TRACK[trk], editedCard);
+          }
+        }
       }
 
       // 3. Update category counts in window.OFFLINE_CATEGORIES
@@ -3372,6 +3454,15 @@ window.google.script.run = (function() {
     } catch(err) {
       console.warn('applyAdminFCLocalOverrides error:', err);
     }
+  }
+
+  function clearAdminFCLocalOverridesAndRefresh() {
+    if (!confirm('ล้างแคชการแก้ไขชั่วคราวในเบราว์เซอร์ทั้งหมด? (ข้อมูลที่บันทึกใน Google Sheet แล้วจะไม่หาย)')) return;
+    try {
+      localStorage.removeItem(LS_ADMIN_FC_OVERRIDES);
+      clearAllLocalCache();
+    } catch (e) {}
+    location.reload();
   }
 
   // ─── HIGH-PERFORMANCE RESPONSIVE CACHE (SMART AUTO-INVALIDATION) ───
@@ -4983,12 +5074,141 @@ window.google.script.run = (function() {
     }
   }
 
-  // ─── BROWSE MODE ───
+  // ─── BROWSE MODE & ADMIN MODE ───
+  let isBrowseAdminMode = false;
+
+  function syncBrowseAdminUI() {
+    const isAdmin = (typeof isUserAllowedAdmin === 'function') && currentUser && isUserAllowedAdmin(currentUser.username);
+    if (!isAdmin) isBrowseAdminMode = false;
+    const toggleBtn = document.getElementById('btnToggleBrowseAdmin');
+    const adminBar  = document.getElementById('browseAdminBar');
+    if (toggleBtn) {
+      toggleBtn.style.display = isAdmin ? 'inline-flex' : 'none';
+      toggleBtn.classList.toggle('active', isBrowseAdminMode);
+    }
+    if (adminBar) {
+      adminBar.classList.toggle('show', isAdmin && isBrowseAdminMode);
+    }
+  }
+
+  function toggleBrowseAdminMode() {
+    if (!isUserAllowedAdmin(currentUser?.username)) {
+      showToast('สิทธิ์ Admin เท่านั้น');
+      return;
+    }
+    isBrowseAdminMode = !isBrowseAdminMode;
+    syncBrowseAdminUI();
+    onBrowseFilterChange();
+    showToast(isBrowseAdminMode ? 'เปิดโหมด Admin คลังโจทย์' : 'ปิดโหมด Admin');
+  }
+
+  function openCreateCardPaperFromBrowse() {
+    const catSel = document.getElementById('browseCatSelect');
+    const subSel = document.getElementById('browseSubtopicSelect');
+    const targetCat = (catSel && catSel.value !== '__all__') ? catSel.value : null;
+    const targetSub = (subSel && subSel.value !== '__all__') ? subSel.value : null;
+    openCreateCardPaperModal(targetCat, targetSub);
+  }
+
+  function openInsertCardAfterModal(cardId) {
+    if (!isUserAllowedAdmin(currentUser?.username)) return;
+    let card = null;
+    if (Array.isArray(browseCardsCache)) card = browseCardsCache.find(c => c && String(c.id) === String(cardId));
+    if (!card && Array.isArray(allCards)) card = allCards.find(c => c && String(c.id) === String(cardId));
+    if (!card) {
+      showToast('ไม่พบข้อมูลการ์ดอ้างอิง');
+      return;
+    }
+    isCreatingNewCard = true;
+    isInsertingAfterCard = true;
+    insertAfterCardRef = card;
+    currentEditingCard = null;
+
+    let sheetName = card.group || currentCategory || '';
+    let rowNum = 0;
+    if (card.id && String(card.id).includes('::')) {
+      const parts = String(card.id).split('::');
+      sheetName = parts[0] || sheetName;
+      rowNum = parseInt(parts[1], 10) || 0;
+    }
+
+    const sFixed = document.getElementById('peSheetPillFixed');
+    const sWrap = document.getElementById('peSheetSelectWrap');
+    if (sFixed) sFixed.style.display = 'inline-flex';
+    if (sWrap) sWrap.style.display = 'none';
+    const sBadge = document.getElementById('peSheetNameBadge');
+    if (sBadge) sBadge.textContent = sheetName;
+
+    const rBadge = document.getElementById('peRowNumBadge');
+    if (rBadge) rBadge.textContent = rowNum ? `แทรกต่อจากแถว ${rowNum}` : 'แทรกแถวใหม่';
+    const iBadge = document.getElementById('peItemNoBadge');
+    if (iBadge) iBadge.textContent = card.itemNo ? `ต่อจากข้อ ${card.itemNo}` : 'Auto';
+    const tBadge = document.getElementById('peTrackBadge');
+    if (tBadge) tBadge.textContent = String(card.track || 'Clinic').toUpperCase();
+    const modePill = document.getElementById('peModePill');
+    if (modePill) modePill.textContent = `แทรกการ์ดต่อจากข้อ ${card.itemNo || ''}`;
+
+    const idInput = document.getElementById('peCardIdHidden');
+    if (idInput) idInput.value = '';
+    const itemInput = document.getElementById('peItemNoInput');
+    if (itemInput) {
+      const n = parseInt(card.itemNo, 10);
+      itemInput.value = isNaN(n) ? '' : String(n + 1);
+    }
+
+    document.getElementById('peQuestionInput').value = '';
+    document.getElementById('peQuestionImgInput').value = '';
+    updatePaperImagePreview('question');
+    document.getElementById('peAnswerInput').value = '';
+    document.getElementById('peAnswerImgInput').value = '';
+    updatePaperImagePreview('answer');
+
+    const subInput = document.getElementById('peSubtopicInput');
+    if (subInput) subInput.value = card.subTopic || '';
+    populatePaperSubtopicDatalist(sheetName);
+
+    const catInput = document.getElementById('peCategoryInput');
+    if (catInput) catInput.value = card.group || sheetName;
+
+    const trkSelect = document.getElementById('peTrackSelect');
+    if (trkSelect) {
+      const trkVal = String(card.track || 'clinic').toLowerCase();
+      trkSelect.value = trkVal === 'product' ? 'Product' : (trkVal === 'sap' ? 'SAP' : 'Clinic');
+    }
+    document.getElementById('peNoteInput').value = '';
+
+    const btnDel = document.getElementById('btnDeletePaperEditor');
+    if (btnDel) btnDel.style.display = 'none';
+    const saveText = document.getElementById('btnSavePaperEditorText');
+    if (saveText) saveText.textContent = 'แทรกการ์ดลง Google Sheet';
+
+    const modal = document.getElementById('adminPaperEditorModal');
+    if (modal) {
+      modal.classList.add('show');
+      const paperSheet = modal.querySelector('.exam-paper-sheet');
+      if (paperSheet) paperSheet.scrollTop = 0;
+    }
+    syncPaperRawButtonState('peQuestionInput');
+    syncPaperRawButtonState('peAnswerInput');
+    updatePaperLivePreview();
+  }
+
+  async function deleteBrowseCardById(cardId) {
+    if (!isUserAllowedAdmin(currentUser?.username)) return;
+    const card = (browseCardsCache || []).find(c => c && String(c.id) === String(cardId));
+    if (!card) return;
+    currentEditingCard = card;
+    const idHidden = document.getElementById('peCardIdHidden');
+    if (idHidden) idHidden.value = card.id;
+    await deleteCurrentEditingCard();
+  }
+
   function renderBrowseTable() {
     onBrowseFilterChange();
   }
 
   function initBrowseMode() {
+    syncBrowseAdminUI();
     const catSel = document.getElementById('browseCatSelect');
     if (!catSel) return;
 
@@ -5150,8 +5370,11 @@ window.google.script.run = (function() {
           ? `<span class="bt-sub-tag">› ${escapeHtml(card.subTopic)}</span>`
           : '';
 
-        const adminEditBtn = (typeof isUserAllowedAdmin === 'function' && currentUser && isUserAllowedAdmin(currentUser.username))
-          ? `<button class="btn-admin-edit-browse" onclick="event.stopPropagation(); openCardPaperEditorById('${escapeAttr(card.id)}')" title="✏️ แก้ไข Flashcard บนแผ่นกระดาษ (Admin)">✏️ แก้ไข</button>`
+        const isAdminBrowse = isBrowseAdminMode && (typeof isUserAllowedAdmin === 'function' && currentUser && isUserAllowedAdmin(currentUser.username));
+        const adminEditBtn = isAdminBrowse
+          ? `<button class="btn-admin-edit-browse" onclick="event.stopPropagation(); openCardPaperEditorById('${escapeAttr(card.id)}')" title="แก้ไขการ์ด">แก้ไข</button>
+             <button class="btn-admin-insert-browse" onclick="event.stopPropagation(); openInsertCardAfterModal('${escapeAttr(card.id)}')" title="แทรกการ์ดใหม่ถัดจากข้อนี้">+ แทรกต่อ</button>
+             <button class="btn-admin-del-browse" onclick="event.stopPropagation(); deleteBrowseCardById('${escapeAttr(card.id)}')" title="ลบการ์ดนี้">ลบ</button>`
           : '';
 
         html += `
@@ -5924,6 +6147,7 @@ window.google.script.run = (function() {
                      payload.action === 'updateCard' ? 'updateCard' :
                      payload.action === 'updateQuestion' ? 'updateQuestion' :
                      payload.action === 'addCard' ? 'addCard' :
+                     payload.action === 'insertCard' ? 'insertCard' :
                      payload.action === 'deleteCard' ? 'deleteCard' : null;
 
       if (fnName && typeof runner[fnName] === 'function') {
@@ -6263,13 +6487,17 @@ window.google.script.run = (function() {
   }
 
   let isCreatingNewCard = false;
+  let isInsertingAfterCard = false;
+  let insertAfterCardRef = null;
 
-  function openCreateCardPaperModal() {
+  function openCreateCardPaperModal(presetCategory = null, presetSubtopic = null) {
     if (!isUserAllowedAdmin(currentUser?.username)) {
       showToast('⚠️ สิทธิ์ Admin เท่านั้นที่สามารถเพิ่ม Flashcard ได้');
       return;
     }
     isCreatingNewCard = true;
+    isInsertingAfterCard = false;
+    insertAfterCardRef = null;
     currentEditingCard = null;
 
     // Reset fields
@@ -6293,7 +6521,9 @@ window.google.script.run = (function() {
         opt.textContent = c.name;
         sSelect.appendChild(opt);
       });
-      if (sSelect.options.length > 0) {
+      if (presetCategory && [...sSelect.options].some(o => o.value === presetCategory)) {
+        sSelect.value = presetCategory;
+      } else if (sSelect.options.length > 0) {
         sSelect.selectedIndex = 0;
       }
     }
@@ -6327,8 +6557,11 @@ window.google.script.run = (function() {
     updatePaperImagePreview('answer');
 
     const subInput = document.getElementById('peSubtopicInput');
-    if (subInput) subInput.value = '';
+    if (subInput) subInput.value = presetSubtopic || '';
     populatePaperSubtopicDatalist(defaultSheet);
+
+    const catInput = document.getElementById('peCategoryInput');
+    if (catInput) catInput.value = defaultSheet;
 
     const trkSelect = document.getElementById('peTrackSelect');
     if (trkSelect) {
@@ -6437,6 +6670,9 @@ window.google.script.run = (function() {
       if (subInput) subInput.value = card.subTopic || card.group || '';
       populatePaperSubtopicDatalist(sheetName);
 
+      const catInput = document.getElementById('peCategoryInput');
+      if (catInput) catInput.value = card.group || sheetName;
+
       const trkSelect = document.getElementById('peTrackSelect');
       if (trkSelect) {
         const trkVal = (card.track || currentTrack || 'clinic').toLowerCase();
@@ -6477,6 +6713,8 @@ window.google.script.run = (function() {
     if (modal) modal.classList.remove('show');
     currentEditingCard = null;
     isCreatingNewCard = false;
+    isInsertingAfterCard = false;
+    insertAfterCardRef = null;
   }
 
   async function deleteCurrentEditingCard() {
@@ -7215,17 +7453,45 @@ window.google.script.run = (function() {
     questionText = stripMarkdown(questionText);
     answerText = stripMarkdown(answerText);
 
+    const mainCategoryInput = (document.getElementById('peCategoryInput')?.value || '').trim();
+
     let targetSheetName = '';
-    if (isCreatingNewCard) {
+    let insertAfterRowNum = 0;
+    if (isInsertingAfterCard && insertAfterCardRef) {
+      if (insertAfterCardRef.id && String(insertAfterCardRef.id).includes('::')) {
+        const parts = String(insertAfterCardRef.id).split('::');
+        targetSheetName = parts[0] || insertAfterCardRef.group || '';
+        insertAfterRowNum = parseInt(parts[1], 10) || 0;
+      } else {
+        targetSheetName = insertAfterCardRef.group || '';
+      }
+    } else if (isCreatingNewCard) {
       const sSelect = document.getElementById('peSheetSelect');
       targetSheetName = sSelect ? sSelect.value : (currentCategory || (categories[0]?.name || ''));
       if (!targetSheetName) {
-        showToast('⚠️ กรุณาเลือกชีตหมวดหมู่ที่ต้องการเพิ่มการ์ด');
+        showToast('กรุณาเลือกชีตหมวดหมู่ที่ต้องการเพิ่มการ์ด');
         return;
       }
     }
 
-    const payload = isCreatingNewCard ? {
+    const effectiveMainCat = mainCategoryInput || targetSheetName || (currentEditingCard?.group || '');
+
+    const payload = isInsertingAfterCard ? {
+      action: 'insertCard',
+      sheetName: targetSheetName,
+      afterRow: insertAfterRowNum,
+      itemNo: itemNo,
+      question: questionText,
+      questionImage: questionImg,
+      answer: answerText,
+      answerImage: answerImg,
+      subtopic: subtopic || targetSheetName,
+      track: track,
+      note: note,
+      mainCategory: effectiveMainCat,
+      editorUsername: currentUser?.username || 'admin',
+      editorName: currentUser?.displayName || 'Administrator'
+    } : isCreatingNewCard ? {
       action: 'addCard',
       sheetName: targetSheetName,
       itemNo: itemNo,
@@ -7236,6 +7502,7 @@ window.google.script.run = (function() {
       subtopic: subtopic || targetSheetName,
       track: track,
       note: note,
+      mainCategory: effectiveMainCat,
       editorUsername: currentUser?.username || 'admin',
       editorName: currentUser?.displayName || 'Administrator'
     } : {
@@ -7249,6 +7516,7 @@ window.google.script.run = (function() {
       subtopic: subtopic,
       track: track,
       note: note,
+      mainCategory: effectiveMainCat,
       editorUsername: currentUser?.username || 'admin',
       editorName: currentUser?.displayName || 'Administrator'
     };
@@ -7260,11 +7528,14 @@ window.google.script.run = (function() {
     let newCardObj = null;
     if (isCreatingNewCard) {
       const tempId = `${targetSheetName}::temp_${Date.now()}`;
+      const primaryGroup = effectiveMainCat.split(/[,;|]/)[0].trim() || targetSheetName;
       newCardObj = {
         id: tempId,
+        isNew: true,
+        insertAfterId: (isInsertingAfterCard && insertAfterCardRef) ? insertAfterCardRef.id : null,
         itemNo: itemNo || String((allCards ? allCards.length : 0) + 1),
-        group: targetSheetName,
-        subTopic: subtopic || targetSheetName,
+        group: primaryGroup,
+        subTopic: subtopic || primaryGroup,
         track: track,
         question: renderedQuestion,
         questionImage: questionImg,
@@ -7273,21 +7544,29 @@ window.google.script.run = (function() {
         note: note
       };
 
-      if (typeof allCards !== 'undefined' && Array.isArray(allCards)) {
-        allCards.push(newCardObj);
-      }
-      if (typeof browseCardsCache !== 'undefined' && Array.isArray(browseCardsCache)) {
-        browseCardsCache.push(newCardObj);
-      }
+      const insertIntoList = (arr) => {
+        if (!Array.isArray(arr)) return;
+        if (newCardObj.insertAfterId) {
+          const idx = arr.findIndex(c => c && String(c.id) === String(newCardObj.insertAfterId));
+          if (idx !== -1) {
+            arr.splice(idx + 1, 0, newCardObj);
+            return;
+          }
+        }
+        arr.push(newCardObj);
+      };
+
+      insertIntoList(allCards);
+      insertIntoList(browseCardsCache);
       if (typeof viewCards !== 'undefined' && Array.isArray(viewCards)) {
-        if (!currentCategory || currentCategory === targetSheetName) {
-          viewCards.push(newCardObj);
+        if (!currentCategory || currentCategory === primaryGroup) {
+          insertIntoList(viewCards);
         }
       }
 
       // Update category count in memory
       if (categories && Array.isArray(categories)) {
-        const foundCat = categories.find(c => c.name === targetSheetName);
+        const foundCat = categories.find(c => c.name === primaryGroup);
         if (foundCat) foundCat.count = (foundCat.count || 0) + 1;
       }
     } else {
@@ -7333,6 +7612,7 @@ window.google.script.run = (function() {
       } else {
         const updatedCopy = {
           id: cardId,
+          isNew: false,
           itemNo: itemNo,
           group: currentEditingCard?.group || (cardId.split('::')[0] || ''),
           subTopic: subtopic,

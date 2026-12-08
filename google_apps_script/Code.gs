@@ -152,6 +152,9 @@ function doPost(e) {
     if (action === 'addCard' || action === 'createCard') {
       return jsonResponse_(handleAddCard_(data));
     }
+    if (action === 'insertCard') {
+      return jsonResponse_(handleInsertCard_(data));
+    }
     if (action === 'deleteCard' || action === 'removeCard') {
       return jsonResponse_(handleDeleteCard_(data));
     }
@@ -190,6 +193,10 @@ function updateQuestion(data) {
 
 function addCard(data) {
   return handleAddCard_(data);
+}
+
+function insertCard(data) {
+  return handleInsertCard_(data);
 }
 
 function deleteCard(data) {
@@ -320,8 +327,8 @@ function handleCardUpdate_(data) {
       return { success: false, error: 'ไม่พบชีตเป้าหมาย: ' + sheetName };
     }
 
-    // ดึงข้อมูลเดิมเพื่อทำ Audit Trail (คอลัมน์ A ถึง H)
-    const oldValues = targetSheet.getRange(rowNum, 1, 1, 8).getValues()[0];
+    // ดึงข้อมูลเดิมเพื่อทำ Audit Trail (คอลัมน์ A ถึง I)
+    const oldValues = targetSheet.getRange(rowNum, 1, 1, 9).getValues()[0];
 
     // บันทึกลง Log_Card_Edits (Audit Trail)
     let logSheet = ss.getSheetByName('Log_Card_Edits');
@@ -376,7 +383,9 @@ function handleCardUpdate_(data) {
     const qImgCellValue = (newQImg && newQImg.startsWith('http')) ? `=IMAGE("${newQImg}")` : newQImg;
     const aImgCellValue = (newAImg && newAImg.startsWith('http')) ? `=IMAGE("${newAImg}")` : newAImg;
 
-    // เขียนทับคอลัมน์ A ถึง H (8 คอลัมน์) ในแถวที่ระบุ
+    const newMainCategory = String(data.mainCategory || data.category || oldValues[8] || sheetName).trim();
+
+    // เขียนทับคอลัมน์ A ถึง I (9 คอลัมน์) ในแถวที่ระบุ
     const updateRow = [
       newItemNo,        // Col A (1): เลขข้อ
       newQuestion,      // Col B (2): คำถาม / โจทย์
@@ -385,10 +394,11 @@ function handleCardUpdate_(data) {
       aImgCellValue,    // Col E (5): รูปคำตอบ
       newSubtopic,      // Col F (6): หัวข้อย่อย
       newNote,          // Col G (7): หมายเหตุ
-      newTrack          // Col H (8): สายวิชา (Clinic / Product / SAP)
+      newTrack,         // Col H (8): สายวิชา (Clinic / Product / SAP)
+      newMainCategory   // Col I (9): หมวดใหญ่ (Category)
     ];
 
-    targetSheet.getRange(rowNum, 1, 1, 8).setValues([updateRow]);
+    targetSheet.getRange(rowNum, 1, 1, 9).setValues([updateRow]);
 
     return {
       success: true,
@@ -487,6 +497,8 @@ function handleAddCard_(data) {
     const qImgCellValue = (newQImg && newQImg.startsWith('http')) ? `=IMAGE("${newQImg}")` : newQImg;
     const aImgCellValue = (newAImg && newAImg.startsWith('http')) ? `=IMAGE("${newAImg}")` : newAImg;
 
+    const newMainCategory = String(data.mainCategory || data.category || sheetName).trim();
+
     const newRow = [
       nextItemNo,
       newQuestion,
@@ -495,10 +507,11 @@ function handleAddCard_(data) {
       aImgCellValue,
       newSubtopic,
       newNote,
-      newTrack
+      newTrack,
+      newMainCategory
     ];
 
-    targetSheet.appendRow(newRow);
+    targetSheet.getRange(actualRow, 1, 1, 9).setValues([newRow]);
 
     return {
       success: true,
@@ -512,6 +525,86 @@ function handleAddCard_(data) {
     };
   } catch (err) {
     return { success: false, error: 'สร้าง Flashcard ล้มเหลว: ' + err.toString() };
+  }
+}
+
+/**
+ * ════════════════════════════════════════════════════════════════════════
+ * ➕ แทรก Flashcard ใหม่ถัดจากแถวที่ระบุ (Insert Row After — Admin Only)
+ * ════════════════════════════════════════════════════════════════════════
+ */
+function handleInsertCard_(data) {
+  try {
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const sheetName = String(data.sheetName || data.group || '').trim();
+    const afterRow = parseInt(data.afterRow || 0, 10);
+    if (!sheetName) {
+      return { success: false, error: 'กรุณาระบุชื่อชีตเป้าหมาย' };
+    }
+    const targetSheet = ss.getSheetByName(sheetName);
+    if (!targetSheet) {
+      return { success: false, error: 'ไม่พบชีตเป้าหมาย: ' + sheetName };
+    }
+    const insertAtBase = (!isNaN(afterRow) && afterRow >= 2) ? afterRow : Math.max(targetSheet.getLastRow(), 2);
+    targetSheet.insertRowAfter(insertAtBase);
+    const actualRow = insertAtBase + 1;
+
+    let nextItemNo = String(data.itemNo || '').trim();
+    if (!nextItemNo) {
+      const prevVal = targetSheet.getRange(insertAtBase, 1).getValue();
+      const parsed = parseInt(prevVal, 10);
+      nextItemNo = isNaN(parsed) ? String(actualRow - 2) : `${parsed}a`;
+    }
+
+    const thaiTimestamp = Utilities.formatDate(new Date(), "Asia/Bangkok", "dd/MM/yyyy HH:mm:ss");
+    const editor = String(data.editorName || data.editorUsername || 'Admin');
+    const newQuestion = String(data.question || '').replace(/\*\*/g, '').trim();
+    const newAnswer = String(data.answer || data.explanation || '').replace(/\*\*/g, '').replace(/<br\s*\/?>/gi, '\n').trim();
+    let newQImg = String(data.questionImage || '').trim();
+    let newAImg = String(data.answerImage || '').trim();
+
+    if (newQImg.startsWith('data:image/')) {
+      newQImg = saveBase64ImageToDrive_(newQImg, sheetName, actualRow, 'Q');
+    }
+    if (newAImg.startsWith('data:image/')) {
+      newAImg = saveBase64ImageToDrive_(newAImg, sheetName, actualRow, 'A');
+    }
+
+    const newSubtopic = String(data.subtopic || data.subTopic || sheetName).replace(/\*\*/g, '').trim();
+    const newNote = String(data.note || '').replace(/\*\*/g, '').trim();
+    const newTrack = String(data.track || 'Clinic').trim();
+    const newMainCategory = String(data.mainCategory || data.category || sheetName).trim();
+    const newCardId = `${sheetName}::${actualRow}`;
+
+    const qImgCellValue = (newQImg && newQImg.startsWith('http')) ? `=IMAGE("${newQImg}")` : newQImg;
+    const aImgCellValue = (newAImg && newAImg.startsWith('http')) ? `=IMAGE("${newAImg}")` : newAImg;
+
+    targetSheet.getRange(actualRow, 1, 1, 9).setValues([[
+      nextItemNo, newQuestion, qImgCellValue, newAnswer, aImgCellValue,
+      newSubtopic, newNote, newTrack, newMainCategory
+    ]]);
+
+    let logSheet = ss.getSheetByName('Log_Card_Edits');
+    if (logSheet) {
+      logSheet.appendRow([
+        thaiTimestamp, editor, newCardId, sheetName, actualRow,
+        "-", newQuestion.substring(0, 200), "-", newAnswer.substring(0, 200),
+        "-", newSubtopic, "Inserted"
+      ]);
+    }
+
+    return {
+      success: true,
+      message: `แทรก Flashcard ในชีต ${sheetName} แถวที่ ${actualRow} สำเร็จแล้ว`,
+      cardId: newCardId,
+      sheet: sheetName,
+      row: actualRow,
+      itemNo: nextItemNo,
+      questionImage: newQImg,
+      answerImage: newAImg
+    };
+  } catch (err) {
+    return { success: false, error: 'แทรก Flashcard ล้มเหลว: ' + err.toString() };
   }
 }
 
