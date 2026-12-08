@@ -168,14 +168,17 @@
           targetSide: 'enemy',
           damage: h.dmg,
           isCrit: h.isCrit,
+          dodged: !!h.dodged,
           isSkill: h.isSkill,
           skillData: h.skillData,
           portrait: hero?.portrait,
           spellType: h.spellType,
           onHit() {
-            enemy.hp = Math.max(0, enemy.hp - h.dmg);
+            if (!h.dodged) {
+              enemy.hp = Math.max(0, enemy.hp - h.dmg);
+            }
             if (idx === 0) {
-              if (res.effMult > 1) {
+              if (!h.dodged && res.effMult > 1) {
                 window.FEEngine.floatText('enemy', `EFFECTIVE x${res.effMult}!`, '#facc15');
               }
               if (res.healedHp > 0) {
@@ -188,7 +191,7 @@
               }
             }
             window.FEEngine.updateHpRatios(unit.hp / unit.stats.hp, enemy.hp / enemy.maxHp);
-            window.FEUI.updateHpBarsOnly(unit, enemy, res.healedHp > 0 && idx === 0 ? 'heal' : 'enemy-hurt');
+            window.FEUI.updateHpBarsOnly(unit, enemy, res.healedHp > 0 && idx === 0 ? 'heal' : (h.dodged ? '' : 'enemy-hurt'));
           },
         }));
 

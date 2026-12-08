@@ -270,15 +270,23 @@
       baseDmg = enemy.isBoss ? Math.floor(baseDmg * 2.5) : enemy.hp;
     }
 
+    const hitRate = skillProc?.id === 'sure_shot'
+      ? 100
+      : Math.min(100, Math.max(55, (weaponDef.hit || 80) + effSkl * 2 + tri.hit + sBonus + passive.hit - (enemy.stats.spd || 0) * 2));
+    // Authentic FE 2RN (True Hit) roll; guaranteed hit on Sure Shot or 5x Streak
+    const guaranteedHit = skillProc?.id === 'sure_shot' || (streak > 0 && streak % 5 === 0) || hitRate >= 100;
+    const rn2 = ((Math.random() * 100) + (Math.random() * 100)) / 2;
+    const dodged = !guaranteedHit && (rn2 >= hitRate);
+    if (dodged) {
+      return { dmg: 0, isCrit: false, dodged: true, hitRate, tri, magic: matchup.isMagicAtk };
+    }
+
     const critChance = Math.min(85, Math.floor(effSkl / 2) + (weaponDef.crit || 0) + sBonus + passive.crit + Math.min(20, streak * 3));
     const guaranteedCrit = streak > 0 && streak % 5 === 0;
     const isCrit = guaranteedCrit || (Math.random() * 100 < critChance);
     const finalDmg = isCrit ? baseDmg * 3 : baseDmg;
 
-    const hitRate = skillProc?.id === 'sure_shot'
-      ? 100
-      : Math.min(100, Math.max(55, (weaponDef.hit || 80) + effSkl * 2 + tri.hit + sBonus + passive.hit - (enemy.stats.spd || 0) * 2));
-    return { dmg: finalDmg, isCrit, hitRate, tri, magic: matchup.isMagicAtk };
+    return { dmg: finalDmg, isCrit, dodged: false, hitRate, tri, magic: matchup.isMagicAtk };
   }
 
   function getBattleForecast(catalog, unit, enemy, streak = 0) {
@@ -425,19 +433,21 @@
       for (let i = 0; i < totalSwings; i++) {
         if (simEnemyHp <= 0) break;
         const calc = computePlayerHit(catalog, unit, enemy, weaponDef, state.combo, skillProc, matchup, passive);
-        simEnemyHp = Math.max(0, simEnemyHp - calc.dmg);
-        totalDmgDealt += calc.dmg;
+        if (!calc.dodged) {
+          simEnemyHp = Math.max(0, simEnemyHp - calc.dmg);
+          totalDmgDealt += calc.dmg;
 
-        if (skillProc && (skillProc.id === 'sol' || skillProc.id === 'aether' || skillProc.id === 'flare')) {
-          healedHp += Math.max(1, Math.floor(calc.dmg * 0.5));
-        } else if (matchup.isDrain) {
-          healedHp += Math.max(1, Math.floor(calc.dmg * 0.5));
-        }
+          if (skillProc && (skillProc.id === 'sol' || skillProc.id === 'aether' || skillProc.id === 'flare')) {
+            healedHp += Math.max(1, Math.floor(calc.dmg * 0.5));
+          } else if (matchup.isDrain) {
+            healedHp += Math.max(1, Math.floor(calc.dmg * 0.5));
+          }
 
-        if (matchup.isDevil && backfireDmg === 0) {
-          const risk = Math.max(4, 20 - ((unit.stats.lck || 0) + passive.lck));
-          if (Math.random() * 100 < risk && unit.hp > 1) {
-            backfireDmg = Math.min(unit.hp - 1, Math.max(2, Math.floor(calc.dmg * 0.3)));
+          if (matchup.isDevil && backfireDmg === 0) {
+            const risk = Math.max(4, 20 - ((unit.stats.lck || 0) + passive.lck));
+            if (Math.random() * 100 < risk && unit.hp > 1) {
+              backfireDmg = Math.min(unit.hp - 1, Math.max(2, Math.floor(calc.dmg * 0.3)));
+            }
           }
         }
 
@@ -450,6 +460,7 @@
         hits.push({
           dmg: calc.dmg,
           isCrit: calc.isCrit,
+          dodged: !!calc.dodged,
           spellType: calc.magic ? weaponDef.type : null,
           isSkill: i === 0 && !!skillProc,
           skillData: i === 0 ? skillProc : null,

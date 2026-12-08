@@ -59,6 +59,8 @@
     enemyFlashMs: 0,
     playerHurtMs: 0,
     enemyHurtMs: 0,
+    playerDodgeMs: 0,
+    enemyDodgeMs: 0,
     playerKnockX: 0,
     enemyKnockX: 0,
     hitStopMs: 0,
@@ -714,8 +716,15 @@
     const tx = act.targetSide === 'enemy' ? ENEMY_X : PLAYER_X;
     if (act.dodged) {
       resetAnim(act.targetSide, 'dodge');
+      if (!isReducedMotion()) {
+        if (act.targetSide === 'player') state.playerDodgeMs = 380;
+        else state.enemyDodgeMs = 380;
+        spawnParticles(tx, GROUND_Y - 2, ['#e2e8f0', '#94a3b8'], 6, {
+          angleMin: -Math.PI, angleMax: 0, speedMin: 0.6, speedMax: 1.5, vyBias: -0.4, lifeMs: 260,
+        });
+      }
       if (window.FEAudio) window.FEAudio.play('dodge');
-      addFloater(tx, 46, 'MISS!', '#93c5fd', 1.05);
+      addFloater(tx, 42, 'MISS!', '#93c5fd', 1.12);
       if (typeof act.onHit === 'function') act.onHit();
       return;
     }
@@ -929,8 +938,14 @@
       defeatY = dp * 6;
     }
 
-    const totalX = baseX + lunge.x + knockX + ent.x + idleMo.x;
-    const totalY = baseY + lunge.y + ent.y + idleMo.y + defeatY;
+    const dodgeMs = side === 'player' ? state.playerDodgeMs : state.enemyDodgeMs;
+    const dodgeProg = dodgeMs > 0 ? Math.sin((1 - dodgeMs / 380) * Math.PI) : 0;
+    const dodgeDir = side === 'player' ? 1 : -1;
+    const dodgeX = dodgeProg * dodgeDir * 14;
+    const dodgeY = -dodgeProg * 4;
+
+    const totalX = baseX + lunge.x + knockX + ent.x + idleMo.x + dodgeX;
+    const totalY = baseY + lunge.y + ent.y + idleMo.y + defeatY + dodgeY;
 
     const wType = side === 'player' ? state.playerWeaponType : state.enemyWeaponType;
     const bundle = getSpriteBundle(classId, wType);
@@ -957,6 +972,14 @@
           ctx.save();
           ctx.globalAlpha = tr.a;
           ctx.translate(Math.round(baseX + tr.x), Math.round(baseY + tr.y));
+          ctx.scale(side === 'enemy' ? -scale : scale, scale);
+          ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+          ctx.restore();
+        }
+        if (dodgeProg > 0.15) {
+          ctx.save();
+          ctx.globalAlpha = 0.34 * dodgeProg;
+          ctx.translate(Math.round(totalX - dodgeDir * 7), Math.round(totalY));
           ctx.scale(side === 'enemy' ? -scale : scale, scale);
           ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
           ctx.restore();
@@ -988,6 +1011,14 @@
           ctx.save();
           ctx.globalAlpha = tr.a;
           ctx.translate(Math.round(baseX + tr.x), Math.round(baseY + tr.y));
+          ctx.scale(side === 'enemy' ? -scale : scale, scale);
+          ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
+          ctx.restore();
+        }
+        if (dodgeProg > 0.15) {
+          ctx.save();
+          ctx.globalAlpha = 0.34 * dodgeProg;
+          ctx.translate(Math.round(totalX - dodgeDir * 7), Math.round(totalY));
           ctx.scale(side === 'enemy' ? -scale : scale, scale);
           ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
           ctx.restore();
@@ -1129,6 +1160,8 @@
       } else {
         state.enemyKnockX = 0;
       }
+      if (state.playerDodgeMs > 0) state.playerDodgeMs = Math.max(0, state.playerDodgeMs - dtMs);
+      if (state.enemyDodgeMs > 0) state.enemyDodgeMs = Math.max(0, state.enemyDodgeMs - dtMs);
 
       if (state.entranceAnim) {
         const ea = state.entranceAnim;
