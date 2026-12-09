@@ -1,10 +1,11 @@
-const CACHE_NAME = 'pharmacu-flashcard-private-v21';
+const CACHE_NAME = 'pharmacu-flashcard-private-v22';
 const ASSETS = [
   './',
   './index.html',
   './flashcard-data-offline.js',
   './manifest.json',
-  './assets/fe/fe-mode.css?v=21',
+  './assets/flashcard-paper-editor.js?v=1',
+  './assets/fe/fe-mode.css?v=22',
   './assets/fe/fe-catalog-data.js?v=21',
   './assets/fe/fe-full-repo-index.js?v=21',
   './assets/fe/fe-audio.js?v=21',

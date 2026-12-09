@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 import os, sys, json, re, zipfile, io, argparse
+from html.parser import HTMLParser
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
 
@@ -328,11 +329,84 @@ def _classify_label_cls(lbl_text):
         return 'fc-lbl-blue'
     return 'fc-lbl-slate'
 
+class FlashcardRichHtmlParser(HTMLParser):
+    """Keep the markup emitted by the Paper Editor and discard other attributes."""
+    allowed_tags = set("b strong i em u sub sup div p ol ul li span br".split())
+    blocked_tags = {"script", "style", "iframe", "object", "svg", "math", "template"}
+    allowed_classes = re.compile(
+        r"fc-(?:kw-(?:red|green|amber|purple|blue)|lbl-(?:red|green|blue|slate)|"
+        r"ctx-(?:row|tag)|badge-(?:exam|case|ans|tip)|paper-break|li(?:-body)?|"
+        r"para|sub-li|sub-mark|num-pill|dot|arrow|sec-hdr|raw-block)"
+    )
+    color = re.compile(r"#[\da-f]{3,8}|rgba?\([\d.,%\s]+\)|[a-z]{3,20}", re.I)
+    styles = {
+        "color": color,
+        "background-color": color,
+        "font-weight": re.compile(r"normal|bold|[1-9]00"),
+        "font-style": re.compile(r"normal|italic"),
+        "text-decoration": re.compile(r"none|underline"),
+        "padding": re.compile(r"(?:\d(?:\.\d+)?px|0)(?: (?:\d(?:\.\d+)?px|0)){0,3}"),
+        "border-radius": re.compile(r"\d(?:\.\d+)?px|0"),
+    }
+
+    def __init__(self):
+        super().__init__()
+        self.result = []
+        self.open_tags = []
+        self.blocked = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.blocked_tags:
+            self.blocked.append(tag)
+        if self.blocked or tag not in self.allowed_tags:
+            return
+        attributes = dict(attrs)
+        classes = [name for name in (attributes.get("class") or "").split() if self.allowed_classes.fullmatch(name)]
+        if tag == "br":
+            self.result.append('<br class="fc-paper-break">')
+            return
+        declarations = []
+        for declaration in (attributes.get("style") or "").split(";"):
+            name, _, value = declaration.partition(":")
+            name, value = name.strip().lower(), value.strip()
+            if name in self.styles and self.styles[name].fullmatch(value):
+                declarations.append(f"{name}: {value};")
+        class_attr = f' class="{escape_html(" ".join(classes))}"' if classes else ""
+        style_attr = f' style="{escape_html(" ".join(declarations))}"' if declarations else ""
+        self.result.append(f"<{tag}{class_attr}{style_attr}>")
+        self.open_tags.append(tag)
+
+    def handle_endtag(self, tag):
+        if self.blocked:
+            if tag == self.blocked[-1]:
+                self.blocked.pop()
+            return
+        if tag in self.open_tags:
+            while self.open_tags:
+                closing = self.open_tags.pop()
+                self.result.append(f"</{closing}>")
+                if closing == tag:
+                    break
+
+    def handle_data(self, data):
+        if not self.blocked:
+            self.result.append(escape_html(data))
+
+    def markup(self):
+        return ''.join(self.result) + ''.join(f"</{tag}>" for tag in reversed(self.open_tags))
+
+
 def apply_clinical_highlighting(text):
     if not text:
         return ""
 
     raw_str = str(text)
+    rich = re.match(r"^\s*\[RICH\](?:\s|$)", raw_str, flags=re.I)
+    if rich:
+        parser = FlashcardRichHtmlParser()
+        parser.feed(raw_str[rich.end():].lstrip())
+        parser.close()
+        return '<div class="fc-rich-block">' + parser.markup() + '</div>'
 
     # 0. Protect KaTeX blocks ($...$ and $$...$$) before any splitting/escaping-tag work
     katex_spans = []
@@ -607,6 +681,9 @@ def rich_text_to_html(cell):
     if not text:
         return ""
     
+    if re.match(r"^\s*\[RICH\](?:\s|$)", text, flags=re.I):
+        return apply_clinical_highlighting(text)
+
     runs = cell.get('textFormatRuns')
     if not runs:
         return apply_clinical_highlighting(text)

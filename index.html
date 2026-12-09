@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <!-- KaTeX Math Equation Engine (Local Offline PWA) -->
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
-  <link rel="stylesheet" href="assets/fe/fe-mode.css?v=21">
+  <link rel="stylesheet" href="assets/fe/fe-mode.css?v=22">
   <script src="vendor/katex/katex.min.js"></script>
   <script src="vendor/katex/auto-render.min.js"></script>
   <style>
@@ -1284,18 +1284,30 @@
     .paper-pattern-btn.strip-btn:hover {
       background: #ffe4e6; border-color: #fda4af; color: #9f1239;
     }
-    .paper-raw-btn {
-      margin-left: auto; height: 26px; padding: 2px 9px; border-radius: 999px;
-      border: 1px solid #cbd5e1; background: #ffffff; color: #475569;
-      font-size: 11px; font-weight: 700; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 4px;
-      transition: all 0.15s ease; font-family: inherit;
+    .paper-rich-input {
+      border-radius: 0 0 10px 10px; min-height: 112px; resize: vertical;
+      overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere;
     }
-    .paper-raw-btn:hover { background: #f1f5f9; border-color: #94a3b8; }
-    .paper-raw-btn.active {
-      background: #fef3c7; border-color: #f59e0b; color: #92400e;
-      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.18);
+    #peAnswerInput { min-height: 172px; }
+    .paper-rich-input:empty::before { content: attr(data-placeholder); color: #64748b; pointer-events: none; }
+    .paper-rich-input ol, .paper-rich-input ul, .fc-rich-block ol, .fc-rich-block ul { padding-inline-start: 1.65em; }
+    .paper-tool-btn:disabled { opacity: .48; cursor: default; }
+    .paper-toolbar-spacer { flex: 1 0 4px; }
+    .paper-pattern-settings {
+      width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 32px);
+      margin: auto; padding: 20px; border: 1px solid #cbd5e1; border-radius: 14px;
+      background: #fff; color: #0f172a; overflow: auto;
     }
+    .paper-pattern-settings::backdrop { background: rgba(15, 23, 42, .5); }
+    .paper-pattern-settings h3 { margin: 0 0 12px; }
+    .paper-pattern-settings fieldset { padding: 8px 12px; margin: 10px 0; border: 1px solid #cbd5e1; border-radius: 8px; }
+    .paper-pattern-settings legend { font-weight: 700; font-size: 13px; }
+    .paper-pattern-switches, #paperPatternColors { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+    .paper-pattern-rule { display: grid; grid-template-columns: 1fr minmax(90px, .55fr) auto; gap: 6px; margin: 6px 0; align-items: center; }
+    #paperPatternSample { display: block; margin-top: 4px; }
+    #paperPatternExample { white-space: pre-wrap; overflow-wrap: anywhere; margin: 6px 0 12px; }
+    .paper-pattern-settings .paper-btn-group { flex-wrap: wrap; justify-content: flex-end; }
+    .fc-rich-block { white-space: pre-wrap; overflow-wrap: anywhere; }
 
     /* Live Preview Panel in Admin Editor */
     .paper-preview-section {
@@ -2406,7 +2418,11 @@
           <button type="button" class="paper-tool-btn" style="background:#fef08a; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peQuestionInput', 'highlight', '#fef08a')" title="ไฮไลต์เหลือง">เหลือง</button>
           <button type="button" class="paper-tool-btn" style="background:#e0f2fe; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peQuestionInput', 'highlight', '#e0f2fe')" title="ไฮไลต์ฟ้า">ฟ้า</button>
           <button type="button" class="paper-tool-btn" style="background:#dcfce7; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peQuestionInput', 'highlight', '#dcfce7')" title="ไฮไลต์เขียว">เขียว</button>
-          <button type="button" class="paper-raw-btn" id="peQuestionRawBtn" onclick="togglePaperRawMode('peQuestionInput')" title="เปิด/ปิดโหมด RAW (ไม่จับ Pattern อัตโนมัติ)">Auto Pattern</button>
+          <span class="paper-toolbar-spacer"></span>
+          <button type="button" class="paper-tool-btn" id="peQuestionInputUndo" onclick="FlashcardPaper.history('peQuestionInput')" title="Ctrl+Z" disabled>↶ ย้อนกลับ</button>
+          <button type="button" class="paper-tool-btn" id="peQuestionInputRedo" onclick="FlashcardPaper.history('peQuestionInput', true)" title="Ctrl+Shift+Z" disabled>↷ ทำซ้ำ</button>
+          <button type="button" class="paper-pattern-btn split-btn" onclick="FlashcardPaper.applyAuto('peQuestionInput')">ใช้ Auto Pattern</button>
+          <button type="button" class="paper-tool-btn" onclick="FlashcardPaper.openSettings('peQuestionInput')">ตั้งค่า Auto Pattern</button>
         </div>
         <!-- Question Pattern Toolbar -->
         <div class="paper-pattern-bar">
@@ -2420,7 +2436,7 @@
           <button type="button" class="paper-pattern-btn split-btn" onclick="applyPatternFormat('peQuestionInput', 'autosplit')" title="รันตัวแยกบรรทัดอัตโนมัติ (• / 1) 2) / ;) ลงในกล่องข้อความเพื่อให้แก้ไขต่อได้">✂️ แยกบรรทัด</button>
           <button type="button" class="paper-pattern-btn strip-btn" onclick="applyPatternFormat('peQuestionInput', 'strip')" title="ล้างสัญลักษณ์ Pattern / แท็ก HTML ในข้อความที่เลือก (หรือทั้งหมด)">🧹 ล้าง Pattern</button>
         </div>
-        <textarea class="paper-textarea" id="peQuestionInput" rows="4" placeholder="พิมพ์โจทย์หรือคำถาม..." style="border-radius:0 0 10px 10px;" oninput="schedulePaperLivePreview()"></textarea>
+        <div class="paper-textarea paper-rich-input" id="peQuestionInput" contenteditable="true" role="textbox" aria-label="โจทย์" aria-multiline="true" data-placeholder="พิมพ์โจทย์หรือคำถาม..."></div>
 
         <!-- Question Image Input & Live Preview & Upload/Paste -->
         <div style="margin-top:10px;">
@@ -2485,7 +2501,11 @@
           <button type="button" class="paper-tool-btn" style="background:#fef08a; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peAnswerInput', 'highlight', '#fef08a')" title="ไฮไลต์เหลือง">เหลือง</button>
           <button type="button" class="paper-tool-btn" style="background:#e0f2fe; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peAnswerInput', 'highlight', '#e0f2fe')" title="ไฮไลต์ฟ้า">ฟ้า</button>
           <button type="button" class="paper-tool-btn" style="background:#dcfce7; font-size:11px; padding:2px 6px;" onclick="applyTextFormat('peAnswerInput', 'highlight', '#dcfce7')" title="ไฮไลต์เขียว">เขียว</button>
-          <button type="button" class="paper-raw-btn" id="peAnswerRawBtn" onclick="togglePaperRawMode('peAnswerInput')" title="เปิด/ปิดโหมด RAW (ไม่จับ Pattern อัตโนมัติ)">Auto Pattern</button>
+          <span class="paper-toolbar-spacer"></span>
+          <button type="button" class="paper-tool-btn" id="peAnswerInputUndo" onclick="FlashcardPaper.history('peAnswerInput')" title="Ctrl+Z" disabled>↶ ย้อนกลับ</button>
+          <button type="button" class="paper-tool-btn" id="peAnswerInputRedo" onclick="FlashcardPaper.history('peAnswerInput', true)" title="Ctrl+Shift+Z" disabled>↷ ทำซ้ำ</button>
+          <button type="button" class="paper-pattern-btn split-btn" onclick="FlashcardPaper.applyAuto('peAnswerInput')">ใช้ Auto Pattern</button>
+          <button type="button" class="paper-tool-btn" onclick="FlashcardPaper.openSettings('peAnswerInput')">ตั้งค่า Auto Pattern</button>
         </div>
         <!-- Answer Pattern Toolbar -->
         <div class="paper-pattern-bar">
@@ -2499,7 +2519,7 @@
           <button type="button" class="paper-pattern-btn split-btn" onclick="applyPatternFormat('peAnswerInput', 'autosplit')" title="รันตัวแยกบรรทัดอัตโนมัติ (• / 1) 2) / ;) ลงในกล่องข้อความเพื่อให้แก้ไขต่อได้">✂️ แยกบรรทัด</button>
           <button type="button" class="paper-pattern-btn strip-btn" onclick="applyPatternFormat('peAnswerInput', 'strip')" title="ล้างสัญลักษณ์ Pattern / แท็ก HTML ในข้อความที่เลือก (หรือทั้งหมด)">🧹 ล้าง Pattern</button>
         </div>
-        <textarea class="paper-textarea" id="peAnswerInput" rows="7" placeholder="พิมพ์เฉลยและคำอธิบาย..." style="border-radius:0 0 10px 10px;" oninput="schedulePaperLivePreview()"></textarea>
+        <div class="paper-textarea paper-rich-input" id="peAnswerInput" contenteditable="true" role="textbox" aria-label="เฉลย" aria-multiline="true" data-placeholder="พิมพ์เฉลยและคำอธิบาย..."></div>
 
         <!-- Answer Image Input & Live Preview & Upload/Paste -->
         <div style="margin-top:10px;">
@@ -2533,14 +2553,14 @@
       <!-- ②.5 LIVE RENDER PREVIEW (แสดงผลจริงตาม Pattern + KaTeX) -->
       <div class="paper-preview-section" id="peLivePreviewSection">
         <div class="paper-preview-head">
-          <span style="font-size:12.5px; font-weight:800; color:#0f172a;">👁️ พรีวิวการแสดงผลจริงบนการ์ด (Live Pattern + KaTeX)</span>
-          <span id="pePreviewStatusBadge" style="font-size:11px; font-weight:700; color:#0369a1; background:#e0f2fe; padding:2px 9px; border-radius:999px;">Auto Pattern Active</span>
+          <span style="font-size:12.5px; font-weight:800; color:#0f172a;">👁️ ตัวอย่างการ์ดและสมการ</span>
+
         </div>
         <div class="paper-preview-grid">
           <div class="paper-preview-pane">
             <div class="paper-preview-pane-title">
               <span>ด้านหน้า (โจทย์)</span>
-              <span id="pePreviewQModeTag" style="font-size:10px; color:#64748b;">Auto</span>
+
             </div>
             <div class="paper-preview-body" id="pePreviewQuestion">-</div>
             <img class="paper-preview-img" id="pePreviewQuestionImg" src="" alt="พรีวิวรูปโจทย์">
@@ -2548,7 +2568,7 @@
           <div class="paper-preview-pane">
             <div class="paper-preview-pane-title">
               <span>ด้านหลัง (เฉลย)</span>
-              <span id="pePreviewAModeTag" style="font-size:10px; color:#64748b;">Auto</span>
+
             </div>
             <div class="paper-preview-body" id="pePreviewAnswer">-</div>
             <img class="paper-preview-img" id="pePreviewAnswerImg" src="" alt="พรีวิวรูปเฉลย">
@@ -2604,6 +2624,35 @@
       </div>
     </div>
   </div>
+
+  <dialog id="paperPatternSettings" class="paper-pattern-settings" aria-labelledby="paperPatternTitle" oninput="FlashcardPaper.previewSettings()">
+    <h3 id="paperPatternTitle">ตั้งค่า Auto Pattern</h3>
+    <div class="paper-pattern-switches">
+      <label><input id="paperPatternStructure" type="checkbox"> แยกรายการและจัดลูกศร</label>
+      <label><input id="paperPatternKeywords" type="checkbox"> ลงสีคำอัตโนมัติ</label>
+    </div>
+    <fieldset>
+      <legend>กลุ่มสีเริ่มต้น</legend>
+      <div id="paperPatternColors"></div>
+      <details style="margin-top:8px;">
+        <summary>ดูรายการคำที่ระบบมีอยู่</summary>
+        <dl id="paperPatternDefaultWords"></dl>
+      </details>
+    </fieldset>
+    <fieldset>
+      <legend>กำหนดสีรายคำหรือวลี</legend>
+      <button type="button" class="paper-tool-btn" onclick="FlashcardPaper.addRule().focus()">+ เพิ่มคำหรือวลี</button>
+      <div id="paperPatternRules"></div>
+    </fieldset>
+    <label for="paperPatternSample">ลองพิมพ์เพื่อดูผล</label>
+    <textarea class="paper-textarea" id="paperPatternSample" rows="2">1) First-line: Amoxicillin • MRSA • G6PD</textarea>
+    <div class="paper-preview-body" id="paperPatternExample" aria-live="polite"></div>
+    <div class="paper-btn-group">
+      <button type="button" class="paper-btn-cancel" onclick="this.closest('dialog').close()">ยกเลิก</button>
+      <button type="button" class="paper-btn-cancel" onclick="FlashcardPaper.saveSettings(false)">บันทึกค่าตั้งต้น</button>
+      <button type="button" class="paper-btn-save" onclick="FlashcardPaper.saveSettings(true)">บันทึกและใช้กับช่องนี้</button>
+    </div>
+  </dialog>
 
   <div class="lightbox-overlay" id="imgLightboxModal" onclick="closeImgLightbox()">
     <img class="lightbox-img" id="lightboxImg" src="" alt="ขยายรูปภาพ" onclick="event.stopPropagation()">
@@ -2680,8 +2729,8 @@ function saveLocalUsers(users) {
   try { localStorage.setItem(USERS_STORAGE_KEY, JSON.stringify(users)); } catch(e) {}
 }
 
-function splitInlineListsSafe(s) {
-  s = s.replace(/\\n/g, '\n');
+function splitInlineListsSafe(s, convertEscapedBreaks = true) {
+  if (convertEscapedBreaks) s = s.replace(/\\n/g, '\n');
   s = s.replace(/[ \t]+•[ \t]+/g, '\n• ');
   var out = [];
   var depth = 0;
@@ -2722,9 +2771,87 @@ function splitInlineListsSafe(s) {
   return out.join('');
 }
 
+function flashcardKeywordGroups() {
+  const regGreen = [
+    'Drug of Choice', 'First-line DOC', 'First-line', '1st-line', 'DOC', 'Gold standard',
+    'ยาขนานแรก', 'ยาทางเลือกอันดับ 1', 'ยาทางเลือกแรก', 'ยาหลัก', 'สูตรมาตรฐาน', 'ปลอดภัยที่สุด', 'ลดอัตราการตาย',
+    'BPaLM Regimen', 'BPaLM', 'BPaL Regimen', 'BPaL', '2HRZE / 4HR', '2HRZE', '4HR', '6 R-Z-E-Lfx',
+    'Empirical therapy', 'Empiric therapy', 'Empiric DOC'
+  ];
+  const regRed = [
+    'Black Box Warning', 'FDA Boxed Warning', 'QTc prolongation', 'QT Prolongation', 'QTc > 500 ms',
+    'Torsades de Pointes', 'TdP', 'Serotonin syndrome', 'Neuroleptic Malignant Syndrome',
+    'TB-DILI', 'DILI', 'ตับอักเสบรุนแรง', 'ตับวาย', 'SJS/TEN', 'DRESS', 'AGEP', 'Anaphylaxis',
+    'Myelosuppression', 'Agranulocytosis', 'กดไขกระดูก', 'Aplastic anemia', 'Thrombocytopenia',
+    'เกล็ดเลือดต่ำ', 'เม็ดเลือดขาวต่ำ', 'Optic Neuropathy', 'ตาบอดสีแดง-เขียว',
+    'Peripheral Neuropathy', 'ปลายประสาทอักเสบ', 'Ototoxicity', 'พิษต่อหู',
+    'Nephrotoxicity', 'Hepatotoxicity', 'Hemorrhagic cystitis', 'Lactic acidosis',
+    'พิษต่อไต', 'ไตวายเฉียบพลัน', 'Red Man Syndrome', 'Hyperkalemia', 'Hypocalcemia',
+    'Hypothyroidism', 'ภาวะไทรอยด์ทำงานต่ำ', 'Psychosis', 'อาการทางจิตเวช',
+    'Suicidal ideation', 'Seizure', 'ชัก', 'Teratogenic', 'Teratogen',
+    'ห้ามใช้เด็ดขาด', 'ข้อห้ามใช้เด็ดขาด', 'ข้อห้ามใช้', 'Contraindicated',
+    'ห้ามใช้', 'หลีกเลี่ยงเด็ดขาด', 'อันตราย', 'Dead Zone', 'ถึงชีวิต'
+  ];
+  const regAmber = [
+    'Modified Duke Criteria', 'Duke Criteria', 'Definite IE', 'Possible IE',
+    'Major criteria', 'Minor criteria', 'Major Criteria', 'Minor Criteria',
+    'CURB-65 >= 2', 'CURB-65 >= 3', 'CURB-65', 'CURB65', 'PEDIS Grade',
+    'CHA2DS2-VASc', 'SOFA score', 'CrCl < 30 mL/min', 'CrCl < 50 mL/min',
+    'CrCl < 30', 'CrCl < 50', 'eGFR < 30', 'eGFR < 20', 'ALT > 3x ULN', 'ALT > 5x ULN',
+    'GeneXpert MTB/RIF', 'GeneXpert', 'Line Probe Assay', 'LPA', 'Beers Criteria'
+  ];
+  const regPurple = [
+    'Streptococcus pneumoniae', 'S. pneumoniae', 'Streptococcus pyogenes', 'S. pyogenes',
+    'Staphylococcus aureus', 'S. aureus', 'MSSA', 'MRSA', 'VISA', 'VRSA',
+    'Enterococcus faecalis', 'E. faecalis', 'Enterococcus faecium', 'E. faecium', 'VRE',
+    'Pseudomonas aeruginosa', 'P. aeruginosa', 'Acinetobacter baumannii', 'A. baumannii',
+    'Klebsiella pneumoniae', 'K. pneumoniae', 'Escherichia coli', 'E. coli',
+    'Neisseria meningitidis', 'N. meningitidis', 'Neisseria gonorrhoeae', 'N. gonorrhoeae',
+    'Listeria monocytogenes', 'L. monocytogenes', 'Haemophilus influenzae', 'H. influenzae',
+    'Mycobacterium tuberculosis', 'M. tuberculosis', 'Helicobacter pylori', 'H. pylori',
+    'Clostridioides difficile', 'C. difficile', 'MDR-TB', 'Pre-XDR-TB', 'XDR-TB', 'RR-TB',
+    'ESBL', 'AmpC', 'CRE', 'CRAB', 'CRPA', 'mecA', 'PBP2a', 'PBP', 'vanA', 'vanB',
+    'HLA-B*15:02', 'HLA-B*58:01', 'HLA-B*57:01', 'HLA-B27',
+    'CYP2C19', 'CYP2D6', 'CYP3A4', 'CYP1A2', 'CYP2C9', 'UGT1A1', 'TPMT', 'NUDT15', 'G6PD', 'DPYD', 'BRCA1/2'
+  ];
+  const regBlue = [
+    'Penicillin G', 'Penicillin V', 'Penicillin', 'Ampicillin', 'Amoxicillin-Clavulanate', 'Amoxicillin/Clavulanate',
+    'Amoxicillin', 'Augmentin', 'Cloxacillin', 'Oxacillin', 'Nafcillin', 'Dicloxacillin',
+    'Cefazolin', 'Cephalexin', 'Cefalexin', 'Ceftriaxone', 'Ceftazidime/Avibactam',
+    'Ceftazidime', 'Cefepime', 'Ceftaroline', 'Meropenem', 'Imipenem', 'Ertapenem', 'Doripenem',
+    'Piperacillin/Tazobactam', 'Piperacillin-Tazobactam', 'Piperacillin', 'Tazobactam', 'Sulbactam', 'Clavulanate',
+    'Vancomycin', 'Daptomycin', 'Linezolid', 'Colistin', 'Polymyxin B', 'Fosfomycin',
+    'Gentamicin', 'Amikacin', 'Tobramycin', 'Ciprofloxacin', 'Levofloxacin', 'Moxifloxacin',
+    'Azithromycin', 'Clarithromycin', 'Erythromycin', 'Doxycycline', 'Minocycline', 'Tigecycline',
+    'TMP/SMX', 'TMP-SMX', 'Metronidazole', 'Clindamycin', 'Rifampin', 'Rifampicin', 'Isoniazid',
+    'Pyrazinamide', 'Ethambutol', 'Bedaquiline', 'Pretomanid', 'Delamanid', 'Pyridoxine',
+    'Levothyroxine', 'Dexamethasone', 'Remdesivir', 'Paxlovid', 'Favipiravir',
+    'ACEi', 'ARB', 'ARBs', 'ARNI', 'SGLT2i', 'GLP-1 RA', 'Metformin', 'Warfarin', 'DOACs',
+    'Apixaban', 'Rivaroxaban', 'Dabigatran', 'Spironolactone', 'Finerenone', 'Amiodarone', 'Digoxin',
+    'Clopidogrel', 'Aspirin', 'Atorvastatin', 'Rosuvastatin', 'Simvastatin',
+    'Omeprazole', 'Esomeprazole', 'Lithium', 'Clozapine', 'Fluoxetine', 'Sertraline',
+    'Phenytoin', 'Valproate', 'Carbamazepine', 'Oxcarbazepine', 'Levetiracetam', 'Lamotrigine',
+    'Levodopa', 'Methotrexate', 'Allopurinol', 'Febuxostat', 'Colchicine',
+    'Tacrolimus', 'Cyclosporine', 'Rituximab', 'Prednisolone', 'Epinephrine',
+    'Budesonide', 'Formoterol', 'Isotretinoin', 'Olaparib', 'Osimertinib', 'Trastuzumab', 'Mesna'
+  ];
+
+  return [
+    { cls: 'fc-kw-green', list: regGreen },
+    { cls: 'fc-kw-red', list: regRed },
+    { cls: 'fc-kw-amber', list: regAmber },
+    { cls: 'fc-kw-purple', list: regPurple },
+    { cls: 'fc-kw-blue', list: regBlue }
+  ];
+}
+
 function formatPlainTextToHtml(text) {
   if (!text) return '';
   var rawStr = String(text);
+  if (/^\s*\[RICH\](?:\s|$)/i.test(rawStr)) {
+    const markup = rawStr.replace(/^\s*\[RICH\]\s*/i, '');
+    return '<div class="fc-rich-block">' + FlashcardPaper.cleanHtml(markup) + '</div>';
+  }
   var katexSpans = [];
   var safeInlineTags = [];
   var escHtml = function(v) {
@@ -2786,70 +2913,6 @@ function formatPlainTextToHtml(text) {
 
   escaped = splitInlineListsSafe(escaped);
 
-  var regGreen = [
-    'Drug of Choice', 'First-line DOC', 'First-line', '1st-line', 'DOC', 'Gold standard',
-    'ยาขนานแรก', 'ยาทางเลือกอันดับ 1', 'ยาทางเลือกแรก', 'ยาหลัก', 'สูตรมาตรฐาน', 'ปลอดภัยที่สุด', 'ลดอัตราการตาย',
-    'BPaLM Regimen', 'BPaLM', 'BPaL Regimen', 'BPaL', '2HRZE / 4HR', '2HRZE', '4HR', '6 R-Z-E-Lfx',
-    'Empirical therapy', 'Empiric therapy', 'Empiric DOC'
-  ];
-  var regRed = [
-    'Black Box Warning', 'FDA Boxed Warning', 'QTc prolongation', 'QT Prolongation', 'QTc > 500 ms',
-    'Torsades de Pointes', 'TdP', 'Serotonin syndrome', 'Neuroleptic Malignant Syndrome',
-    'TB-DILI', 'DILI', 'ตับอักเสบรุนแรง', 'ตับวาย', 'SJS/TEN', 'DRESS', 'AGEP', 'Anaphylaxis',
-    'Myelosuppression', 'Agranulocytosis', 'กดไขกระดูก', 'Aplastic anemia', 'Thrombocytopenia',
-    'เกล็ดเลือดต่ำ', 'เม็ดเลือดขาวต่ำ', 'Optic Neuropathy', 'ตาบอดสีแดง-เขียว',
-    'Peripheral Neuropathy', 'ปลายประสาทอักเสบ', 'Ototoxicity', 'พิษต่อหู',
-    'Nephrotoxicity', 'Hepatotoxicity', 'Hemorrhagic cystitis', 'Lactic acidosis',
-    'พิษต่อไต', 'ไตวายเฉียบพลัน', 'Red Man Syndrome', 'Hyperkalemia', 'Hypocalcemia',
-    'Hypothyroidism', 'ภาวะไทรอยด์ทำงานต่ำ', 'Psychosis', 'อาการทางจิตเวช',
-    'Suicidal ideation', 'Seizure', 'ชัก', 'Teratogenic', 'Teratogen',
-    'ห้ามใช้เด็ดขาด', 'ข้อห้ามใช้เด็ดขาด', 'ข้อห้ามใช้', 'Contraindicated',
-    'ห้ามใช้', 'หลีกเลี่ยงเด็ดขาด', 'อันตราย', 'Dead Zone', 'ถึงชีวิต'
-  ];
-  var regAmber = [
-    'Modified Duke Criteria', 'Duke Criteria', 'Definite IE', 'Possible IE',
-    'Major criteria', 'Minor criteria', 'Major Criteria', 'Minor Criteria',
-    'CURB-65 >= 2', 'CURB-65 >= 3', 'CURB-65', 'CURB65', 'PEDIS Grade',
-    'CHA2DS2-VASc', 'SOFA score', 'CrCl < 30 mL/min', 'CrCl < 50 mL/min',
-    'CrCl < 30', 'CrCl < 50', 'eGFR < 30', 'eGFR < 20', 'ALT > 3x ULN', 'ALT > 5x ULN',
-    'GeneXpert MTB/RIF', 'GeneXpert', 'Line Probe Assay', 'LPA', 'Beers Criteria'
-  ];
-  var regPurple = [
-    'Streptococcus pneumoniae', 'S. pneumoniae', 'Streptococcus pyogenes', 'S. pyogenes',
-    'Staphylococcus aureus', 'S. aureus', 'MSSA', 'MRSA', 'VISA', 'VRSA',
-    'Enterococcus faecalis', 'E. faecalis', 'Enterococcus faecium', 'E. faecium', 'VRE',
-    'Pseudomonas aeruginosa', 'P. aeruginosa', 'Acinetobacter baumannii', 'A. baumannii',
-    'Klebsiella pneumoniae', 'K. pneumoniae', 'Escherichia coli', 'E. coli',
-    'Neisseria meningitidis', 'N. meningitidis', 'Neisseria gonorrhoeae', 'N. gonorrhoeae',
-    'Listeria monocytogenes', 'L. monocytogenes', 'Haemophilus influenzae', 'H. influenzae',
-    'Mycobacterium tuberculosis', 'M. tuberculosis', 'Helicobacter pylori', 'H. pylori',
-    'Clostridioides difficile', 'C. difficile', 'MDR-TB', 'Pre-XDR-TB', 'XDR-TB', 'RR-TB',
-    'ESBL', 'AmpC', 'CRE', 'CRAB', 'CRPA', 'mecA', 'PBP2a', 'PBP', 'vanA', 'vanB',
-    'HLA-B*15:02', 'HLA-B*58:01', 'HLA-B*57:01', 'HLA-B27',
-    'CYP2C19', 'CYP2D6', 'CYP3A4', 'CYP1A2', 'CYP2C9', 'UGT1A1', 'TPMT', 'NUDT15', 'G6PD', 'DPYD', 'BRCA1/2'
-  ];
-  var regBlue = [
-    'Penicillin G', 'Penicillin V', 'Penicillin', 'Ampicillin', 'Amoxicillin-Clavulanate', 'Amoxicillin/Clavulanate',
-    'Amoxicillin', 'Augmentin', 'Cloxacillin', 'Oxacillin', 'Nafcillin', 'Dicloxacillin',
-    'Cefazolin', 'Cephalexin', 'Cefalexin', 'Ceftriaxone', 'Ceftazidime/Avibactam',
-    'Ceftazidime', 'Cefepime', 'Ceftaroline', 'Meropenem', 'Imipenem', 'Ertapenem', 'Doripenem',
-    'Piperacillin/Tazobactam', 'Piperacillin-Tazobactam', 'Piperacillin', 'Tazobactam', 'Sulbactam', 'Clavulanate',
-    'Vancomycin', 'Daptomycin', 'Linezolid', 'Colistin', 'Polymyxin B', 'Fosfomycin',
-    'Gentamicin', 'Amikacin', 'Tobramycin', 'Ciprofloxacin', 'Levofloxacin', 'Moxifloxacin',
-    'Azithromycin', 'Clarithromycin', 'Erythromycin', 'Doxycycline', 'Minocycline', 'Tigecycline',
-    'TMP/SMX', 'TMP-SMX', 'Metronidazole', 'Clindamycin', 'Rifampin', 'Rifampicin', 'Isoniazid',
-    'Pyrazinamide', 'Ethambutol', 'Bedaquiline', 'Pretomanid', 'Delamanid', 'Pyridoxine',
-    'Levothyroxine', 'Dexamethasone', 'Remdesivir', 'Paxlovid', 'Favipiravir',
-    'ACEi', 'ARB', 'ARBs', 'ARNI', 'SGLT2i', 'GLP-1 RA', 'Metformin', 'Warfarin', 'DOACs',
-    'Apixaban', 'Rivaroxaban', 'Dabigatran', 'Spironolactone', 'Finerenone', 'Amiodarone', 'Digoxin',
-    'Clopidogrel', 'Aspirin', 'Atorvastatin', 'Rosuvastatin', 'Simvastatin',
-    'Omeprazole', 'Esomeprazole', 'Lithium', 'Clozapine', 'Fluoxetine', 'Sertraline',
-    'Phenytoin', 'Valproate', 'Carbamazepine', 'Oxcarbazepine', 'Levetiracetam', 'Lamotrigine',
-    'Levodopa', 'Methotrexate', 'Allopurinol', 'Febuxostat', 'Colchicine',
-    'Tacrolimus', 'Cyclosporine', 'Rituximab', 'Prednisolone', 'Epinephrine',
-    'Budesonide', 'Formoterol', 'Isotretinoin', 'Olaparib', 'Osimertinib', 'Trastuzumab', 'Mesna'
-  ];
-
   var tagMasks = {};
   var currentText = escaped.replace(/<[^>]+>/g, function(m) {
     var k = '___HTMLTAG_' + Object.keys(tagMasks).length + '___';
@@ -2857,13 +2920,7 @@ function formatPlainTextToHtml(text) {
     return k;
   });
 
-  var groups = [
-    { cls: 'fc-kw-green', list: regGreen },
-    { cls: 'fc-kw-red', list: regRed },
-    { cls: 'fc-kw-amber', list: regAmber },
-    { cls: 'fc-kw-purple', list: regPurple },
-    { cls: 'fc-kw-blue', list: regBlue }
-  ];
+  const groups = flashcardKeywordGroups();
   var placeholders = {};
   var count = 0;
   groups.forEach(function(g) {
@@ -3531,7 +3588,7 @@ window.google.script.run = (function() {
     if (!htmlText) return '';
     let s = String(htmlText);
     // Repair common OCR/entity slips outside HTML tags
-    s = s.replace(/\$it;/gi, '<').replace(/\$lt;/gi, '<').replace(/\$gt;/gi, '>');
+    s = s.replace(/\$it;/gi, '&lt;').replace(/\$lt;/gi, '&lt;').replace(/\$gt;/gi, '&gt;');
     s = s.replace(/\/sqrt(?=[(\[{a-zA-Z0-9\s])/g, '\\sqrt');
     // Auto-convert sqrt((...) / denom) into KaTeX \sqrt{\frac{...}{...}}
     s = s.replace(/sqrt\s*\(\s*([^/]+?)\s*\/\s*(\d+)\s*\)/gi, function(match, inner, denom) {
@@ -4084,6 +4141,7 @@ window.google.script.run = (function() {
 
   // ─── LOBBY ───
   function showLobby() {
+    if (isRandomMode) exitRandomMode(false);
     currentAppMode = 'lobby';
     isReviewFinished = false;
     document.getElementById('lobbyView').style.display  = 'flex';
@@ -5156,10 +5214,10 @@ window.google.script.run = (function() {
       itemInput.value = isNaN(n) ? '' : String(n + 1);
     }
 
-    document.getElementById('peQuestionInput').value = '';
+    FlashcardPaper.load('peQuestionInput');
     document.getElementById('peQuestionImgInput').value = '';
     updatePaperImagePreview('question');
-    document.getElementById('peAnswerInput').value = '';
+    FlashcardPaper.load('peAnswerInput');
     document.getElementById('peAnswerImgInput').value = '';
     updatePaperImagePreview('answer');
 
@@ -5188,8 +5246,6 @@ window.google.script.run = (function() {
       const paperSheet = modal.querySelector('.exam-paper-sheet');
       if (paperSheet) paperSheet.scrollTop = 0;
     }
-    syncPaperRawButtonState('peQuestionInput');
-    syncPaperRawButtonState('peAnswerInput');
     updatePaperLivePreview();
   }
 
@@ -5629,32 +5685,41 @@ window.google.script.run = (function() {
     return pool;
   }
 
+  let randomRequestId = 0;
   function runRandomSampling(config) {
     if (!config || !config.selections || !config.selections.length) return;
     const { selections, count, selectedSubCount } = config;
 
-    document.getElementById('questionText').innerHTML = 'กำลังสุ่มชุดข้อสอบ...';
-    document.getElementById('lobbyView').style.display  = 'none';
-    document.getElementById('studyView').style.display  = 'flex';
+    const requestId = ++randomRequestId;
+    const modeIsActive = () => isRandomMode && currentAppMode === 'study' && requestId === randomRequestId;
+    document.getElementById('lobbyView').style.display = 'none';
+    document.getElementById('studyView').style.display = 'flex';
     document.getElementById('browseView').style.display = 'none';
     currentAppMode = 'study';
+    isRandomMode = true;
     isReviewFinished = false;
+    currentCategory = null;
     currentSubTopic = null;
-
+    studyMethod = 'standard';
+    updateStudyMethodUI();
     document.getElementById('subtopicSelectorRow').style.display = 'none';
+    document.getElementById('randomBanner').style.display = 'flex';
+    document.getElementById('randomBannerText').textContent = 'กำลังสุ่มโจทย์…';
+    document.getElementById('studyDeckName').textContent = 'สุ่มโจทย์';
+    document.getElementById('studyDeckSub').textContent = '';
+    allCards = [];
+    applyFilter('all', true);
+    document.getElementById('questionText').textContent = 'กำลังสุ่มชุดข้อสอบ…';
 
     function handleRandomCards(cards) {
-      if (!cards || !cards.length) {
-        document.getElementById('questionText').innerHTML = '<span style="color:var(--unsure)">ไม่พบการ์ดในหัวข้อย่อยที่เลือก</span>';
+      if (!modeIsActive()) return;
+      const balanced = cards?.length ? sampleStratifiedFair(cards, count, selections) : [];
+      if (!balanced.length) {
+        document.getElementById('randomBannerText').textContent = 'สุ่มโจทย์';
+        document.getElementById('questionText').textContent = 'ไม่พบการ์ดในหัวข้อย่อยที่เลือก';
         return;
       }
-
-      const balanced = sampleStratifiedFair(cards, count, selections);
       allCards = balanced;
-      isRandomMode = true;
-      currentCategory = null;
-      studyMethod = 'standard';
-      updateStudyMethodUI();
 
       const numGroups = selections.length;
       document.getElementById('studyDeckName').textContent = `สุ่มโจทย์ ${allCards.length} ข้อ`;
@@ -5678,14 +5743,14 @@ window.google.script.run = (function() {
       if (window.google && google.script && google.script.run && typeof google.script.run.getFlashcardsMulti === 'function') {
         google.script.run
           .withSuccessHandler(handleRandomCards)
-          .withFailureHandler(err => onCardLoadError(err))
+          .withFailureHandler(() => handleRandomCards([]))
           .getFlashcardsMulti(selections, count);
       } else {
         handleRandomCards([]);
       }
     } catch (err) {
       console.error('Random study error:', err);
-      onCardLoadError(err);
+      handleRandomCards([]);
     }
   }
 
@@ -5743,6 +5808,7 @@ window.google.script.run = (function() {
   }
 
   function exitRandomMode(goHome = true) {
+    randomRequestId++;
     isRandomMode = false;
     document.getElementById('randomBanner').style.display = 'none';
     document.getElementById('subtopicSelectorRow').style.display = 'flex';
@@ -6544,14 +6610,12 @@ window.google.script.run = (function() {
     const itemInput = document.getElementById('peItemNoInput');
     if (itemInput) itemInput.value = '';
 
-    const qInput = document.getElementById('peQuestionInput');
-    if (qInput) qInput.value = '';
+    FlashcardPaper.load('peQuestionInput');
     const qImgInput = document.getElementById('peQuestionImgInput');
     if (qImgInput) qImgInput.value = '';
     updatePaperImagePreview('question');
 
-    const aInput = document.getElementById('peAnswerInput');
-    if (aInput) aInput.value = '';
+    FlashcardPaper.load('peAnswerInput');
     const aImgInput = document.getElementById('peAnswerImgInput');
     if (aImgInput) aImgInput.value = '';
     updatePaperImagePreview('answer');
@@ -6589,8 +6653,6 @@ window.google.script.run = (function() {
       const paperSheet = modal.querySelector('.exam-paper-sheet');
       if (paperSheet) paperSheet.scrollTop = 0;
     }
-    syncPaperRawButtonState('peQuestionInput');
-    syncPaperRawButtonState('peAnswerInput');
     updatePaperLivePreview();
   }
 
@@ -6652,15 +6714,13 @@ window.google.script.run = (function() {
       if (itemInput) itemInput.value = card.itemNo || '';
 
       // Convert compiled .fc-* HTML back into clean editable plain-text pattern markers
-      const qInput = document.getElementById('peQuestionInput');
-      if (qInput) qInput.value = htmlToEditablePlainText(card.question);
+      FlashcardPaper.load('peQuestionInput', card.question);
       const qImgInput = document.getElementById('peQuestionImgInput');
       if (qImgInput) qImgInput.value = card.questionImage || '';
       updatePaperImagePreview('question');
 
       // Answer & Media
-      const aInput = document.getElementById('peAnswerInput');
-      if (aInput) aInput.value = htmlToEditablePlainText(card.answer);
+      FlashcardPaper.load('peAnswerInput', card.answer);
       const aImgInput = document.getElementById('peAnswerImgInput');
       if (aImgInput) aImgInput.value = card.answerImage || '';
       updatePaperImagePreview('answer');
@@ -6699,8 +6759,6 @@ window.google.script.run = (function() {
         const paperSheet = modal.querySelector('.exam-paper-sheet');
         if (paperSheet) paperSheet.scrollTop = 0;
       }
-      syncPaperRawButtonState('peQuestionInput');
-      syncPaperRawButtonState('peAnswerInput');
       updatePaperLivePreview();
     } catch (err) {
       console.error('Error opening paper editor modal:', err);
@@ -6730,7 +6788,7 @@ window.google.script.run = (function() {
       return;
     }
 
-    const qPreview = (document.getElementById('peQuestionInput')?.value || card?.question || '').substring(0, 80);
+    const qPreview = (document.getElementById('peQuestionInput')?.textContent || card?.question || '').substring(0, 80);
     const confirmMsg = `❗ ยืนยันการลบ Flashcard นี้ออกจาก Google Sheet ใช่หรือไม่?\n\nรหัส: ${cardId}\nโจทย์: "${qPreview}..."\n\n(ระบบจะบันทึก Snapshot ไว้ใน Log_Card_Edits เพื่อความปลอดภัย)`;
     if (!confirm(confirmMsg)) return;
 
@@ -6816,354 +6874,19 @@ window.google.script.run = (function() {
   }
 
   // ─── HTML <-> EDITABLE PATTERN PLAIN TEXT ENGINE & LIVE PREVIEW ───
-  function htmlToEditablePlainText(html) {
-    if (!html) return '';
-    const rawStr = String(html);
-    if (!rawStr.includes('<')) {
-      return rawStr
-        .replace(/&lt;/g, '<')
-        .replace(/&gt;/g, '>')
-        .replace(/&amp;/g, '&')
-        .replace(/&quot;/g, '"')
-        .replace(/&#039;/g, "'")
-        .replace(/\*\*/g, '')
-        .trim();
-    }
-
-    const tmp = document.createElement('div');
-    tmp.innerHTML = rawStr;
-
-    const serializeChildren = (parent, insideAutoHl) => {
-      let buf = '';
-      parent.childNodes.forEach(ch => {
-        buf += serializeNode(ch, insideAutoHl);
-      });
-      return buf;
-    };
-
-    const serializeNode = (node, insideAutoHl) => {
-      if (node.nodeType === 3) return node.nodeValue || '';
-      if (node.nodeType !== 1) return '';
-
-      const tag = node.tagName.toUpperCase();
-      const cls = typeof node.className === 'string' ? node.className : '';
-
-      if (tag === 'BR') return '\n';
-
-      if (node.classList.contains('fc-raw-block')) {
-        const inner = serializeChildren(node, false).replace(/\r?\n/g, '\n').trim();
-        return inner ? `[RAW]\n${inner}` : '[RAW]';
-      }
-      if (node.classList.contains('fc-ctx-row')) {
-        const tags = Array.from(node.querySelectorAll('.fc-ctx-tag'))
-          .map(el => '[' + el.textContent.trim() + ']')
-          .filter(Boolean);
-        return tags.length ? tags.join(' ') + '\n' : '';
-      }
-      if (node.classList.contains('fc-ctx-tag')) {
-        return '[' + node.textContent.trim() + ']';
-      }
-      if (node.classList.contains('fc-badge-exam')) return '▶ [ข้อสอบจริง / Real Exam]:\n';
-      if (node.classList.contains('fc-badge-case')) return '▶ [Clinical Case Scenario]:\n';
-      if (node.classList.contains('fc-badge-ans')) return '▶ [เฉลย]:\n';
-      if (node.classList.contains('fc-badge-tip')) return '💡 [คำอธิบายและจุดเน้นข้อสอบ]:\n';
-      if (node.classList.contains('fc-sec-hdr')) return node.textContent.trim() + '\n';
-      if (node.classList.contains('fc-arrow')) return '->';
-
-      if (node.classList.contains('fc-li')) {
-        let numPill = null;
-        let dotEl = null;
-        let bodyEl = null;
-        Array.from(node.children).forEach(ch => {
-          if (ch.classList.contains('fc-num-pill')) numPill = ch;
-          else if (ch.classList.contains('fc-dot')) dotEl = ch;
-          else if (ch.classList.contains('fc-li-body')) bodyEl = ch;
-        });
-        const bodyTxt = (bodyEl ? serializeChildren(bodyEl, false) : serializeChildren(node, false)).trim();
-        if (numPill) {
-          const pt = numPill.textContent.trim();
-          const pref = /^[ก-ง]\.?$/.test(pt) ? (pt.endsWith('.') ? pt + ' ' : pt + '. ') : (pt + ') ');
-          return pref + bodyTxt + '\n';
-        }
-        if (dotEl) return '• ' + bodyTxt + '\n';
-        return bodyTxt + '\n';
-      }
-
-      if (node.classList.contains('fc-sub-li')) {
-        let bodyEl = null;
-        Array.from(node.children).forEach(ch => {
-          if (ch.classList.contains('fc-li-body')) bodyEl = ch;
-        });
-        const bodyTxt = (bodyEl ? serializeChildren(bodyEl, false) : serializeChildren(node, false).replace(/^↳\s*/, '')).trim();
-        return '  ↳ ' + bodyTxt + '\n';
-      }
-
-      if (node.classList.contains('fc-para')) {
-        return serializeChildren(node, false).trim() + '\n';
-      }
-
-      if (/\bfc-(kw|lbl)-/.test(cls)) {
-        return serializeChildren(node, true);
-      }
-
-      if (!insideAutoHl && (tag === 'B' || tag === 'I' || tag === 'U')) {
-        const ltag = tag.toLowerCase();
-        return `<${ltag}>${serializeChildren(node, false)}</${ltag}>`;
-      }
-      if (!insideAutoHl && tag === 'SPAN' && node.getAttribute('style') && !cls) {
-        return `<span style="${node.getAttribute('style')}">${serializeChildren(node, false)}</span>`;
-      }
-
-      if (tag === 'DIV' || tag === 'P') {
-        const inner = serializeChildren(node, insideAutoHl).trim();
-        return inner ? inner + '\n' : '';
-      }
-
-      return serializeChildren(node, insideAutoHl);
-    };
-
-    const result = serializeChildren(tmp, false)
-      .replace(/[ \t]+\n/g, '\n')
-      .replace(/\n{3,}/g, '\n\n')
-      .replace(/\*\*/g, '')
-      .trim();
-    return result;
-  }
-
-  function isPaperFieldRawMode(text) {
-    return /^\s*\[RAW\](?:\s|$)/i.test(text || '');
-  }
-
-  function syncPaperRawButtonState(targetId) {
-    const ta = document.getElementById(targetId);
-    const btnId = targetId === 'peQuestionInput' ? 'peQuestionRawBtn' : 'peAnswerRawBtn';
-    const btn = document.getElementById(btnId);
-    if (!ta || !btn) return;
-    const isRaw = isPaperFieldRawMode(ta.value);
-    btn.classList.toggle('active', isRaw);
-    btn.textContent = isRaw ? '🔒 RAW (ปิดจับ Pattern)' : '⚡ Auto Pattern';
-  }
-
-  function togglePaperRawMode(targetId) {
-    const ta = document.getElementById(targetId);
-    if (!ta) return;
-    const val = ta.value || '';
-    if (isPaperFieldRawMode(val)) {
-      ta.value = val.replace(/^\s*\[RAW\]\s*(?:\r?\n)?/i, '');
-      showToast('⚡ เปิด Auto Pattern แล้ว — ระบบจะจัดหัวข้อ/ลำดับ/ไฮไลต์อัตโนมัติ');
-    } else {
-      ta.value = val.trim() ? `[RAW]\n${val.replace(/^\s+/, '')}` : '[RAW]\n';
-      showToast('🔒 เปิดโหมด RAW — คงข้อความและบรรทัดตรงตามที่พิมพ์');
-    }
-    syncPaperRawButtonState(targetId);
-    updatePaperLivePreview();
-    ta.focus();
-  }
-
   function applyPatternFormat(targetId, mode) {
-    const ta = document.getElementById(targetId);
-    if (!ta) return;
-
-    const val = ta.value || '';
-    const start = ta.selectionStart || 0;
-    const end = ta.selectionEnd || 0;
-    const selected = val.substring(start, end);
-    const stripLinePrefix = (ln) => ln.replace(/^\s*(?:[ก-ง]\.\s+|\d{1,2}[.)]\s+|•\s+|-\s+|↳\s*)/, '');
-
-    if (mode === 'arrow') {
-      const rep = selected ? selected.replace(/\s*→\s*/g, ' -> ') : ' -> ';
-      ta.value = val.substring(0, start) + rep + val.substring(end);
-      ta.selectionStart = ta.selectionEnd = start + rep.length;
-      ta.focus();
-      updatePaperLivePreview();
-      return;
-    }
-
-    if (mode === 'tag') {
-      const mRawPrefix = val.match(/^(\s*\[RAW\]\s*(?:\r?\n)?)/i);
-      const rawPrefix = mRawPrefix ? mRawPrefix[1] : '';
-      const rest = val.slice(rawPrefix.length);
-      const mExisting = rest.match(/^\[([^\n\]]{1,55})\](\s*)/);
-      if (selected && !selected.includes('\n')) {
-        const cleanSel = selected.replace(/^\[|\]$/g, '').trim() || 'Tag';
-        const tagRep = `[${cleanSel}] `;
-        ta.value = val.substring(0, start) + tagRep + val.substring(end);
-        ta.selectionStart = start + 1;
-        ta.selectionEnd = start + 1 + cleanSel.length;
-      } else if (mExisting) {
-        ta.focus();
-        ta.selectionStart = rawPrefix.length + 1;
-        ta.selectionEnd = rawPrefix.length + 1 + mExisting[1].length;
-        return;
-      } else {
-        const placeholderTag = 'Tag บริบท';
-        const insertStr = `[${placeholderTag}] `;
-        ta.value = rawPrefix + insertStr + rest;
-        ta.focus();
-        ta.selectionStart = rawPrefix.length + 1;
-        ta.selectionEnd = rawPrefix.length + 1 + placeholderTag.length;
-      }
-      syncPaperRawButtonState(targetId);
-      updatePaperLivePreview();
-      return;
-    }
-
-    if (mode === 'autosplit') {
-      const targetStr = (end > start) ? selected : val;
-      if (!targetStr.trim()) return;
-      const katexSpans = [];
-      const masked = targetStr.replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, (m) => {
-        const idx = katexSpans.length;
-        katexSpans.push(m);
-        return `___KMATH_${idx}___`;
-      });
-      let splitted = splitInlineListsSafe(masked);
-      katexSpans.forEach((km, idx) => {
-        splitted = splitted.replace(`___KMATH_${idx}___`, km);
-      });
-      if (end > start) {
-        ta.value = val.substring(0, start) + splitted + val.substring(end);
-        ta.selectionStart = start;
-        ta.selectionEnd = start + splitted.length;
-      } else {
-        ta.value = splitted;
-      }
-      showToast('✂️ แยกบรรทัดตาม Pattern แล้ว — แก้ไขบรรทัดที่ต้องการต่อได้เลย');
-      syncPaperRawButtonState(targetId);
-      updatePaperLivePreview();
-      ta.focus();
-      return;
-    }
-
-    if (mode === 'strip') {
-      const cleanChunk = (s) => {
-        const cleaned = htmlToEditablePlainText(s)
-          .replace(/^\s*\[RAW\]\s*(?:\r?\n)?/i, '')
-          .replace(/^\[([^\n\]]{1,55})\]\s+/, '')
-          .split(/\r?\n/)
-          .map(ln => ln.replace(/^\s*(?:▶\s*\[[^\]]+\]:?|💡\s*\[[^\]]+\]:?|▶\s*|[ก-ง]\.\s+|\d{1,2}[.)]\s+|•\s+|-\s+|↳\s*)/, '').trimEnd())
-          .join('\n');
-        return cleaned.trim();
-      };
-      if (end > start) {
-        const rep = cleanChunk(selected);
-        ta.value = val.substring(0, start) + rep + val.substring(end);
-        ta.selectionStart = start;
-        ta.selectionEnd = start + rep.length;
-      } else {
-        ta.value = cleanChunk(val);
-      }
-      showToast('🧹 ล้างสัญลักษณ์ Pattern แล้ว');
-      syncPaperRawButtonState(targetId);
-      updatePaperLivePreview();
-      ta.focus();
-      return;
-    }
-
-    if (mode === 'label') {
-      if (end > start && !selected.includes('\n')) {
-        const trimmedSel = selected.trim();
-        const rep = trimmedSel.endsWith(':') ? trimmedSel.slice(0, -1) : `${trimmedSel}: `;
-        ta.value = val.substring(0, start) + rep + val.substring(end);
-        ta.selectionStart = start;
-        ta.selectionEnd = start + rep.length;
-        ta.focus();
-        updatePaperLivePreview();
-        return;
-      }
-      const lineStart = val.lastIndexOf('\n', start - 1) + 1;
-      const lineEndIdx = val.indexOf('\n', start);
-      const lineEnd = lineEndIdx === -1 ? val.length : lineEndIdx;
-      const curLine = val.slice(lineStart, lineEnd);
-      const mPref = curLine.match(/^(\s*(?:[ก-ง]\.\s+|\d{1,2}[.)]\s+|•\s+|↳\s*)?)(.*)$/);
-      const prefix = mPref ? mPref[1] : '';
-      const restLine = mPref ? mPref[2] : curLine;
-      if (/^[^:\n]{2,40}:\s*/.test(restLine)) {
-        // Already has lead label; select the label text for quick edit
-        const mLbl = restLine.match(/^([^:\n]{2,40}):/);
-        ta.focus();
-        ta.selectionStart = lineStart + prefix.length;
-        ta.selectionEnd = lineStart + prefix.length + mLbl[1].length;
-        return;
-      }
-      const sample = 'หัวข้อสำคัญ';
-      const newLine = `${prefix}${sample}: ${restLine}`;
-      ta.value = val.slice(0, lineStart) + newLine + val.slice(lineEnd);
-      ta.focus();
-      ta.selectionStart = lineStart + prefix.length;
-      ta.selectionEnd = lineStart + prefix.length + sample.length;
-      updatePaperLivePreview();
-      return;
-    }
-
-    // Line-based list modes: 'number', 'bullet', 'subitem'
-    const lineStart = val.lastIndexOf('\n', start - 1) + 1;
-    const lineEndIdx = val.indexOf('\n', end);
-    const lineEnd = lineEndIdx === -1 ? val.length : lineEndIdx;
-    const block = val.slice(lineStart, lineEnd);
-    const lines = block.split('\n');
-    const nonEmpty = lines.filter(l => l.trim().length > 0);
-
-    if (nonEmpty.length === 0) {
-      let insertPrefix = '• ';
-      if (mode === 'subitem') insertPrefix = '  ↳ ';
-      else if (mode === 'number') {
-        const beforeLines = val.slice(0, lineStart).split('\n').reverse();
-        const prevNumLine = beforeLines.find(l => /^\s*(\d{1,2})[.)]\s+/.test(l));
-        const nextIdx = prevNumLine ? (parseInt(prevNumLine.match(/^\s*(\d{1,2})[.)]/)[1], 10) + 1) : 1;
-        insertPrefix = `${nextIdx}) `;
-      }
-      ta.value = val.slice(0, start) + insertPrefix + val.slice(end);
-      ta.focus();
-      ta.selectionStart = ta.selectionEnd = start + insertPrefix.length;
-      updatePaperLivePreview();
-      return;
-    }
-
-    let newLines = [];
-    if (mode === 'number') {
-      const allNumbered = nonEmpty.every(l => /^\s*\d{1,2}[.)]\s+/.test(l));
-      let n = 1;
-      newLines = lines.map(l => {
-        if (!l.trim()) return l;
-        const body = stripLinePrefix(l);
-        return allNumbered ? body : `${n++}) ${body}`;
-      });
-    } else if (mode === 'bullet') {
-      const allBullets = nonEmpty.every(l => /^\s*•\s+/.test(l));
-      newLines = lines.map(l => {
-        if (!l.trim()) return l;
-        const body = stripLinePrefix(l);
-        return allBullets ? body : `• ${body}`;
-      });
-    } else if (mode === 'subitem') {
-      const allSubs = nonEmpty.every(l => /^\s*↳\s*/.test(l));
-      newLines = lines.map(l => {
-        if (!l.trim()) return l;
-        const body = stripLinePrefix(l);
-        return allSubs ? body : `  ↳ ${body}`;
-      });
-    }
-
-    const replacedBlock = newLines.join('\n');
-    ta.value = val.slice(0, lineStart) + replacedBlock + val.slice(lineEnd);
-    ta.focus();
-    ta.selectionStart = lineStart;
-    ta.selectionEnd = lineStart + replacedBlock.length;
-    updatePaperLivePreview();
+    FlashcardPaper.applyPattern(targetId, mode);
   }
 
   let _peLivePreviewTimer = null;
   function schedulePaperLivePreview() {
-    syncPaperRawButtonState('peQuestionInput');
-    syncPaperRawButtonState('peAnswerInput');
     if (_peLivePreviewTimer) clearTimeout(_peLivePreviewTimer);
     _peLivePreviewTimer = setTimeout(updatePaperLivePreview, 70);
   }
 
   function updatePaperLivePreview() {
-    const qText = (document.getElementById('peQuestionInput')?.value || '').trim();
-    const aText = (document.getElementById('peAnswerInput')?.value || '').trim();
+    const qText = FlashcardPaper.serialize('peQuestionInput');
+    const aText = FlashcardPaper.serialize('peAnswerInput');
     const qImg = (document.getElementById('peQuestionImgInput')?.value || '').trim();
     const aImg = (document.getElementById('peAnswerImgInput')?.value || '').trim();
 
@@ -7171,29 +6894,6 @@ window.google.script.run = (function() {
     const aPreEl = document.getElementById('pePreviewAnswer');
     const qImgEl = document.getElementById('pePreviewQuestionImg');
     const aImgEl = document.getElementById('pePreviewAnswerImg');
-    const qModeEl = document.getElementById('pePreviewQModeTag');
-    const aModeEl = document.getElementById('pePreviewAModeTag');
-    const statusBadge = document.getElementById('pePreviewStatusBadge');
-
-    syncPaperRawButtonState('peQuestionInput');
-    syncPaperRawButtonState('peAnswerInput');
-
-    const qRaw = isPaperFieldRawMode(qText);
-    const aRaw = isPaperFieldRawMode(aText);
-    if (qModeEl) qModeEl.textContent = qRaw ? '🔒 RAW' : '⚡ Auto';
-    if (aModeEl) aModeEl.textContent = aRaw ? '🔒 RAW' : '⚡ Auto';
-    if (statusBadge) {
-      if (qRaw || aRaw) {
-        statusBadge.textContent = 'RAW Mode Active';
-        statusBadge.style.background = '#fef3c7';
-        statusBadge.style.color = '#92400e';
-      } else {
-        statusBadge.textContent = 'Auto Pattern Active';
-        statusBadge.style.background = '#e0f2fe';
-        statusBadge.style.color = '#0369a1';
-      }
-    }
-
     if (qPreEl) {
       qPreEl.innerHTML = qText ? normalizeMathAndEntities(formatPlainTextToHtml(qText)) : '<span style="color:#94a3b8;">(ยังไม่มีข้อความโจทย์)</span>';
       renderMathInContainer(qPreEl);
@@ -7214,32 +6914,8 @@ window.google.script.run = (function() {
 
   // ─── RICH TEXT FORMATTING ENGINE (Bold, Italic, Underline, Color, Highlight) ───
   function applyTextFormat(targetId, formatType, value) {
-    const textarea = document.getElementById(targetId);
-    if (!textarea) return;
-
-    const start = textarea.selectionStart || 0;
-    const end = textarea.selectionEnd || 0;
-    const text = textarea.value || '';
-    const selected = text.substring(start, end) || 'ข้อความ';
-
-    let formatted = '';
-    if (formatType === 'bold') {
-      formatted = `<b>${selected}</b>`;
-    } else if (formatType === 'italic') {
-      formatted = `<i>${selected}</i>`;
-    } else if (formatType === 'underline') {
-      formatted = `<u>${selected}</u>`;
-    } else if (formatType === 'color') {
-      formatted = `<span style="color:${value}; font-weight:600;">${selected}</span>`;
-    } else if (formatType === 'highlight') {
-      formatted = `<span style="background:${value}; padding:1px 4px; border-radius:3px;">${selected}</span>`;
-    }
-
-    textarea.value = text.substring(0, start) + formatted + text.substring(end);
-    textarea.selectionStart = start;
-    textarea.selectionEnd = start + formatted.length;
-    textarea.focus();
-    updatePaperLivePreview();
+    const command = { color: 'foreColor', highlight: 'hiliteColor' }[formatType] || formatType;
+    FlashcardPaper.command(targetId, command, value);
   }
 
   // ─── IMAGE UPLOAD & CLIPBOARD PASTE (Ctrl+V) ENGINE ───
@@ -7410,13 +7086,7 @@ window.google.script.run = (function() {
     const toInsert = templates[tmplKey] || '';
     if (!toInsert) return;
 
-    const start = aArea.selectionStart || 0;
-    const end = aArea.selectionEnd || 0;
-    const currentVal = aArea.value || '';
-    aArea.value = currentVal.substring(0, start) + toInsert + currentVal.substring(end);
-    aArea.selectionStart = aArea.selectionEnd = start + toInsert.length;
-    aArea.focus();
-    updatePaperLivePreview();
+    FlashcardPaper.command('peAnswerInput', 'insertText', toInsert);
   }
 
   async function savePaperEditorData() {
@@ -7427,9 +7097,9 @@ window.google.script.run = (function() {
 
     const cardId = document.getElementById('peCardIdHidden')?.value || (currentEditingCard?.id || '');
     const itemNo = (document.getElementById('peItemNoInput')?.value || '').trim();
-    let questionText = (document.getElementById('peQuestionInput')?.value || '').trim();
+    const questionText = FlashcardPaper.serialize('peQuestionInput');
     const questionImg = (document.getElementById('peQuestionImgInput')?.value || '').trim();
-    let answerText = (document.getElementById('peAnswerInput')?.value || '').trim();
+    const answerText = FlashcardPaper.serialize('peAnswerInput');
     const answerImg = (document.getElementById('peAnswerImgInput')?.value || '').trim();
     const subtopic = (document.getElementById('peSubtopicInput')?.value || '').trim();
     const track = (document.getElementById('peTrackSelect')?.value || 'Clinic').trim();
@@ -7443,15 +7113,6 @@ window.google.script.run = (function() {
       showToast('⚠️ กรุณาระบุคำตอบหรือเนื้อหาหลังการ์ดก่อน');
       return;
     }
-
-    // Rule 3.6 Sanitizing: strip raw markdown asterisks
-    const stripMarkdown = (txt) => {
-      if (!txt) return '';
-      return txt.replace(/\*\*/g, '').replace(/<br\s*\/?>/gi, '\n');
-    };
-
-    questionText = stripMarkdown(questionText);
-    answerText = stripMarkdown(answerText);
 
     const mainCategoryInput = (document.getElementById('peCategoryInput')?.value || '').trim();
 
@@ -7687,5 +7348,6 @@ window.google.script.run = (function() {
 <script defer src="assets/fe/fe-ui.js?v=21"></script>
 <script defer src="assets/fe/fe-mode.js?v=21"></script>
 
+<script defer src="assets/flashcard-paper-editor.js?v=1"></script>
 </body>
 </html>
