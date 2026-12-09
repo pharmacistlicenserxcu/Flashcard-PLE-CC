@@ -249,7 +249,7 @@ if not target_tabs:
 print(f"🎯 Target sheets to compile ({len(target_tabs)} total): {[t for t, _ in target_tabs]}")
 
 # ── Fetch Data Only for Target Tabs ──
-ranges_to_fetch = [f"{t}!A1:I1000" for t, _ in target_tabs]
+ranges_to_fetch = [f"{t}!A1:I2000" for t, _ in target_tabs]
 sheet_meta = service.spreadsheets().get(
     spreadsheetId=PRIVATE_SID,
     ranges=ranges_to_fetch,
@@ -321,11 +321,11 @@ def split_inline_lists_safe(s):
 
 def _classify_label_cls(lbl_text):
     low = lbl_text.lower()
-    if any(w in low for w in ['ห้าม', 'ข้อห้าม', 'ระวัง', 'พิษ', 'adr', 'toxic', 'black box', 'antidote', 'เตือน', 'เสียชีวิต', 'ไม่แนะนำ', 'red flag']):
+    if any(w in low for w in ['ห้าม', 'ข้อห้าม', 'ระวัง', 'พิษ', 'เตือน', 'เสียชีวิต', 'ไม่แนะนำ']) or re.search(r'\b(?:adr|toxic|black box|antidote|red flag)\b', low):
         return 'fc-lbl-red'
-    if any(w in low for w in ['first-line', '1st-line', 'doc', 'gold standard', 'ยาหลัก', 'ทางเลือกแรก', 'เป้าหมาย', 'target', 'ปลอดภัย', 'แนะนำ', 'สูตรมาตรฐาน', 'proactive']):
+    if any(w in low for w in ['ยาหลัก', 'ทางเลือกแรก', 'เป้าหมาย', 'ปลอดภัย', 'แนะนำ', 'สูตรมาตรฐาน']) or re.search(r'\b(?:first-line|1st-line|doc|gold standard|target|proactive)\b', low):
         return 'fc-lbl-green'
-    if any(w in low for w in ['กลไก', 'moa', 'เกณฑ์', 'ขนาด', 'วิธี', 'monitoring', 'ติดตาม', 'ตัวอย่าง', 'pk', 'สรุป', 'นิยาม', 'อาการ', 'แนวทาง']):
+    if any(w in low for w in ['กลไก', 'เกณฑ์', 'ขนาด', 'วิธี', 'ติดตาม', 'ตัวอย่าง', 'สรุป', 'นิยาม', 'อาการ', 'แนวทาง']) or re.search(r'\b(?:moa|monitoring|pk)\b', low):
         return 'fc-lbl-blue'
     return 'fc-lbl-slate'
 
@@ -780,12 +780,49 @@ def load_existing_db(filepath):
         return [], {}, {'clinic': [], 'product': [], 'sap': [], 'all': []}
 
 # ── Setup State & Compile Loop ──
+previous_categories, previous_decks, _ = load_existing_db(OUTPUT_JS) if is_partial or args.skip_images else ([], {}, {})
 if is_partial:
     print(f"🔄 State-Preserving Mode: Loading existing database from {OUTPUT_JS}...")
-    categories_list, offline_cards_map, _ = load_existing_db(OUTPUT_JS)
+    categories_list, offline_cards_map = previous_categories, previous_decks
 else:
     categories_list = []
     offline_cards_map = {}
+
+previous_cards_by_number = {}
+if args.skip_images:
+    for cards in previous_decks.values():
+        for card in cards:
+            source = card["id"].split("::", 1)[0]
+            key = (source, str(card["itemNo"]))
+            previous_cards_by_number.setdefault(key, {})[card["id"]] = card
+
+
+def image_match_text(html):
+    html = re.sub(r"<[^>]*>", "", str(html or ""))
+    return re.sub(r"&nbsp;|\s+", "", html)
+
+
+def previous_card_for_images(title, item_no, question, answer):
+    matches = [
+        card for card in previous_cards_by_number.get((title, item_no), {}).values()
+        if any(
+            text and image_match_text(text) == image_match_text(card[field])
+            for field, text in (("question", question), ("answer", answer))
+        )
+    ]
+    return matches[0] if len(matches) == 1 else {}
+
+
+def to_direct_image_url(value):
+    url = value.strip()
+    if url.startswith(('images/', './images/')):
+        return url
+    if not url.lower().startswith(('http://', 'https://')):
+        return f"images/{url}" if url.lower().endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif')) else ""
+
+    drive = re.match(r"https?://drive\.google\.com/(?:file/d/([\w-]+)|(?:open|uc)\?[^#]*\bid=([\w-]+))", url, re.I)
+    return f"https://lh3.googleusercontent.com/d/{drive.group(1) or drive.group(2)}" if drive else url
+
 
 def infer_track_for_group(group_name, fallback_track):
     if group_name in CLINIC_TAB_NAMES:
@@ -799,6 +836,7 @@ def infer_track_for_group(group_name, fallback_track):
 grouped_cards_buffer = {}
 grouped_subtopics_buffer = {}
 grouped_track_buffer = {}
+compiled_sources = set()
 
 # Pre-seed known empty category tabs so 0-card categories remain visible
 for title, track in target_tabs:
@@ -828,6 +866,7 @@ for title, track in target_tabs:
     if not is_known_tab and ('คำถาม' not in hdr_b and 'Question' not in hdr_b):
         continue
 
+    compiled_sources.add(title)
     tab_card_count = 0
     for r_idx in range(2, len(rows)):
         row = rows[r_idx]
@@ -864,21 +903,6 @@ for title, track in target_tabs:
         q_html = rich_text_to_html(q_cell) or colB
         a_html = rich_text_to_html(a_cell) or get_val(3).strip()
 
-        def to_direct_image_url(u):
-            if not u: return ""
-            u = u.strip()
-            if u.startswith('images/') or u.startswith('./images/'): return u
-            if not (u.startswith('http://') or u.startswith('https://')):
-                if u.endswith(('.png', '.jpg', '.jpeg', '.webp', '.gif')):
-                    return f"images/{u}"
-                return ""
-            m = re.search(r'/file/d/([a-zA-Z0-9_-]+)', u)
-            if not m:
-                m = re.search(r'[?&]id=([a-zA-Z0-9_-]+)', u)
-            if m:
-                return f"https://lh3.googleusercontent.com/d/{m.group(1)}"
-            return u
-
         q_img_final = to_direct_image_url(q_url)
         if not q_img_final:
             q_img_final = in_cell_images_map.get((title, r_idx + 1, 2), "")
@@ -909,6 +933,10 @@ for title, track in target_tabs:
 
         tab_card_count += 1
         item_no_val = colA if colA else str(tab_card_count)
+        if args.skip_images and (not q_img_final or not a_img_final):
+            previous_card = previous_card_for_images(title, item_no_val, q_html, a_html)
+            q_img_final = q_img_final or previous_card.get("questionImage", "")
+            a_img_final = a_img_final or previous_card.get("answerImage", "")
 
         for grp in target_groups:
             grp_track = infer_track_for_group(grp, actual_track)
@@ -922,7 +950,8 @@ for title, track in target_tabs:
                 "questionImage": q_img_final,
                 "answer": a_html,
                 "answerImage": a_img_final,
-                "note": note
+                "note": note,
+                "mainCategory": colI
             }
             grouped_cards_buffer.setdefault(grp, []).append(card_obj)
             if subtopic:
@@ -932,6 +961,23 @@ for title, track in target_tabs:
             grouped_track_buffer.setdefault(grp, grp_track)
 
     print(f"  📄 Tab [{title}]: parsed {tab_card_count} rows")
+
+# A group can contain cards from more than one source sheet.
+if is_partial:
+    for group, previous_cards in previous_decks.items():
+        source_rows = [card["id"].split("::", 1)[0] in compiled_sources for card in previous_cards]
+        if group not in grouped_cards_buffer and not any(source_rows):
+            continue
+        remaining = [card for card, replaced in zip(previous_cards, source_rows) if not replaced]
+        insert_at = source_rows.index(True) if any(source_rows) else len(remaining)
+        new_cards = grouped_cards_buffer.get(group, [])
+        grouped_cards_buffer[group] = remaining[:insert_at] + new_cards + remaining[insert_at:]
+        grouped_subtopics_buffer.setdefault(group, set()).update(
+            card["subTopic"] for card in remaining if card.get("subTopic") and card["subTopic"] != group
+        )
+        previous_category = next((cat for cat in previous_categories if cat["name"] == group), None)
+        if previous_category:
+            grouped_track_buffer.setdefault(group, previous_category["track"])
 
 # Upsert grouped categories into offline_cards_map and categories_list
 for grp_name, cards_list in grouped_cards_buffer.items():

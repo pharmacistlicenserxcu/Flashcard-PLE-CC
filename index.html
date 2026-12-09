@@ -2936,9 +2936,9 @@ function formatPlainTextToHtml(text) {
 
   var classifyLabel = function(lbl) {
     var low = lbl.toLowerCase();
-    if (/ห้าม|ข้อห้าม|ระวัง|พิษ|adr|toxic|black box|antidote|เตือน|เสียชีวิต|ไม่แนะนำ|red flag/.test(low)) return 'fc-lbl-red';
-    if (/first-line|1st-line|doc|gold standard|ยาหลัก|ทางเลือกแรก|เป้าหมาย|target|ปลอดภัย|แนะนำ|สูตรมาตรฐาน|proactive/.test(low)) return 'fc-lbl-green';
-    if (/กลไก|moa|เกณฑ์|ขนาด|วิธี|monitoring|ติดตาม|ตัวอย่าง|pk|สรุป|นิยาม|อาการ|แนวทาง/.test(low)) return 'fc-lbl-blue';
+    if (/ห้าม|ข้อห้าม|ระวัง|พิษ|เตือน|เสียชีวิต|ไม่แนะนำ|\b(?:adr|toxic|black box|antidote|red flag)\b/.test(low)) return 'fc-lbl-red';
+    if (/ยาหลัก|ทางเลือกแรก|เป้าหมาย|ปลอดภัย|แนะนำ|สูตรมาตรฐาน|\b(?:first-line|1st-line|doc|gold standard|target|proactive)\b/.test(low)) return 'fc-lbl-green';
+    if (/กลไก|เกณฑ์|ขนาด|วิธี|ติดตาม|ตัวอย่าง|สรุป|นิยาม|อาการ|แนวทาง|\b(?:moa|monitoring|pk)\b/.test(low)) return 'fc-lbl-blue';
     return 'fc-lbl-slate';
   };
   var styleLeadLabel = function(bodyS) {
@@ -2985,113 +2985,197 @@ function formatPlainTextToHtml(text) {
   return outHtml;
 }
 
-// ─── TRUE REALTIME FETCH: ZERO CACHE (Always fetches newest edits from Google Sheet) ───
-async function fetchLiveSheetCards(sheetName) {
+// Google Visualization does not reliably expose image-valued cells.
+function normalizeLiveImage(value) {
+  if (typeof value !== 'string') return '';
+  let url = value.trim();
+  if (url.startsWith('=')) {
+    const formula = url.match(/^=\s*IMAGE\s*\(\s*"((?:""|[^"])*)"\s*(?=[,;)])/i);
+    url = formula ? formula[1].replace(/""/g, '"').trim() : '';
+  }
+  const drive = url.match(/^https?:\/\/drive\.google\.com\/(?:file\/d\/([\w-]+)|(?:open|uc)\?[^#]*\bid=([\w-]+))/i);
+  if (drive) return 'https://lh3.googleusercontent.com/d/' + (drive[1] || drive[2]);
+  if (/^https?:\/\/[^\s<>"']+$/i.test(url) ||
+      /^(?:\.\/)?images\/[\w%./-]+$/.test(url) ||
+      /^data:image\/(?:png|jpeg|gif|webp|bmp);base64,[\w+/=]+$/i.test(url)) return url;
+  return '';
+}
+
+async function fetchSheetResponse(url, readBody, options = {}, timeoutMs = 8000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    // 1. Primary: Google Sheets GViz endpoint (Super fast: 150-250ms, direct from Google, no cold start)
+    const response = await fetch(url, { ...options, cache: 'no-store', signal: controller.signal });
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    return await readBody(response);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function fetchLiveSheetCards(sheetName) {
+  if (window.GAS_WEBAPP_URL) {
     try {
-      var url = 'https://docs.google.com/spreadsheets/d/' + window.GOOGLE_SHEET_ID + '/gviz/tq?tqx=out:json&sheet=' + encodeURIComponent(sheetName) + '&_nocache=' + Date.now();
-      var resp = await fetch(url, { cache: 'no-store' });
-      if (resp.ok) {
-        var text = await resp.text();
-        var jsonStr = text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1);
-        var data = JSON.parse(jsonStr);
-        var rows = data.table.rows;
-        if (rows && rows.length > 0) {
-          var cards = [];
-          rows.forEach(function(r, idx) {
-            var c = r.c;
-            if (!c) return;
-            var getVal = function(i) { return (c[i] && c[i].v != null ? String(c[i].v).trim() : ''); };
-            var itemNo = getVal(0);
-            var question = getVal(1);
-            var qImage = getVal(2);
-            var answer = getVal(3);
-            var aImage = getVal(4);
-            var subTopic = getVal(5);
-            var note = getVal(6);
-            var track = getVal(7) || 'Clinic';
-
-            if (!question && !answer) return;
-            if (itemNo.indexOf('กลับหน้าสารบัญ') !== -1 || question.indexOf('คำถาม') !== -1) return;
-
-            cards.push({
-              id: sheetName + '::' + (idx + 3),
-              itemNo: itemNo || String(idx + 1),
-              group: sheetName,
-              subTopic: subTopic || sheetName,
-              track: track,
-              question: formatPlainTextToHtml(question),
-              questionImage: (qImage.indexOf('http') === 0 || qImage.indexOf('images/') === 0 || qImage.indexOf('drive.google') !== -1) ? qImage : '',
-              answer: formatPlainTextToHtml(answer),
-              answerImage: (aImage.indexOf('http') === 0 || aImage.indexOf('images/') === 0 || aImage.indexOf('drive.google') !== -1) ? aImage : '',
-              note: note
-            });
-          });
-          if (cards.length > 0) return cards;
-        }
+      const url = window.GAS_WEBAPP_URL + '?action=getCards&sheet=' + encodeURIComponent(sheetName);
+      const result = await fetchSheetResponse(url, response => response.json());
+      if (result.success && Array.isArray(result.cards)) {
+        return result.cards.map(card => ({
+          ...card,
+          question: formatPlainTextToHtml(card.question),
+          answer: formatPlainTextToHtml(card.answer)
+        }));
       }
-    } catch(gvizErr) {
-      console.warn('GViz fetch error, trying GAS fallback:', gvizErr);
+    } catch (error) {
+      console.warn('Could not load the image-aware sheet response:', error);
     }
+  }
 
-    // 2. Secondary: Google Apps Script Web App (Fallback with 3s timeout)
-    if (window.GAS_WEBAPP_URL) {
-      try {
-        var fetchOpts = {};
-        var timer = null;
-        if (typeof AbortController !== 'undefined') {
-          var ctrl = new AbortController();
-          timer = setTimeout(function() { ctrl.abort(); }, 3000);
-          fetchOpts.signal = ctrl.signal;
-        }
-        var gasUrl = window.GAS_WEBAPP_URL + '?action=getCards&sheet=' + encodeURIComponent(sheetName) + '&_nocache=' + Date.now();
-        var gasResp = await fetch(gasUrl, fetchOpts);
-        if (timer) clearTimeout(timer);
-        if (gasResp.ok) {
-          var gasJson = await gasResp.json();
-          if (gasJson.success && gasJson.cards && gasJson.cards.length > 0) {
-            return gasJson.cards;
-          }
-        }
-      } catch(gasErr) {
-        console.warn('GAS fetch fallback failed:', gasErr);
-      }
-    }
+  try {
+    const url = 'https://docs.google.com/spreadsheets/d/' + window.GOOGLE_SHEET_ID +
+      '/gviz/tq?tqx=out:json&range=A3:I&headers=0&sheet=' + encodeURIComponent(sheetName);
+    const body = await fetchSheetResponse(url, response => response.text());
+    const result = JSON.parse(body.slice(body.indexOf('{'), body.lastIndexOf('}') + 1));
+    if (result.status !== 'ok' || !Array.isArray(result.table?.rows)) return null;
 
-    return null;
-  } catch(err) {
-    console.warn('Realtime fetch offline fallback:', err);
+    return result.table.rows.flatMap((row, index) => {
+      const value = col => String(row.c?.[col]?.v ?? '').trim();
+      const question = value(1);
+      const answer = value(3);
+      if ((!question && !answer) || value(0).includes('กลับหน้าสารบัญ')) return [];
+      return [{
+        id: sheetName + '::' + (index + 3),
+        itemNo: value(0) || String(index + 1),
+        group: sheetName,
+        subTopic: value(5) || sheetName,
+        track: value(7) || 'Clinic',
+        question: formatPlainTextToHtml(question),
+        questionImage: normalizeLiveImage(row.c?.[2]?.v),
+        answer: formatPlainTextToHtml(answer),
+        answerImage: normalizeLiveImage(row.c?.[4]?.v),
+        note: value(6),
+        mainCategory: value(8)
+      }];
+    });
+  } catch (error) {
+    console.warn('Could not load the fallback sheet response:', error);
     return null;
   }
 }
 
-async function triggerManualLiveSync() {
-  var btn = document.getElementById('btnLiveSync');
-  if (btn) btn.classList.add('active');
-  
-  if (typeof showToast === 'function') showToast('⚡ กำลังดึงข้อมูล Real-time ล่าสุดจาก Google Sheet...');
-  
-  try {
-    if (typeof currentCategory === 'string' && currentCategory) {
-      var liveCards = await fetchLiveSheetCards(currentCategory);
-      if (liveCards && liveCards.length > 0) {
-        window.OFFLINE_CARDS = window.OFFLINE_CARDS || {};
-        window.OFFLINE_CARDS[currentCategory] = liveCards;
-        if (typeof onCardsLoaded === 'function') onCardsLoaded(liveCards);
-        if (typeof showToast === 'function') showToast('🟢 Real-time Sync สำเร็จ! พบ ' + liveCards.length + ' ข้อใน ' + currentCategory);
-      } else {
-        if (typeof showToast === 'function') showToast('ℹ️ ข้อมูลตรงกับ Google Sheet เรียบร้อยแล้ว');
-      }
-    } else {
-      if (typeof loadApp === 'function') loadApp();
-      if (typeof showToast === 'function') showToast('🟢 Real-time: อัปเดตรายชื่อหมวดวิชาจาก Google Sheet สำเร็จ');
+function flashcardSource(card) {
+  return String(card.id).split('::')[0];
+}
+
+function cardTextForImageMatch(value) {
+  return String(value || '').replace(/<[^>]*>/g, '').replace(/&nbsp;|\s+/g, '');
+}
+
+function mergeLiveSheetCards(sheetName, liveCards) {
+  const decks = Object.assign(Object.create(null), window.OFFLINE_CARDS);
+  const previous = new Map();
+  for (const [group, cards] of Object.entries(decks)) {
+    for (const card of cards) {
+      if (flashcardSource(card) !== sheetName) continue;
+      if (!previous.has(card.id)) previous.set(card.id, { card, groups: [] });
+      previous.get(card.id).groups.push(group);
     }
-  } catch(e) {
-    if (typeof showToast === 'function') showToast('⚠️ ใช้ออฟไลน์: ไม่สามารถต่อเน็ตได้');
-  } finally {
-    if (btn) setTimeout(function() { btn.classList.remove('active'); }, 500);
   }
+  const previousByNumber = new Map();
+  for (const entry of previous.values()) {
+    const itemNo = String(entry.card.itemNo);
+    if (!previousByNumber.has(itemNo)) previousByNumber.set(itemNo, []);
+    previousByNumber.get(itemNo).push(entry);
+  }
+
+  const replacements = new Map();
+  const affectedGroups = new Set([sheetName]);
+  for (const entry of previous.values()) entry.groups.forEach(group => affectedGroups.add(group));
+  for (const card of liveCards) {
+    const candidates = (previousByNumber.get(String(card.itemNo)) || []).filter(({ card: old }) =>
+      ['question', 'answer'].some(field => {
+        const text = cardTextForImageMatch(card[field]);
+        return text && text === cardTextForImageMatch(old[field]);
+      })
+    );
+    const matched = candidates.length === 1 ? candidates[0] : null;
+    if (matched) {
+      for (const field of ['question', 'answer']) {
+        if (cardTextForImageMatch(card[field]) === cardTextForImageMatch(matched.card[field])) {
+          card[field] = matched.card[field];
+        }
+      }
+    }
+    for (const field of ['questionImage', 'answerImage']) {
+      const url = normalizeLiveImage(card[field]);
+      const oldImage = normalizeLiveImage(matched?.card[field + 'Fallback'] || matched?.card[field]);
+      card[field] = url || (card[field + 'Resolved'] ? '' : oldImage);
+      if (url && oldImage && url !== oldImage) card[field + 'Fallback'] = oldImage;
+    }
+
+    const category = typeof card.mainCategory === 'string' ? card.mainCategory.trim() : null;
+    const groups = category === null ? matched?.groups || [sheetName]
+      : category ? (category in decks ? [category] : category.split(/[,;|]/).map(group => group.trim()).filter(Boolean))
+      : [sheetName];
+    for (const group of new Set(groups.length ? groups : [sheetName])) {
+      affectedGroups.add(group);
+      if (!replacements.has(group)) replacements.set(group, []);
+      const targetTrack = (window.OFFLINE_CATEGORIES || []).find(cat => cat.name === group)?.track;
+      replacements.get(group).push({ ...card, group, track: targetTrack || card.track });
+    }
+  }
+
+  const categories = window.OFFLINE_CATEGORIES || [];
+  for (const group of affectedGroups) {
+    const current = decks[group] || [];
+    const firstSourceIndex = current.findIndex(card => flashcardSource(card) === sheetName);
+    const otherCards = current.filter(card => flashcardSource(card) !== sheetName);
+    const next = replacements.get(group) || [];
+    const index = firstSourceIndex < 0 ? otherCards.length : firstSourceIndex;
+    decks[group] = [...otherCards.slice(0, index), ...next, ...otherCards.slice(index)];
+
+    let category = categories.find(cat => cat.name === group);
+    if (!category && next.length) {
+      category = { name: group, track: next[0].track };
+      categories.push(category);
+    }
+    if (category) {
+      category.count = decks[group].length;
+      category.subtopics = [...new Set(decks[group].map(card => card.subTopic).filter(Boolean))].sort();
+    }
+  }
+
+  const byTrack = { all: [], clinic: [], product: [], sap: [] };
+  const seen = Object.fromEntries(Object.keys(byTrack).map(key => [key, new Set()]));
+  for (const cards of Object.values(decks)) {
+    for (const card of cards) {
+      const track = normalizeTrack(card.track);
+      for (const key of new Set(['all', track])) {
+        if (!byTrack[key] || seen[key].has(card.id)) continue;
+        seen[key].add(card.id);
+        byTrack[key].push(card);
+      }
+    }
+  }
+  window.OFFLINE_CARDS = decks;
+  window.OFFLINE_ALL_CARDS_BY_TRACK = byTrack;
+  applyAdminFCLocalOverrides();
+}
+
+const pendingSheetRefreshes = new Map();
+function refreshLiveSheet(sheetName) {
+  if (!pendingSheetRefreshes.has(sheetName)) {
+    pendingSheetRefreshes.set(sheetName, fetchLiveSheetCards(sheetName).then(cards => {
+      if (cards === null) return false;
+      mergeLiveSheetCards(sheetName, cards);
+      return true;
+    }).finally(() => pendingSheetRefreshes.delete(sheetName)));
+  }
+  return pendingSheetRefreshes.get(sheetName);
+}
+
+function sourceSheetsForDeck(group) {
+  const cards = window.OFFLINE_CARDS?.[group] || [];
+  return new Set([group, ...cards.map(flashcardSource)]);
 }
 
 window.google = window.google || {};
@@ -3215,23 +3299,6 @@ window.google.script.run = (function() {
           // Immediately display instant offline cards (0ms)
           if (successFn) successFn(cards);
 
-          // And background-fetch live Google Sheet without freezing UI!
-          fetchLiveSheetCards(catName).then(function(liveCards) {
-            if (liveCards && liveCards.length > 0) {
-              window.OFFLINE_CARDS = window.OFFLINE_CARDS || {};
-              var oldLen = (window.OFFLINE_CARDS[catName] || []).length;
-              window.OFFLINE_CARDS[catName] = liveCards;
-              
-              if (window.currentCategory === catName && typeof window.onCardsLoaded === 'function') {
-                if (liveCards.length !== oldLen || (liveCards[0] && cards[0] && liveCards[0].question !== cards[0].question)) {
-                  window.onCardsLoaded(liveCards);
-                  if (typeof window.showToast === 'function') {
-                    window.showToast('🟢 Real-time: ซิงค์สดข้อสอบจาก Google Sheet สำเร็จ (' + liveCards.length + ' ข้อ)');
-                  }
-                }
-              }
-            }
-          }).catch(function() {});
         }, 10);
       },
       
@@ -3272,14 +3339,6 @@ window.google.script.run = (function() {
         }, 10);
       },
 
-      forceSyncLatest: function() {
-        setTimeout(function() {
-          if (typeof applyAdminFCLocalOverrides === 'function') applyAdminFCLocalOverrides();
-          var cats = window.OFFLINE_CATEGORIES || [];
-          if (successFn) successFn(cats);
-        }, 15);
-      },
-      
       saveProgress: function(cardId, group, question, status, token, track) {
         try {
           var p = JSON.parse(localStorage.getItem('flashcard_progress_offline') || '{}');
@@ -3385,10 +3444,11 @@ window.google.script.run = (function() {
     }
   }
 
-  function saveAdminFCLocalOverride(cardObj) {
+  function saveAdminFCLocalOverride(cardObj, previousId) {
     if (!cardObj || !cardObj.id) return;
     try {
       const data = getAdminFCOverrides();
+      if (previousId && previousId !== cardObj.id) delete data.edits[previousId];
       data.deleted = (data.deleted || []).filter(id => id !== cardObj.id && String(id) !== String(cardObj.id));
       data.edits[cardObj.id] = cardObj;
       localStorage.setItem(LS_ADMIN_FC_OVERRIDES, JSON.stringify(data));
@@ -3429,11 +3489,24 @@ window.google.script.run = (function() {
 
       if (deletedSet.size === 0 && editedIds.length === 0) return;
 
+      const applyEditToCard = (card, edit) => {
+        const patch = { ...edit, group: card.group };
+        for (const field of ['questionImage', 'answerImage']) {
+          const action = edit[field + 'Action'];
+          if (card[field + 'Resolved'] || (action !== 'set' && action !== 'remove')) {
+            delete patch[field];
+            delete patch[field + 'Fallback'];
+            delete patch[field + 'Resolved'];
+          }
+        }
+        Object.assign(card, patch);
+      };
+
       const insertOrAppendCard = (arr, cardObj) => {
         if (!Array.isArray(arr) || !cardObj) return;
         const existing = arr.find(c => c && (c.id === cardObj.id || String(c.id) === String(cardObj.id)));
         if (existing) {
-          Object.assign(existing, cardObj);
+          applyEditToCard(existing, cardObj);
           return;
         }
         if (cardObj.insertAfterId) {
@@ -3455,7 +3528,7 @@ window.google.script.run = (function() {
             }
             window.OFFLINE_CARDS[cat].forEach(c => {
               if (c && editsMap[c.id]) {
-                Object.assign(c, editsMap[c.id]);
+                applyEditToCard(c, editsMap[c.id]);
               }
             });
           }
@@ -3481,7 +3554,7 @@ window.google.script.run = (function() {
             }
             window.OFFLINE_ALL_CARDS_BY_TRACK[tKey].forEach(c => {
               if (c && editsMap[c.id]) {
-                Object.assign(c, editsMap[c.id]);
+                applyEditToCard(c, editsMap[c.id]);
               }
             });
           }
@@ -3526,7 +3599,6 @@ window.google.script.run = (function() {
   const CACHE_TTL_MS = 2 * 60 * 1000; // 2 Minutes Responsive Cache (No more getting stuck on old data!)
   const CACHE_KEY_CATS = 'ple_cache_categories_v2';
   const CACHE_KEY_DECK_PREFIX = 'ple_cache_deck_v2_';
-  const CACHE_KEY_ALL_CARDS = 'ple_cache_all_cards_v2';
 
   function getLocalCache(key) {
     try {
@@ -4540,47 +4612,28 @@ window.google.script.run = (function() {
 
     document.getElementById('flashcard').classList.remove('flipped');
 
-    const cacheKey = catName ? (CACHE_KEY_DECK_PREFIX + catName) : (CACHE_KEY_ALL_CARDS + '_' + currentTrack);
-    const cachedCards = getLocalCache(cacheKey);
+    const onLoad = cards => {
+      if (currentAppMode !== 'study' || currentCategory !== catName || isRandomMode) return;
+      onCardsLoaded(cards);
+      if (!catName) return;
+      Promise.all([...sourceSheetsForDeck(catName)].map(refreshLiveSheet)).then(results => {
+        if (results.some(Boolean) && currentAppMode === 'study' && currentCategory === catName && !isRandomMode) {
+          updateStudyFromLiveCards();
+        }
+      }).catch(error => console.warn('Could not refresh this deck:', error));
+    };
+    const loader = google.script.run.withSuccessHandler(onLoad).withFailureHandler(onCardLoadError);
+    if (catName === null) loader.getAllFlashcards(currentTrack);
+    else loader.getFlashcards(catName, null);
+  }
 
-    if (cachedCards && Array.isArray(cachedCards) && cachedCards.length > 0) {
-      // Instant render from Local Cache (0ms)
-      onCardsLoaded(cachedCards);
-      // Revalidate in background and update immediately if sheet changed
-      if (catName === null) {
-        google.script.run.withSuccessHandler(cards => {
-          if (cards && cards.length) {
-            setLocalCache(cacheKey, cards);
-            if (cards.length !== cachedCards.length || cards[0].question !== cachedCards[0].question) {
-              onCardsLoaded(cards);
-            }
-          }
-        }).getAllFlashcards(currentTrack);
-      } else {
-        google.script.run.withSuccessHandler(cards => {
-          if (cards && cards.length) {
-            setLocalCache(cacheKey, cards);
-            if (cards.length !== cachedCards.length || cards[0].question !== cachedCards[0].question) {
-              onCardsLoaded(cards);
-            }
-          }
-        }).getFlashcards(catName, null);
-      }
-    } else {
-      // Cold load
-      document.getElementById('questionText').textContent = 'กำลังโหลด Flashcard...';
-      if (catName === null) {
-        google.script.run.withSuccessHandler(cards => {
-          setLocalCache(cacheKey, cards);
-          onCardsLoaded(cards);
-        }).withFailureHandler(onCardLoadError).getAllFlashcards(currentTrack);
-      } else {
-        google.script.run.withSuccessHandler(cards => {
-          setLocalCache(cacheKey, cards);
-          onCardsLoaded(cards);
-        }).withFailureHandler(onCardLoadError).getFlashcards(catName, null);
-      }
-    }
+  function updateStudyFromLiveCards() {
+    const cards = currentCategory
+      ? window.OFFLINE_CARDS?.[currentCategory] || []
+      : window.OFFLINE_ALL_CARDS_BY_TRACK?.[currentTrack] || [];
+    if (JSON.stringify(cards) === JSON.stringify(allCards)) return;
+    saveStudyPosition();
+    onCardsLoaded(cards);
   }
 
   function onCardsLoaded(cards) {
@@ -4763,13 +4816,11 @@ window.google.script.run = (function() {
 
     const qWrap = document.getElementById('qImgWrap');
     const qImg  = document.getElementById('qImg');
-    if (card.questionImage) { qImg.src = card.questionImage; qWrap.classList.add('show'); }
-    else { qImg.src = ''; qWrap.classList.remove('show'); }
+    qWrap.classList.toggle('show', setFlashcardImage(qImg, card.questionImage, card.questionImageFallback));
 
     const aWrap = document.getElementById('aImgWrap');
     const aImg  = document.getElementById('aImg');
-    if (card.answerImage) { aImg.src = card.answerImage; aWrap.classList.add('show'); }
-    else { aImg.src = ''; aWrap.classList.remove('show'); }
+    aWrap.classList.toggle('show', setFlashcardImage(aImg, card.answerImage, card.answerImageFallback));
 
     const dot = document.getElementById('cardStatusDot');
     dot.className = 'card-status-dot ' + (today && status === 'มั่นใจ' ? 'dot-confident' : today && status === 'ไม่มั่นใจ' ? 'dot-notconfident' : today ? 'dot-today' : status === 'มั่นใจ' ? 'dot-confident' : status === 'ไม่มั่นใจ' ? 'dot-notconfident' : 'dot-new');
@@ -5215,11 +5266,9 @@ window.google.script.run = (function() {
     }
 
     FlashcardPaper.load('peQuestionInput');
-    document.getElementById('peQuestionImgInput').value = '';
-    updatePaperImagePreview('question');
+    initPaperImageInput('question');
     FlashcardPaper.load('peAnswerInput');
-    document.getElementById('peAnswerImgInput').value = '';
-    updatePaperImagePreview('answer');
+    initPaperImageInput('answer');
 
     const subInput = document.getElementById('peSubtopicInput');
     if (subInput) subInput.value = card.subTopic || '';
@@ -5273,10 +5322,10 @@ window.google.script.run = (function() {
       categories = window.OFFLINE_CATEGORIES;
     }
 
-    catSel.innerHTML = '<option value="__all__">ทุกหมวดวิชา</option>';
-    (categories || []).forEach(c => {
-      catSel.innerHTML += `<option value="${c.name}">${c.name} (${c.count} ข้อ)</option>`;
-    });
+    catSel.replaceChildren(new Option('ทุกหมวดวิชา', '__all__'));
+    for (const category of categories || []) {
+      catSel.add(new Option(`${category.name} (${category.count} ข้อ)`, category.name));
+    }
 
     if (currentCategory && [...catSel.options].some(o => o.value === currentCategory)) {
       catSel.value = currentCategory;
@@ -5297,6 +5346,7 @@ window.google.script.run = (function() {
         browseCardsCache = list;
         updateBrowseSubtopicsDropdown(currentSubTopic);
         onBrowseFilterChange();
+        refreshBrowseDeck();
         return;
       }
 
@@ -5307,6 +5357,7 @@ window.google.script.run = (function() {
             browseCardsCache = cards || []; 
             updateBrowseSubtopicsDropdown(currentSubTopic);
             onBrowseFilterChange(); 
+            refreshBrowseDeck();
           })
           .withFailureHandler(err => { 
             document.getElementById('browseTableContainer').innerHTML = '<div class="loading-wrap">เกิดข้อผิดพลาดในการโหลดคลัง Flashcard</div>'; 
@@ -5318,6 +5369,7 @@ window.google.script.run = (function() {
     } else {
       updateBrowseSubtopicsDropdown(currentSubTopic);
       onBrowseFilterChange();
+      refreshBrowseDeck();
     }
   }
 
@@ -5330,12 +5382,10 @@ window.google.script.run = (function() {
 
     subSel.innerHTML = '<option value="__all__">ทุกหัวข้อย่อย</option>';
 
-    if (!browseCardsCache || !browseCardsCache.length) return;
-
     const subMap = {};
-    browseCardsCache.forEach(c => {
+    const cards = catVal === '__all__' ? browseCardsCache || [] : window.OFFLINE_CARDS?.[catVal] || [];
+    cards.forEach(c => {
       if (!c) return;
-      if (catVal !== '__all__' && c.group !== catVal) return;
       const s = (c.subTopic || '').trim();
       if (s && s !== 'หัวข้อย่อย' && s !== 'หัวข้อย่อย (SubTopic)') {
         subMap[s] = (subMap[s] || 0) + 1;
@@ -5365,6 +5415,30 @@ window.google.script.run = (function() {
   function onBrowseCatChange() {
     updateBrowseSubtopicsDropdown();
     onBrowseFilterChange();
+    refreshBrowseDeck();
+  }
+
+  function refreshBrowseDeck() {
+    const group = document.getElementById('browseCatSelect')?.value;
+    if (!group || group === '__all__') return;
+    Promise.all([...sourceSheetsForDeck(group)].map(refreshLiveSheet)).then(results => {
+      if (results.some(Boolean) && currentAppMode === 'browse' && document.getElementById('browseCatSelect').value === group) {
+        updateBrowseFromLiveCards();
+      }
+    }).catch(error => console.warn('Could not refresh the selected browse deck:', error));
+  }
+
+  function updateBrowseFromLiveCards() {
+    browseCardsCache = window.OFFLINE_ALL_CARDS_BY_TRACK.all;
+    const select = document.getElementById('browseCatSelect');
+    for (const cat of window.OFFLINE_CATEGORIES) {
+      const option = [...select.options].find(item => item.value === cat.name);
+      const label = `${cat.name} (${cat.count} ข้อ)`;
+      if (option) option.textContent = label;
+      else select.add(new Option(label, cat.name));
+    }
+    updateBrowseSubtopicsDropdown();
+    onBrowseFilterChange();
   }
 
   function clearBrowseSearch() { 
@@ -5387,9 +5461,9 @@ window.google.script.run = (function() {
       const clearBtn = document.getElementById('browseSearchClear');
       if (clearBtn) clearBtn.style.display = query ? 'block' : 'none';
 
-      const filtered = browseCardsCache.filter(c => {
+      const browseCards = catVal === '__all__' ? browseCardsCache : window.OFFLINE_CARDS?.[catVal] || [];
+      const filtered = browseCards.filter(c => {
         if (!c) return false;
-        if (catVal !== '__all__' && c.group !== catVal) return false;
         if (subVal !== '__all__' && !matchSubTopic(c.subTopic, subVal)) return false;
         const st = cardStatus(c);
         if (statusVal === 'confident' && st !== 'มั่นใจ') return false;
@@ -5420,8 +5494,8 @@ window.google.script.run = (function() {
         if (!card) return;
         const st = cardStatus(card);
         const dotCls = st === 'มั่นใจ' ? 'dot-confident' : st === 'ไม่มั่นใจ' ? 'dot-notconfident' : 'dot-new';
-        const qImgHtml = card.questionImage ? `<div style="margin:6px 0;"><img src="${card.questionImage}" style="max-width:100%;max-height:140px;border-radius:8px;border:1px solid var(--border);object-fit:contain;cursor:pointer;" onclick="openImgLightbox(this.src, event)"></div>` : '';
-        const aImgHtml = card.answerImage ? `<div style="margin:6px 0;"><img src="${card.answerImage}" style="max-width:100%;max-height:140px;border-radius:8px;border:1px solid var(--border);object-fit:contain;cursor:pointer;" onclick="openImgLightbox(this.src, event)"></div>` : '';
+        const qImgHtml = browseImageMarkup(card.questionImage, card.questionImageFallback);
+        const aImgHtml = browseImageMarkup(card.answerImage, card.answerImageFallback);
         const subBadge = (card.subTopic && card.subTopic !== card.group)
           ? `<span class="bt-sub-tag">› ${escapeHtml(card.subTopic)}</span>`
           : '';
@@ -5964,22 +6038,46 @@ window.google.script.run = (function() {
   }
 
   // ─── SYNC FROM SHEET ───
-  function syncDataFromSheet() {
+  let manualSheetSyncRunning = false;
+  async function syncDataFromSheet() {
+    if (manualSheetSyncRunning) return;
+    const browseGroup = currentAppMode === 'browse' ? document.getElementById('browseCatSelect')?.value : null;
+    const studyGroup = currentAppMode === 'study' && !isRandomMode ? currentCategory : null;
+    const groups = browseGroup && browseGroup !== '__all__' ? [browseGroup]
+      : studyGroup ? [studyGroup]
+      : (currentAppMode === 'browse' ? categories : getVisibleCategories()).map(cat => cat.name);
+    const sheets = [...new Set(groups.flatMap(group => [...sourceSheetsForDeck(group)]))];
+    if (!sheets.length) return;
+    manualSheetSyncRunning = true;
     showToast('กำลังซิงค์ข้อมูลล่าสุด...');
-    clearAllLocalCache();
-    browseCardsCache = null;
-    google.script.run
-      .withSuccessHandler(cats => {
-        categories = cats || [];
-        setLocalCache(CACHE_KEY_CATS, categories);
-        buildLobby();
-        if (currentAppMode === 'study' && currentCategory) {
-          selectCategory(currentCategory, currentSubTopic, null);
+    let nextSheet = 0;
+    let synced = 0;
+    try {
+      // Bound concurrent requests when syncing the whole library.
+      const worker = async () => {
+        while (nextSheet < sheets.length) {
+          const sheet = sheets[nextSheet++];
+          try {
+            if (await refreshLiveSheet(sheet)) synced++;
+          } catch (error) {
+            console.warn('Could not sync ' + sheet, error);
+          }
         }
-        showToast('อัปเดตข้อมูลล่าสุดแล้ว');
-      })
-      .withFailureHandler(err => showToast('ซิงค์ไม่สำเร็จ: ' + err.message))
-      .forceSyncLatest();
+      };
+      await Promise.all(Array.from({ length: Math.min(4, sheets.length) }, worker));
+      if (!synced) {
+        showToast('ซิงค์ไม่สำเร็จ กำลังใช้ข้อมูลที่มีอยู่');
+        return;
+      }
+      categories = window.OFFLINE_CATEGORIES;
+      if (currentAppMode === 'browse') updateBrowseFromLiveCards();
+      if (currentAppMode === 'study' && !isRandomMode) updateStudyFromLiveCards();
+      if (currentAppMode === 'lobby') buildLobby();
+      showToast(synced === sheets.length ? 'อัปเดตข้อมูลและรูปจาก Google Sheets แล้ว'
+        : 'ซิงค์สำเร็จ ' + synced + '/' + sheets.length + ' ชีต ส่วนที่เหลือใช้ข้อมูลเดิม');
+    } finally {
+      manualSheetSyncRunning = false;
+    }
   }
 
   function openImgLightbox(src, e) {
@@ -5989,6 +6087,30 @@ window.google.script.run = (function() {
     document.getElementById('imgLightboxModal').classList.add('show');
   }
   function closeImgLightbox() { document.getElementById('imgLightboxModal').classList.remove('show'); }
+
+  function useFallbackCardImage(image) {
+    const fallback = image.dataset.imageFallback;
+    if (!fallback) return;
+    delete image.dataset.imageFallback;
+    image.src = fallback;
+  }
+
+  function setFlashcardImage(image, value, fallbackValue) {
+    const url = normalizeLiveImage(value);
+    const fallback = normalizeLiveImage(fallbackValue);
+    image.dataset.imageFallback = fallback && fallback !== url ? fallback : '';
+    image.onerror = () => useFallbackCardImage(image);
+    if (url) image.src = url;
+    else image.removeAttribute('src');
+    return Boolean(url);
+  }
+
+  function browseImageMarkup(value, fallbackValue) {
+    const url = normalizeLiveImage(value);
+    const fallback = normalizeLiveImage(fallbackValue);
+    if (!url) return '';
+    return `<div style="margin:6px 0;"><img src="${escapeHtml(url)}" data-image-fallback="${escapeHtml(fallback !== url ? fallback : '')}" style="max-width:100%;max-height:140px;border-radius:8px;border:1px solid var(--border);object-fit:contain;cursor:pointer;" onclick="openImgLightbox(this.src, event)" onerror="useFallbackCardImage(this)"></div>`;
+  }
 
   function showToast(msg) {
     const t = document.getElementById('toast');
@@ -6611,14 +6733,10 @@ window.google.script.run = (function() {
     if (itemInput) itemInput.value = '';
 
     FlashcardPaper.load('peQuestionInput');
-    const qImgInput = document.getElementById('peQuestionImgInput');
-    if (qImgInput) qImgInput.value = '';
-    updatePaperImagePreview('question');
+    initPaperImageInput('question');
 
     FlashcardPaper.load('peAnswerInput');
-    const aImgInput = document.getElementById('peAnswerImgInput');
-    if (aImgInput) aImgInput.value = '';
-    updatePaperImagePreview('answer');
+    initPaperImageInput('answer');
 
     const subInput = document.getElementById('peSubtopicInput');
     if (subInput) subInput.value = presetSubtopic || '';
@@ -6715,15 +6833,11 @@ window.google.script.run = (function() {
 
       // Convert compiled .fc-* HTML back into clean editable plain-text pattern markers
       FlashcardPaper.load('peQuestionInput', card.question);
-      const qImgInput = document.getElementById('peQuestionImgInput');
-      if (qImgInput) qImgInput.value = card.questionImage || '';
-      updatePaperImagePreview('question');
+      initPaperImageInput('question', card.questionImage);
 
       // Answer & Media
       FlashcardPaper.load('peAnswerInput', card.answer);
-      const aImgInput = document.getElementById('peAnswerImgInput');
-      if (aImgInput) aImgInput.value = card.answerImage || '';
-      updatePaperImagePreview('answer');
+      initPaperImageInput('answer', card.answerImage);
 
       // Metadata
       const subInput = document.getElementById('peSubtopicInput');
@@ -6731,7 +6845,10 @@ window.google.script.run = (function() {
       populatePaperSubtopicDatalist(sheetName);
 
       const catInput = document.getElementById('peCategoryInput');
-      if (catInput) catInput.value = card.group || sheetName;
+      if (catInput) {
+        catInput.value = card.mainCategory ?? (card.group || sheetName);
+        catInput.dataset.initialCategory = catInput.value;
+      }
 
       const trkSelect = document.getElementById('peTrackSelect');
       if (trkSelect) {
@@ -6848,26 +6965,44 @@ window.google.script.run = (function() {
     }
   }
 
+  function initPaperImageInput(type, value = '') {
+    const input = document.getElementById(type === 'question' ? 'peQuestionImgInput' : 'peAnswerImgInput');
+    if (!input) return;
+    input.value = value;
+    input.dataset.initialImage = value;
+    delete input.dataset.removeImage;
+    updatePaperImagePreview(type);
+  }
+
+  function getPaperImageEdit(type) {
+    const input = document.getElementById(type === 'question' ? 'peQuestionImgInput' : 'peAnswerImgInput');
+    const raw = input?.value.trim() || '';
+    if (!raw) return { action: input?.dataset.removeImage ? 'remove' : 'keep', url: '' };
+    if (raw === input.dataset.initialImage) return { action: 'keep', url: '' };
+    const url = normalizeLiveImage(raw);
+    if (!url) throw new Error('ลิงก์รูป' + (type === 'question' ? 'คำถาม' : 'เฉลย') + 'ไม่ถูกต้อง');
+    return { action: 'set', url };
+  }
+
   function updatePaperImagePreview(type) {
     const urlInput = document.getElementById(type === 'question' ? 'peQuestionImgInput' : 'peAnswerImgInput');
     const previewBox = document.getElementById(type === 'question' ? 'peQuestionImgPreviewWrap' : 'peAnswerImgPreviewWrap');
     const imgElem = document.getElementById(type === 'question' ? 'peQuestionImgPreview' : 'peAnswerImgPreview');
     if (!urlInput || !previewBox || !imgElem) return;
 
-    const url = (urlInput.value || '').trim();
-    if (url) {
-      imgElem.src = url;
-      previewBox.style.display = 'flex';
-    } else {
-      imgElem.src = '';
-      previewBox.style.display = 'none';
-    }
+    const previousFallback = urlInput.value === urlInput.dataset.initialImage
+      ? currentEditingCard?.[type + 'ImageFallback'] : '';
+    const visible = setFlashcardImage(imgElem, urlInput.value, previousFallback);
+    previewBox.style.display = visible ? 'flex' : 'none';
     updatePaperLivePreview();
   }
 
   function clearPaperImage(type) {
     const urlInput = document.getElementById(type === 'question' ? 'peQuestionImgInput' : 'peAnswerImgInput');
-    if (urlInput) urlInput.value = '';
+    if (urlInput) {
+      urlInput.value = '';
+      urlInput.dataset.removeImage = '1';
+    }
     const metaText = document.getElementById(type === 'question' ? 'peQuestionImgMetaText' : 'peAnswerImgMetaText');
     if (metaText) metaText.textContent = type === 'question' ? 'รูปจะแสดงผลบนหน้าการ์ดทันที' : 'รูปจะแสดงผลบนหลังการ์ดทันที';
     updatePaperImagePreview(type);
@@ -7089,6 +7224,72 @@ window.google.script.run = (function() {
     FlashcardPaper.command('peAnswerInput', 'insertText', toInsert);
   }
 
+  async function savePaperCardEdit(payload, editingCard) {
+    const saveBtn = document.getElementById('btnSavePaperEditor');
+    const originalLabel = saveBtn.innerHTML;
+    saveBtn.disabled = true;
+    saveBtn.textContent = 'กำลังบันทึกลง Google Sheets...';
+    try {
+      const url = window.GAS_WEBAPP_URL;
+      if (!url) throw new Error('ไม่พบ URL ของ Apps Script');
+      const capabilities = await fetchSheetResponse(url + '?action=ping', response => response.json());
+      if (capabilities.imageEditsVersion !== 1) {
+        throw new Error('ต้องอัปเดต Apps Script เป็นเวอร์ชันที่รองรับการเก็บรูปเดิมก่อนบันทึก');
+      }
+
+      const result = await fetchSheetResponse(url, response => response.json(), {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      }, 20000);
+      if (!result.success || result.cardId !== payload.cardId) {
+        throw new Error(result.error || 'Apps Script ไม่ยืนยันการบันทึก');
+      }
+
+      const patch = {
+        itemNo: payload.itemNo || editingCard.itemNo,
+        question: formatPlainTextToHtml(payload.question),
+        answer: formatPlainTextToHtml(payload.answer),
+        subTopic: payload.subtopic,
+        track: payload.track,
+        note: payload.note
+      };
+      if (payload.mainCategory !== undefined) patch.mainCategory = payload.mainCategory;
+      for (const field of ['questionImage', 'answerImage']) {
+        const action = payload[field + 'Action'];
+        if (action === 'keep') continue;
+        const url = normalizeLiveImage(result[field]);
+        if (typeof result[field] !== 'string' || (action === 'set' && !url)) {
+          throw new Error('Apps Script ไม่ยืนยันการเปลี่ยนรูป');
+        }
+        patch[field] = url;
+        patch[field + 'Fallback'] = '';
+        patch[field + 'Resolved'] = true;
+        patch[field + 'Action'] = action;
+      }
+
+      const lists = [allCards, viewCards, browseCardsCache,
+        ...Object.values(window.OFFLINE_CARDS || {}),
+        ...Object.values(window.OFFLINE_ALL_CARDS_BY_TRACK || {})];
+      for (const list of lists) {
+        const card = list?.find(item => String(item.id) === payload.cardId);
+        if (card) Object.assign(card, patch);
+      }
+      Object.assign(editingCard, patch);
+      saveAdminFCLocalOverride({ ...editingCard, isNew: false });
+      if (currentAppMode === 'study') renderCard();
+      if (currentAppMode === 'browse') renderBrowseTable();
+      showToast('บันทึกการแก้ไขลง Google Sheets แล้ว');
+      if (currentEditingCard === editingCard) closePaperEditorModal();
+    } catch (error) {
+      console.warn('Could not confirm the flashcard edit:', error);
+      showToast('ยังยืนยันการบันทึกไม่ได้ ลองบันทึกอีกครั้งได้ · ' + error.message);
+    } finally {
+      saveBtn.disabled = false;
+      saveBtn.innerHTML = originalLabel;
+    }
+  }
+
   async function savePaperEditorData() {
     if (!isUserAllowedAdmin(currentUser?.username)) {
       showToast('⚠️ สิทธิ์ Admin เท่านั้นที่สามารถบันทึก Flashcard ได้');
@@ -7098,9 +7299,7 @@ window.google.script.run = (function() {
     const cardId = document.getElementById('peCardIdHidden')?.value || (currentEditingCard?.id || '');
     const itemNo = (document.getElementById('peItemNoInput')?.value || '').trim();
     const questionText = FlashcardPaper.serialize('peQuestionInput');
-    const questionImg = (document.getElementById('peQuestionImgInput')?.value || '').trim();
     const answerText = FlashcardPaper.serialize('peAnswerInput');
-    const answerImg = (document.getElementById('peAnswerImgInput')?.value || '').trim();
     const subtopic = (document.getElementById('peSubtopicInput')?.value || '').trim();
     const track = (document.getElementById('peTrackSelect')?.value || 'Clinic').trim();
     const note = (document.getElementById('peNoteInput')?.value || '').trim();
@@ -7114,7 +7313,41 @@ window.google.script.run = (function() {
       return;
     }
 
-    const mainCategoryInput = (document.getElementById('peCategoryInput')?.value || '').trim();
+    if (document.getElementById('btnSavePaperEditor').disabled) return;
+    const categoryInput = document.getElementById('peCategoryInput');
+    const mainCategoryInput = categoryInput?.value.trim() || '';
+    let questionImageEdit, answerImageEdit;
+    try {
+      questionImageEdit = getPaperImageEdit('question');
+      answerImageEdit = getPaperImageEdit('answer');
+    } catch (error) {
+      showToast(error.message);
+      return;
+    }
+    const questionImg = questionImageEdit.url;
+    const answerImg = answerImageEdit.url;
+
+    if (!isCreatingNewCard) {
+      if (!currentEditingCard) return;
+      await savePaperCardEdit({
+        action: 'updateCard',
+        cardId,
+        itemNo,
+        question: questionText,
+        questionImage: questionImg,
+        questionImageAction: questionImageEdit.action,
+        answer: answerText,
+        answerImage: answerImg,
+        answerImageAction: answerImageEdit.action,
+        subtopic,
+        track,
+        note,
+        mainCategory: mainCategoryInput === categoryInput?.dataset.initialCategory ? undefined : mainCategoryInput,
+        editorUsername: currentUser?.username || 'admin',
+        editorName: currentUser?.displayName || 'Administrator'
+      }, currentEditingCard);
+      return;
+    }
 
     let targetSheetName = '';
     let insertAfterRowNum = 0;
@@ -7152,7 +7385,7 @@ window.google.script.run = (function() {
       mainCategory: effectiveMainCat,
       editorUsername: currentUser?.username || 'admin',
       editorName: currentUser?.displayName || 'Administrator'
-    } : isCreatingNewCard ? {
+    } : {
       action: 'addCard',
       sheetName: targetSheetName,
       itemNo: itemNo,
@@ -7166,175 +7399,71 @@ window.google.script.run = (function() {
       mainCategory: effectiveMainCat,
       editorUsername: currentUser?.username || 'admin',
       editorName: currentUser?.displayName || 'Administrator'
-    } : {
-      action: 'updateCard',
-      cardId: cardId,
-      itemNo: itemNo,
-      question: questionText,
-      questionImage: questionImg,
-      answer: answerText,
-      answerImage: answerImg,
-      subtopic: subtopic,
-      track: track,
-      note: note,
-      mainCategory: effectiveMainCat,
-      editorUsername: currentUser?.username || 'admin',
-      editorName: currentUser?.displayName || 'Administrator'
     };
 
-    const renderedQuestion = formatPlainTextToHtml(questionText);
-    const renderedAnswer = formatPlainTextToHtml(answerText);
+    const tempId = `${targetSheetName}::temp_${Date.now()}`;
+    const primaryGroup = effectiveMainCat.split(/[,;|]/)[0].trim() || targetSheetName;
+    const newCard = {
+      id: tempId,
+      isNew: true,
+      insertAfterId: isInsertingAfterCard ? insertAfterCardRef?.id : null,
+      itemNo: itemNo || String((allCards?.length || 0) + 1),
+      group: primaryGroup,
+      subTopic: subtopic || primaryGroup,
+      track,
+      question: formatPlainTextToHtml(questionText),
+      questionImage: questionImg,
+      questionImageAction: questionImageEdit.action,
+      answer: formatPlainTextToHtml(answerText),
+      answerImage: answerImg,
+      answerImageAction: answerImageEdit.action,
+      note,
+      mainCategory: effectiveMainCat
+    };
 
-    // 1. Snappy Local State Update (0ms immediate render)
-    let newCardObj = null;
-    if (isCreatingNewCard) {
-      const tempId = `${targetSheetName}::temp_${Date.now()}`;
-      const primaryGroup = effectiveMainCat.split(/[,;|]/)[0].trim() || targetSheetName;
-      newCardObj = {
-        id: tempId,
-        isNew: true,
-        insertAfterId: (isInsertingAfterCard && insertAfterCardRef) ? insertAfterCardRef.id : null,
-        itemNo: itemNo || String((allCards ? allCards.length : 0) + 1),
-        group: primaryGroup,
-        subTopic: subtopic || primaryGroup,
-        track: track,
-        question: renderedQuestion,
-        questionImage: questionImg,
-        answer: renderedAnswer,
-        answerImage: answerImg,
-        note: note
-      };
+    const insertIntoList = list => {
+      if (!Array.isArray(list) || list.some(card => card.id === tempId)) return;
+      const previousIndex = newCard.insertAfterId ? list.findIndex(card => card.id === newCard.insertAfterId) : -1;
+      list.splice(previousIndex < 0 ? list.length : previousIndex + 1, 0, newCard);
+    };
+    insertIntoList(allCards);
+    insertIntoList(browseCardsCache);
+    if (!currentCategory || currentCategory === primaryGroup) insertIntoList(viewCards);
+    saveAdminFCLocalOverride(newCard);
+    applyAdminFCLocalOverrides();
+    if (currentAppMode === 'study') renderCard();
+    if (currentAppMode === 'browse') renderBrowseTable();
+    if (currentAppMode === 'lobby') buildLobby();
 
-      const insertIntoList = (arr) => {
-        if (!Array.isArray(arr)) return;
-        if (newCardObj.insertAfterId) {
-          const idx = arr.findIndex(c => c && String(c.id) === String(newCardObj.insertAfterId));
-          if (idx !== -1) {
-            arr.splice(idx + 1, 0, newCardObj);
-            return;
-          }
-        }
-        arr.push(newCardObj);
-      };
-
-      insertIntoList(allCards);
-      insertIntoList(browseCardsCache);
-      if (typeof viewCards !== 'undefined' && Array.isArray(viewCards)) {
-        if (!currentCategory || currentCategory === primaryGroup) {
-          insertIntoList(viewCards);
-        }
+    const saveBtn = document.getElementById('btnSavePaperEditor');
+    const originalLabel = saveBtn.innerHTML;
+    saveBtn.disabled = true;
+    saveBtn.textContent = 'กำลังบันทึกลง Google Sheets...';
+    try {
+      const result = await sendFeedbackToGAS(payload);
+      const confirmed = { ...newCard };
+      for (const field of ['questionImage', 'answerImage']) {
+        if (typeof result?.[field] === 'string') confirmed[field] = result[field];
       }
-
-      // Update category count in memory
-      if (categories && Array.isArray(categories)) {
-        const foundCat = categories.find(c => c.name === primaryGroup);
-        if (foundCat) foundCat.count = (foundCat.count || 0) + 1;
-      }
-    } else {
-      const patchCardObj = (target) => {
-        if (!target) return;
-        target.itemNo = itemNo;
-        target.question = renderedQuestion;
-        target.questionImage = questionImg;
-        target.answer = renderedAnswer;
-        target.answerImage = answerImg;
-        target.subTopic = subtopic;
-        target.track = track;
-        target.note = note;
-      };
-
-      if (currentEditingCard) patchCardObj(currentEditingCard);
-      if (typeof viewCards !== 'undefined' && Array.isArray(viewCards)) {
-        const found = viewCards.find(c => c && (c.id === cardId || String(c.id) === String(cardId)));
-        if (found) patchCardObj(found);
-      }
-      if (typeof allCards !== 'undefined' && Array.isArray(allCards)) {
-        const found = allCards.find(c => c && (c.id === cardId || String(c.id) === String(cardId)));
-        if (found) patchCardObj(found);
-      }
-      if (typeof browseCardsCache !== 'undefined' && Array.isArray(browseCardsCache)) {
-        const found = browseCardsCache.find(c => c && (c.id === cardId || String(c.id) === String(cardId)));
-        if (found) patchCardObj(found);
-      }
+      if (result?.cardId) confirmed.id = result.cardId;
+      if (result?.itemNo) confirmed.itemNo = String(result.itemNo);
+      const lists = [allCards, browseCardsCache, viewCards,
+        ...Object.values(window.OFFLINE_CARDS || {}),
+        ...Object.values(window.OFFLINE_ALL_CARDS_BY_TRACK || {})];
+      const pendingCopies = new Set(lists.flatMap(list => list?.filter(card => card.id === tempId) || []));
+      for (const card of pendingCopies) Object.assign(card, confirmed);
+      saveAdminFCLocalOverride(confirmed, tempId);
+      showToast(result?.cardId ? 'สร้าง Flashcard ใหม่ลง Google Sheets แล้ว' : 'บันทึกในเครื่องและกำลังรอยืนยันจาก Google Sheets');
+      closePaperEditorModal();
+    } catch (error) {
+      console.warn('Could not confirm the new flashcard:', error);
+      showToast('บันทึกในเครื่องแล้ว แต่ยังยืนยันจาก Google Sheets ไม่ได้ · ' + error.message);
+      closePaperEditorModal();
+    } finally {
+      saveBtn.disabled = false;
+      saveBtn.innerHTML = originalLabel;
     }
-
-    // Refresh active views
-    if (currentAppMode === 'study') {
-      renderCard();
-      renderProgress();
-    } else if (currentAppMode === 'browse') {
-      renderBrowseTable();
-    } else if (currentAppMode === 'lobby') {
-      buildLobby();
-    }
-
-      if (isCreatingNewCard) {
-        saveAdminFCLocalOverride(newCardObj);
-      } else {
-        const updatedCopy = {
-          id: cardId,
-          isNew: false,
-          itemNo: itemNo,
-          group: currentEditingCard?.group || (cardId.split('::')[0] || ''),
-          subTopic: subtopic,
-          track: track,
-          question: renderedQuestion,
-          questionImage: questionImg,
-          answer: renderedAnswer,
-          answerImage: answerImg,
-          note: note
-        };
-        saveAdminFCLocalOverride(updatedCopy);
-      }
-
-      // 2. Remote Google Apps Script Sync
-      const saveBtn = document.getElementById('btnSavePaperEditor');
-      const originalBtnHtml = saveBtn ? saveBtn.innerHTML : '';
-      if (saveBtn) {
-        saveBtn.disabled = true;
-        saveBtn.innerHTML = '⏳ กำลังบันทึกลง Google Sheets...';
-      }
-
-      try {
-        const res = await sendFeedbackToGAS(payload);
-        if (res && res.questionImage && res.questionImage.startsWith('http')) {
-          // If GAS returned hosted Google Drive image, replace Base64 to save local storage!
-          const targetCard = isCreatingNewCard ? newCardObj : currentEditingCard;
-          if (targetCard) {
-            targetCard.questionImage = res.questionImage;
-            if (res.answerImage) targetCard.answerImage = res.answerImage;
-            saveAdminFCLocalOverride(targetCard);
-          }
-        }
-
-        if (isCreatingNewCard && res && res.cardId) {
-          // Update temp ID to actual row ID
-          const updateTempId = (arr) => {
-            if (!Array.isArray(arr)) return;
-            const tempFound = arr.find(c => c && c.id && c.id.startsWith(`${targetSheetName}::temp_`));
-            if (tempFound) {
-              tempFound.id = res.cardId;
-              if (res.itemNo) tempFound.itemNo = String(res.itemNo);
-              saveAdminFCLocalOverride(tempFound);
-            }
-          };
-          updateTempId(viewCards);
-          updateTempId(allCards);
-          updateTempId(browseCardsCache);
-        }
-        showToast(isCreatingNewCard ? '🎉 สร้าง Flashcard ใหม่ลง Google Sheet เรียบร้อย!' : '✅ อัปเดต Google Sheet และหน้าเว็บสำเร็จเรียบร้อย!');
-        closePaperEditorModal();
-      } catch (err) {
-        console.error('Error syncing card update/add to GAS:', err);
-        showToast('⚠️ บันทึกในระบบเว็บแล้ว แต่การเชื่อมต่อ Google Sheets มีข้อขัดข้อง: ' + err.message);
-        closePaperEditorModal();
-      } finally {
-        if (saveBtn) {
-          saveBtn.disabled = false;
-          saveBtn.innerHTML = originalBtnHtml;
-        }
-      }
-    }
+  }
 </script>
 
 <!-- Fire Emblem GBA Gamification Modules -->
