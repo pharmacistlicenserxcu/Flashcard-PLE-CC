@@ -217,7 +217,7 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "12. Gynaecologic/Genitourinary",
     "track": "Clinic",
-    "count": 111,
+    "count": 108,
     "subtopics": [
       "12.1 Dysmenorrhea (ปวดประจำเดือน)",
       "12.2 Oral contraceptive (ยาเม็ดคุมกำเนิด)",
@@ -309,10 +309,12 @@ window.OFFLINE_CATEGORIES = [
   {
     "name": "19. Herbal Medicine",
     "track": "Clinic",
-    "count": 22,
+    "count": 111,
     "subtopics": [
       "19.1 Herbal Medicine (Clinical)",
-      "19.2 Herb-Drug Interactions"
+      "19.2 Herb-Drug Interactions",
+      "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย"
     ]
   },
   {
@@ -28382,32 +28384,6 @@ window.OFFLINE_CARDS = {
     },
     {
       "id": "12. Gynaecologic/Genitourinary::67",
-      "itemNo": "65",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "<span class=\"fc-lbl-blue\">เกณฑ์การวินิจฉัยภาวะถุงน้ำรังไข่หลายใบ (PCOS:</span> Rotterdam Criteria 2 ใน 3 ข้อ) และพยาธิสรีรวิทยาหลักคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">พบอย่างน้อย 2 ใน 3 ข้อ (หลังตัดโรคอื่นออก):</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ไข่ไม่ตกเรื้อรัง (Oligo-/Anovulation <span class=\"fc-arrow\">→</span> ประจำเดือนห่าง/ขาด)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ภาวะแอนโดรเจนเกิน (Hyperandrogenism:</span> สิวรุนแรง ขนดก หน้ามัน หรือ Testosterone สูง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">ลักษณะถุงน้ำหลายใบในรังไข่จาก Ultrasound</div></div><div class=\"fc-para\">(มักพบร่วมกับ Insulin resistance ซึ่งกระตุ้น Theca cells สร้าง Androgen เพิ่ม)</div>",
-      "answerImage": "",
-      "note": "Pathophysiology / RTCOG PCOS (208)",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::68",
-      "itemNo": "66",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "พยาธิสรีรวิทยาของครรภ์เป็นพิษ (Preeclampsia) ที่ทำให้เกิดความดันโลหิตสูงและโปรตีนรั่วในปัสสาวะเกิดจากอะไร?",
-      "questionImage": "",
-      "answer": "การฝังตัวของรกและ Spiral artery remodeling ผิดปกติ (ตื้นและแคบ) <span class=\"fc-arrow\">→</span> รกขาดเลือดหลั่งสารต้านการสร้างหลอดเลือด (sFlt-1) ไปจับ VEGF/PlGF <span class=\"fc-arrow\">→</span> เกิด Maternal endothelial dysfunction ทั่วร่างกาย หลอดเลือดหดตัว ความดันสูง และไตเกิด Glomerular endotheliosis (โปรตีนรั่ว)",
-      "answerImage": "",
-      "note": "Pathophysiology / RTCOG Preeclampsia 2569",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::69",
       "itemNo": "67",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -28420,7 +28396,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::70",
+      "id": "12. Gynaecologic/Genitourinary::68",
       "itemNo": "68",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -28433,20 +28409,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::71",
-      "itemNo": "69",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "การเปลี่ยนแปลงทางสรีรวิทยาในหญิงตั้งครรภ์ที่ส่งผลต่อเภสัชจลนศาสตร์ (PK: ADME) ของยาคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Absorption:</span> Gastric emptying ช้าลง + เลือดมาเลี้ยงกล้ามเนื้อ/ผิวหนังมากขึ้น</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Distribution:</span> ปริมาตรน้ำและพลาสมาเพิ่ม ~40–50% + Albumin ลดลง (เพิ่ม Free fraction ของยาจับโปรตีนสูง เช่น <b class=\"fc-kw-blue\">Phenytoin</b>)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Elimination:</span> GFR เพิ่มขึ้น 40–50% และ Progesterone กระตุ้น <b class=\"fc-kw-purple\">CYP2D6</b>/<b class=\"fc-kw-purple\">CYP3A4</b>/UGT (เช่น ระดับ <b class=\"fc-kw-blue\">Lamotrigine</b>, <b class=\"fc-kw-blue\">Lithium</b>, <b class=\"fc-kw-blue\">Vancomycin</b> ลดลงต้องเพิ่มขนาด)</div></div>",
-      "answerImage": "",
-      "note": "Physiology / PK",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::72",
+      "id": "12. Gynaecologic/Genitourinary::69",
       "itemNo": "70",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -28459,7 +28422,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::73",
+      "id": "12. Gynaecologic/Genitourinary::70",
       "itemNo": "71",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -28472,7 +28435,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::74",
+      "id": "12. Gynaecologic/Genitourinary::71",
       "itemNo": "72",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28485,7 +28448,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::75",
+      "id": "12. Gynaecologic/Genitourinary::72",
       "itemNo": "73",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28498,7 +28461,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::76",
+      "id": "12. Gynaecologic/Genitourinary::73",
       "itemNo": "74",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28511,7 +28474,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::77",
+      "id": "12. Gynaecologic/Genitourinary::74",
       "itemNo": "75",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28524,7 +28487,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::78",
+      "id": "12. Gynaecologic/Genitourinary::75",
       "itemNo": "76",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28537,7 +28500,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::79",
+      "id": "12. Gynaecologic/Genitourinary::76",
       "itemNo": "77",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28550,7 +28513,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::80",
+      "id": "12. Gynaecologic/Genitourinary::77",
       "itemNo": "78",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28563,7 +28526,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::81",
+      "id": "12. Gynaecologic/Genitourinary::78",
       "itemNo": "79",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28576,7 +28539,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::82",
+      "id": "12. Gynaecologic/Genitourinary::79",
       "itemNo": "80",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28589,7 +28552,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::83",
+      "id": "12. Gynaecologic/Genitourinary::80",
       "itemNo": "81",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28602,7 +28565,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::84",
+      "id": "12. Gynaecologic/Genitourinary::81",
       "itemNo": "82",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28615,7 +28578,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::85",
+      "id": "12. Gynaecologic/Genitourinary::82",
       "itemNo": "83",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28628,7 +28591,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::86",
+      "id": "12. Gynaecologic/Genitourinary::83",
       "itemNo": "84",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28641,7 +28604,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::87",
+      "id": "12. Gynaecologic/Genitourinary::84",
       "itemNo": "85",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28654,7 +28617,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::88",
+      "id": "12. Gynaecologic/Genitourinary::85",
       "itemNo": "86",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28667,7 +28630,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::89",
+      "id": "12. Gynaecologic/Genitourinary::86",
       "itemNo": "87",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28680,7 +28643,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::90",
+      "id": "12. Gynaecologic/Genitourinary::87",
       "itemNo": "88",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28693,7 +28656,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::91",
+      "id": "12. Gynaecologic/Genitourinary::88",
       "itemNo": "89",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28706,7 +28669,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::92",
+      "id": "12. Gynaecologic/Genitourinary::89",
       "itemNo": "90",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28719,7 +28682,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::93",
+      "id": "12. Gynaecologic/Genitourinary::90",
       "itemNo": "91",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -28732,7 +28695,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::94",
+      "id": "12. Gynaecologic/Genitourinary::91",
       "itemNo": "92",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28745,7 +28708,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::95",
+      "id": "12. Gynaecologic/Genitourinary::92",
       "itemNo": "93",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28758,7 +28721,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::96",
+      "id": "12. Gynaecologic/Genitourinary::93",
       "itemNo": "94",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28771,7 +28734,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::97",
+      "id": "12. Gynaecologic/Genitourinary::94",
       "itemNo": "95",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28784,7 +28747,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::98",
+      "id": "12. Gynaecologic/Genitourinary::95",
       "itemNo": "96",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28797,7 +28760,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::99",
+      "id": "12. Gynaecologic/Genitourinary::96",
       "itemNo": "97",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -28810,7 +28773,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::100",
+      "id": "12. Gynaecologic/Genitourinary::97",
       "itemNo": "98",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -28823,7 +28786,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::101",
+      "id": "12. Gynaecologic/Genitourinary::98",
       "itemNo": "99",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -28836,7 +28799,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::102",
+      "id": "12. Gynaecologic/Genitourinary::99",
       "itemNo": "100",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -28849,7 +28812,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::103",
+      "id": "12. Gynaecologic/Genitourinary::100",
       "itemNo": "101",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -28862,7 +28825,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::104",
+      "id": "12. Gynaecologic/Genitourinary::101",
       "itemNo": "102",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -28875,7 +28838,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::105",
+      "id": "12. Gynaecologic/Genitourinary::102",
       "itemNo": "103",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28888,7 +28851,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::106",
+      "id": "12. Gynaecologic/Genitourinary::103",
       "itemNo": "104",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28901,7 +28864,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::107",
+      "id": "12. Gynaecologic/Genitourinary::104",
       "itemNo": "105",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -28914,7 +28877,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::108",
+      "id": "12. Gynaecologic/Genitourinary::105",
       "itemNo": "106",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -28927,7 +28890,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::109",
+      "id": "12. Gynaecologic/Genitourinary::106",
       "itemNo": "107",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -28940,7 +28903,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::110",
+      "id": "12. Gynaecologic/Genitourinary::107",
       "itemNo": "108",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28953,7 +28916,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::111",
+      "id": "12. Gynaecologic/Genitourinary::108",
       "itemNo": "109",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -28966,7 +28929,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::112",
+      "id": "12. Gynaecologic/Genitourinary::109",
       "itemNo": "110",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -28979,7 +28942,7 @@ window.OFFLINE_CARDS = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::113",
+      "id": "12. Gynaecologic/Genitourinary::110",
       "itemNo": "111",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -37062,6 +37025,1163 @@ window.OFFLINE_CARDS = {
       "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เห็ดหลินจือ + <b class=\"fc-kw-blue\">Simvastatin</b>:</span> เพิ่มความเสี่ยงพิษต่อตับ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Grapefruit juice:</span> ยับยั้ง <b class=\"fc-kw-purple\">CYP3A4</b> และ P-gp ทำให้ระดับยา (เช่น Statins, CCBs) สูงขึ้นจนเกิดพิษ</div></div>",
       "answerImage": "",
       "note": "NotebookLM",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::25",
+      "itemNo": "23",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาขมิ้นชัน (Curcuma longa L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการแน่นจุกเสียด ท้องอืด ท้องเฟ้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่ท่อน้ำดีอุดตันหรือแพ้ยา, ระวังในนิ่วในถุงน้ำดี หญิงตั้งครรภ์ เด็ก และอันตรกิริยากับ Anticoagulants/Antiplatelets, <b class=\"fc-kw-purple\">CYP3A4</b>/<b class=\"fc-kw-purple\">CYP1A2</b> (ยับยั้ง), CYP2A6 (กระตุ้น) รวมถึงต้านฤทธิ์ยาเคมีบำบัดบางชนิด (เช่น Doxorubicin, Cyclophosphamide)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids / Phenolics (Curcuminoids &gt;= 5.0% w/w) และ Volatile oils (&gt;= 6.0% v/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::26",
+      "itemNo": "24",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสารสกัดขมิ้นชัน (Curcuminoids extract Capsule)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดในโรคข้อเข่าเสื่อม (รับประทานครั้งละ 500 mg curcuminoids วันละ 3 ครั้ง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่ท่อน้ำดีอุดตันหรือแพ้ยา, ระวังในนิ่วในถุงน้ำดี หญิงตั้งครรภ์ เด็ก และอันตรกิริยากับ Anticoagulants/Antiplatelets, <b class=\"fc-kw-purple\">CYP3A4</b>/<b class=\"fc-kw-purple\">CYP1A2</b> (ยับยั้ง), CYP2A6 (กระตุ้น) และต้านฤทธิ์ยาเคมีบำบัดบางชนิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Standardized Ethanol Extract of Diarylheptanoids (Curcuminoids)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::27",
+      "itemNo": "25",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ไข้หวัด · ท้องเสีย · โควิด-19</span></div><div class=\"fc-para\">ยาฟ้าทะลายโจร (Andrographis paniculata, รวมสูตรผงและสารสกัด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการเจ็บคอ ไข้หวัด (Andrographolide 60–120 mg/วัน), ท้องเสียไม่ติดเชื้อ และโรคโควิด-19 ความรุนแรงน้อย (180 mg/วัน นาน 5 วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้ยา หญิงตั้งครรภ์/ให้นมบุตร (ทารกวิรูป), ห้ามใช้กับคออักเสบจาก Group A Streptococcus/ไข้สูงมีตุ่มหนอง/ประวัติไตอักเสบหรือหัวใจรูห์มาติค, ระวังแขนขาชาอ่อนแรงถ้าใช้นาน เสริมฤทธิ์ลดความดัน-ต้านเกล็ดเลือด ยับยั้ง <b class=\"fc-kw-purple\">CYP1A2</b>/2C9/3A4 และเฝ้าระวังผื่นรุนแรง <b class=\"fc-kw-red\">AGEP</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diterpene lactones (Total lactones &gt;= 6.0% w/w และ Andrographolide &gt;= 1.0% w/w ในผงยา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::28",
+      "itemNo": "26",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาขิง (Zingiber officinale Rosc.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ขับลม แน่นจุกเสียด รวมถึงป้องกันและบรรเทาอาการคลื่นไส้อาเจียนจากเมารถเมาเรือและหลังการผ่าตัด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้เด็ดขาด แต่ควรระวังการใช้ร่วมกับ Anticoagulants/Antiplatelets ผู้ป่วยนิ่วในถุงน้ำดี (ต้องอยู่ใต้การดูแลแพทย์) ไม่แนะนำในเด็กอายุต่ำกว่า 6 ปี และอาจทำให้แสบร้อนทางเดินอาหาร/ระคายคอ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (&gt;= 2.0% v/w เช่น Zingiberene) และ Phenolic arylalkanones / Pungent principles (Gingerols, Shogaols)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::29",
+      "itemNo": "27",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยามะขามแขก (Senna alexandrina Mill.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องผูก (กระตุ้นการบีบตัวของลำไส้ใหญ่)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในภาวะทางเดินอาหารอุดตันหรือปวดท้องไม่ทราบสาเหตุ, ระวังในเด็ก &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">12 ปี ผู้ป่วย IBD หญิงตั้งครรภ์/ให้นมบุตร ขนาดสูงเสี่ยง Nephritis และห้ามใช้ต่อเนื่องนานเพราะสูญเสีย Potassium กับลำไส้ชินยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydroxyanthracene glycosides (Anthraquinones: คำนวณเป็น Sennoside B &gt;= 2.5% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::30",
+      "itemNo": "28",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · ผิวหนัง</span></div><div class=\"fc-para\">ยาบัวบก (Centella asiatica (L.) Urb., กินและทาภายนอก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ชนิดกิน: แก้ไข้ แก้ร้อนใน ช้ำใน | ชนิดครีมทาภายนอก: สมานแผล</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้พืชวงศ์ Apiaceae (ยี่หร่า ผักชี), ชนิดครีมห้ามทาแผลเปิดหรือผู้มีประวัติมะเร็งผิวหนัง, ชนิดกินห้ามใช้บดบังไข้เลือดออก หลีกเลี่ยงกินต่อเนื่องนานเสี่ยงพิษต่อตับ เพิ่มน้ำตาล/ไขมัน ระวังใช้ร่วมยาขับปัสสาวะ ยาง่วงนอน และยับยั้ง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid glycosides / Saponins (Asiaticoside ในครีมควบคุมที่ 0.2% w/w และ Madecassoside)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::31",
+      "itemNo": "29",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนังและช่องปาก</span></div><div class=\"fc-para\">ยาพญายอ / เสลดพังพอนตัวเมีย (Clinacanthus nutans)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ครีม/ทิงเจอร์: บรรเทาอาการเริมและงูสวัด | สารละลายป้ายปาก: รักษาแผลในปาก/แผลฉายรังสีเคมี | โลชัน: ผดผื่นคันลมพิษ | ขี้ผึ้ง: แมลงกัดต่อย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้ คำเตือน อันตรกิริยา หรืออาการไม่พึงประสงค์ระบุไว้เฉพาะในบัญชียาหลักสมุนไพร 2566</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoid C-glycosides (Shaftoside, Orientin, Vitexin) และ Chlorophyll derivatives / Sterols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::32",
+      "itemNo": "30",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาพริก (Capsicum annuum / C. frutescens, เจล/ครีม/ขี้ผึ้ง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดข้อและปวดกล้ามเนื้อเฉพาะที่ (Musculoskeletal pain)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้ Capsaicin และห้ามสัมผัสดวงตา, ระวังผิวบอบบางหรือผิวแตก (ปวดแสบแดงร้อน), ระวังอันตรกิริยากับ ACE inhibitors (ไอเพิ่มขึ้น), Theophylline (เพิ่มดูดซึม) และยาต้านการแข็งตัวของเลือด/เกล็ดเลือด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Capsaicinoids / Vanilloids (ควบคุมปริมาณ Capsaicin 0.025% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::33",
+      "itemNo": "31",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาไพล (Zingiber montanum, ยาครีม 14%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการบวม ฟกช้ำ เคล็ดยอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (14% v/w เช่น Terpinen-4-ol, Sabinene) และ Phenylbutanoids (เช่น DMPBD)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::34",
+      "itemNo": "32",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาขี้ผึ้งไพล (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาบรรเทาอาการปวดเมื่อยกล้ามเนื้อ (สูตร 1 น้ำมันไพลทอด 30% + น้ำมันระกำ 10%, สูตร 2 น้ำมันไพลกลั่น 14% + น้ำมันระกำ 10%)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด (สูตรมี Methyl salicylate จากน้ำมันระกำ 10%)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (Terpinen-4-ol) + Phenylbutanoids (DMPBD) ร่วมกับ Salicylates (Methyl salicylate)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::35",
+      "itemNo": "33",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาน้ำมันไพล (Zingiber montanum, Hot oil extract)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาบรรเทาอาการบวม ฟกช้ำ เคล็ดยอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Lipophilic Phenylbutanoids (เช่น DMPBD) และ Essential oil จากการทอดด้วยน้ำมันร้อน (&gt;= 90% ในตำรับ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::36",
+      "itemNo": "34",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาทิงเจอร์ทองพันชั่ง (Rhinacanthus nasutus (L.) Kurz)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแก้กลากเกลื้อน โรคผิวหนังจากเชื้อรา และน้ำกัดเท้า (ทาต่ออีกอย่างน้อย 2 สัปดาห์หลังหาย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (เช่น Rhinacanthin-C, -N, -Q ในสารสกัด 70% EtOH 10% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::37",
+      "itemNo": "35",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาเถาวัลย์เปรียง (Derris scandens, ผงยาแคปซูล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดกล้ามเนื้อ และลดการอักเสบของกล้ามเนื้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในผู้ป่วยแผลเปื่อยเพปติกเพราะออกฤทธิ์คล้าย NSAIDs ระคายเคืองทางเดินอาหาร และอาจพบปวดท้อง ท้องผูก ปัสสาวะบ่อย คอแห้ง ใจสั่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoflavones / Prenylated isoflavonoids (เช่น Genistein derivatives, Scandenin, Lupalbigenin)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::38",
+      "itemNo": "36",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสารสกัดจากเถาวัลย์เปรียง (Derris scandens 50% EtOH extract)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดหลังส่วนล่าง (Low back pain) และข้อเข่าเสื่อม (Knee osteoarthritis)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในโรคแผลเปื่อยเพปติกเพราะมีกลไกคล้าย NSAIDs อาจระคายเคืองทางเดินอาหาร เวียนศีรษะ ปวดศีรษะ อุจจาระเหลว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Standardized 50% Ethanol Extract of Isoflavonoids / Prenylated isoflavones (เช่น Lupalbigenin, Genistein)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::39",
+      "itemNo": "37",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาผสมเถาวัลย์เปรียง (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเมื่อยตามร่างกาย (ประกอบด้วย เถาวัลย์เปรียง แก่นดูกหิน แก่นดูกใส และเหง้าไพล)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในโรคแผลในกระเพาะอาหารเนื่องจากเถาวัลย์เปรียงออกฤทธิ์คล้าย NSAIDs และอาจทำให้ปวดท้อง ท้องผูก ปัสสาวะบ่อย คอแห้ง ใจสั่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoflavonoids (จากเถาวัลย์เปรียง) + Phenylbutanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Volatile oils (จากไพล) + Triterpenoids/Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::40",
+      "itemNo": "38",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาเปลือกมังคุด (Garcinia mangostana L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแผลสดและแผลเรื้อรัง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตาและเนื้อเยื่ออ่อน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Xanthones (เช่น alpha-Mangostin) และ Tannins (สารสกัด 95% EtOH 10% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::41",
+      "itemNo": "39",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาชุมเห็ดเทศ (Senna alata (L.) Roxb.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องผูก (กระตุ้นลำไส้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในภาวะทางเดินอาหารอุดตันหรือปวดท้องไม่ทราบสาเหตุ, ระวังในเด็ก &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">12 ปี ผู้ป่วย IBD หญิงตั้งครรภ์/ให้นมบุตร ขนาดสูงเสี่ยง Nephritis และไม่ควรใช้ต่อเนื่องนานเพราะสูญเสีย Potassium/ลำไส้ชินยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydroxyanthracene derivatives (Anthraquinones: คำนวณเป็น Rhein-8-glucoside &gt;= 1.0% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::42",
+      "itemNo": "40",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินปัสสาวะ</span></div><div class=\"fc-para\">ยาหญ้าหนวดแมว (Orthosiphon aristatus (Blume) Miq.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับปัสสาวะ แก้ขัดเบา และขับนิ่วขนาดเล็ก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ป่วยการทำงานของหัวใจและ/หรือไตบกพร่อง, ระวังผู้ที่ต้องจำกัดโพแทสเซียมเพราะหญ้าหนวดแมวมี K+ สูง และระวังเสริมฤทธิ์ลดน้ำตาลในเลือดกับยาลดเบาหวาน/Insulin</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Potassium salts (K+ สูง), Methoxylated flavones (เช่น Sinensetin), Rosmarinic acid และ Diterpenes (Orthosiphols)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::43",
+      "itemNo": "41",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินปัสสาวะ</span></div><div class=\"fc-para\">ยากระเจี๊ยบแดง (Hibiscus sabdariffa L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับปัสสาวะ แก้ขัดเบา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ป่วยการทำงานของไตบกพร่อง, อาจทำให้ปวดมวนท้องหรือท้องเสีย (ฤทธิ์ระบาย) และหลีกเลี่ยงกินต่อเนื่องนานในหญิงตั้งครรภ์/ให้นมบุตรหรือเพศชาย (สัตว์ทดลองพบพิษต่ออัณฑะ/อสุจิและพัฒนาการเจริญพันธุ์)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Anthocyanins (Delphinidin/Cyanidin sambubiosides) และ Organic acids (Hibiscus acid, Citric/Malic acid)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::44",
+      "itemNo": "42",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาว่านหางจระเข้ (Aloe vera (L.) Burm.f.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแผลไฟไหม้ น้ำร้อนลวก (Gel วุ้น &gt;= 70% w/w, โลชันเตรียมสด &gt;= 60% w/w เก็บตู้เย็น 7 วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้ในผู้ที่มีประวัติแพ้ว่านหางจระเข้ และหยุดใช้ทันทีหากเกิดอาการคัน ผื่นแดง หรือผื่นแพ้สัมผัส</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Polysaccharides (Acemannan / Glucomannans) และ Glycoproteins ในวุ้น (ปราศจาก Aloin/Anthraquinones จากยางเปลือก)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::45",
+      "itemNo": "43",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · ถอนพิษ</span></div><div class=\"fc-para\">ยารางจืด (Thunbergia laurifolia Lindl.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน ถอนพิษเบื่อเมา และบรรเทาพิษยาฆ่าแมลงหรือโลหะหนัก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) เกิน 3 วันไม่ดีขึ้นให้พบแพทย์, ระวังน้ำตาลในเลือดต่ำในผู้ป่วยเบาหวาน และระวังรางจืดเร่งการขับยาประจำตัวออกจากร่างกายทำให้ประสิทธิผลยาลดลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenolic acids, Flavonoids (Apigenin/Luteolin derivatives), Iridoid glucosides และ Rosmarinic acid</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::46",
+      "itemNo": "44",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาทิงเจอร์พลู (Piper betle L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการผิวหนังอักเสบ และอาการอักเสบจากแมลงกัดต่อย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และแผลเปิด, การทาต่อเนื่องเป็นเวลานานอาจทำให้ผิวหนังเป็นสีดำ (หายได้เมื่อหยุดยา)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Phenols ในน้ำมันหอมระเหย (Hydroxychavicol, Eugenol, Chavibetol ใน 70% EtOH 50% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::47",
+      "itemNo": "45",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · น้ำเหลืองเสีย</span></div><div class=\"fc-para\">ยาหญ้าปักกิ่ง (Murdannia loriformis)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน และแก้น้ำเหลืองเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้ที่สงสัยไข้เลือดออกเพราะอาจบดบังอาการ และหากใช้เกิน 3 วันแล้วอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Glycosphingolipids (เช่น Murdannia cerebroside / G1b), Phenolics และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::48",
+      "itemNo": "46",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมมะขามป้อม (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (สูตร 1 มะขามป้อม + เสนียด + ชะเอม, สูตร 2 มะขามป้อม + มะนาวดอง + ชะเอม + สมอพิเภก/สมอไทย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ท้องเสียง่ายเนื่องจากมะขามป้อมมีฤทธิ์ระบาย และระวังในผู้ป่วยเบาหวานที่คุมน้ำตาลไม่ได้เพราะสูตรมีน้ำตาลเป็นสารแต่งรส</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Vitamin C/Polyphenols (จากมะขามป้อม), Alkaloids (Vasicine จากเสนียดในสูตร 1) และ Triterpenoid saponins (Glycyrrhizin จากชะเอม)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::49",
+      "itemNo": "47",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ลดความอยากบุหรี่</span></div><div class=\"fc-para\">ยาหญ้าดอกขาว และยาผสมหญ้าดอกขาว (Vernonia cinerea (L.) Less.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ลดความอยากบุหรี่ (ชาชงหญ้าดอกขาวเดี่ยว และยาลูกกลอนผสมมะนาว มะขามป้อม กานพลู)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ป่วยโรคหัวใจ โรคไต เนื่องจากหญ้าดอกขาวมี Potassium สูง (และสูตรผสมระวังแพ้เกสรดอกไม้), อาการไม่พึงประสงค์เด่นคือ ปากแห้ง คอแห้ง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Potassium salts (K+ สูง), Sesquiterpene lactones, Flavonoids และ Triterpenoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::50",
+      "itemNo": "48",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาประสะมะแว้ง (ผลมะแว้งต้น + มะแว้งเครือ 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ มีเสมหะ ทำให้ชุ่มคอ ช่วยขับเสมหะ (ละลายน้ำมะนาวแทรกเกลือรับประทานหรืออม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้ติดต่อกันนานเกิน 15 วัน (ควรปรึกษาแพทย์) และไม่ควรใช้น้ำมะนาวแทรกเกลือกับผู้ป่วยที่ต้องจำกัดการใช้เกลือโซเดียม</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Steroidal glycoalkaloids / Sapogenins (Solasodine จากมะแว้ง), Eugenol (ใบกะเพรา) และ Curcuminoids (ขมิ้นอ้อย)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::51",
+      "itemNo": "49",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · เจริญอาหาร</span></div><div class=\"fc-para\">ยามะระขี้นก (Momordica charantia L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน และเจริญอาหาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กหรือหญิงให้นมบุตร (มีรายงานลดน้ำตาลในเลือดรุนแรงจนชัก), ระวังเสริมฤทธิ์กับยาลดน้ำตาล/Insulin ระวังในผู้ป่วยโรคตับ (อาจเพิ่ม GGT/ALP หรือตับอักเสบ) และไม่ใช้บดบังไข้เลือดออก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cucurbitane triterpenoids / Steroidal saponins (Charantin, Momordicins) และ Polypeptide-p</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::52",
+      "itemNo": "50",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาเมล็ดน้อยหน่า (Annona squamosa L., ยาครีม 20% w/w)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> กำจัดเหา (ชโลมผมทิ้งไว้ 3 ชม. สัปดาห์ละ 1 ครั้ง นาน 3 สัปดาห์, เก็บที่ 2–8 องศาเซลเซียส)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังอย่าให้ครีมเข้าตา และอย่าใช้บริเวณที่มีแผลหรือแผลถลอก, หากเกิดอาการคัน ผื่นแดง หรือผื่นแพ้สัมผัสให้หยุดใช้ยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Annonaceous acetogenins (เช่น Squamocin) และ Fixed oil จากเมล็ดน้อยหน่าบีบเย็น (20% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::53",
+      "itemNo": "51",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยากล้วย (Musa sp. ABB group, ผงผลกล้วยดิบ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาแผลในกระเพาะอาหาร และบรรเทาอาการท้องเสียชนิดไม่ติดเชื้อ (ไม่มีมูกเลือด/ไข้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้กับผู้ที่ท้องผูกหรือมีภาวะลำไส้อุดตัน และหากรับประทานติดต่อกันนานอาจทำให้ท้องอืดได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins / Proanthocyanidins (ฤทธิ์ฝาดสมานแก้ท้องเสีย) และ Flavonoids/Sitoindosides (เสริมเมือกสมานแผลกระเพาะ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::54",
+      "itemNo": "52",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะกะเพรา (ใบกะเพราแดง 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ จุกเสียด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้ (สูตรปรับปรุงปัจจุบันตัดน้ำประสานทองสะตุออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Volatile oils (Eugenol, Methyl eugenol จากกะเพราแดง), Limonene และ Glycyrrhizin</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::55",
+      "itemNo": "53",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาผสมเพชรสังฆาต (สูตรที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก (สูตร 1: เพชรสังฆาต + อัคคีทวาร + โกฐน้ำเต้า, สูตร 2: เพชรสังฆาต + กะเม็ง + โกฐน้ำเต้า + กระชาย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในหญิงตั้งครรภ์/ให้นมบุตรและผู้ป่วยไตบกพร่อง (เพชรสังฆาตมี Oxalate สูงเสี่ยงนิ่วในไต, โกฐน้ำเต้ามี Anthraquinones พิษต่อไตเมื่อใช้นาน 3 เดือน), อาจทำให้ท้องเสีย มวนท้อง และงดอาหารแสลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Triterpenoids/Ketosteroids + Calcium oxalate (จากเพชรสังฆาต) และ Anthraquinones (จากโกฐน้ำเต้า)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::56",
+      "itemNo": "54",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · คลื่นไส้อาเจียน · มะเร็ง</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชาที่มี THC เดี่ยว (&lt;= 0.5 และ &lt;= 3 mg/หยด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมคลื่นไส้อาเจียนจากเคมีบำบัด และบรรเทานอนไม่หลับ เบื่ออาหาร ปวดปานกลางถึงรุนแรงในผู้ป่วยมะเร็งระยะท้าย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา โรคหัวใจและหลอดเลือด/สมองรุนแรง โรคจิตเภท/อารมณ์สองขั้ว, ไม่ควรใช้ในผู้ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">25 ปี หญิงตั้งครรภ์/ให้นมบุตร ห้ามขับรถ/ดื่มแอลกอฮอล์ ลดน้ำอสุจิในชาย และระวัง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19/3A4 หรือยาจับโปรตีนสูงเช่น <b class=\"fc-kw-blue\">Warfarin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid: Delta-9-Tetrahydrocannabinol (THC &lt;= 0.5 หรือ &lt;= 3 mg/หยด)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::57",
+      "itemNo": "55",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ระบบประสาท · MS</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชา THC:CBD 1:1 (27:25 mg/mL Oromucosal)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมภาวะกล้ามเนื้อหดเกร็ง (Spasticity) ใน Multiple Sclerosis และอาการนอนไม่หลับ เบื่ออาหาร ปวดในมะเร็งระยะท้าย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา ผู้มีประวัติหรือคนในครอบครัวเป็นโรคจิตเวช โรคหัวใจและหลอดเลือดที่คุมอาการไม่ได้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวังเสริมฤทธิ์ยาคลายกล้ามเนื้อ/ล้ม ลดประสิทธิภาพยาคุมกำเนิด ประวัติชัก โรคตับไต และ <b class=\"fc-kw-purple\">CYP3A4</b>/2C19/2C9/1A2/P-gp</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoids อัตราส่วน 1:1 (Delta-9-THC 27 mg/mL + Cannabidiol / CBD 25 mg/mL)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::58",
+      "itemNo": "56",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สมอง · โรคลมชัก</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชา CBD เด่น (CBD 100 mg/mL, CBD:THC &gt;= 20:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาโรคลมชักรักษายาก และโรคลมชักที่ดื้อต่อการรักษา (สั่งใช้เฉพาะตามโครงการของกรมการแพทย์)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ใช้ตามโครงการของกรมการแพทย์เท่านั้น (เฝ้าระวังอันตรกิริยา CYP450 เช่น ยากันชัก Clobazam/<b class=\"fc-kw-blue\">Valproate</b> และการตรวจค่าตับตามแนวทางแพทย์แผนปัจจุบัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid เด่น: Cannabidiol (CBD 100 mg/mL โดยมีอัตราส่วน CBD:THC &gt;= 20:1)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::59",
+      "itemNo": "57",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อ · นอนไม่หลับ</span></div><div class=\"fc-para\">ยาน้ำมันกัญชาทั้งห้า (สกัด 5 ส่วนของกัญชาในน้ำมันมะพร้าว)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมอาการปวดกล้ามเนื้อและข้อ รวมถึงอาการนอนไม่หลับที่ใช้ยามาตรฐานไม่ได้ผล (สูงสุด THC &lt;= 20 mg/วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา/น้ำมันมะพร้าว ผู้มีประวัติจิตเวช โรคหัวใจหลอดเลือดรุนแรง/คุมไม่ได้ ผู้ใช้ยา <b class=\"fc-kw-blue\">Warfarin</b> หญิงตั้งครรภ์/ให้นมบุตร และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวัง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19/3A4/2D6/1A2 ยากดประสาท และอาการปากคอแห้ง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Low-dose Phytocannabinoids: Delta-9-THC (0.1–0.4 mg/mL) และ CBD (&lt; 0.04 mg/mL)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::60",
+      "itemNo": "58",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · มะเร็ง (ปวด · นอนไม่หลับ)</span></div><div class=\"fc-para\">ยาน้ำมันกัญชาจากช่อดอก (THC 2.0 mg/mL)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเรื้อรัง ช่วยให้นอนหลับ และช่วยให้เจริญอาหารในผู้ป่วยที่วินิจฉัยว่าเป็นมะเร็ง (สูงสุด 20 หยด/วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา/น้ำมันมะพร้าว โรคหัวใจหลอดเลือดรุนแรง ผู้มีประวัติจิตเวช หญิงตั้งครรภ์/ให้นมบุตร และผู้ใช้ <b class=\"fc-kw-blue\">Warfarin</b>, ระวังในผู้ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">25 ปี ค่าตับ &gt; 3x ULN หรือ GFR &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">60 mL/min และหยุดยาทันทีหากสับสนหรือประสาทหลอน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid from Female Inflorescence (10% w/v extract): Delta-9-THC 2.0 mg/mL</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::61",
+      "itemNo": "59",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาจันทลีลา (โกฐสอ โกฐเขมา จันทน์ขาว จันทน์แดง บอระเพ็ด ปลาไหลเผือก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ตัวร้อน ไข้เปลี่ยนฤดู (แนะนำให้ใช้ได้ในหญิงที่มีไข้ทับระดูหรือไข้ระหว่างมีประจำเดือน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออกเพราะอาจบดบังอาการ และหากใช้เกิน 3 วันอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Eurycomanone จากปลาไหลเผือก, Berberine/Quassinoids), Sesquiterpene lactones และ Monoterpenes/Borneol</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::62",
+      "itemNo": "60",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาประสะไพล (เหง้าไพล 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ระดูมาไม่สม่ำเสมอหรือมาน้อยกว่าปกติ บรรเทาอาการปวดประจำเดือน และขับน้ำคาวปลาหลังคลอด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ ผ่าคลอด เลือดออกมากหลังคลอด และผู้ที่มีระดูมากกว่าปกติ, ระวังการบูรสะสมในโรคตับ/ไต ห้ามกินแก้ระดูมาไม่สม่ำเสมอนานเกิน 1 เดือน และขับน้ำคาวปลาเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylbutanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Volatile oils (Terpinen-4-ol, DMPBD จากไพล), Eugenol/Limonene และ Camphor (การบูร)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::63",
+      "itemNo": "61",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสหัสธารา (พริกไทยล่อน 24% + รากเจตมูลเพลิงแดง 22.4% + สมอไทย + รากตองแตก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับลมในเส้น แก้โรคลมกองหยาบ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในโรคความดันสูง โรคหัวใจ แผลเปื่อยเพปติก กรดไหลย้อน การบูรสะสมในตับ/ไต และระวังพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides / Alkaloids (Piperine จากพริกไทย/ดีปลี), Naphthoquinones (Plumbagin จากเจตมูลเพลิงแดง) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::64",
+      "itemNo": "62",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาปราบชมพูทวีป (เหงือกปลาหมอ + พริกไทยดำ + กัญชาเทศ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการหวัดในระยะแรก และอาการที่เกิดจากการแพ้อากาศ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้เมื่อมีไซนัสอักเสบ ติดเชื้อแบคทีเรีย น้ำมูก/เสมหะเขียว ไข้สูง ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังยารสร้อนในความดันสูง/โรคหัวใจ/PUD/GERD การบูรในตับ/ไต และพริกไทยต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย, Leonurine จากกัญชาเทศ), Benzoxazinoids (จากเหงือกปลาหมอ) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::65",
+      "itemNo": "63",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาสตรีหลังคลอด (ยาต้มแก่นแกแล ว่านชักมดลูก แก่นฝาง เถาสะค้าน โกฐเชียง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลา บำรุงเลือด และช่วยให้มดลูกเข้าอู่เร็วในหญิงหลังคลอด (ใช้แทนการอยู่ไฟ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังร่วมกับ Anticoagulants/Antiplatelets และผู้ที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (จากว่านชักมดลูก), Homoisoflavonoids (Brazilin จากฝาง), Piperine และ Ligustilide/Phthalides</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::66",
+      "itemNo": "64",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาห้าราก / แก้วเบญจโลกวิเชียร (รากย่านาง คนทา มะเดื่อชุมพร ชิงชี่ ไม้เท้ายายม่อม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ กระทุ้งพิษไข้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) ใช้เกิน 3 วันไม่ดีขึ้นให้พบแพทย์ และไม่แนะนำให้ใช้ในหญิงที่มีไข้ทับระดูหรือไข้ระหว่างมีประจำเดือน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoquinoline/Bisbenzylisoquinoline alkaloids (จากรากย่านาง), Flavonoids, Sterols และ Triterpenoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::67",
+      "itemNo": "65",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาเหลืองปิดสมุทร (เหง้าขมิ้นชัน 33.3% + สีเสียด + ใบเทียน + ใบทับทิม + ชันย้อย)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องเสียชนิดที่ไม่เกิดจากการติดเชื้อ (อุจจาระไม่เป็นมูกเลือด ไม่มีไข้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ให้ใช้ไม่เกิน 1 วัน หากอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (Curcuminoids จากขมิ้นชัน) และ Tannins (Catechin/Ellagitannins จากสีเสียดและใบทับทิม ฤทธิ์ฝาดสมาน)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::68",
+      "itemNo": "66",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาตรีผลา (สมอไทย + สมอพิเภก + มะขามป้อม 1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ และขับเสมหะ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ควรระวังการใช้ในผู้ที่ท้องเสียง่าย (อาจทำให้อาการไม่พึงประสงค์คือท้องเสียได้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydrolyzable Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Phenolic acids (Gallic acid, Ellagic acid, Chebulagic/Chebulinic acid) และ Vitamin C</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::69",
+      "itemNo": "67",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาผสมโคคลาน (สูตรตำรับที่ 1, 2 และ 3)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเมื่อยตามร่างกาย (มีเถาโคคลาน Mallotus repandus, โด่ไม่รู้ล้ม, ผลมะตูมอ่อน, ทองพันชั่ง และสูตร 3 เพิ่มเอ็นอ่อน ฝาง สะค้าน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้ คำเตือน หรือข้อควรระวังเฉพาะระบุไว้ในบัญชียาหลักสมุนไพร 2566</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Polyphenols, Sesquiterpene lactones (จากโด่ไม่รู้ล้ม) และ Naphthoquinones (จากทองพันชั่ง)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::70",
+      "itemNo": "68",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยามหานิลแท่งทอง (สะบ้ามอญ หวายตะค้า มะกอก มะคำดีควาย สุม + จันทน์แดง/เทศ + ย่านาง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้กาฬ หัด อีสุกอีใส และแก้ไข้ แก้ร้อนใน กระหายน้ำ (มีทั้งชนิดกินและบดผสมน้ำต้มสุกพอก/ทาตุ่ม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้แก้ไข้เกิน 3 วันแล้วไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Alkaloids, Essential oils (Santalol จากแก่นจันทน์) และ Carbonized charcoal/ash จากสมุนไพรสุม (ดูดซับพิษ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::71",
+      "itemNo": "69",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาธาตุบรรจบ (เนื้อผลสมอไทย + โกฐก้านพร้าว + โกฐ/เทียน/ขิง/สมุลแว้ง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ อุจจาระธาตุพิการ และท้องเสียชนิดไม่ติดเชื้อไม่มีไข้ (ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets ระวังการบูรสะสมในตับ/ไต และกรณีท้องเสียใช้ไม่เกิน 1 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (จากสมอไทย), Essential oils / Monoterpenes (จากโกฐ/เทียน/สมุลแว้ง/การบูร) และ Gingerols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::72",
+      "itemNo": "70",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาธาตุอบเชย (ยาน้ำเปลือกอบเชยเทศ + สมุลแว้ง + กระวาน + กานพลู + ชะเอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับลม บรรเทาอาการท้องอืด ท้องเฟ้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังการใช้ต่อเนื่องนาน โดยเฉพาะในผู้ป่วยความผิดปกติของตับและไต เนื่องจากอาจเกิดการสะสมของการบูรและเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (Cinnamaldehyde, Eugenol, Cineole), Glycyrrhizin และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::73",
+      "itemNo": "71",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาประคบ (เหง้าไพล + ใบมะขาม + ผิวมะกรูด + ขมิ้นชัน + ตะไคร้ + ส้มป่อย + เกลือ + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ประคบลดอาการปวด ช่วยคลายกล้ามเนื้อ เอ็น และข้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามประคบบริเวณที่มีบาดแผล หรือการอักเสบ บวม แดง ร้อน เฉียบพลันในช่วง 24 ชั่วโมงแรก, ระวังลวกผิวหนังในผู้ป่วยเบาหวาน อัมพาต เด็ก ผู้สูงอายุ และบริเวณกระดูกยื่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Phenylbutanoids (Terpinen-4-ol, DMPBD จากไพล, Citral), Curcuminoids, Organic acids และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::74",
+      "itemNo": "72",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร · เด็ก</span></div><div class=\"fc-para\">ยาประสะเปราะใหญ่ (หัวเปราะหอม 50% + โกฐ 5 + เทียน 5 + กฤษณา/เกสร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ถอนพิษไข้ตานซางสำหรับเด็ก (ไข้ต่ำๆ ปวดท้อง ท้องอืด ท้องเฟ้อ ถ่ายเหลวกะปริบกะปรอย เบื่ออาหาร)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กที่มีไข้สูง &gt;= 38.0 องศาเซลเซียส, ไม่แนะนำหากสงสัยไข้เลือดออก ระวังแพ้เกสรดอกไม้ Anticoagulants/Antiplatelets และเกิน 3 วันไม่ดีขึ้นให้พบแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cinnamate esters &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (Ethyl p-methoxycinnamate จากเปราะหอม) และ Monoterpenes จากโกฐ-เทียน</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::75",
+      "itemNo": "73",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · นอนไม่หลับ · เจริญอาหาร</span></div><div class=\"fc-para\">ยาศุขไสยาศน์ (ใบกัญชา 12 ส่วน + ดอกดีปลี + ขิง + พริกไทย + บุนนาค + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ช่วยให้นอนหลับ และช่วยให้เจริญอาหาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร และผู้ที่มีไข้, ระวังในโรคตับ/ไต (การบูรสะสม) PUD/GERD (ยารสร้อน) ระวังเสริมฤทธิ์ยากดประสาทส่วนกลาง/แอลกอฮอล์ (เบาหวานใช้น้ำสุกแทนน้ำผึ้ง) และอาจทำให้ปากคอแห้ง หน้าแดง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cannabinoids (THC/CBD จากใบกัญชา), Alkaloids (Piperine จากดีปลี/พริกไทย) และ Volatile oils/Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::76",
+      "itemNo": "74",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมอินทจักร์ (49 ชนิด เช่น สะค้าน ช้าพลู ขิง ดีปลี โกฐ เทียน กฤษณา ดอกไม้)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมบาดทะจิต แก้คลื่นเหียนอาเจียน และแก้ลมจุกเสียด (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ควรระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets และผู้ป่วยที่มีประวัติแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Monoterpenes / Essential oils (Borneol, Linalool, Anethole), Piperine alkaloids และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::77",
+      "itemNo": "75",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร · ปรับธาตุ</span></div><div class=\"fc-para\">ยาเบญจกูล (ดอกดีปลี + รากช้าพลู + เถาสะค้าน + รากเจตมูลเพลิงแดง + เหง้าขิงแห้ง 1:1:1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ รวมถึงบำรุงธาตุ แก้ธาตุให้ปกติ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้ที่มีไข้ และเด็กเล็ก, ระวังในผู้ที่ร้อนในง่ายและฤดูร้อน (ธาตุไฟกำเริบ) และไม่ควรรับประทานติดต่อกันนานเกิน 7 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides/Alkaloids (Piperine), Naphthoquinone (Plumbagin จากเจตมูลเพลิงแดง) และ Gingerols/Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::78",
+      "itemNo": "76",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาไฟประลัยกัลป์ (เจตมูลเพลิงแดง + สารส้มสะตุ + แสมทะเล + ผิวมะกรูด + การบูร + ไพล/ข่า)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลาในเรือนไฟ ช่วยให้มดลูกเข้าอู่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่มีไข้ หญิงตั้งครรภ์ หญิงที่ผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังการใช้ต่อเนื่องในผู้ป่วยตับ/ไตเพราะการบูรอาจสะสมเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (Plumbagin), Essential oils/Camphor, Phenylbutanoids (จากไพล) และ Alum salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::79",
+      "itemNo": "77",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมเทพจิตร (ดอกมะลิ 50% + เกสร + ผิวส้ม 8 + โกฐ 9 + เทียน 9 + พิมเสน/การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมกองละเอียด (หน้ามืด ตาลาย สวิงสวาย ใจสั่น) และบำรุงดวงจิตให้ชุ่มชื่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets, ระวังการบูรสะสมเกิดพิษในผู้ป่วยตับ/ไต และระวังในผู้ป่วยแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Monoterpenes &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Esters (Benzyl acetate/Linalool จากมะลิ, Limonene จากผิวส้ม, Borneol, Camphor)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::80",
+      "itemNo": "78",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมแก้ลมวิงเวียน (รากชะเอมเทศ + จันทน์เทศ + กานพลู + โกฐ + อบเชย + พิมเสน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน อ่อนเพลีย นอนไม่หลับ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets และควรระวังการใช้ในผู้ป่วยที่มีประวัติแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponin (Glycyrrhizin), Phenylpropanoids (Eugenol, Cinnamaldehyde) และ Monoterpenes (Borneol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::81",
+      "itemNo": "79",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมทิพโอสถ (เกสรดอกไม้ + แก่นฝาง + จันทน์ + อบเชย + สมุลแว้ง + โกฐ 9 + เทียน 9)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets, ระวังการบูรสะสมในผู้ป่วยตับ/ไต และระวังการใช้ในผู้ป่วยแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Monoterpenes (Borneol, Camphor, Eugenol), Homoisoflavonoids (Brazilin) และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::82",
+      "itemNo": "80",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมนวโกฐ (โกฐ 9 + เทียน 9 + เบญจกูล + บอระเพ็ด/กระดอม/ผลไม้ตรีผลา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน คลื่นเหียนอาเจียน (ลมจุกแน่นในอก) ในผู้สูงอายุ และแก้ลมปลายไข้ (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets และผู้ป่วยที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Monoterpenes/Phenylpropanoids (จากโกฐ-เทียน), Alkaloids/Glycosides (จากเบญจกูล-บอระเพ็ด) และ Tannins</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::83",
+      "itemNo": "81",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะเจตพังคี (รากเจตพังคี 50% + ข่า + ระย่อม + พริกไทย + บอระเพ็ด + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้จุกเสียด ขับผายลม (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังการใช้ต่อเนื่องในผู้ป่วยตับและไตเนื่องจากอาจเกิดการสะสมของการบูรและเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diterpenoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (จากรากเจตพังคีและข่า), Piperine และ Reserpine-type indole alkaloids ปริมาณน้อย (รากระย่อม)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::84",
+      "itemNo": "82",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะกานพลู (ดอกกานพลู 50% + เปลือกซิก + ขมิ้นชัน + รากข้าวสาร + กำมะถัน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดท้อง จุกเสียด แน่นเฟ้อจากอาหารไม่ย่อยเนื่องจากธาตุไม่ปกติ (ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังการใช้ต่อเนื่องนานในผู้ป่วยตับ/ไตเพราะการบูรอาจสะสมเกิดพิษ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Volatile oil เด่น (Eugenol สูงจากดอกกานพลู), Curcuminoids และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::85",
+      "itemNo": "83",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร · เด็ก</span></div><div class=\"fc-para\">ยามหาจักรใหญ่ (ใบกระพังโหม &gt; 50% + ยาดำสะตุ + โกฐ/เทียน/ตรีผลา/สมุนไพรหอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ และแก้ลมซางในเด็ก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้เด็ดขาด แต่ควรระวังร่วมกับ Anticoagulants/Antiplatelets และมีฤทธิ์ระบายจากยาดำ (Aloes) หากท้องเสียให้หยุดยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Anthraquinones (Aloin จากยาดำสะตุ), Iridoids/Volatile sulfur compounds (ใบกระพังโหม) และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::86",
+      "itemNo": "84",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยามันทธาตุ (เหง้าขิง + ลูกเบญจกานี + โกฐ 5 + เทียน 5 + เบญจกูล + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ แก้ธาตุไม่ปกติ (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กอายุต่ำกว่า 1 ปี (ยารสร้อนแสบร้อนปากลิ้น) ห้ามใช้ในหญิงตั้งครรภ์และผู้มีไข้, ระวัง Anticoagulants/Antiplatelets และการบูรสะสมในตับ/ไต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Gingerols, Hydrolyzable tannins (จากเบญกานี), Piperine และ Monoterpenes/Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::87",
+      "itemNo": "85",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาวิสัมพยาใหญ่ (ดอกดีปลี 50% + ลูกผักชีลา + ลูกจันทน์/ดอกจันทน์ + โกฐ/สมอ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ จุกเสียด (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets และระวังดีปลีปริมาณสูงต่อเมแทบอลิซึมของ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline, <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids / Amides เด่น (Piperine จากดอกดีปลี 50%) และ Essential oils (Linalool, Myristicin, Borneol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::88",
+      "itemNo": "86",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาอภัยสาลี (หัสคุณเทศ + พริกไทย + จันทน์เทศ + เจตมูลเพลิง + บุกรอ + สมอ + เทียน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำบัดโรคลม และบรรเทาอาการจุกเสียดแน่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ควรระวังการรับประทานร่วมกับ Anticoagulants และ Antiplatelets</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย), Naphthoquinones (Plumbagin), Essential oils/Phenylpropanoids (Myristicin) และ Tannins</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::89",
+      "itemNo": "87",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาถ่ายดีเกลือฝรั่ง (MgSO4 &gt; 50% + ยาดำสะตุ + ใบมะกา + ขี้เหล็ก + ตองแตก + เถาวัลย์เปรียง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ใช้ระบายเฉพาะรายที่ท้องผูกมากหรือท้องผูกเรื้อรังที่ใช้ยาอื่นแล้วไม่ได้ผล</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ เด็ก ภาวะทางเดินอาหารอุดตัน (Ileus) หรือคลื่นไส้อาเจียนเฉียบพลัน, ห้ามใช้ในผู้ขาดน้ำ/อ่อนเพลีย ถ่ายแล้วเว้นอย่างน้อย 2 วัน และระวัง Mg สะสมในผู้ป่วยไต/ตับ/สูงอายุ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Osmotic Saline Laxative (Magnesium sulfate / MgSO4 51%) ร่วมกับ Anthraquinones (ยาดำ, ใบมะกา, ขี้เหล็ก)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::90",
+      "itemNo": "88",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร · กษัย</span></div><div class=\"fc-para\">ยาธรณีสันฑะฆาต (พริกไทยล่อน 60% + ยาดำสะตุ 12.5% + สมอไทย + มหาหิงคุ์ + การบูร + รงทอง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้เถาดาน ท้องผูก และแก้กษัยเส้น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังผู้สูงอายุ Anticoagulants/Antiplatelets การบูรสะสมในตับ/ไต และพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline, <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides (Piperine จากพริกไทย 60%), Anthraquinones (Aloin จากยาดำ), Xanthones/Resin (รงทองประสะ) และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::91",
+      "itemNo": "89",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาทาขมิ้นชันและกัญชา (ขมิ้นชัน 15 g + ใบกัญชา 15 g + น้ำมันเมล็ดฝ้าย 30 g)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ยาทาภายนอกสำหรับรักษาริดสีดวงทวารหนัก (ชนิดผงผสมน้ำมันเมล็ดฝ้ายก่อนใช้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ควรระวังการใช้กับผู้ที่แพ้ส่วนประกอบของตำรับ, อาจเกิดอาการระคายเคืองผิวหนัง ผื่นคัน แดงร้อน และระวังเลอะเสื้อผ้า</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (Curcuminoids จากขมิ้นชัน) และ Phytocannabinoids (THC/CBD จากใบกัญชา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::92",
+      "itemNo": "90",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาบรรเทาริดสีดวงทวารหนัก (เหงือกปลาหมอ + เพชรสังฆาต + สมอไทย + พริกไทย + ราชดัด/โกฐน้ำเต้า)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก (ยาลูกกลอนบัญชีเฉพาะ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในหญิงตั้งครรภ์/ให้นมบุตร และผู้ป่วยไตบกพร่อง (เพชรสังฆาตมี Oxalate สูงเสี่ยงนิ่ว, โกฐน้ำเต้ามี Anthraquinones พิษต่อไตหากใช้นาน 3 เดือน) และงดอาหารแสลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (จากสมอไทย), Flavonoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Calcium oxalate (เพชรสังฆาต), Anthraquinones (โกฐน้ำเต้า) และ Piperine</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::93",
+      "itemNo": "91",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาริดสีดวงมหากาฬ (มดยอบคั่ว + ขอบชะนางแดง/ขาว + โกฐ 5 + เทียน 5 + เครื่องเทศร้อน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets และควรระวังการใช้ในหญิงตั้งครรภ์และหญิงให้นมบุตร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Sesquiterpenes &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Oleo-gum-resins (จากมดยอบ), Essential oils (จากโกฐ-เทียน-เครื่องเทศ) และ Piperine</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::94",
+      "itemNo": "92",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาเลือดงาม (ขิง ตะไคร้ สะระแหน่ กระชาย กะเพรา ไพล กานพลู ดีปลี พริกไทย เจตมูลเพลิง ชะเอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดประจำเดือน ช่วยให้ประจำเดือนมาเป็นปกติ และแก้มุตกิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และผู้ที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังการใช้ต่อเนื่องนานในผู้ป่วยตับ/ไตเพราะอาจเกิดพิษสะสมจากการบูร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Essential oils (Eugenol, Citral, Camphor, Borneol), Phenylbutanoids (ไพล), Piperine และ Plumbagin</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::95",
+      "itemNo": "93",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาไฟห้ากอง (เจตมูลเพลิงแดง + เหง้าขิง + พริกไทยล่อน + สารส้มสะตุ + ฝักส้มป่อย เท่ากัน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลาในเรือนไฟ ช่วยให้มดลูกเข้าอู่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงที่ผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (Plumbagin), Piperine, Gingerols, Saponins (ส้มป่อย) และ Potassium aluminum sulfate</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::96",
+      "itemNo": "94",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช · ปรับธาตุ</span></div><div class=\"fc-para\">ยาปลูกไฟธาตุ (พริกไทยล่อน 50% + ดีปลี + ช้าพลู + ผักแพวแดง + ขิง + แห้วหมู)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำรุงไฟธาตุ ขับโลหิตระดู และบำรุงน้ำนม (ใช้แทนการอยู่ไฟหลังคลอด)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และผู้มีเลือดออกมากผิดปกติหลังคลอด, ระวังพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b> (อาจแสบร้อนยอดอก)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids / Piperamides เด่น (Piperine จากพริกไทย 50% และดีปลี) ร่วมกับ Essential oils และ Sesquiterpenes</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::97",
+      "itemNo": "95",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาเขียวหอม (กลุ่มใบไม้เย็น + ว่าน + จันทน์แดง/ขาว + เกสร 4)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ ร้อนในกระหายน้ำ และแก้พิษหัด พิษอีสุกอีใส (ชโลมตัวในเด็กเล็ก 2–6 ปี, ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้แพ้ละอองเกสรดอกไม้, ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้เกิน 3 วันไม่ดีขึ้นให้ปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Polyphenols, Volatile oils/Sesquiterpenes (Santalol, Eugenol) และ Chlorophylls</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::98",
+      "itemNo": "96",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาประสะจันทน์แดง (แก่นจันทน์แดง 50% + รากเหมือดคน/มะปรางหวาน/มะนาว + จันทน์เทศ/ฝาง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ตัวร้อน (ไข้พิษ) แก้ร้อนใน กระหายน้ำ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้แพ้ละอองเกสรดอกไม้, ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้เกิน 3 วันอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Homoisoflavonoids / Neoflavonoids (Santalin, Pterocarpin จากจันทน์แดง 50%, Brazilin จากฝาง) และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::99",
+      "itemNo": "97",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมกานพลู (รากชะเอมเทศ 48% + บ๊วย 16% + มะนาวดอง + กานพลู/พิมเสน/เมนทอล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (ยาลูกกลอน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้หรือข้อควรระวังเฉพาะระบุไว้ แต่อาการไม่พึงประสงค์ที่พบได้คือ ท้องเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponins (Glycyrrhizin จากชะเอมเทศ 48%), Organic acids และ Monoterpenes/Phenylpropanoids (Menthol, Borneol, Eugenol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::100",
+      "itemNo": "98",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมมะนาวดอง (มะนาวดองแห้ง + บ๊วย 70% + ชะเอมเทศ/ไทย + กานพลู/อบเชย + เมนทอล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (ยาลูกกลอน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ต้องจำกัดโซเดียม (โรคไต, ความดันโลหิตสูง) หากใช้ต่อเนื่องนาน และไม่ควรใช้ติดต่อกันเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Organic acids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Limonoids (จากมะนาวดอง/บ๊วย), Glycyrrhizin และ Volatile oils (Menthol, Eugenol, Cinnamaldehyde)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::101",
+      "itemNo": "99",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอพื้นบ้านอีสาน (มะขามป้อม + ชะเอมไทย/เทศ + สมอไทย + ขมิ้นอ้อย + เกลือ/สารส้ม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ (ยาน้ำรับประทาน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ต้องจำกัดโซเดียมต่อวัน (โรคไต, ความดันโลหิตสูง) หากใช้ต่อเนื่องนาน และไม่ควรใช้ติดต่อกันเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Vitamin C (มะขามป้อม/สมอไทย), Saponins (ชะเอม), Curcuminoids (ขมิ้นอ้อย) และ Sodium salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::102",
+      "itemNo": "100",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาอำมฤควาที (รากชะเอมเทศ 50% + โกฐพุงปลา + เทียนขาว + ลูกผักชีลา + มะขามป้อม + สมอพิเภก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ (ละลายน้ำมะนาวแทรกเกลือใช้จิบหรือกวาดคอ; ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้น้ำมะนาวแทรกเกลือกับผู้ป่วยที่ต้องจำกัดการใช้เกลือโซเดียม</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponins (Glycyrrhizin จากชะเอมเทศ 50%), Tannins (ตรีผลา/โกฐพุงปลา) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::103",
+      "itemNo": "101",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงโลหิต</span></div><div class=\"fc-para\">ยาบำรุงโลหิต (แก่นฝางเสน + ดอกคำไทย + ครั่ง + เบญจกูล + เกสร/โกฐ/เทียน/ตรีผลา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำรุงโลหิต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในผู้แพ้ละอองเกสรดอกไม้ และระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Homoisoflavonoids (Brazilin จากฝาง), Chalcones/Quinochalcones (Carthamin จากคำไทย), Tannins และ Alkaloids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::104",
+      "itemNo": "102",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาแก้ลมแก้เส้น (เมล็ดพริกไทย 53% + ใบกัญชา 27% + เจตมูลเพลิง + ขิง + เทียน 3)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมในเส้น บรรเทาอาการปวดกล้ามเนื้อที่มีอาการมือเท้าชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ หญิงให้นมบุตร และผู้มีไข้, ระวังในโรคแผลเปื่อยเพปติก/กรดไหลย้อน (ยารสร้อน), ผู้ป่วยเบาหวานใช้น้ำต้มสุกแทนน้ำผึ้ง และอาจเวียนศีรษะ งุนงง คอแห้ง แสบร้อนกลางอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย 53%), Phytocannabinoids (จากใบกัญชา 27%) และ Plumbagin/Gingerols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::105",
+      "itemNo": "103",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาแก้ลมอัมพฤกษ์ (ไพล ขมิ้นอ้อย ข่า กระเทียม เจตมูลเพลิง พริกไทย การบูร กุ่มบก/น้ำ เกลือสินเธาว์)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดตามเส้นเอ็น กล้ามเนื้อ มือ เท้า ตึงหรือชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังการใช้ต่อเนื่องในผู้ป่วยตับ/ไต (การบูรสะสม) และผู้ที่จำกัดการใช้เกลือ (มีเกลือสินเธาว์) อาจเกิดแสบร้อนยอดอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylbutanoids (จากไพล), Essential oils/Camphor (การบูร), Piperine, Plumbagin และ Sodium salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::106",
+      "itemNo": "104",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อ · กษัย</span></div><div class=\"fc-para\">ยากษัยเส้น (ดีปลี + ขิง + รากช้าพลู + โคคลาน + กำลังวัวเถลิง + เถาวัลย์เปรียง + ไพล + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดหลัง ปวดเอว ปวดเมื่อยตามร่างกาย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้กับหญิงตั้งครรภ์ หญิงให้นมบุตร และเด็ก, ระวังผู้แพ้เกสรดอกไม้ Anticoagulants/Antiplatelets และการบูรสะสมในตับ/ไตเมื่อใช้ต่อเนื่อง (อาจแสบร้อนยอดอก)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides (Piperine), Isoflavonoids (เถาวัลย์เปรียง), Phenylbutanoids (ไพล), Anthraquinones (โกฐน้ำเต้า) และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::107",
+      "itemNo": "105",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาทำลายพระสุเมรุ (พริกไทยล่อน 65% + หัสคุณเทศ + การบูร + สมอ + กัญชา + ขิง + เบญจกูล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมเปลี่ยวดำ ใช้เป็นยาเสริมเพื่อฟื้นฟูอาการกล้ามเนื้ออ่อนแรงจากโรคลมอัมพฤกษ์ อัมพาต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ผู้มีไข้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวังความดันสูง/หัวใจเต้นผิดจังหวะที่คุมไม่ได้ PUD/GERD ผู้สูงอายุ Anticoagulants/Antiplatelets และพริกไทยสูงต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperine alkaloids (พริกไทย 65%), Cannabinoids (กัญชา), Camphor และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::108",
+      "itemNo": "106",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสเปรย์กระดูกไก่ดำ (สารสกัด EtOH ใบกระดูกไก่ดำ + การบูร + เมนทอล + น้ำมันเปปเปอร์มิ้นท์)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> พ่นแก้ปวดกล้ามเนื้อ แก้ฟกช้ำ แก้เคล็ดขัดยอก และการอักเสบของกล้ามเนื้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้บริเวณดวงตา ผิวอ่อน และแผลเปิด (ยาใช้ภายนอกสำหรับพ่นผิวหนัง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Lignans/Flavonoids/Alkaloids (จากกระดูกไก่ดำ Justicia gendarussa) ร่วมกับ Monoterpenes (Camphor, Menthol, Methyl salicylate)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::109",
+      "itemNo": "107",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อ · กษัย</span></div><div class=\"fc-para\">ยาอัมฤตย์โอสถ (ผลพริกไทย 50% + ช่อดอกกัญชา 13% + เปลือกหอยเผา 4 ชนิด + สมุนไพร 16 ชนิด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมกษัย บรรเทาอาการปวดเมื่อยตึงกล้ามเนื้อที่เป็นเรื้อรัง (ควรเริ่มขนาดต่ำแล้วค่อยปรับขึ้น)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ผู้มีไข้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวัง Anticoagulants/Antiplatelets, พริกไทยต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b>, ความดัน/หัวใจคุมไม่ได้ PUD/GERD ผู้สูงอายุ และห้ามขับขี่ยานพาหนะ (ง่วงซึม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine 50%), Phytocannabinoids (THC/CBD จากช่อดอกกัญชา 13%) และ Calcium carbonate (เปลือกหอยเผา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::110",
+      "itemNo": "108",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงธาตุ ปรับธาตุ</span></div><div class=\"fc-para\">ยาตรีเกสรมาส (เปลือกฝิ่นต้น + เกสรบัวหลวง + ลูกมะตูมอ่อน 1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้อ่อนเพลีย ปรับธาตุในผู้ป่วยที่เพิ่งฟื้นจากการเจ็บป่วย เช่น ไข้ ท้องเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรรับประทานติดต่อกันเกิน 1 เดือน (หากใช้เกินขนาดอาจทำให้ท้องผูก) และระวังการใช้ในผู้ป่วยที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Furanocoumarins (Marmelosin จากมะตูมอ่อน), Flavonoids (จากเกสรบัวหลวง) และ Tannins (เปลือกฝิ่นต้น, ฝาดสมาน)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::111",
+      "itemNo": "109",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงธาตุ ปรับธาตุ</span></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ยาตรีพิกัด (ตรีผลา:</span> สมอไทย/พิเภก/มะขามป้อม + ตรีกฏุก: ขิง/พริกไทย/ดีปลี + ตรีสาร: เจตมูลเพลิง/ช้าพลู/สะค้าน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ปรับสมดุลธาตุ (รวม 9 ตัวยาอย่างละเท่ากัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในผู้ที่ร้อนในง่ายและฤดูร้อน (ธาตุไฟกำเริบ) และระวังพริกไทย/ดีปลีต่อ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (ตรีผลา), Piperine &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Gingerols (ตรีกฏุก) และ Plumbagin (เจตมูลเพลิงแดงในตรีสาร)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::112",
+      "itemNo": "110",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ผิวหนังและเล็บ</span></div><div class=\"fc-para\">ยาแก้โรคเชื้อราที่เล็บ (น้ำประสานทอง 3 g + น้ำมะนาว 10 mL, Suspension 12 mL)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> หยดแก้โรคเชื้อราที่เล็บ (ใช้ต่อเนื่องวันละ 2 ครั้ง นานถึง 6 เดือน; เตรียมสดไม่เก็บเกิน 1 เดือน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้น้ำประสานทอง/น้ำมะนาว ห้ามใช้บริเวณขอบตา เนื้อเยื่ออ่อน หรือแผลเปิด (ห้ามรับประทาน), อาจแสบระคายเคืองและทำให้ผิวบริเวณที่ทามีสีเข้มขึ้น แห้ง คัน ตุ่มพอง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Inorganic Borate salt (Sodium tetraborate decahydrate / Borax) ร่วมกับ Citric acid/Organic acids จากน้ำมะนาว</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::113",
+      "itemNo": "111",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · นอนไม่หลับ</span></div><div class=\"fc-para\">ยาประสะกัญชา (ใบกัญชา 50% + พริกไทย 12.5% + ขิง/ดีปลี/จันทน์/สะเดา/คนทีเขมา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ช่วยให้นอนหลับ (แนะนำให้ใช้ในผู้ที่รับประทานอาหารไม่ได้ นอนไม่หลับ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ห้ามใช้ร่วมกับยากดประสาทส่วนกลาง (ยานอนหลับ ยากันชัก) และแอลกอฮอล์, ระวัง Anticoagulants/Antiplatelets ง่วงซึมห้ามขับรถ และระวังใช้ร่วมตำรับอื่นที่มีกัญชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoids (THC/CBD จากใบกัญชา 50%), Piperine/Gingerols และ Limonoids/Terpenoids (ใบสะเดา/คนทีเขมา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
       "mainCategory": "19. Herbal Medicine"
     }
   ],
@@ -84854,32 +85974,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "12. Gynaecologic/Genitourinary::67",
-      "itemNo": "65",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "<span class=\"fc-lbl-blue\">เกณฑ์การวินิจฉัยภาวะถุงน้ำรังไข่หลายใบ (PCOS:</span> Rotterdam Criteria 2 ใน 3 ข้อ) และพยาธิสรีรวิทยาหลักคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">พบอย่างน้อย 2 ใน 3 ข้อ (หลังตัดโรคอื่นออก):</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ไข่ไม่ตกเรื้อรัง (Oligo-/Anovulation <span class=\"fc-arrow\">→</span> ประจำเดือนห่าง/ขาด)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ภาวะแอนโดรเจนเกิน (Hyperandrogenism:</span> สิวรุนแรง ขนดก หน้ามัน หรือ Testosterone สูง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">ลักษณะถุงน้ำหลายใบในรังไข่จาก Ultrasound</div></div><div class=\"fc-para\">(มักพบร่วมกับ Insulin resistance ซึ่งกระตุ้น Theca cells สร้าง Androgen เพิ่ม)</div>",
-      "answerImage": "",
-      "note": "Pathophysiology / RTCOG PCOS (208)",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::68",
-      "itemNo": "66",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "พยาธิสรีรวิทยาของครรภ์เป็นพิษ (Preeclampsia) ที่ทำให้เกิดความดันโลหิตสูงและโปรตีนรั่วในปัสสาวะเกิดจากอะไร?",
-      "questionImage": "",
-      "answer": "การฝังตัวของรกและ Spiral artery remodeling ผิดปกติ (ตื้นและแคบ) <span class=\"fc-arrow\">→</span> รกขาดเลือดหลั่งสารต้านการสร้างหลอดเลือด (sFlt-1) ไปจับ VEGF/PlGF <span class=\"fc-arrow\">→</span> เกิด Maternal endothelial dysfunction ทั่วร่างกาย หลอดเลือดหดตัว ความดันสูง และไตเกิด Glomerular endotheliosis (โปรตีนรั่ว)",
-      "answerImage": "",
-      "note": "Pathophysiology / RTCOG Preeclampsia 2569",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::69",
       "itemNo": "67",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -84892,7 +85986,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::70",
+      "id": "12. Gynaecologic/Genitourinary::68",
       "itemNo": "68",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -84905,20 +85999,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::71",
-      "itemNo": "69",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "การเปลี่ยนแปลงทางสรีรวิทยาในหญิงตั้งครรภ์ที่ส่งผลต่อเภสัชจลนศาสตร์ (PK: ADME) ของยาคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Absorption:</span> Gastric emptying ช้าลง + เลือดมาเลี้ยงกล้ามเนื้อ/ผิวหนังมากขึ้น</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Distribution:</span> ปริมาตรน้ำและพลาสมาเพิ่ม ~40–50% + Albumin ลดลง (เพิ่ม Free fraction ของยาจับโปรตีนสูง เช่น <b class=\"fc-kw-blue\">Phenytoin</b>)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Elimination:</span> GFR เพิ่มขึ้น 40–50% และ Progesterone กระตุ้น <b class=\"fc-kw-purple\">CYP2D6</b>/<b class=\"fc-kw-purple\">CYP3A4</b>/UGT (เช่น ระดับ <b class=\"fc-kw-blue\">Lamotrigine</b>, <b class=\"fc-kw-blue\">Lithium</b>, <b class=\"fc-kw-blue\">Vancomycin</b> ลดลงต้องเพิ่มขนาด)</div></div>",
-      "answerImage": "",
-      "note": "Physiology / PK",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::72",
+      "id": "12. Gynaecologic/Genitourinary::69",
       "itemNo": "70",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -84931,7 +86012,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::73",
+      "id": "12. Gynaecologic/Genitourinary::70",
       "itemNo": "71",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -84944,7 +86025,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::74",
+      "id": "12. Gynaecologic/Genitourinary::71",
       "itemNo": "72",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -84957,7 +86038,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::75",
+      "id": "12. Gynaecologic/Genitourinary::72",
       "itemNo": "73",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -84970,7 +86051,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::76",
+      "id": "12. Gynaecologic/Genitourinary::73",
       "itemNo": "74",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -84983,7 +86064,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::77",
+      "id": "12. Gynaecologic/Genitourinary::74",
       "itemNo": "75",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -84996,7 +86077,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::78",
+      "id": "12. Gynaecologic/Genitourinary::75",
       "itemNo": "76",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85009,7 +86090,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::79",
+      "id": "12. Gynaecologic/Genitourinary::76",
       "itemNo": "77",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85022,7 +86103,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::80",
+      "id": "12. Gynaecologic/Genitourinary::77",
       "itemNo": "78",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85035,7 +86116,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::81",
+      "id": "12. Gynaecologic/Genitourinary::78",
       "itemNo": "79",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85048,7 +86129,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::82",
+      "id": "12. Gynaecologic/Genitourinary::79",
       "itemNo": "80",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85061,7 +86142,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::83",
+      "id": "12. Gynaecologic/Genitourinary::80",
       "itemNo": "81",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85074,7 +86155,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::84",
+      "id": "12. Gynaecologic/Genitourinary::81",
       "itemNo": "82",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85087,7 +86168,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::85",
+      "id": "12. Gynaecologic/Genitourinary::82",
       "itemNo": "83",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85100,7 +86181,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::86",
+      "id": "12. Gynaecologic/Genitourinary::83",
       "itemNo": "84",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85113,7 +86194,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::87",
+      "id": "12. Gynaecologic/Genitourinary::84",
       "itemNo": "85",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85126,7 +86207,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::88",
+      "id": "12. Gynaecologic/Genitourinary::85",
       "itemNo": "86",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85139,7 +86220,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::89",
+      "id": "12. Gynaecologic/Genitourinary::86",
       "itemNo": "87",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85152,7 +86233,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::90",
+      "id": "12. Gynaecologic/Genitourinary::87",
       "itemNo": "88",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85165,7 +86246,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::91",
+      "id": "12. Gynaecologic/Genitourinary::88",
       "itemNo": "89",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85178,7 +86259,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::92",
+      "id": "12. Gynaecologic/Genitourinary::89",
       "itemNo": "90",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85191,7 +86272,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::93",
+      "id": "12. Gynaecologic/Genitourinary::90",
       "itemNo": "91",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -85204,7 +86285,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::94",
+      "id": "12. Gynaecologic/Genitourinary::91",
       "itemNo": "92",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85217,7 +86298,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::95",
+      "id": "12. Gynaecologic/Genitourinary::92",
       "itemNo": "93",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85230,7 +86311,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::96",
+      "id": "12. Gynaecologic/Genitourinary::93",
       "itemNo": "94",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85243,7 +86324,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::97",
+      "id": "12. Gynaecologic/Genitourinary::94",
       "itemNo": "95",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85256,7 +86337,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::98",
+      "id": "12. Gynaecologic/Genitourinary::95",
       "itemNo": "96",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85269,7 +86350,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::99",
+      "id": "12. Gynaecologic/Genitourinary::96",
       "itemNo": "97",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -85282,7 +86363,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::100",
+      "id": "12. Gynaecologic/Genitourinary::97",
       "itemNo": "98",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -85295,7 +86376,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::101",
+      "id": "12. Gynaecologic/Genitourinary::98",
       "itemNo": "99",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -85308,7 +86389,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::102",
+      "id": "12. Gynaecologic/Genitourinary::99",
       "itemNo": "100",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -85321,7 +86402,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::103",
+      "id": "12. Gynaecologic/Genitourinary::100",
       "itemNo": "101",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -85334,7 +86415,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::104",
+      "id": "12. Gynaecologic/Genitourinary::101",
       "itemNo": "102",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -85347,7 +86428,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::105",
+      "id": "12. Gynaecologic/Genitourinary::102",
       "itemNo": "103",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85360,7 +86441,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::106",
+      "id": "12. Gynaecologic/Genitourinary::103",
       "itemNo": "104",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85373,7 +86454,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::107",
+      "id": "12. Gynaecologic/Genitourinary::104",
       "itemNo": "105",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -85386,7 +86467,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::108",
+      "id": "12. Gynaecologic/Genitourinary::105",
       "itemNo": "106",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -85399,7 +86480,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::109",
+      "id": "12. Gynaecologic/Genitourinary::106",
       "itemNo": "107",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -85412,7 +86493,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::110",
+      "id": "12. Gynaecologic/Genitourinary::107",
       "itemNo": "108",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85425,7 +86506,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::111",
+      "id": "12. Gynaecologic/Genitourinary::108",
       "itemNo": "109",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -85438,7 +86519,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::112",
+      "id": "12. Gynaecologic/Genitourinary::109",
       "itemNo": "110",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -85451,7 +86532,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::113",
+      "id": "12. Gynaecologic/Genitourinary::110",
       "itemNo": "111",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -93521,6 +94602,1163 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เห็ดหลินจือ + <b class=\"fc-kw-blue\">Simvastatin</b>:</span> เพิ่มความเสี่ยงพิษต่อตับ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Grapefruit juice:</span> ยับยั้ง <b class=\"fc-kw-purple\">CYP3A4</b> และ P-gp ทำให้ระดับยา (เช่น Statins, CCBs) สูงขึ้นจนเกิดพิษ</div></div>",
       "answerImage": "",
       "note": "NotebookLM",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::25",
+      "itemNo": "23",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาขมิ้นชัน (Curcuma longa L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการแน่นจุกเสียด ท้องอืด ท้องเฟ้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่ท่อน้ำดีอุดตันหรือแพ้ยา, ระวังในนิ่วในถุงน้ำดี หญิงตั้งครรภ์ เด็ก และอันตรกิริยากับ Anticoagulants/Antiplatelets, <b class=\"fc-kw-purple\">CYP3A4</b>/<b class=\"fc-kw-purple\">CYP1A2</b> (ยับยั้ง), CYP2A6 (กระตุ้น) รวมถึงต้านฤทธิ์ยาเคมีบำบัดบางชนิด (เช่น Doxorubicin, Cyclophosphamide)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids / Phenolics (Curcuminoids &gt;= 5.0% w/w) และ Volatile oils (&gt;= 6.0% v/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::26",
+      "itemNo": "24",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสารสกัดขมิ้นชัน (Curcuminoids extract Capsule)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดในโรคข้อเข่าเสื่อม (รับประทานครั้งละ 500 mg curcuminoids วันละ 3 ครั้ง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่ท่อน้ำดีอุดตันหรือแพ้ยา, ระวังในนิ่วในถุงน้ำดี หญิงตั้งครรภ์ เด็ก และอันตรกิริยากับ Anticoagulants/Antiplatelets, <b class=\"fc-kw-purple\">CYP3A4</b>/<b class=\"fc-kw-purple\">CYP1A2</b> (ยับยั้ง), CYP2A6 (กระตุ้น) และต้านฤทธิ์ยาเคมีบำบัดบางชนิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Standardized Ethanol Extract of Diarylheptanoids (Curcuminoids)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::27",
+      "itemNo": "25",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ไข้หวัด · ท้องเสีย · โควิด-19</span></div><div class=\"fc-para\">ยาฟ้าทะลายโจร (Andrographis paniculata, รวมสูตรผงและสารสกัด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการเจ็บคอ ไข้หวัด (Andrographolide 60–120 mg/วัน), ท้องเสียไม่ติดเชื้อ และโรคโควิด-19 ความรุนแรงน้อย (180 mg/วัน นาน 5 วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้ยา หญิงตั้งครรภ์/ให้นมบุตร (ทารกวิรูป), ห้ามใช้กับคออักเสบจาก Group A Streptococcus/ไข้สูงมีตุ่มหนอง/ประวัติไตอักเสบหรือหัวใจรูห์มาติค, ระวังแขนขาชาอ่อนแรงถ้าใช้นาน เสริมฤทธิ์ลดความดัน-ต้านเกล็ดเลือด ยับยั้ง <b class=\"fc-kw-purple\">CYP1A2</b>/2C9/3A4 และเฝ้าระวังผื่นรุนแรง <b class=\"fc-kw-red\">AGEP</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diterpene lactones (Total lactones &gt;= 6.0% w/w และ Andrographolide &gt;= 1.0% w/w ในผงยา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::28",
+      "itemNo": "26",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาขิง (Zingiber officinale Rosc.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ขับลม แน่นจุกเสียด รวมถึงป้องกันและบรรเทาอาการคลื่นไส้อาเจียนจากเมารถเมาเรือและหลังการผ่าตัด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้เด็ดขาด แต่ควรระวังการใช้ร่วมกับ Anticoagulants/Antiplatelets ผู้ป่วยนิ่วในถุงน้ำดี (ต้องอยู่ใต้การดูแลแพทย์) ไม่แนะนำในเด็กอายุต่ำกว่า 6 ปี และอาจทำให้แสบร้อนทางเดินอาหาร/ระคายคอ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (&gt;= 2.0% v/w เช่น Zingiberene) และ Phenolic arylalkanones / Pungent principles (Gingerols, Shogaols)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::29",
+      "itemNo": "27",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยามะขามแขก (Senna alexandrina Mill.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องผูก (กระตุ้นการบีบตัวของลำไส้ใหญ่)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในภาวะทางเดินอาหารอุดตันหรือปวดท้องไม่ทราบสาเหตุ, ระวังในเด็ก &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">12 ปี ผู้ป่วย IBD หญิงตั้งครรภ์/ให้นมบุตร ขนาดสูงเสี่ยง Nephritis และห้ามใช้ต่อเนื่องนานเพราะสูญเสีย Potassium กับลำไส้ชินยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydroxyanthracene glycosides (Anthraquinones: คำนวณเป็น Sennoside B &gt;= 2.5% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::30",
+      "itemNo": "28",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · ผิวหนัง</span></div><div class=\"fc-para\">ยาบัวบก (Centella asiatica (L.) Urb., กินและทาภายนอก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ชนิดกิน: แก้ไข้ แก้ร้อนใน ช้ำใน | ชนิดครีมทาภายนอก: สมานแผล</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้พืชวงศ์ Apiaceae (ยี่หร่า ผักชี), ชนิดครีมห้ามทาแผลเปิดหรือผู้มีประวัติมะเร็งผิวหนัง, ชนิดกินห้ามใช้บดบังไข้เลือดออก หลีกเลี่ยงกินต่อเนื่องนานเสี่ยงพิษต่อตับ เพิ่มน้ำตาล/ไขมัน ระวังใช้ร่วมยาขับปัสสาวะ ยาง่วงนอน และยับยั้ง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid glycosides / Saponins (Asiaticoside ในครีมควบคุมที่ 0.2% w/w และ Madecassoside)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::31",
+      "itemNo": "29",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนังและช่องปาก</span></div><div class=\"fc-para\">ยาพญายอ / เสลดพังพอนตัวเมีย (Clinacanthus nutans)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ครีม/ทิงเจอร์: บรรเทาอาการเริมและงูสวัด | สารละลายป้ายปาก: รักษาแผลในปาก/แผลฉายรังสีเคมี | โลชัน: ผดผื่นคันลมพิษ | ขี้ผึ้ง: แมลงกัดต่อย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้ คำเตือน อันตรกิริยา หรืออาการไม่พึงประสงค์ระบุไว้เฉพาะในบัญชียาหลักสมุนไพร 2566</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoid C-glycosides (Shaftoside, Orientin, Vitexin) และ Chlorophyll derivatives / Sterols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::32",
+      "itemNo": "30",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาพริก (Capsicum annuum / C. frutescens, เจล/ครีม/ขี้ผึ้ง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดข้อและปวดกล้ามเนื้อเฉพาะที่ (Musculoskeletal pain)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้ Capsaicin และห้ามสัมผัสดวงตา, ระวังผิวบอบบางหรือผิวแตก (ปวดแสบแดงร้อน), ระวังอันตรกิริยากับ ACE inhibitors (ไอเพิ่มขึ้น), Theophylline (เพิ่มดูดซึม) และยาต้านการแข็งตัวของเลือด/เกล็ดเลือด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Capsaicinoids / Vanilloids (ควบคุมปริมาณ Capsaicin 0.025% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::33",
+      "itemNo": "31",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาไพล (Zingiber montanum, ยาครีม 14%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการบวม ฟกช้ำ เคล็ดยอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (14% v/w เช่น Terpinen-4-ol, Sabinene) และ Phenylbutanoids (เช่น DMPBD)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::34",
+      "itemNo": "32",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาขี้ผึ้งไพล (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาบรรเทาอาการปวดเมื่อยกล้ามเนื้อ (สูตร 1 น้ำมันไพลทอด 30% + น้ำมันระกำ 10%, สูตร 2 น้ำมันไพลกลั่น 14% + น้ำมันระกำ 10%)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด (สูตรมี Methyl salicylate จากน้ำมันระกำ 10%)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (Terpinen-4-ol) + Phenylbutanoids (DMPBD) ร่วมกับ Salicylates (Methyl salicylate)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::35",
+      "itemNo": "33",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาน้ำมันไพล (Zingiber montanum, Hot oil extract)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาบรรเทาอาการบวม ฟกช้ำ เคล็ดยอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Lipophilic Phenylbutanoids (เช่น DMPBD) และ Essential oil จากการทอดด้วยน้ำมันร้อน (&gt;= 90% ในตำรับ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::36",
+      "itemNo": "34",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาทิงเจอร์ทองพันชั่ง (Rhinacanthus nasutus (L.) Kurz)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแก้กลากเกลื้อน โรคผิวหนังจากเชื้อรา และน้ำกัดเท้า (ทาต่ออีกอย่างน้อย 2 สัปดาห์หลังหาย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (เช่น Rhinacanthin-C, -N, -Q ในสารสกัด 70% EtOH 10% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::37",
+      "itemNo": "35",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาเถาวัลย์เปรียง (Derris scandens, ผงยาแคปซูล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดกล้ามเนื้อ และลดการอักเสบของกล้ามเนื้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในผู้ป่วยแผลเปื่อยเพปติกเพราะออกฤทธิ์คล้าย NSAIDs ระคายเคืองทางเดินอาหาร และอาจพบปวดท้อง ท้องผูก ปัสสาวะบ่อย คอแห้ง ใจสั่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoflavones / Prenylated isoflavonoids (เช่น Genistein derivatives, Scandenin, Lupalbigenin)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::38",
+      "itemNo": "36",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสารสกัดจากเถาวัลย์เปรียง (Derris scandens 50% EtOH extract)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดหลังส่วนล่าง (Low back pain) และข้อเข่าเสื่อม (Knee osteoarthritis)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในโรคแผลเปื่อยเพปติกเพราะมีกลไกคล้าย NSAIDs อาจระคายเคืองทางเดินอาหาร เวียนศีรษะ ปวดศีรษะ อุจจาระเหลว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Standardized 50% Ethanol Extract of Isoflavonoids / Prenylated isoflavones (เช่น Lupalbigenin, Genistein)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::39",
+      "itemNo": "37",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาผสมเถาวัลย์เปรียง (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเมื่อยตามร่างกาย (ประกอบด้วย เถาวัลย์เปรียง แก่นดูกหิน แก่นดูกใส และเหง้าไพล)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในโรคแผลในกระเพาะอาหารเนื่องจากเถาวัลย์เปรียงออกฤทธิ์คล้าย NSAIDs และอาจทำให้ปวดท้อง ท้องผูก ปัสสาวะบ่อย คอแห้ง ใจสั่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoflavonoids (จากเถาวัลย์เปรียง) + Phenylbutanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Volatile oils (จากไพล) + Triterpenoids/Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::40",
+      "itemNo": "38",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาเปลือกมังคุด (Garcinia mangostana L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแผลสดและแผลเรื้อรัง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตาและเนื้อเยื่ออ่อน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Xanthones (เช่น alpha-Mangostin) และ Tannins (สารสกัด 95% EtOH 10% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::41",
+      "itemNo": "39",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาชุมเห็ดเทศ (Senna alata (L.) Roxb.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องผูก (กระตุ้นลำไส้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในภาวะทางเดินอาหารอุดตันหรือปวดท้องไม่ทราบสาเหตุ, ระวังในเด็ก &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">12 ปี ผู้ป่วย IBD หญิงตั้งครรภ์/ให้นมบุตร ขนาดสูงเสี่ยง Nephritis และไม่ควรใช้ต่อเนื่องนานเพราะสูญเสีย Potassium/ลำไส้ชินยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydroxyanthracene derivatives (Anthraquinones: คำนวณเป็น Rhein-8-glucoside &gt;= 1.0% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::42",
+      "itemNo": "40",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินปัสสาวะ</span></div><div class=\"fc-para\">ยาหญ้าหนวดแมว (Orthosiphon aristatus (Blume) Miq.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับปัสสาวะ แก้ขัดเบา และขับนิ่วขนาดเล็ก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ป่วยการทำงานของหัวใจและ/หรือไตบกพร่อง, ระวังผู้ที่ต้องจำกัดโพแทสเซียมเพราะหญ้าหนวดแมวมี K+ สูง และระวังเสริมฤทธิ์ลดน้ำตาลในเลือดกับยาลดเบาหวาน/Insulin</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Potassium salts (K+ สูง), Methoxylated flavones (เช่น Sinensetin), Rosmarinic acid และ Diterpenes (Orthosiphols)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::43",
+      "itemNo": "41",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินปัสสาวะ</span></div><div class=\"fc-para\">ยากระเจี๊ยบแดง (Hibiscus sabdariffa L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับปัสสาวะ แก้ขัดเบา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ป่วยการทำงานของไตบกพร่อง, อาจทำให้ปวดมวนท้องหรือท้องเสีย (ฤทธิ์ระบาย) และหลีกเลี่ยงกินต่อเนื่องนานในหญิงตั้งครรภ์/ให้นมบุตรหรือเพศชาย (สัตว์ทดลองพบพิษต่ออัณฑะ/อสุจิและพัฒนาการเจริญพันธุ์)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Anthocyanins (Delphinidin/Cyanidin sambubiosides) และ Organic acids (Hibiscus acid, Citric/Malic acid)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::44",
+      "itemNo": "42",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาว่านหางจระเข้ (Aloe vera (L.) Burm.f.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแผลไฟไหม้ น้ำร้อนลวก (Gel วุ้น &gt;= 70% w/w, โลชันเตรียมสด &gt;= 60% w/w เก็บตู้เย็น 7 วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้ในผู้ที่มีประวัติแพ้ว่านหางจระเข้ และหยุดใช้ทันทีหากเกิดอาการคัน ผื่นแดง หรือผื่นแพ้สัมผัส</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Polysaccharides (Acemannan / Glucomannans) และ Glycoproteins ในวุ้น (ปราศจาก Aloin/Anthraquinones จากยางเปลือก)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::45",
+      "itemNo": "43",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · ถอนพิษ</span></div><div class=\"fc-para\">ยารางจืด (Thunbergia laurifolia Lindl.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน ถอนพิษเบื่อเมา และบรรเทาพิษยาฆ่าแมลงหรือโลหะหนัก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) เกิน 3 วันไม่ดีขึ้นให้พบแพทย์, ระวังน้ำตาลในเลือดต่ำในผู้ป่วยเบาหวาน และระวังรางจืดเร่งการขับยาประจำตัวออกจากร่างกายทำให้ประสิทธิผลยาลดลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenolic acids, Flavonoids (Apigenin/Luteolin derivatives), Iridoid glucosides และ Rosmarinic acid</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::46",
+      "itemNo": "44",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาทิงเจอร์พลู (Piper betle L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการผิวหนังอักเสบ และอาการอักเสบจากแมลงกัดต่อย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และแผลเปิด, การทาต่อเนื่องเป็นเวลานานอาจทำให้ผิวหนังเป็นสีดำ (หายได้เมื่อหยุดยา)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Phenols ในน้ำมันหอมระเหย (Hydroxychavicol, Eugenol, Chavibetol ใน 70% EtOH 50% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::47",
+      "itemNo": "45",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · น้ำเหลืองเสีย</span></div><div class=\"fc-para\">ยาหญ้าปักกิ่ง (Murdannia loriformis)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน และแก้น้ำเหลืองเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้ที่สงสัยไข้เลือดออกเพราะอาจบดบังอาการ และหากใช้เกิน 3 วันแล้วอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Glycosphingolipids (เช่น Murdannia cerebroside / G1b), Phenolics และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::48",
+      "itemNo": "46",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมมะขามป้อม (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (สูตร 1 มะขามป้อม + เสนียด + ชะเอม, สูตร 2 มะขามป้อม + มะนาวดอง + ชะเอม + สมอพิเภก/สมอไทย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ท้องเสียง่ายเนื่องจากมะขามป้อมมีฤทธิ์ระบาย และระวังในผู้ป่วยเบาหวานที่คุมน้ำตาลไม่ได้เพราะสูตรมีน้ำตาลเป็นสารแต่งรส</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Vitamin C/Polyphenols (จากมะขามป้อม), Alkaloids (Vasicine จากเสนียดในสูตร 1) และ Triterpenoid saponins (Glycyrrhizin จากชะเอม)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::49",
+      "itemNo": "47",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ลดความอยากบุหรี่</span></div><div class=\"fc-para\">ยาหญ้าดอกขาว และยาผสมหญ้าดอกขาว (Vernonia cinerea (L.) Less.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ลดความอยากบุหรี่ (ชาชงหญ้าดอกขาวเดี่ยว และยาลูกกลอนผสมมะนาว มะขามป้อม กานพลู)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ป่วยโรคหัวใจ โรคไต เนื่องจากหญ้าดอกขาวมี Potassium สูง (และสูตรผสมระวังแพ้เกสรดอกไม้), อาการไม่พึงประสงค์เด่นคือ ปากแห้ง คอแห้ง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Potassium salts (K+ สูง), Sesquiterpene lactones, Flavonoids และ Triterpenoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::50",
+      "itemNo": "48",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาประสะมะแว้ง (ผลมะแว้งต้น + มะแว้งเครือ 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ มีเสมหะ ทำให้ชุ่มคอ ช่วยขับเสมหะ (ละลายน้ำมะนาวแทรกเกลือรับประทานหรืออม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้ติดต่อกันนานเกิน 15 วัน (ควรปรึกษาแพทย์) และไม่ควรใช้น้ำมะนาวแทรกเกลือกับผู้ป่วยที่ต้องจำกัดการใช้เกลือโซเดียม</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Steroidal glycoalkaloids / Sapogenins (Solasodine จากมะแว้ง), Eugenol (ใบกะเพรา) และ Curcuminoids (ขมิ้นอ้อย)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::51",
+      "itemNo": "49",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · เจริญอาหาร</span></div><div class=\"fc-para\">ยามะระขี้นก (Momordica charantia L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน และเจริญอาหาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กหรือหญิงให้นมบุตร (มีรายงานลดน้ำตาลในเลือดรุนแรงจนชัก), ระวังเสริมฤทธิ์กับยาลดน้ำตาล/Insulin ระวังในผู้ป่วยโรคตับ (อาจเพิ่ม GGT/ALP หรือตับอักเสบ) และไม่ใช้บดบังไข้เลือดออก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cucurbitane triterpenoids / Steroidal saponins (Charantin, Momordicins) และ Polypeptide-p</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::52",
+      "itemNo": "50",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาเมล็ดน้อยหน่า (Annona squamosa L., ยาครีม 20% w/w)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> กำจัดเหา (ชโลมผมทิ้งไว้ 3 ชม. สัปดาห์ละ 1 ครั้ง นาน 3 สัปดาห์, เก็บที่ 2–8 องศาเซลเซียส)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังอย่าให้ครีมเข้าตา และอย่าใช้บริเวณที่มีแผลหรือแผลถลอก, หากเกิดอาการคัน ผื่นแดง หรือผื่นแพ้สัมผัสให้หยุดใช้ยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Annonaceous acetogenins (เช่น Squamocin) และ Fixed oil จากเมล็ดน้อยหน่าบีบเย็น (20% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::53",
+      "itemNo": "51",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยากล้วย (Musa sp. ABB group, ผงผลกล้วยดิบ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาแผลในกระเพาะอาหาร และบรรเทาอาการท้องเสียชนิดไม่ติดเชื้อ (ไม่มีมูกเลือด/ไข้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้กับผู้ที่ท้องผูกหรือมีภาวะลำไส้อุดตัน และหากรับประทานติดต่อกันนานอาจทำให้ท้องอืดได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins / Proanthocyanidins (ฤทธิ์ฝาดสมานแก้ท้องเสีย) และ Flavonoids/Sitoindosides (เสริมเมือกสมานแผลกระเพาะ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::54",
+      "itemNo": "52",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะกะเพรา (ใบกะเพราแดง 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ จุกเสียด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้ (สูตรปรับปรุงปัจจุบันตัดน้ำประสานทองสะตุออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Volatile oils (Eugenol, Methyl eugenol จากกะเพราแดง), Limonene และ Glycyrrhizin</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::55",
+      "itemNo": "53",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาผสมเพชรสังฆาต (สูตรที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก (สูตร 1: เพชรสังฆาต + อัคคีทวาร + โกฐน้ำเต้า, สูตร 2: เพชรสังฆาต + กะเม็ง + โกฐน้ำเต้า + กระชาย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในหญิงตั้งครรภ์/ให้นมบุตรและผู้ป่วยไตบกพร่อง (เพชรสังฆาตมี Oxalate สูงเสี่ยงนิ่วในไต, โกฐน้ำเต้ามี Anthraquinones พิษต่อไตเมื่อใช้นาน 3 เดือน), อาจทำให้ท้องเสีย มวนท้อง และงดอาหารแสลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Triterpenoids/Ketosteroids + Calcium oxalate (จากเพชรสังฆาต) และ Anthraquinones (จากโกฐน้ำเต้า)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::56",
+      "itemNo": "54",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · คลื่นไส้อาเจียน · มะเร็ง</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชาที่มี THC เดี่ยว (&lt;= 0.5 และ &lt;= 3 mg/หยด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมคลื่นไส้อาเจียนจากเคมีบำบัด และบรรเทานอนไม่หลับ เบื่ออาหาร ปวดปานกลางถึงรุนแรงในผู้ป่วยมะเร็งระยะท้าย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา โรคหัวใจและหลอดเลือด/สมองรุนแรง โรคจิตเภท/อารมณ์สองขั้ว, ไม่ควรใช้ในผู้ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">25 ปี หญิงตั้งครรภ์/ให้นมบุตร ห้ามขับรถ/ดื่มแอลกอฮอล์ ลดน้ำอสุจิในชาย และระวัง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19/3A4 หรือยาจับโปรตีนสูงเช่น <b class=\"fc-kw-blue\">Warfarin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid: Delta-9-Tetrahydrocannabinol (THC &lt;= 0.5 หรือ &lt;= 3 mg/หยด)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::57",
+      "itemNo": "55",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ระบบประสาท · MS</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชา THC:CBD 1:1 (27:25 mg/mL Oromucosal)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมภาวะกล้ามเนื้อหดเกร็ง (Spasticity) ใน Multiple Sclerosis และอาการนอนไม่หลับ เบื่ออาหาร ปวดในมะเร็งระยะท้าย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา ผู้มีประวัติหรือคนในครอบครัวเป็นโรคจิตเวช โรคหัวใจและหลอดเลือดที่คุมอาการไม่ได้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวังเสริมฤทธิ์ยาคลายกล้ามเนื้อ/ล้ม ลดประสิทธิภาพยาคุมกำเนิด ประวัติชัก โรคตับไต และ <b class=\"fc-kw-purple\">CYP3A4</b>/2C19/2C9/1A2/P-gp</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoids อัตราส่วน 1:1 (Delta-9-THC 27 mg/mL + Cannabidiol / CBD 25 mg/mL)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::58",
+      "itemNo": "56",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สมอง · โรคลมชัก</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชา CBD เด่น (CBD 100 mg/mL, CBD:THC &gt;= 20:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาโรคลมชักรักษายาก และโรคลมชักที่ดื้อต่อการรักษา (สั่งใช้เฉพาะตามโครงการของกรมการแพทย์)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ใช้ตามโครงการของกรมการแพทย์เท่านั้น (เฝ้าระวังอันตรกิริยา CYP450 เช่น ยากันชัก Clobazam/<b class=\"fc-kw-blue\">Valproate</b> และการตรวจค่าตับตามแนวทางแพทย์แผนปัจจุบัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid เด่น: Cannabidiol (CBD 100 mg/mL โดยมีอัตราส่วน CBD:THC &gt;= 20:1)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::59",
+      "itemNo": "57",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อ · นอนไม่หลับ</span></div><div class=\"fc-para\">ยาน้ำมันกัญชาทั้งห้า (สกัด 5 ส่วนของกัญชาในน้ำมันมะพร้าว)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมอาการปวดกล้ามเนื้อและข้อ รวมถึงอาการนอนไม่หลับที่ใช้ยามาตรฐานไม่ได้ผล (สูงสุด THC &lt;= 20 mg/วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา/น้ำมันมะพร้าว ผู้มีประวัติจิตเวช โรคหัวใจหลอดเลือดรุนแรง/คุมไม่ได้ ผู้ใช้ยา <b class=\"fc-kw-blue\">Warfarin</b> หญิงตั้งครรภ์/ให้นมบุตร และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวัง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19/3A4/2D6/1A2 ยากดประสาท และอาการปากคอแห้ง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Low-dose Phytocannabinoids: Delta-9-THC (0.1–0.4 mg/mL) และ CBD (&lt; 0.04 mg/mL)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::60",
+      "itemNo": "58",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · มะเร็ง (ปวด · นอนไม่หลับ)</span></div><div class=\"fc-para\">ยาน้ำมันกัญชาจากช่อดอก (THC 2.0 mg/mL)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเรื้อรัง ช่วยให้นอนหลับ และช่วยให้เจริญอาหารในผู้ป่วยที่วินิจฉัยว่าเป็นมะเร็ง (สูงสุด 20 หยด/วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา/น้ำมันมะพร้าว โรคหัวใจหลอดเลือดรุนแรง ผู้มีประวัติจิตเวช หญิงตั้งครรภ์/ให้นมบุตร และผู้ใช้ <b class=\"fc-kw-blue\">Warfarin</b>, ระวังในผู้ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">25 ปี ค่าตับ &gt; 3x ULN หรือ GFR &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">60 mL/min และหยุดยาทันทีหากสับสนหรือประสาทหลอน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid from Female Inflorescence (10% w/v extract): Delta-9-THC 2.0 mg/mL</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::61",
+      "itemNo": "59",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาจันทลีลา (โกฐสอ โกฐเขมา จันทน์ขาว จันทน์แดง บอระเพ็ด ปลาไหลเผือก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ตัวร้อน ไข้เปลี่ยนฤดู (แนะนำให้ใช้ได้ในหญิงที่มีไข้ทับระดูหรือไข้ระหว่างมีประจำเดือน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออกเพราะอาจบดบังอาการ และหากใช้เกิน 3 วันอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Eurycomanone จากปลาไหลเผือก, Berberine/Quassinoids), Sesquiterpene lactones และ Monoterpenes/Borneol</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::62",
+      "itemNo": "60",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาประสะไพล (เหง้าไพล 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ระดูมาไม่สม่ำเสมอหรือมาน้อยกว่าปกติ บรรเทาอาการปวดประจำเดือน และขับน้ำคาวปลาหลังคลอด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ ผ่าคลอด เลือดออกมากหลังคลอด และผู้ที่มีระดูมากกว่าปกติ, ระวังการบูรสะสมในโรคตับ/ไต ห้ามกินแก้ระดูมาไม่สม่ำเสมอนานเกิน 1 เดือน และขับน้ำคาวปลาเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylbutanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Volatile oils (Terpinen-4-ol, DMPBD จากไพล), Eugenol/Limonene และ Camphor (การบูร)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::63",
+      "itemNo": "61",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสหัสธารา (พริกไทยล่อน 24% + รากเจตมูลเพลิงแดง 22.4% + สมอไทย + รากตองแตก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับลมในเส้น แก้โรคลมกองหยาบ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในโรคความดันสูง โรคหัวใจ แผลเปื่อยเพปติก กรดไหลย้อน การบูรสะสมในตับ/ไต และระวังพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides / Alkaloids (Piperine จากพริกไทย/ดีปลี), Naphthoquinones (Plumbagin จากเจตมูลเพลิงแดง) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::64",
+      "itemNo": "62",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาปราบชมพูทวีป (เหงือกปลาหมอ + พริกไทยดำ + กัญชาเทศ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการหวัดในระยะแรก และอาการที่เกิดจากการแพ้อากาศ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้เมื่อมีไซนัสอักเสบ ติดเชื้อแบคทีเรีย น้ำมูก/เสมหะเขียว ไข้สูง ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังยารสร้อนในความดันสูง/โรคหัวใจ/PUD/GERD การบูรในตับ/ไต และพริกไทยต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย, Leonurine จากกัญชาเทศ), Benzoxazinoids (จากเหงือกปลาหมอ) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::65",
+      "itemNo": "63",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาสตรีหลังคลอด (ยาต้มแก่นแกแล ว่านชักมดลูก แก่นฝาง เถาสะค้าน โกฐเชียง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลา บำรุงเลือด และช่วยให้มดลูกเข้าอู่เร็วในหญิงหลังคลอด (ใช้แทนการอยู่ไฟ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังร่วมกับ Anticoagulants/Antiplatelets และผู้ที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (จากว่านชักมดลูก), Homoisoflavonoids (Brazilin จากฝาง), Piperine และ Ligustilide/Phthalides</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::66",
+      "itemNo": "64",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาห้าราก / แก้วเบญจโลกวิเชียร (รากย่านาง คนทา มะเดื่อชุมพร ชิงชี่ ไม้เท้ายายม่อม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ กระทุ้งพิษไข้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) ใช้เกิน 3 วันไม่ดีขึ้นให้พบแพทย์ และไม่แนะนำให้ใช้ในหญิงที่มีไข้ทับระดูหรือไข้ระหว่างมีประจำเดือน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoquinoline/Bisbenzylisoquinoline alkaloids (จากรากย่านาง), Flavonoids, Sterols และ Triterpenoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::67",
+      "itemNo": "65",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาเหลืองปิดสมุทร (เหง้าขมิ้นชัน 33.3% + สีเสียด + ใบเทียน + ใบทับทิม + ชันย้อย)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องเสียชนิดที่ไม่เกิดจากการติดเชื้อ (อุจจาระไม่เป็นมูกเลือด ไม่มีไข้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ให้ใช้ไม่เกิน 1 วัน หากอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (Curcuminoids จากขมิ้นชัน) และ Tannins (Catechin/Ellagitannins จากสีเสียดและใบทับทิม ฤทธิ์ฝาดสมาน)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::68",
+      "itemNo": "66",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาตรีผลา (สมอไทย + สมอพิเภก + มะขามป้อม 1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ และขับเสมหะ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ควรระวังการใช้ในผู้ที่ท้องเสียง่าย (อาจทำให้อาการไม่พึงประสงค์คือท้องเสียได้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydrolyzable Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Phenolic acids (Gallic acid, Ellagic acid, Chebulagic/Chebulinic acid) และ Vitamin C</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::69",
+      "itemNo": "67",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาผสมโคคลาน (สูตรตำรับที่ 1, 2 และ 3)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเมื่อยตามร่างกาย (มีเถาโคคลาน Mallotus repandus, โด่ไม่รู้ล้ม, ผลมะตูมอ่อน, ทองพันชั่ง และสูตร 3 เพิ่มเอ็นอ่อน ฝาง สะค้าน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้ คำเตือน หรือข้อควรระวังเฉพาะระบุไว้ในบัญชียาหลักสมุนไพร 2566</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Polyphenols, Sesquiterpene lactones (จากโด่ไม่รู้ล้ม) และ Naphthoquinones (จากทองพันชั่ง)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::70",
+      "itemNo": "68",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยามหานิลแท่งทอง (สะบ้ามอญ หวายตะค้า มะกอก มะคำดีควาย สุม + จันทน์แดง/เทศ + ย่านาง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้กาฬ หัด อีสุกอีใส และแก้ไข้ แก้ร้อนใน กระหายน้ำ (มีทั้งชนิดกินและบดผสมน้ำต้มสุกพอก/ทาตุ่ม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้แก้ไข้เกิน 3 วันแล้วไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Alkaloids, Essential oils (Santalol จากแก่นจันทน์) และ Carbonized charcoal/ash จากสมุนไพรสุม (ดูดซับพิษ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::71",
+      "itemNo": "69",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาธาตุบรรจบ (เนื้อผลสมอไทย + โกฐก้านพร้าว + โกฐ/เทียน/ขิง/สมุลแว้ง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ อุจจาระธาตุพิการ และท้องเสียชนิดไม่ติดเชื้อไม่มีไข้ (ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets ระวังการบูรสะสมในตับ/ไต และกรณีท้องเสียใช้ไม่เกิน 1 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (จากสมอไทย), Essential oils / Monoterpenes (จากโกฐ/เทียน/สมุลแว้ง/การบูร) และ Gingerols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::72",
+      "itemNo": "70",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาธาตุอบเชย (ยาน้ำเปลือกอบเชยเทศ + สมุลแว้ง + กระวาน + กานพลู + ชะเอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับลม บรรเทาอาการท้องอืด ท้องเฟ้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังการใช้ต่อเนื่องนาน โดยเฉพาะในผู้ป่วยความผิดปกติของตับและไต เนื่องจากอาจเกิดการสะสมของการบูรและเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (Cinnamaldehyde, Eugenol, Cineole), Glycyrrhizin และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::73",
+      "itemNo": "71",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาประคบ (เหง้าไพล + ใบมะขาม + ผิวมะกรูด + ขมิ้นชัน + ตะไคร้ + ส้มป่อย + เกลือ + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ประคบลดอาการปวด ช่วยคลายกล้ามเนื้อ เอ็น และข้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามประคบบริเวณที่มีบาดแผล หรือการอักเสบ บวม แดง ร้อน เฉียบพลันในช่วง 24 ชั่วโมงแรก, ระวังลวกผิวหนังในผู้ป่วยเบาหวาน อัมพาต เด็ก ผู้สูงอายุ และบริเวณกระดูกยื่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Phenylbutanoids (Terpinen-4-ol, DMPBD จากไพล, Citral), Curcuminoids, Organic acids และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::74",
+      "itemNo": "72",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร · เด็ก</span></div><div class=\"fc-para\">ยาประสะเปราะใหญ่ (หัวเปราะหอม 50% + โกฐ 5 + เทียน 5 + กฤษณา/เกสร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ถอนพิษไข้ตานซางสำหรับเด็ก (ไข้ต่ำๆ ปวดท้อง ท้องอืด ท้องเฟ้อ ถ่ายเหลวกะปริบกะปรอย เบื่ออาหาร)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กที่มีไข้สูง &gt;= 38.0 องศาเซลเซียส, ไม่แนะนำหากสงสัยไข้เลือดออก ระวังแพ้เกสรดอกไม้ Anticoagulants/Antiplatelets และเกิน 3 วันไม่ดีขึ้นให้พบแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cinnamate esters &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (Ethyl p-methoxycinnamate จากเปราะหอม) และ Monoterpenes จากโกฐ-เทียน</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::75",
+      "itemNo": "73",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · นอนไม่หลับ · เจริญอาหาร</span></div><div class=\"fc-para\">ยาศุขไสยาศน์ (ใบกัญชา 12 ส่วน + ดอกดีปลี + ขิง + พริกไทย + บุนนาค + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ช่วยให้นอนหลับ และช่วยให้เจริญอาหาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร และผู้ที่มีไข้, ระวังในโรคตับ/ไต (การบูรสะสม) PUD/GERD (ยารสร้อน) ระวังเสริมฤทธิ์ยากดประสาทส่วนกลาง/แอลกอฮอล์ (เบาหวานใช้น้ำสุกแทนน้ำผึ้ง) และอาจทำให้ปากคอแห้ง หน้าแดง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cannabinoids (THC/CBD จากใบกัญชา), Alkaloids (Piperine จากดีปลี/พริกไทย) และ Volatile oils/Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::76",
+      "itemNo": "74",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมอินทจักร์ (49 ชนิด เช่น สะค้าน ช้าพลู ขิง ดีปลี โกฐ เทียน กฤษณา ดอกไม้)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมบาดทะจิต แก้คลื่นเหียนอาเจียน และแก้ลมจุกเสียด (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ควรระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets และผู้ป่วยที่มีประวัติแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Monoterpenes / Essential oils (Borneol, Linalool, Anethole), Piperine alkaloids และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::77",
+      "itemNo": "75",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร · ปรับธาตุ</span></div><div class=\"fc-para\">ยาเบญจกูล (ดอกดีปลี + รากช้าพลู + เถาสะค้าน + รากเจตมูลเพลิงแดง + เหง้าขิงแห้ง 1:1:1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ รวมถึงบำรุงธาตุ แก้ธาตุให้ปกติ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้ที่มีไข้ และเด็กเล็ก, ระวังในผู้ที่ร้อนในง่ายและฤดูร้อน (ธาตุไฟกำเริบ) และไม่ควรรับประทานติดต่อกันนานเกิน 7 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides/Alkaloids (Piperine), Naphthoquinone (Plumbagin จากเจตมูลเพลิงแดง) และ Gingerols/Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::78",
+      "itemNo": "76",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาไฟประลัยกัลป์ (เจตมูลเพลิงแดง + สารส้มสะตุ + แสมทะเล + ผิวมะกรูด + การบูร + ไพล/ข่า)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลาในเรือนไฟ ช่วยให้มดลูกเข้าอู่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่มีไข้ หญิงตั้งครรภ์ หญิงที่ผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังการใช้ต่อเนื่องในผู้ป่วยตับ/ไตเพราะการบูรอาจสะสมเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (Plumbagin), Essential oils/Camphor, Phenylbutanoids (จากไพล) และ Alum salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::79",
+      "itemNo": "77",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมเทพจิตร (ดอกมะลิ 50% + เกสร + ผิวส้ม 8 + โกฐ 9 + เทียน 9 + พิมเสน/การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมกองละเอียด (หน้ามืด ตาลาย สวิงสวาย ใจสั่น) และบำรุงดวงจิตให้ชุ่มชื่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets, ระวังการบูรสะสมเกิดพิษในผู้ป่วยตับ/ไต และระวังในผู้ป่วยแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Monoterpenes &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Esters (Benzyl acetate/Linalool จากมะลิ, Limonene จากผิวส้ม, Borneol, Camphor)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::80",
+      "itemNo": "78",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมแก้ลมวิงเวียน (รากชะเอมเทศ + จันทน์เทศ + กานพลู + โกฐ + อบเชย + พิมเสน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน อ่อนเพลีย นอนไม่หลับ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets และควรระวังการใช้ในผู้ป่วยที่มีประวัติแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponin (Glycyrrhizin), Phenylpropanoids (Eugenol, Cinnamaldehyde) และ Monoterpenes (Borneol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::81",
+      "itemNo": "79",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมทิพโอสถ (เกสรดอกไม้ + แก่นฝาง + จันทน์ + อบเชย + สมุลแว้ง + โกฐ 9 + เทียน 9)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets, ระวังการบูรสะสมในผู้ป่วยตับ/ไต และระวังการใช้ในผู้ป่วยแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Monoterpenes (Borneol, Camphor, Eugenol), Homoisoflavonoids (Brazilin) และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::82",
+      "itemNo": "80",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมนวโกฐ (โกฐ 9 + เทียน 9 + เบญจกูล + บอระเพ็ด/กระดอม/ผลไม้ตรีผลา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน คลื่นเหียนอาเจียน (ลมจุกแน่นในอก) ในผู้สูงอายุ และแก้ลมปลายไข้ (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets และผู้ป่วยที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Monoterpenes/Phenylpropanoids (จากโกฐ-เทียน), Alkaloids/Glycosides (จากเบญจกูล-บอระเพ็ด) และ Tannins</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::83",
+      "itemNo": "81",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะเจตพังคี (รากเจตพังคี 50% + ข่า + ระย่อม + พริกไทย + บอระเพ็ด + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้จุกเสียด ขับผายลม (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังการใช้ต่อเนื่องในผู้ป่วยตับและไตเนื่องจากอาจเกิดการสะสมของการบูรและเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diterpenoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (จากรากเจตพังคีและข่า), Piperine และ Reserpine-type indole alkaloids ปริมาณน้อย (รากระย่อม)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::84",
+      "itemNo": "82",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะกานพลู (ดอกกานพลู 50% + เปลือกซิก + ขมิ้นชัน + รากข้าวสาร + กำมะถัน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดท้อง จุกเสียด แน่นเฟ้อจากอาหารไม่ย่อยเนื่องจากธาตุไม่ปกติ (ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังการใช้ต่อเนื่องนานในผู้ป่วยตับ/ไตเพราะการบูรอาจสะสมเกิดพิษ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Volatile oil เด่น (Eugenol สูงจากดอกกานพลู), Curcuminoids และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::85",
+      "itemNo": "83",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร · เด็ก</span></div><div class=\"fc-para\">ยามหาจักรใหญ่ (ใบกระพังโหม &gt; 50% + ยาดำสะตุ + โกฐ/เทียน/ตรีผลา/สมุนไพรหอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ และแก้ลมซางในเด็ก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้เด็ดขาด แต่ควรระวังร่วมกับ Anticoagulants/Antiplatelets และมีฤทธิ์ระบายจากยาดำ (Aloes) หากท้องเสียให้หยุดยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Anthraquinones (Aloin จากยาดำสะตุ), Iridoids/Volatile sulfur compounds (ใบกระพังโหม) และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::86",
+      "itemNo": "84",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยามันทธาตุ (เหง้าขิง + ลูกเบญจกานี + โกฐ 5 + เทียน 5 + เบญจกูล + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ แก้ธาตุไม่ปกติ (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กอายุต่ำกว่า 1 ปี (ยารสร้อนแสบร้อนปากลิ้น) ห้ามใช้ในหญิงตั้งครรภ์และผู้มีไข้, ระวัง Anticoagulants/Antiplatelets และการบูรสะสมในตับ/ไต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Gingerols, Hydrolyzable tannins (จากเบญกานี), Piperine และ Monoterpenes/Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::87",
+      "itemNo": "85",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาวิสัมพยาใหญ่ (ดอกดีปลี 50% + ลูกผักชีลา + ลูกจันทน์/ดอกจันทน์ + โกฐ/สมอ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ จุกเสียด (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets และระวังดีปลีปริมาณสูงต่อเมแทบอลิซึมของ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline, <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids / Amides เด่น (Piperine จากดอกดีปลี 50%) และ Essential oils (Linalool, Myristicin, Borneol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::88",
+      "itemNo": "86",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาอภัยสาลี (หัสคุณเทศ + พริกไทย + จันทน์เทศ + เจตมูลเพลิง + บุกรอ + สมอ + เทียน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำบัดโรคลม และบรรเทาอาการจุกเสียดแน่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ควรระวังการรับประทานร่วมกับ Anticoagulants และ Antiplatelets</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย), Naphthoquinones (Plumbagin), Essential oils/Phenylpropanoids (Myristicin) และ Tannins</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::89",
+      "itemNo": "87",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาถ่ายดีเกลือฝรั่ง (MgSO4 &gt; 50% + ยาดำสะตุ + ใบมะกา + ขี้เหล็ก + ตองแตก + เถาวัลย์เปรียง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ใช้ระบายเฉพาะรายที่ท้องผูกมากหรือท้องผูกเรื้อรังที่ใช้ยาอื่นแล้วไม่ได้ผล</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ เด็ก ภาวะทางเดินอาหารอุดตัน (Ileus) หรือคลื่นไส้อาเจียนเฉียบพลัน, ห้ามใช้ในผู้ขาดน้ำ/อ่อนเพลีย ถ่ายแล้วเว้นอย่างน้อย 2 วัน และระวัง Mg สะสมในผู้ป่วยไต/ตับ/สูงอายุ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Osmotic Saline Laxative (Magnesium sulfate / MgSO4 51%) ร่วมกับ Anthraquinones (ยาดำ, ใบมะกา, ขี้เหล็ก)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::90",
+      "itemNo": "88",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร · กษัย</span></div><div class=\"fc-para\">ยาธรณีสันฑะฆาต (พริกไทยล่อน 60% + ยาดำสะตุ 12.5% + สมอไทย + มหาหิงคุ์ + การบูร + รงทอง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้เถาดาน ท้องผูก และแก้กษัยเส้น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังผู้สูงอายุ Anticoagulants/Antiplatelets การบูรสะสมในตับ/ไต และพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline, <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides (Piperine จากพริกไทย 60%), Anthraquinones (Aloin จากยาดำ), Xanthones/Resin (รงทองประสะ) และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::91",
+      "itemNo": "89",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาทาขมิ้นชันและกัญชา (ขมิ้นชัน 15 g + ใบกัญชา 15 g + น้ำมันเมล็ดฝ้าย 30 g)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ยาทาภายนอกสำหรับรักษาริดสีดวงทวารหนัก (ชนิดผงผสมน้ำมันเมล็ดฝ้ายก่อนใช้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ควรระวังการใช้กับผู้ที่แพ้ส่วนประกอบของตำรับ, อาจเกิดอาการระคายเคืองผิวหนัง ผื่นคัน แดงร้อน และระวังเลอะเสื้อผ้า</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (Curcuminoids จากขมิ้นชัน) และ Phytocannabinoids (THC/CBD จากใบกัญชา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::92",
+      "itemNo": "90",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาบรรเทาริดสีดวงทวารหนัก (เหงือกปลาหมอ + เพชรสังฆาต + สมอไทย + พริกไทย + ราชดัด/โกฐน้ำเต้า)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก (ยาลูกกลอนบัญชีเฉพาะ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในหญิงตั้งครรภ์/ให้นมบุตร และผู้ป่วยไตบกพร่อง (เพชรสังฆาตมี Oxalate สูงเสี่ยงนิ่ว, โกฐน้ำเต้ามี Anthraquinones พิษต่อไตหากใช้นาน 3 เดือน) และงดอาหารแสลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (จากสมอไทย), Flavonoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Calcium oxalate (เพชรสังฆาต), Anthraquinones (โกฐน้ำเต้า) และ Piperine</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::93",
+      "itemNo": "91",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาริดสีดวงมหากาฬ (มดยอบคั่ว + ขอบชะนางแดง/ขาว + โกฐ 5 + เทียน 5 + เครื่องเทศร้อน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets และควรระวังการใช้ในหญิงตั้งครรภ์และหญิงให้นมบุตร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Sesquiterpenes &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Oleo-gum-resins (จากมดยอบ), Essential oils (จากโกฐ-เทียน-เครื่องเทศ) และ Piperine</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::94",
+      "itemNo": "92",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาเลือดงาม (ขิง ตะไคร้ สะระแหน่ กระชาย กะเพรา ไพล กานพลู ดีปลี พริกไทย เจตมูลเพลิง ชะเอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดประจำเดือน ช่วยให้ประจำเดือนมาเป็นปกติ และแก้มุตกิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และผู้ที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังการใช้ต่อเนื่องนานในผู้ป่วยตับ/ไตเพราะอาจเกิดพิษสะสมจากการบูร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Essential oils (Eugenol, Citral, Camphor, Borneol), Phenylbutanoids (ไพล), Piperine และ Plumbagin</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::95",
+      "itemNo": "93",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาไฟห้ากอง (เจตมูลเพลิงแดง + เหง้าขิง + พริกไทยล่อน + สารส้มสะตุ + ฝักส้มป่อย เท่ากัน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลาในเรือนไฟ ช่วยให้มดลูกเข้าอู่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงที่ผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (Plumbagin), Piperine, Gingerols, Saponins (ส้มป่อย) และ Potassium aluminum sulfate</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::96",
+      "itemNo": "94",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช · ปรับธาตุ</span></div><div class=\"fc-para\">ยาปลูกไฟธาตุ (พริกไทยล่อน 50% + ดีปลี + ช้าพลู + ผักแพวแดง + ขิง + แห้วหมู)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำรุงไฟธาตุ ขับโลหิตระดู และบำรุงน้ำนม (ใช้แทนการอยู่ไฟหลังคลอด)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และผู้มีเลือดออกมากผิดปกติหลังคลอด, ระวังพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b> (อาจแสบร้อนยอดอก)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids / Piperamides เด่น (Piperine จากพริกไทย 50% และดีปลี) ร่วมกับ Essential oils และ Sesquiterpenes</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::97",
+      "itemNo": "95",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาเขียวหอม (กลุ่มใบไม้เย็น + ว่าน + จันทน์แดง/ขาว + เกสร 4)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ ร้อนในกระหายน้ำ และแก้พิษหัด พิษอีสุกอีใส (ชโลมตัวในเด็กเล็ก 2–6 ปี, ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้แพ้ละอองเกสรดอกไม้, ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้เกิน 3 วันไม่ดีขึ้นให้ปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Polyphenols, Volatile oils/Sesquiterpenes (Santalol, Eugenol) และ Chlorophylls</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::98",
+      "itemNo": "96",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาประสะจันทน์แดง (แก่นจันทน์แดง 50% + รากเหมือดคน/มะปรางหวาน/มะนาว + จันทน์เทศ/ฝาง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ตัวร้อน (ไข้พิษ) แก้ร้อนใน กระหายน้ำ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้แพ้ละอองเกสรดอกไม้, ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้เกิน 3 วันอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Homoisoflavonoids / Neoflavonoids (Santalin, Pterocarpin จากจันทน์แดง 50%, Brazilin จากฝาง) และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::99",
+      "itemNo": "97",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมกานพลู (รากชะเอมเทศ 48% + บ๊วย 16% + มะนาวดอง + กานพลู/พิมเสน/เมนทอล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (ยาลูกกลอน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้หรือข้อควรระวังเฉพาะระบุไว้ แต่อาการไม่พึงประสงค์ที่พบได้คือ ท้องเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponins (Glycyrrhizin จากชะเอมเทศ 48%), Organic acids และ Monoterpenes/Phenylpropanoids (Menthol, Borneol, Eugenol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::100",
+      "itemNo": "98",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมมะนาวดอง (มะนาวดองแห้ง + บ๊วย 70% + ชะเอมเทศ/ไทย + กานพลู/อบเชย + เมนทอล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (ยาลูกกลอน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ต้องจำกัดโซเดียม (โรคไต, ความดันโลหิตสูง) หากใช้ต่อเนื่องนาน และไม่ควรใช้ติดต่อกันเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Organic acids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Limonoids (จากมะนาวดอง/บ๊วย), Glycyrrhizin และ Volatile oils (Menthol, Eugenol, Cinnamaldehyde)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::101",
+      "itemNo": "99",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอพื้นบ้านอีสาน (มะขามป้อม + ชะเอมไทย/เทศ + สมอไทย + ขมิ้นอ้อย + เกลือ/สารส้ม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ (ยาน้ำรับประทาน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ต้องจำกัดโซเดียมต่อวัน (โรคไต, ความดันโลหิตสูง) หากใช้ต่อเนื่องนาน และไม่ควรใช้ติดต่อกันเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Vitamin C (มะขามป้อม/สมอไทย), Saponins (ชะเอม), Curcuminoids (ขมิ้นอ้อย) และ Sodium salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::102",
+      "itemNo": "100",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาอำมฤควาที (รากชะเอมเทศ 50% + โกฐพุงปลา + เทียนขาว + ลูกผักชีลา + มะขามป้อม + สมอพิเภก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ (ละลายน้ำมะนาวแทรกเกลือใช้จิบหรือกวาดคอ; ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้น้ำมะนาวแทรกเกลือกับผู้ป่วยที่ต้องจำกัดการใช้เกลือโซเดียม</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponins (Glycyrrhizin จากชะเอมเทศ 50%), Tannins (ตรีผลา/โกฐพุงปลา) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::103",
+      "itemNo": "101",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงโลหิต</span></div><div class=\"fc-para\">ยาบำรุงโลหิต (แก่นฝางเสน + ดอกคำไทย + ครั่ง + เบญจกูล + เกสร/โกฐ/เทียน/ตรีผลา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำรุงโลหิต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในผู้แพ้ละอองเกสรดอกไม้ และระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Homoisoflavonoids (Brazilin จากฝาง), Chalcones/Quinochalcones (Carthamin จากคำไทย), Tannins และ Alkaloids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::104",
+      "itemNo": "102",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาแก้ลมแก้เส้น (เมล็ดพริกไทย 53% + ใบกัญชา 27% + เจตมูลเพลิง + ขิง + เทียน 3)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมในเส้น บรรเทาอาการปวดกล้ามเนื้อที่มีอาการมือเท้าชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ หญิงให้นมบุตร และผู้มีไข้, ระวังในโรคแผลเปื่อยเพปติก/กรดไหลย้อน (ยารสร้อน), ผู้ป่วยเบาหวานใช้น้ำต้มสุกแทนน้ำผึ้ง และอาจเวียนศีรษะ งุนงง คอแห้ง แสบร้อนกลางอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย 53%), Phytocannabinoids (จากใบกัญชา 27%) และ Plumbagin/Gingerols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::105",
+      "itemNo": "103",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาแก้ลมอัมพฤกษ์ (ไพล ขมิ้นอ้อย ข่า กระเทียม เจตมูลเพลิง พริกไทย การบูร กุ่มบก/น้ำ เกลือสินเธาว์)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดตามเส้นเอ็น กล้ามเนื้อ มือ เท้า ตึงหรือชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังการใช้ต่อเนื่องในผู้ป่วยตับ/ไต (การบูรสะสม) และผู้ที่จำกัดการใช้เกลือ (มีเกลือสินเธาว์) อาจเกิดแสบร้อนยอดอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylbutanoids (จากไพล), Essential oils/Camphor (การบูร), Piperine, Plumbagin และ Sodium salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::106",
+      "itemNo": "104",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อ · กษัย</span></div><div class=\"fc-para\">ยากษัยเส้น (ดีปลี + ขิง + รากช้าพลู + โคคลาน + กำลังวัวเถลิง + เถาวัลย์เปรียง + ไพล + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดหลัง ปวดเอว ปวดเมื่อยตามร่างกาย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้กับหญิงตั้งครรภ์ หญิงให้นมบุตร และเด็ก, ระวังผู้แพ้เกสรดอกไม้ Anticoagulants/Antiplatelets และการบูรสะสมในตับ/ไตเมื่อใช้ต่อเนื่อง (อาจแสบร้อนยอดอก)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides (Piperine), Isoflavonoids (เถาวัลย์เปรียง), Phenylbutanoids (ไพล), Anthraquinones (โกฐน้ำเต้า) และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::107",
+      "itemNo": "105",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาทำลายพระสุเมรุ (พริกไทยล่อน 65% + หัสคุณเทศ + การบูร + สมอ + กัญชา + ขิง + เบญจกูล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมเปลี่ยวดำ ใช้เป็นยาเสริมเพื่อฟื้นฟูอาการกล้ามเนื้ออ่อนแรงจากโรคลมอัมพฤกษ์ อัมพาต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ผู้มีไข้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวังความดันสูง/หัวใจเต้นผิดจังหวะที่คุมไม่ได้ PUD/GERD ผู้สูงอายุ Anticoagulants/Antiplatelets และพริกไทยสูงต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperine alkaloids (พริกไทย 65%), Cannabinoids (กัญชา), Camphor และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::108",
+      "itemNo": "106",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสเปรย์กระดูกไก่ดำ (สารสกัด EtOH ใบกระดูกไก่ดำ + การบูร + เมนทอล + น้ำมันเปปเปอร์มิ้นท์)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> พ่นแก้ปวดกล้ามเนื้อ แก้ฟกช้ำ แก้เคล็ดขัดยอก และการอักเสบของกล้ามเนื้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้บริเวณดวงตา ผิวอ่อน และแผลเปิด (ยาใช้ภายนอกสำหรับพ่นผิวหนัง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Lignans/Flavonoids/Alkaloids (จากกระดูกไก่ดำ Justicia gendarussa) ร่วมกับ Monoterpenes (Camphor, Menthol, Methyl salicylate)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::109",
+      "itemNo": "107",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อ · กษัย</span></div><div class=\"fc-para\">ยาอัมฤตย์โอสถ (ผลพริกไทย 50% + ช่อดอกกัญชา 13% + เปลือกหอยเผา 4 ชนิด + สมุนไพร 16 ชนิด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมกษัย บรรเทาอาการปวดเมื่อยตึงกล้ามเนื้อที่เป็นเรื้อรัง (ควรเริ่มขนาดต่ำแล้วค่อยปรับขึ้น)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ผู้มีไข้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวัง Anticoagulants/Antiplatelets, พริกไทยต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b>, ความดัน/หัวใจคุมไม่ได้ PUD/GERD ผู้สูงอายุ และห้ามขับขี่ยานพาหนะ (ง่วงซึม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine 50%), Phytocannabinoids (THC/CBD จากช่อดอกกัญชา 13%) และ Calcium carbonate (เปลือกหอยเผา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::110",
+      "itemNo": "108",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงธาตุ ปรับธาตุ</span></div><div class=\"fc-para\">ยาตรีเกสรมาส (เปลือกฝิ่นต้น + เกสรบัวหลวง + ลูกมะตูมอ่อน 1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้อ่อนเพลีย ปรับธาตุในผู้ป่วยที่เพิ่งฟื้นจากการเจ็บป่วย เช่น ไข้ ท้องเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรรับประทานติดต่อกันเกิน 1 เดือน (หากใช้เกินขนาดอาจทำให้ท้องผูก) และระวังการใช้ในผู้ป่วยที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Furanocoumarins (Marmelosin จากมะตูมอ่อน), Flavonoids (จากเกสรบัวหลวง) และ Tannins (เปลือกฝิ่นต้น, ฝาดสมาน)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::111",
+      "itemNo": "109",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงธาตุ ปรับธาตุ</span></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ยาตรีพิกัด (ตรีผลา:</span> สมอไทย/พิเภก/มะขามป้อม + ตรีกฏุก: ขิง/พริกไทย/ดีปลี + ตรีสาร: เจตมูลเพลิง/ช้าพลู/สะค้าน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ปรับสมดุลธาตุ (รวม 9 ตัวยาอย่างละเท่ากัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในผู้ที่ร้อนในง่ายและฤดูร้อน (ธาตุไฟกำเริบ) และระวังพริกไทย/ดีปลีต่อ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (ตรีผลา), Piperine &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Gingerols (ตรีกฏุก) และ Plumbagin (เจตมูลเพลิงแดงในตรีสาร)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::112",
+      "itemNo": "110",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ผิวหนังและเล็บ</span></div><div class=\"fc-para\">ยาแก้โรคเชื้อราที่เล็บ (น้ำประสานทอง 3 g + น้ำมะนาว 10 mL, Suspension 12 mL)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> หยดแก้โรคเชื้อราที่เล็บ (ใช้ต่อเนื่องวันละ 2 ครั้ง นานถึง 6 เดือน; เตรียมสดไม่เก็บเกิน 1 เดือน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้น้ำประสานทอง/น้ำมะนาว ห้ามใช้บริเวณขอบตา เนื้อเยื่ออ่อน หรือแผลเปิด (ห้ามรับประทาน), อาจแสบระคายเคืองและทำให้ผิวบริเวณที่ทามีสีเข้มขึ้น แห้ง คัน ตุ่มพอง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Inorganic Borate salt (Sodium tetraborate decahydrate / Borax) ร่วมกับ Citric acid/Organic acids จากน้ำมะนาว</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::113",
+      "itemNo": "111",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · นอนไม่หลับ</span></div><div class=\"fc-para\">ยาประสะกัญชา (ใบกัญชา 50% + พริกไทย 12.5% + ขิง/ดีปลี/จันทน์/สะเดา/คนทีเขมา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ช่วยให้นอนหลับ (แนะนำให้ใช้ในผู้ที่รับประทานอาหารไม่ได้ นอนไม่หลับ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ห้ามใช้ร่วมกับยากดประสาทส่วนกลาง (ยานอนหลับ ยากันชัก) และแอลกอฮอล์, ระวัง Anticoagulants/Antiplatelets ง่วงซึมห้ามขับรถ และระวังใช้ร่วมตำรับอื่นที่มีกัญชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoids (THC/CBD จากใบกัญชา 50%), Piperine/Gingerols และ Limonoids/Terpenoids (ใบสะเดา/คนทีเขมา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
       "mainCategory": "19. Herbal Medicine"
     },
     {
@@ -141280,32 +143518,6 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
     },
     {
       "id": "12. Gynaecologic/Genitourinary::67",
-      "itemNo": "65",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "<span class=\"fc-lbl-blue\">เกณฑ์การวินิจฉัยภาวะถุงน้ำรังไข่หลายใบ (PCOS:</span> Rotterdam Criteria 2 ใน 3 ข้อ) และพยาธิสรีรวิทยาหลักคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-para\">พบอย่างน้อย 2 ใน 3 ข้อ (หลังตัดโรคอื่นออก):</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ไข่ไม่ตกเรื้อรัง (Oligo-/Anovulation <span class=\"fc-arrow\">→</span> ประจำเดือนห่าง/ขาด)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ภาวะแอนโดรเจนเกิน (Hyperandrogenism:</span> สิวรุนแรง ขนดก หน้ามัน หรือ Testosterone สูง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">ลักษณะถุงน้ำหลายใบในรังไข่จาก Ultrasound</div></div><div class=\"fc-para\">(มักพบร่วมกับ Insulin resistance ซึ่งกระตุ้น Theca cells สร้าง Androgen เพิ่ม)</div>",
-      "answerImage": "",
-      "note": "Pathophysiology / RTCOG PCOS (208)",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::68",
-      "itemNo": "66",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "พยาธิสรีรวิทยาของครรภ์เป็นพิษ (Preeclampsia) ที่ทำให้เกิดความดันโลหิตสูงและโปรตีนรั่วในปัสสาวะเกิดจากอะไร?",
-      "questionImage": "",
-      "answer": "การฝังตัวของรกและ Spiral artery remodeling ผิดปกติ (ตื้นและแคบ) <span class=\"fc-arrow\">→</span> รกขาดเลือดหลั่งสารต้านการสร้างหลอดเลือด (sFlt-1) ไปจับ VEGF/PlGF <span class=\"fc-arrow\">→</span> เกิด Maternal endothelial dysfunction ทั่วร่างกาย หลอดเลือดหดตัว ความดันสูง และไตเกิด Glomerular endotheliosis (โปรตีนรั่ว)",
-      "answerImage": "",
-      "note": "Pathophysiology / RTCOG Preeclampsia 2569",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::69",
       "itemNo": "67",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -141318,7 +143530,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::70",
+      "id": "12. Gynaecologic/Genitourinary::68",
       "itemNo": "68",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -141331,20 +143543,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::71",
-      "itemNo": "69",
-      "group": "12. Gynaecologic/Genitourinary",
-      "subTopic": "Physiology & Pathophysiology",
-      "track": "Clinic",
-      "question": "การเปลี่ยนแปลงทางสรีรวิทยาในหญิงตั้งครรภ์ที่ส่งผลต่อเภสัชจลนศาสตร์ (PK: ADME) ของยาคืออะไร?",
-      "questionImage": "",
-      "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Absorption:</span> Gastric emptying ช้าลง + เลือดมาเลี้ยงกล้ามเนื้อ/ผิวหนังมากขึ้น</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Distribution:</span> ปริมาตรน้ำและพลาสมาเพิ่ม ~40–50% + Albumin ลดลง (เพิ่ม Free fraction ของยาจับโปรตีนสูง เช่น <b class=\"fc-kw-blue\">Phenytoin</b>)</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Elimination:</span> GFR เพิ่มขึ้น 40–50% และ Progesterone กระตุ้น <b class=\"fc-kw-purple\">CYP2D6</b>/<b class=\"fc-kw-purple\">CYP3A4</b>/UGT (เช่น ระดับ <b class=\"fc-kw-blue\">Lamotrigine</b>, <b class=\"fc-kw-blue\">Lithium</b>, <b class=\"fc-kw-blue\">Vancomycin</b> ลดลงต้องเพิ่มขนาด)</div></div>",
-      "answerImage": "",
-      "note": "Physiology / PK",
-      "mainCategory": "12. Gynaecologic/Genitourinary"
-    },
-    {
-      "id": "12. Gynaecologic/Genitourinary::72",
+      "id": "12. Gynaecologic/Genitourinary::69",
       "itemNo": "70",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -141357,7 +143556,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::73",
+      "id": "12. Gynaecologic/Genitourinary::70",
       "itemNo": "71",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Physiology & Pathophysiology",
@@ -141370,7 +143569,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::74",
+      "id": "12. Gynaecologic/Genitourinary::71",
       "itemNo": "72",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141383,7 +143582,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::75",
+      "id": "12. Gynaecologic/Genitourinary::72",
       "itemNo": "73",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141396,7 +143595,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::76",
+      "id": "12. Gynaecologic/Genitourinary::73",
       "itemNo": "74",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141409,7 +143608,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::77",
+      "id": "12. Gynaecologic/Genitourinary::74",
       "itemNo": "75",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141422,7 +143621,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::78",
+      "id": "12. Gynaecologic/Genitourinary::75",
       "itemNo": "76",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141435,7 +143634,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::79",
+      "id": "12. Gynaecologic/Genitourinary::76",
       "itemNo": "77",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141448,7 +143647,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::80",
+      "id": "12. Gynaecologic/Genitourinary::77",
       "itemNo": "78",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141461,7 +143660,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::81",
+      "id": "12. Gynaecologic/Genitourinary::78",
       "itemNo": "79",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141474,7 +143673,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::82",
+      "id": "12. Gynaecologic/Genitourinary::79",
       "itemNo": "80",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141487,7 +143686,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::83",
+      "id": "12. Gynaecologic/Genitourinary::80",
       "itemNo": "81",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141500,7 +143699,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::84",
+      "id": "12. Gynaecologic/Genitourinary::81",
       "itemNo": "82",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141513,7 +143712,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::85",
+      "id": "12. Gynaecologic/Genitourinary::82",
       "itemNo": "83",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141526,7 +143725,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::86",
+      "id": "12. Gynaecologic/Genitourinary::83",
       "itemNo": "84",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141539,7 +143738,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::87",
+      "id": "12. Gynaecologic/Genitourinary::84",
       "itemNo": "85",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141552,7 +143751,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::88",
+      "id": "12. Gynaecologic/Genitourinary::85",
       "itemNo": "86",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141565,7 +143764,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::89",
+      "id": "12. Gynaecologic/Genitourinary::86",
       "itemNo": "87",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141578,7 +143777,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::90",
+      "id": "12. Gynaecologic/Genitourinary::87",
       "itemNo": "88",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141591,7 +143790,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::91",
+      "id": "12. Gynaecologic/Genitourinary::88",
       "itemNo": "89",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141604,7 +143803,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::92",
+      "id": "12. Gynaecologic/Genitourinary::89",
       "itemNo": "90",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141617,7 +143816,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::93",
+      "id": "12. Gynaecologic/Genitourinary::90",
       "itemNo": "91",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Pharmacology (All Drug Classes)",
@@ -141630,7 +143829,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::94",
+      "id": "12. Gynaecologic/Genitourinary::91",
       "itemNo": "92",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141643,7 +143842,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::95",
+      "id": "12. Gynaecologic/Genitourinary::92",
       "itemNo": "93",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141656,7 +143855,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::96",
+      "id": "12. Gynaecologic/Genitourinary::93",
       "itemNo": "94",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141669,7 +143868,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::97",
+      "id": "12. Gynaecologic/Genitourinary::94",
       "itemNo": "95",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141682,7 +143881,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::98",
+      "id": "12. Gynaecologic/Genitourinary::95",
       "itemNo": "96",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141695,7 +143894,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::99",
+      "id": "12. Gynaecologic/Genitourinary::96",
       "itemNo": "97",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -141708,7 +143907,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::100",
+      "id": "12. Gynaecologic/Genitourinary::97",
       "itemNo": "98",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -141721,7 +143920,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::101",
+      "id": "12. Gynaecologic/Genitourinary::98",
       "itemNo": "99",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -141734,7 +143933,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::102",
+      "id": "12. Gynaecologic/Genitourinary::99",
       "itemNo": "100",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -141747,7 +143946,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::103",
+      "id": "12. Gynaecologic/Genitourinary::100",
       "itemNo": "101",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -141760,7 +143959,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::104",
+      "id": "12. Gynaecologic/Genitourinary::101",
       "itemNo": "102",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -141773,7 +143972,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::105",
+      "id": "12. Gynaecologic/Genitourinary::102",
       "itemNo": "103",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141786,7 +143985,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::106",
+      "id": "12. Gynaecologic/Genitourinary::103",
       "itemNo": "104",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141799,7 +143998,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::107",
+      "id": "12. Gynaecologic/Genitourinary::104",
       "itemNo": "105",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -141812,7 +144011,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::108",
+      "id": "12. Gynaecologic/Genitourinary::105",
       "itemNo": "106",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Contraception, MHT & Gynecology (RTCOG)",
@@ -141825,7 +144024,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::109",
+      "id": "12. Gynaecologic/Genitourinary::106",
       "itemNo": "107",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -141838,7 +144037,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::110",
+      "id": "12. Gynaecologic/Genitourinary::107",
       "itemNo": "108",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141851,7 +144050,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::111",
+      "id": "12. Gynaecologic/Genitourinary::108",
       "itemNo": "109",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Vaginitis, UTI & BPH (RTCOG/Thai 2568)",
@@ -141864,7 +144063,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::112",
+      "id": "12. Gynaecologic/Genitourinary::109",
       "itemNo": "110",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -141877,7 +144076,7 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "mainCategory": "12. Gynaecologic/Genitourinary"
     },
     {
-      "id": "12. Gynaecologic/Genitourinary::113",
+      "id": "12. Gynaecologic/Genitourinary::110",
       "itemNo": "111",
       "group": "12. Gynaecologic/Genitourinary",
       "subTopic": "Guideline: Obstetrics, Preeclampsia & PPH (RTCOG 2568–2569)",
@@ -149947,6 +152146,1163 @@ window.OFFLINE_ALL_CARDS_BY_TRACK = {
       "answer": "<div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">เห็ดหลินจือ + <b class=\"fc-kw-blue\">Simvastatin</b>:</span> เพิ่มความเสี่ยงพิษต่อตับ</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">Grapefruit juice:</span> ยับยั้ง <b class=\"fc-kw-purple\">CYP3A4</b> และ P-gp ทำให้ระดับยา (เช่น Statins, CCBs) สูงขึ้นจนเกิดพิษ</div></div>",
       "answerImage": "",
       "note": "NotebookLM",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::25",
+      "itemNo": "23",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาขมิ้นชัน (Curcuma longa L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการแน่นจุกเสียด ท้องอืด ท้องเฟ้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่ท่อน้ำดีอุดตันหรือแพ้ยา, ระวังในนิ่วในถุงน้ำดี หญิงตั้งครรภ์ เด็ก และอันตรกิริยากับ Anticoagulants/Antiplatelets, <b class=\"fc-kw-purple\">CYP3A4</b>/<b class=\"fc-kw-purple\">CYP1A2</b> (ยับยั้ง), CYP2A6 (กระตุ้น) รวมถึงต้านฤทธิ์ยาเคมีบำบัดบางชนิด (เช่น Doxorubicin, Cyclophosphamide)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids / Phenolics (Curcuminoids &gt;= 5.0% w/w) และ Volatile oils (&gt;= 6.0% v/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::26",
+      "itemNo": "24",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสารสกัดขมิ้นชัน (Curcuminoids extract Capsule)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดในโรคข้อเข่าเสื่อม (รับประทานครั้งละ 500 mg curcuminoids วันละ 3 ครั้ง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่ท่อน้ำดีอุดตันหรือแพ้ยา, ระวังในนิ่วในถุงน้ำดี หญิงตั้งครรภ์ เด็ก และอันตรกิริยากับ Anticoagulants/Antiplatelets, <b class=\"fc-kw-purple\">CYP3A4</b>/<b class=\"fc-kw-purple\">CYP1A2</b> (ยับยั้ง), CYP2A6 (กระตุ้น) และต้านฤทธิ์ยาเคมีบำบัดบางชนิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Standardized Ethanol Extract of Diarylheptanoids (Curcuminoids)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::27",
+      "itemNo": "25",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ไข้หวัด · ท้องเสีย · โควิด-19</span></div><div class=\"fc-para\">ยาฟ้าทะลายโจร (Andrographis paniculata, รวมสูตรผงและสารสกัด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการเจ็บคอ ไข้หวัด (Andrographolide 60–120 mg/วัน), ท้องเสียไม่ติดเชื้อ และโรคโควิด-19 ความรุนแรงน้อย (180 mg/วัน นาน 5 วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้ยา หญิงตั้งครรภ์/ให้นมบุตร (ทารกวิรูป), ห้ามใช้กับคออักเสบจาก Group A Streptococcus/ไข้สูงมีตุ่มหนอง/ประวัติไตอักเสบหรือหัวใจรูห์มาติค, ระวังแขนขาชาอ่อนแรงถ้าใช้นาน เสริมฤทธิ์ลดความดัน-ต้านเกล็ดเลือด ยับยั้ง <b class=\"fc-kw-purple\">CYP1A2</b>/2C9/3A4 และเฝ้าระวังผื่นรุนแรง <b class=\"fc-kw-red\">AGEP</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diterpene lactones (Total lactones &gt;= 6.0% w/w และ Andrographolide &gt;= 1.0% w/w ในผงยา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::28",
+      "itemNo": "26",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาขิง (Zingiber officinale Rosc.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ขับลม แน่นจุกเสียด รวมถึงป้องกันและบรรเทาอาการคลื่นไส้อาเจียนจากเมารถเมาเรือและหลังการผ่าตัด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้เด็ดขาด แต่ควรระวังการใช้ร่วมกับ Anticoagulants/Antiplatelets ผู้ป่วยนิ่วในถุงน้ำดี (ต้องอยู่ใต้การดูแลแพทย์) ไม่แนะนำในเด็กอายุต่ำกว่า 6 ปี และอาจทำให้แสบร้อนทางเดินอาหาร/ระคายคอ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (&gt;= 2.0% v/w เช่น Zingiberene) และ Phenolic arylalkanones / Pungent principles (Gingerols, Shogaols)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::29",
+      "itemNo": "27",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยามะขามแขก (Senna alexandrina Mill.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องผูก (กระตุ้นการบีบตัวของลำไส้ใหญ่)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในภาวะทางเดินอาหารอุดตันหรือปวดท้องไม่ทราบสาเหตุ, ระวังในเด็ก &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">12 ปี ผู้ป่วย IBD หญิงตั้งครรภ์/ให้นมบุตร ขนาดสูงเสี่ยง Nephritis และห้ามใช้ต่อเนื่องนานเพราะสูญเสีย Potassium กับลำไส้ชินยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydroxyanthracene glycosides (Anthraquinones: คำนวณเป็น Sennoside B &gt;= 2.5% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::30",
+      "itemNo": "28",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · ผิวหนัง</span></div><div class=\"fc-para\">ยาบัวบก (Centella asiatica (L.) Urb., กินและทาภายนอก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ชนิดกิน: แก้ไข้ แก้ร้อนใน ช้ำใน | ชนิดครีมทาภายนอก: สมานแผล</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้พืชวงศ์ Apiaceae (ยี่หร่า ผักชี), ชนิดครีมห้ามทาแผลเปิดหรือผู้มีประวัติมะเร็งผิวหนัง, ชนิดกินห้ามใช้บดบังไข้เลือดออก หลีกเลี่ยงกินต่อเนื่องนานเสี่ยงพิษต่อตับ เพิ่มน้ำตาล/ไขมัน ระวังใช้ร่วมยาขับปัสสาวะ ยาง่วงนอน และยับยั้ง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid glycosides / Saponins (Asiaticoside ในครีมควบคุมที่ 0.2% w/w และ Madecassoside)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::31",
+      "itemNo": "29",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนังและช่องปาก</span></div><div class=\"fc-para\">ยาพญายอ / เสลดพังพอนตัวเมีย (Clinacanthus nutans)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ครีม/ทิงเจอร์: บรรเทาอาการเริมและงูสวัด | สารละลายป้ายปาก: รักษาแผลในปาก/แผลฉายรังสีเคมี | โลชัน: ผดผื่นคันลมพิษ | ขี้ผึ้ง: แมลงกัดต่อย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้ คำเตือน อันตรกิริยา หรืออาการไม่พึงประสงค์ระบุไว้เฉพาะในบัญชียาหลักสมุนไพร 2566</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoid C-glycosides (Shaftoside, Orientin, Vitexin) และ Chlorophyll derivatives / Sterols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::32",
+      "itemNo": "30",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาพริก (Capsicum annuum / C. frutescens, เจล/ครีม/ขี้ผึ้ง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดข้อและปวดกล้ามเนื้อเฉพาะที่ (Musculoskeletal pain)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้ Capsaicin และห้ามสัมผัสดวงตา, ระวังผิวบอบบางหรือผิวแตก (ปวดแสบแดงร้อน), ระวังอันตรกิริยากับ ACE inhibitors (ไอเพิ่มขึ้น), Theophylline (เพิ่มดูดซึม) และยาต้านการแข็งตัวของเลือด/เกล็ดเลือด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Capsaicinoids / Vanilloids (ควบคุมปริมาณ Capsaicin 0.025% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::33",
+      "itemNo": "31",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาไพล (Zingiber montanum, ยาครีม 14%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการบวม ฟกช้ำ เคล็ดยอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (14% v/w เช่น Terpinen-4-ol, Sabinene) และ Phenylbutanoids (เช่น DMPBD)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::34",
+      "itemNo": "32",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาขี้ผึ้งไพล (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาบรรเทาอาการปวดเมื่อยกล้ามเนื้อ (สูตร 1 น้ำมันไพลทอด 30% + น้ำมันระกำ 10%, สูตร 2 น้ำมันไพลกลั่น 14% + น้ำมันระกำ 10%)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด (สูตรมี Methyl salicylate จากน้ำมันระกำ 10%)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils (Terpinen-4-ol) + Phenylbutanoids (DMPBD) ร่วมกับ Salicylates (Methyl salicylate)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::35",
+      "itemNo": "33",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาน้ำมันไพล (Zingiber montanum, Hot oil extract)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาบรรเทาอาการบวม ฟกช้ำ เคล็ดยอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Lipophilic Phenylbutanoids (เช่น DMPBD) และ Essential oil จากการทอดด้วยน้ำมันร้อน (&gt;= 90% ในตำรับ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::36",
+      "itemNo": "34",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาทิงเจอร์ทองพันชั่ง (Rhinacanthus nasutus (L.) Kurz)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแก้กลากเกลื้อน โรคผิวหนังจากเชื้อรา และน้ำกัดเท้า (ทาต่ออีกอย่างน้อย 2 สัปดาห์หลังหาย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และผิวหนังที่มีบาดแผลหรือแผลเปิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (เช่น Rhinacanthin-C, -N, -Q ในสารสกัด 70% EtOH 10% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::37",
+      "itemNo": "35",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาเถาวัลย์เปรียง (Derris scandens, ผงยาแคปซูล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดกล้ามเนื้อ และลดการอักเสบของกล้ามเนื้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในผู้ป่วยแผลเปื่อยเพปติกเพราะออกฤทธิ์คล้าย NSAIDs ระคายเคืองทางเดินอาหาร และอาจพบปวดท้อง ท้องผูก ปัสสาวะบ่อย คอแห้ง ใจสั่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoflavones / Prenylated isoflavonoids (เช่น Genistein derivatives, Scandenin, Lupalbigenin)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::38",
+      "itemNo": "36",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสารสกัดจากเถาวัลย์เปรียง (Derris scandens 50% EtOH extract)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดหลังส่วนล่าง (Low back pain) และข้อเข่าเสื่อม (Knee osteoarthritis)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในโรคแผลเปื่อยเพปติกเพราะมีกลไกคล้าย NSAIDs อาจระคายเคืองทางเดินอาหาร เวียนศีรษะ ปวดศีรษะ อุจจาระเหลว</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Standardized 50% Ethanol Extract of Isoflavonoids / Prenylated isoflavones (เช่น Lupalbigenin, Genistein)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::39",
+      "itemNo": "37",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาผสมเถาวัลย์เปรียง (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเมื่อยตามร่างกาย (ประกอบด้วย เถาวัลย์เปรียง แก่นดูกหิน แก่นดูกใส และเหง้าไพล)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ระวังในโรคแผลในกระเพาะอาหารเนื่องจากเถาวัลย์เปรียงออกฤทธิ์คล้าย NSAIDs และอาจทำให้ปวดท้อง ท้องผูก ปัสสาวะบ่อย คอแห้ง ใจสั่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoflavonoids (จากเถาวัลย์เปรียง) + Phenylbutanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Volatile oils (จากไพล) + Triterpenoids/Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::40",
+      "itemNo": "38",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาเปลือกมังคุด (Garcinia mangostana L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแผลสดและแผลเรื้อรัง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตาและเนื้อเยื่ออ่อน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Xanthones (เช่น alpha-Mangostin) และ Tannins (สารสกัด 95% EtOH 10% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::41",
+      "itemNo": "39",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาชุมเห็ดเทศ (Senna alata (L.) Roxb.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องผูก (กระตุ้นลำไส้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในภาวะทางเดินอาหารอุดตันหรือปวดท้องไม่ทราบสาเหตุ, ระวังในเด็ก &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">12 ปี ผู้ป่วย IBD หญิงตั้งครรภ์/ให้นมบุตร ขนาดสูงเสี่ยง Nephritis และไม่ควรใช้ต่อเนื่องนานเพราะสูญเสีย Potassium/ลำไส้ชินยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydroxyanthracene derivatives (Anthraquinones: คำนวณเป็น Rhein-8-glucoside &gt;= 1.0% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::42",
+      "itemNo": "40",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินปัสสาวะ</span></div><div class=\"fc-para\">ยาหญ้าหนวดแมว (Orthosiphon aristatus (Blume) Miq.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับปัสสาวะ แก้ขัดเบา และขับนิ่วขนาดเล็ก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ป่วยการทำงานของหัวใจและ/หรือไตบกพร่อง, ระวังผู้ที่ต้องจำกัดโพแทสเซียมเพราะหญ้าหนวดแมวมี K+ สูง และระวังเสริมฤทธิ์ลดน้ำตาลในเลือดกับยาลดเบาหวาน/Insulin</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Potassium salts (K+ สูง), Methoxylated flavones (เช่น Sinensetin), Rosmarinic acid และ Diterpenes (Orthosiphols)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::43",
+      "itemNo": "41",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินปัสสาวะ</span></div><div class=\"fc-para\">ยากระเจี๊ยบแดง (Hibiscus sabdariffa L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับปัสสาวะ แก้ขัดเบา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ป่วยการทำงานของไตบกพร่อง, อาจทำให้ปวดมวนท้องหรือท้องเสีย (ฤทธิ์ระบาย) และหลีกเลี่ยงกินต่อเนื่องนานในหญิงตั้งครรภ์/ให้นมบุตรหรือเพศชาย (สัตว์ทดลองพบพิษต่ออัณฑะ/อสุจิและพัฒนาการเจริญพันธุ์)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Anthocyanins (Delphinidin/Cyanidin sambubiosides) และ Organic acids (Hibiscus acid, Citric/Malic acid)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::44",
+      "itemNo": "42",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาว่านหางจระเข้ (Aloe vera (L.) Burm.f.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ทาแผลไฟไหม้ น้ำร้อนลวก (Gel วุ้น &gt;= 70% w/w, โลชันเตรียมสด &gt;= 60% w/w เก็บตู้เย็น 7 วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้ในผู้ที่มีประวัติแพ้ว่านหางจระเข้ และหยุดใช้ทันทีหากเกิดอาการคัน ผื่นแดง หรือผื่นแพ้สัมผัส</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Polysaccharides (Acemannan / Glucomannans) และ Glycoproteins ในวุ้น (ปราศจาก Aloin/Anthraquinones จากยางเปลือก)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::45",
+      "itemNo": "43",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · ถอนพิษ</span></div><div class=\"fc-para\">ยารางจืด (Thunbergia laurifolia Lindl.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน ถอนพิษเบื่อเมา และบรรเทาพิษยาฆ่าแมลงหรือโลหะหนัก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) เกิน 3 วันไม่ดีขึ้นให้พบแพทย์, ระวังน้ำตาลในเลือดต่ำในผู้ป่วยเบาหวาน และระวังรางจืดเร่งการขับยาประจำตัวออกจากร่างกายทำให้ประสิทธิผลยาลดลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenolic acids, Flavonoids (Apigenin/Luteolin derivatives), Iridoid glucosides และ Rosmarinic acid</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::46",
+      "itemNo": "44",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาทิงเจอร์พลู (Piper betle L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการผิวหนังอักเสบ และอาการอักเสบจากแมลงกัดต่อย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามทาบริเวณขอบตา เนื้อเยื่ออ่อน และแผลเปิด, การทาต่อเนื่องเป็นเวลานานอาจทำให้ผิวหนังเป็นสีดำ (หายได้เมื่อหยุดยา)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Phenols ในน้ำมันหอมระเหย (Hydroxychavicol, Eugenol, Chavibetol ใน 70% EtOH 50% w/v)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::47",
+      "itemNo": "45",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · น้ำเหลืองเสีย</span></div><div class=\"fc-para\">ยาหญ้าปักกิ่ง (Murdannia loriformis)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน และแก้น้ำเหลืองเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้ที่สงสัยไข้เลือดออกเพราะอาจบดบังอาการ และหากใช้เกิน 3 วันแล้วอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Glycosphingolipids (เช่น Murdannia cerebroside / G1b), Phenolics และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::48",
+      "itemNo": "46",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมมะขามป้อม (สูตรตำรับที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (สูตร 1 มะขามป้อม + เสนียด + ชะเอม, สูตร 2 มะขามป้อม + มะนาวดอง + ชะเอม + สมอพิเภก/สมอไทย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ท้องเสียง่ายเนื่องจากมะขามป้อมมีฤทธิ์ระบาย และระวังในผู้ป่วยเบาหวานที่คุมน้ำตาลไม่ได้เพราะสูตรมีน้ำตาลเป็นสารแต่งรส</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Vitamin C/Polyphenols (จากมะขามป้อม), Alkaloids (Vasicine จากเสนียดในสูตร 1) และ Triterpenoid saponins (Glycyrrhizin จากชะเอม)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::49",
+      "itemNo": "47",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ลดความอยากบุหรี่</span></div><div class=\"fc-para\">ยาหญ้าดอกขาว และยาผสมหญ้าดอกขาว (Vernonia cinerea (L.) Less.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ลดความอยากบุหรี่ (ชาชงหญ้าดอกขาวเดี่ยว และยาลูกกลอนผสมมะนาว มะขามป้อม กานพลู)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ป่วยโรคหัวใจ โรคไต เนื่องจากหญ้าดอกขาวมี Potassium สูง (และสูตรผสมระวังแพ้เกสรดอกไม้), อาการไม่พึงประสงค์เด่นคือ ปากแห้ง คอแห้ง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Potassium salts (K+ สูง), Sesquiterpene lactones, Flavonoids และ Triterpenoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::50",
+      "itemNo": "48",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาประสะมะแว้ง (ผลมะแว้งต้น + มะแว้งเครือ 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ มีเสมหะ ทำให้ชุ่มคอ ช่วยขับเสมหะ (ละลายน้ำมะนาวแทรกเกลือรับประทานหรืออม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้ติดต่อกันนานเกิน 15 วัน (ควรปรึกษาแพทย์) และไม่ควรใช้น้ำมะนาวแทรกเกลือกับผู้ป่วยที่ต้องจำกัดการใช้เกลือโซเดียม</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Steroidal glycoalkaloids / Sapogenins (Solasodine จากมะแว้ง), Eugenol (ใบกะเพรา) และ Curcuminoids (ขมิ้นอ้อย)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::51",
+      "itemNo": "49",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้ · เจริญอาหาร</span></div><div class=\"fc-para\">ยามะระขี้นก (Momordica charantia L.)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้ แก้ร้อนใน และเจริญอาหาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กหรือหญิงให้นมบุตร (มีรายงานลดน้ำตาลในเลือดรุนแรงจนชัก), ระวังเสริมฤทธิ์กับยาลดน้ำตาล/Insulin ระวังในผู้ป่วยโรคตับ (อาจเพิ่ม GGT/ALP หรือตับอักเสบ) และไม่ใช้บดบังไข้เลือดออก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cucurbitane triterpenoids / Steroidal saponins (Charantin, Momordicins) และ Polypeptide-p</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::52",
+      "itemNo": "50",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ผิวหนัง</span></div><div class=\"fc-para\">ยาเมล็ดน้อยหน่า (Annona squamosa L., ยาครีม 20% w/w)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> กำจัดเหา (ชโลมผมทิ้งไว้ 3 ชม. สัปดาห์ละ 1 ครั้ง นาน 3 สัปดาห์, เก็บที่ 2–8 องศาเซลเซียส)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังอย่าให้ครีมเข้าตา และอย่าใช้บริเวณที่มีแผลหรือแผลถลอก, หากเกิดอาการคัน ผื่นแดง หรือผื่นแพ้สัมผัสให้หยุดใช้ยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Annonaceous acetogenins (เช่น Squamocin) และ Fixed oil จากเมล็ดน้อยหน่าบีบเย็น (20% w/w)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::53",
+      "itemNo": "51",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยากล้วย (Musa sp. ABB group, ผงผลกล้วยดิบ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาแผลในกระเพาะอาหาร และบรรเทาอาการท้องเสียชนิดไม่ติดเชื้อ (ไม่มีมูกเลือด/ไข้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้กับผู้ที่ท้องผูกหรือมีภาวะลำไส้อุดตัน และหากรับประทานติดต่อกันนานอาจทำให้ท้องอืดได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins / Proanthocyanidins (ฤทธิ์ฝาดสมานแก้ท้องเสีย) และ Flavonoids/Sitoindosides (เสริมเมือกสมานแผลกระเพาะ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::54",
+      "itemNo": "52",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะกะเพรา (ใบกะเพราแดง 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ จุกเสียด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้ (สูตรปรับปรุงปัจจุบันตัดน้ำประสานทองสะตุออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Volatile oils (Eugenol, Methyl eugenol จากกะเพราแดง), Limonene และ Glycyrrhizin</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::55",
+      "itemNo": "53",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาผสมเพชรสังฆาต (สูตรที่ 1 และ 2)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก (สูตร 1: เพชรสังฆาต + อัคคีทวาร + โกฐน้ำเต้า, สูตร 2: เพชรสังฆาต + กะเม็ง + โกฐน้ำเต้า + กระชาย)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในหญิงตั้งครรภ์/ให้นมบุตรและผู้ป่วยไตบกพร่อง (เพชรสังฆาตมี Oxalate สูงเสี่ยงนิ่วในไต, โกฐน้ำเต้ามี Anthraquinones พิษต่อไตเมื่อใช้นาน 3 เดือน), อาจทำให้ท้องเสีย มวนท้อง และงดอาหารแสลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Triterpenoids/Ketosteroids + Calcium oxalate (จากเพชรสังฆาต) และ Anthraquinones (จากโกฐน้ำเต้า)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::56",
+      "itemNo": "54",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · คลื่นไส้อาเจียน · มะเร็ง</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชาที่มี THC เดี่ยว (&lt;= 0.5 และ &lt;= 3 mg/หยด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมคลื่นไส้อาเจียนจากเคมีบำบัด และบรรเทานอนไม่หลับ เบื่ออาหาร ปวดปานกลางถึงรุนแรงในผู้ป่วยมะเร็งระยะท้าย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา โรคหัวใจและหลอดเลือด/สมองรุนแรง โรคจิตเภท/อารมณ์สองขั้ว, ไม่ควรใช้ในผู้ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">25 ปี หญิงตั้งครรภ์/ให้นมบุตร ห้ามขับรถ/ดื่มแอลกอฮอล์ ลดน้ำอสุจิในชาย และระวัง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19/3A4 หรือยาจับโปรตีนสูงเช่น <b class=\"fc-kw-blue\">Warfarin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid: Delta-9-Tetrahydrocannabinol (THC &lt;= 0.5 หรือ &lt;= 3 mg/หยด)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::57",
+      "itemNo": "55",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ระบบประสาท · MS</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชา THC:CBD 1:1 (27:25 mg/mL Oromucosal)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมภาวะกล้ามเนื้อหดเกร็ง (Spasticity) ใน Multiple Sclerosis และอาการนอนไม่หลับ เบื่ออาหาร ปวดในมะเร็งระยะท้าย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา ผู้มีประวัติหรือคนในครอบครัวเป็นโรคจิตเวช โรคหัวใจและหลอดเลือดที่คุมอาการไม่ได้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวังเสริมฤทธิ์ยาคลายกล้ามเนื้อ/ล้ม ลดประสิทธิภาพยาคุมกำเนิด ประวัติชัก โรคตับไต และ <b class=\"fc-kw-purple\">CYP3A4</b>/2C19/2C9/1A2/P-gp</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoids อัตราส่วน 1:1 (Delta-9-THC 27 mg/mL + Cannabidiol / CBD 25 mg/mL)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::58",
+      "itemNo": "56",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สมอง · โรคลมชัก</span></div><div class=\"fc-para\">ยาน้ำมันสารสกัดกัญชา CBD เด่น (CBD 100 mg/mL, CBD:THC &gt;= 20:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาโรคลมชักรักษายาก และโรคลมชักที่ดื้อต่อการรักษา (สั่งใช้เฉพาะตามโครงการของกรมการแพทย์)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ใช้ตามโครงการของกรมการแพทย์เท่านั้น (เฝ้าระวังอันตรกิริยา CYP450 เช่น ยากันชัก Clobazam/<b class=\"fc-kw-blue\">Valproate</b> และการตรวจค่าตับตามแนวทางแพทย์แผนปัจจุบัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid เด่น: Cannabidiol (CBD 100 mg/mL โดยมีอัตราส่วน CBD:THC &gt;= 20:1)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::59",
+      "itemNo": "57",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อ · นอนไม่หลับ</span></div><div class=\"fc-para\">ยาน้ำมันกัญชาทั้งห้า (สกัด 5 ส่วนของกัญชาในน้ำมันมะพร้าว)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> รักษาเสริมอาการปวดกล้ามเนื้อและข้อ รวมถึงอาการนอนไม่หลับที่ใช้ยามาตรฐานไม่ได้ผล (สูงสุด THC &lt;= 20 mg/วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา/น้ำมันมะพร้าว ผู้มีประวัติจิตเวช โรคหัวใจหลอดเลือดรุนแรง/คุมไม่ได้ ผู้ใช้ยา <b class=\"fc-kw-blue\">Warfarin</b> หญิงตั้งครรภ์/ให้นมบุตร และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวัง <b class=\"fc-kw-purple\">CYP2C9</b>/2C19/3A4/2D6/1A2 ยากดประสาท และอาการปากคอแห้ง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Low-dose Phytocannabinoids: Delta-9-THC (0.1–0.4 mg/mL) และ CBD (&lt; 0.04 mg/mL)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::60",
+      "itemNo": "58",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · มะเร็ง (ปวด · นอนไม่หลับ)</span></div><div class=\"fc-para\">ยาน้ำมันกัญชาจากช่อดอก (THC 2.0 mg/mL)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเรื้อรัง ช่วยให้นอนหลับ และช่วยให้เจริญอาหารในผู้ป่วยที่วินิจฉัยว่าเป็นมะเร็ง (สูงสุด 20 หยด/วัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้กัญชา/น้ำมันมะพร้าว โรคหัวใจหลอดเลือดรุนแรง ผู้มีประวัติจิตเวช หญิงตั้งครรภ์/ให้นมบุตร และผู้ใช้ <b class=\"fc-kw-blue\">Warfarin</b>, ระวังในผู้ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">25 ปี ค่าตับ &gt; 3x ULN หรือ GFR &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">60 mL/min และหยุดยาทันทีหากสับสนหรือประสาทหลอน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoid from Female Inflorescence (10% w/v extract): Delta-9-THC 2.0 mg/mL</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::61",
+      "itemNo": "59",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาจันทลีลา (โกฐสอ โกฐเขมา จันทน์ขาว จันทน์แดง บอระเพ็ด ปลาไหลเผือก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ตัวร้อน ไข้เปลี่ยนฤดู (แนะนำให้ใช้ได้ในหญิงที่มีไข้ทับระดูหรือไข้ระหว่างมีประจำเดือน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออกเพราะอาจบดบังอาการ และหากใช้เกิน 3 วันอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Eurycomanone จากปลาไหลเผือก, Berberine/Quassinoids), Sesquiterpene lactones และ Monoterpenes/Borneol</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::62",
+      "itemNo": "60",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาประสะไพล (เหง้าไพล 50%)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ระดูมาไม่สม่ำเสมอหรือมาน้อยกว่าปกติ บรรเทาอาการปวดประจำเดือน และขับน้ำคาวปลาหลังคลอด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ ผ่าคลอด เลือดออกมากหลังคลอด และผู้ที่มีระดูมากกว่าปกติ, ระวังการบูรสะสมในโรคตับ/ไต ห้ามกินแก้ระดูมาไม่สม่ำเสมอนานเกิน 1 เดือน และขับน้ำคาวปลาเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylbutanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Volatile oils (Terpinen-4-ol, DMPBD จากไพล), Eugenol/Limonene และ Camphor (การบูร)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::63",
+      "itemNo": "61",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสหัสธารา (พริกไทยล่อน 24% + รากเจตมูลเพลิงแดง 22.4% + สมอไทย + รากตองแตก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับลมในเส้น แก้โรคลมกองหยาบ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในโรคความดันสูง โรคหัวใจ แผลเปื่อยเพปติก กรดไหลย้อน การบูรสะสมในตับ/ไต และระวังพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides / Alkaloids (Piperine จากพริกไทย/ดีปลี), Naphthoquinones (Plumbagin จากเจตมูลเพลิงแดง) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::64",
+      "itemNo": "62",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาปราบชมพูทวีป (เหงือกปลาหมอ + พริกไทยดำ + กัญชาเทศ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการหวัดในระยะแรก และอาการที่เกิดจากการแพ้อากาศ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้เมื่อมีไซนัสอักเสบ ติดเชื้อแบคทีเรีย น้ำมูก/เสมหะเขียว ไข้สูง ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังยารสร้อนในความดันสูง/โรคหัวใจ/PUD/GERD การบูรในตับ/ไต และพริกไทยต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย, Leonurine จากกัญชาเทศ), Benzoxazinoids (จากเหงือกปลาหมอ) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::65",
+      "itemNo": "63",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาสตรีหลังคลอด (ยาต้มแก่นแกแล ว่านชักมดลูก แก่นฝาง เถาสะค้าน โกฐเชียง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลา บำรุงเลือด และช่วยให้มดลูกเข้าอู่เร็วในหญิงหลังคลอด (ใช้แทนการอยู่ไฟ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังร่วมกับ Anticoagulants/Antiplatelets และผู้ที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (จากว่านชักมดลูก), Homoisoflavonoids (Brazilin จากฝาง), Piperine และ Ligustilide/Phthalides</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::66",
+      "itemNo": "64",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาห้าราก / แก้วเบญจโลกวิเชียร (รากย่านาง คนทา มะเดื่อชุมพร ชิงชี่ ไม้เท้ายายม่อม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ กระทุ้งพิษไข้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) ใช้เกิน 3 วันไม่ดีขึ้นให้พบแพทย์ และไม่แนะนำให้ใช้ในหญิงที่มีไข้ทับระดูหรือไข้ระหว่างมีประจำเดือน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Isoquinoline/Bisbenzylisoquinoline alkaloids (จากรากย่านาง), Flavonoids, Sterols และ Triterpenoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::67",
+      "itemNo": "65",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาเหลืองปิดสมุทร (เหง้าขมิ้นชัน 33.3% + สีเสียด + ใบเทียน + ใบทับทิม + ชันย้อย)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องเสียชนิดที่ไม่เกิดจากการติดเชื้อ (อุจจาระไม่เป็นมูกเลือด ไม่มีไข้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ให้ใช้ไม่เกิน 1 วัน หากอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (Curcuminoids จากขมิ้นชัน) และ Tannins (Catechin/Ellagitannins จากสีเสียดและใบทับทิม ฤทธิ์ฝาดสมาน)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::68",
+      "itemNo": "66",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาตรีผลา (สมอไทย + สมอพิเภก + มะขามป้อม 1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ และขับเสมหะ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ควรระวังการใช้ในผู้ที่ท้องเสียง่าย (อาจทำให้อาการไม่พึงประสงค์คือท้องเสียได้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Hydrolyzable Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Phenolic acids (Gallic acid, Ellagic acid, Chebulagic/Chebulinic acid) และ Vitamin C</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::69",
+      "itemNo": "67",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาผสมโคคลาน (สูตรตำรับที่ 1, 2 และ 3)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดเมื่อยตามร่างกาย (มีเถาโคคลาน Mallotus repandus, โด่ไม่รู้ล้ม, ผลมะตูมอ่อน, ทองพันชั่ง และสูตร 3 เพิ่มเอ็นอ่อน ฝาง สะค้าน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้ คำเตือน หรือข้อควรระวังเฉพาะระบุไว้ในบัญชียาหลักสมุนไพร 2566</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Polyphenols, Sesquiterpene lactones (จากโด่ไม่รู้ล้ม) และ Naphthoquinones (จากทองพันชั่ง)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::70",
+      "itemNo": "68",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยามหานิลแท่งทอง (สะบ้ามอญ หวายตะค้า มะกอก มะคำดีควาย สุม + จันทน์แดง/เทศ + ย่านาง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ไข้กาฬ หัด อีสุกอีใส และแก้ไข้ แก้ร้อนใน กระหายน้ำ (มีทั้งชนิดกินและบดผสมน้ำต้มสุกพอก/ทาตุ่ม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้แก้ไข้เกิน 3 วันแล้วไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Alkaloids, Essential oils (Santalol จากแก่นจันทน์) และ Carbonized charcoal/ash จากสมุนไพรสุม (ดูดซับพิษ)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::71",
+      "itemNo": "69",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาธาตุบรรจบ (เนื้อผลสมอไทย + โกฐก้านพร้าว + โกฐ/เทียน/ขิง/สมุลแว้ง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ อุจจาระธาตุพิการ และท้องเสียชนิดไม่ติดเชื้อไม่มีไข้ (ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets ระวังการบูรสะสมในตับ/ไต และกรณีท้องเสียใช้ไม่เกิน 1 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (จากสมอไทย), Essential oils / Monoterpenes (จากโกฐ/เทียน/สมุลแว้ง/การบูร) และ Gingerols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::72",
+      "itemNo": "70",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาธาตุอบเชย (ยาน้ำเปลือกอบเชยเทศ + สมุลแว้ง + กระวาน + กานพลู + ชะเอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับลม บรรเทาอาการท้องอืด ท้องเฟ้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังการใช้ต่อเนื่องนาน โดยเฉพาะในผู้ป่วยความผิดปกติของตับและไต เนื่องจากอาจเกิดการสะสมของการบูรและเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (Cinnamaldehyde, Eugenol, Cineole), Glycyrrhizin และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::73",
+      "itemNo": "71",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาประคบ (เหง้าไพล + ใบมะขาม + ผิวมะกรูด + ขมิ้นชัน + ตะไคร้ + ส้มป่อย + เกลือ + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ประคบลดอาการปวด ช่วยคลายกล้ามเนื้อ เอ็น และข้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามประคบบริเวณที่มีบาดแผล หรือการอักเสบ บวม แดง ร้อน เฉียบพลันในช่วง 24 ชั่วโมงแรก, ระวังลวกผิวหนังในผู้ป่วยเบาหวาน อัมพาต เด็ก ผู้สูงอายุ และบริเวณกระดูกยื่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Phenylbutanoids (Terpinen-4-ol, DMPBD จากไพล, Citral), Curcuminoids, Organic acids และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::74",
+      "itemNo": "72",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร · เด็ก</span></div><div class=\"fc-para\">ยาประสะเปราะใหญ่ (หัวเปราะหอม 50% + โกฐ 5 + เทียน 5 + กฤษณา/เกสร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ถอนพิษไข้ตานซางสำหรับเด็ก (ไข้ต่ำๆ ปวดท้อง ท้องอืด ท้องเฟ้อ ถ่ายเหลวกะปริบกะปรอย เบื่ออาหาร)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กที่มีไข้สูง &gt;= 38.0 องศาเซลเซียส, ไม่แนะนำหากสงสัยไข้เลือดออก ระวังแพ้เกสรดอกไม้ Anticoagulants/Antiplatelets และเกิน 3 วันไม่ดีขึ้นให้พบแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cinnamate esters &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (Ethyl p-methoxycinnamate จากเปราะหอม) และ Monoterpenes จากโกฐ-เทียน</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::75",
+      "itemNo": "73",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · นอนไม่หลับ · เจริญอาหาร</span></div><div class=\"fc-para\">ยาศุขไสยาศน์ (ใบกัญชา 12 ส่วน + ดอกดีปลี + ขิง + พริกไทย + บุนนาค + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ช่วยให้นอนหลับ และช่วยให้เจริญอาหาร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร และผู้ที่มีไข้, ระวังในโรคตับ/ไต (การบูรสะสม) PUD/GERD (ยารสร้อน) ระวังเสริมฤทธิ์ยากดประสาทส่วนกลาง/แอลกอฮอล์ (เบาหวานใช้น้ำสุกแทนน้ำผึ้ง) และอาจทำให้ปากคอแห้ง หน้าแดง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Cannabinoids (THC/CBD จากใบกัญชา), Alkaloids (Piperine จากดีปลี/พริกไทย) และ Volatile oils/Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::76",
+      "itemNo": "74",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมอินทจักร์ (49 ชนิด เช่น สะค้าน ช้าพลู ขิง ดีปลี โกฐ เทียน กฤษณา ดอกไม้)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมบาดทะจิต แก้คลื่นเหียนอาเจียน และแก้ลมจุกเสียด (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์, ควรระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets และผู้ป่วยที่มีประวัติแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Monoterpenes / Essential oils (Borneol, Linalool, Anethole), Piperine alkaloids และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::77",
+      "itemNo": "75",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · ทางเดินอาหาร · ปรับธาตุ</span></div><div class=\"fc-para\">ยาเบญจกูล (ดอกดีปลี + รากช้าพลู + เถาสะค้าน + รากเจตมูลเพลิงแดง + เหง้าขิงแห้ง 1:1:1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ รวมถึงบำรุงธาตุ แก้ธาตุให้ปกติ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้ที่มีไข้ และเด็กเล็ก, ระวังในผู้ที่ร้อนในง่ายและฤดูร้อน (ธาตุไฟกำเริบ) และไม่ควรรับประทานติดต่อกันนานเกิน 7 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides/Alkaloids (Piperine), Naphthoquinone (Plumbagin จากเจตมูลเพลิงแดง) และ Gingerols/Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::78",
+      "itemNo": "76",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกข้อสอบบ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกข้อสอบบ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาไฟประลัยกัลป์ (เจตมูลเพลิงแดง + สารส้มสะตุ + แสมทะเล + ผิวมะกรูด + การบูร + ไพล/ข่า)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลาในเรือนไฟ ช่วยให้มดลูกเข้าอู่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้ที่มีไข้ หญิงตั้งครรภ์ หญิงที่ผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังการใช้ต่อเนื่องในผู้ป่วยตับ/ไตเพราะการบูรอาจสะสมเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (Plumbagin), Essential oils/Camphor, Phenylbutanoids (จากไพล) และ Alum salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::79",
+      "itemNo": "77",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมเทพจิตร (ดอกมะลิ 50% + เกสร + ผิวส้ม 8 + โกฐ 9 + เทียน 9 + พิมเสน/การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมกองละเอียด (หน้ามืด ตาลาย สวิงสวาย ใจสั่น) และบำรุงดวงจิตให้ชุ่มชื่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets, ระวังการบูรสะสมเกิดพิษในผู้ป่วยตับ/ไต และระวังในผู้ป่วยแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Monoterpenes &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Esters (Benzyl acetate/Linalool จากมะลิ, Limonene จากผิวส้ม, Borneol, Camphor)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::80",
+      "itemNo": "78",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมแก้ลมวิงเวียน (รากชะเอมเทศ + จันทน์เทศ + กานพลู + โกฐ + อบเชย + พิมเสน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน อ่อนเพลีย นอนไม่หลับ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets และควรระวังการใช้ในผู้ป่วยที่มีประวัติแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponin (Glycyrrhizin), Phenylpropanoids (Eugenol, Cinnamaldehyde) และ Monoterpenes (Borneol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::81",
+      "itemNo": "79",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมทิพโอสถ (เกสรดอกไม้ + แก่นฝาง + จันทน์ + อบเชย + สมุลแว้ง + โกฐ 9 + เทียน 9)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังร่วมกับ Anticoagulants/Antiplatelets, ระวังการบูรสะสมในผู้ป่วยตับ/ไต และระวังการใช้ในผู้ป่วยแพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Monoterpenes (Borneol, Camphor, Eugenol), Homoisoflavonoids (Brazilin) และ Flavonoids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::82",
+      "itemNo": "80",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ระบบไหลเวียนโลหิต</span></div><div class=\"fc-para\">ยาหอมนวโกฐ (โกฐ 9 + เทียน 9 + เบญจกูล + บอระเพ็ด/กระดอม/ผลไม้ตรีผลา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมวิงเวียน คลื่นเหียนอาเจียน (ลมจุกแน่นในอก) ในผู้สูงอายุ และแก้ลมปลายไข้ (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets และผู้ป่วยที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Monoterpenes/Phenylpropanoids (จากโกฐ-เทียน), Alkaloids/Glycosides (จากเบญจกูล-บอระเพ็ด) และ Tannins</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::83",
+      "itemNo": "81",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะเจตพังคี (รากเจตพังคี 50% + ข่า + ระย่อม + พริกไทย + บอระเพ็ด + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้จุกเสียด ขับผายลม (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังการใช้ต่อเนื่องในผู้ป่วยตับและไตเนื่องจากอาจเกิดการสะสมของการบูรและเกิดพิษได้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diterpenoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Essential oils (จากรากเจตพังคีและข่า), Piperine และ Reserpine-type indole alkaloids ปริมาณน้อย (รากระย่อม)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::84",
+      "itemNo": "82",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาประสะกานพลู (ดอกกานพลู 50% + เปลือกซิก + ขมิ้นชัน + รากข้าวสาร + กำมะถัน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดท้อง จุกเสียด แน่นเฟ้อจากอาหารไม่ย่อยเนื่องจากธาตุไม่ปกติ (ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังการใช้ต่อเนื่องนานในผู้ป่วยตับ/ไตเพราะการบูรอาจสะสมเกิดพิษ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylpropanoids / Volatile oil เด่น (Eugenol สูงจากดอกกานพลู), Curcuminoids และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::85",
+      "itemNo": "83",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร · เด็ก</span></div><div class=\"fc-para\">ยามหาจักรใหญ่ (ใบกระพังโหม &gt; 50% + ยาดำสะตุ + โกฐ/เทียน/ตรีผลา/สมุนไพรหอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ และแก้ลมซางในเด็ก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้เด็ดขาด แต่ควรระวังร่วมกับ Anticoagulants/Antiplatelets และมีฤทธิ์ระบายจากยาดำ (Aloes) หากท้องเสียให้หยุดยา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Anthraquinones (Aloin จากยาดำสะตุ), Iridoids/Volatile sulfur compounds (ใบกระพังโหม) และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::86",
+      "itemNo": "84",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยามันทธาตุ (เหง้าขิง + ลูกเบญจกานี + โกฐ 5 + เทียน 5 + เบญจกูล + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ แก้ธาตุไม่ปกติ (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในเด็กอายุต่ำกว่า 1 ปี (ยารสร้อนแสบร้อนปากลิ้น) ห้ามใช้ในหญิงตั้งครรภ์และผู้มีไข้, ระวัง Anticoagulants/Antiplatelets และการบูรสะสมในตับ/ไต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Volatile oils / Gingerols, Hydrolyzable tannins (จากเบญกานี), Piperine และ Monoterpenes/Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::87",
+      "itemNo": "85",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาวิสัมพยาใหญ่ (ดอกดีปลี 50% + ลูกผักชีลา + ลูกจันทน์/ดอกจันทน์ + โกฐ/สมอ)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการท้องอืด ท้องเฟ้อ จุกเสียด (ตัดไคร้เครือ Aristolochia ออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้มีไข้, ระวังร่วมกับ Anticoagulants/Antiplatelets และระวังดีปลีปริมาณสูงต่อเมแทบอลิซึมของ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline, <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids / Amides เด่น (Piperine จากดอกดีปลี 50%) และ Essential oils (Linalool, Myristicin, Borneol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::88",
+      "itemNo": "86",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาอภัยสาลี (หัสคุณเทศ + พริกไทย + จันทน์เทศ + เจตมูลเพลิง + บุกรอ + สมอ + เทียน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำบัดโรคลม และบรรเทาอาการจุกเสียดแน่น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ควรระวังการรับประทานร่วมกับ Anticoagulants และ Antiplatelets</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย), Naphthoquinones (Plumbagin), Essential oils/Phenylpropanoids (Myristicin) และ Tannins</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::89",
+      "itemNo": "87",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร</span></div><div class=\"fc-para\">ยาถ่ายดีเกลือฝรั่ง (MgSO4 &gt; 50% + ยาดำสะตุ + ใบมะกา + ขี้เหล็ก + ตองแตก + เถาวัลย์เปรียง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ใช้ระบายเฉพาะรายที่ท้องผูกมากหรือท้องผูกเรื้อรังที่ใช้ยาอื่นแล้วไม่ได้ผล</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ เด็ก ภาวะทางเดินอาหารอุดตัน (Ileus) หรือคลื่นไส้อาเจียนเฉียบพลัน, ห้ามใช้ในผู้ขาดน้ำ/อ่อนเพลีย ถ่ายแล้วเว้นอย่างน้อย 2 วัน และระวัง Mg สะสมในผู้ป่วยไต/ตับ/สูงอายุ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Osmotic Saline Laxative (Magnesium sulfate / MgSO4 51%) ร่วมกับ Anthraquinones (ยาดำ, ใบมะกา, ขี้เหล็ก)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::90",
+      "itemNo": "88",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินอาหาร · กษัย</span></div><div class=\"fc-para\">ยาธรณีสันฑะฆาต (พริกไทยล่อน 60% + ยาดำสะตุ 12.5% + สมอไทย + มหาหิงคุ์ + การบูร + รงทอง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้เถาดาน ท้องผูก และแก้กษัยเส้น</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังผู้สูงอายุ Anticoagulants/Antiplatelets การบูรสะสมในตับ/ไต และพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline, <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides (Piperine จากพริกไทย 60%), Anthraquinones (Aloin จากยาดำ), Xanthones/Resin (รงทองประสะ) และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::91",
+      "itemNo": "89",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาทาขมิ้นชันและกัญชา (ขมิ้นชัน 15 g + ใบกัญชา 15 g + น้ำมันเมล็ดฝ้าย 30 g)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ยาทาภายนอกสำหรับรักษาริดสีดวงทวารหนัก (ชนิดผงผสมน้ำมันเมล็ดฝ้ายก่อนใช้)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ควรระวังการใช้กับผู้ที่แพ้ส่วนประกอบของตำรับ, อาจเกิดอาการระคายเคืองผิวหนัง ผื่นคัน แดงร้อน และระวังเลอะเสื้อผ้า</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Diarylheptanoids (Curcuminoids จากขมิ้นชัน) และ Phytocannabinoids (THC/CBD จากใบกัญชา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::92",
+      "itemNo": "90",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาบรรเทาริดสีดวงทวารหนัก (เหงือกปลาหมอ + เพชรสังฆาต + สมอไทย + พริกไทย + ราชดัด/โกฐน้ำเต้า)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก (ยาลูกกลอนบัญชีเฉพาะ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในหญิงตั้งครรภ์/ให้นมบุตร และผู้ป่วยไตบกพร่อง (เพชรสังฆาตมี Oxalate สูงเสี่ยงนิ่ว, โกฐน้ำเต้ามี Anthraquinones พิษต่อไตหากใช้นาน 3 เดือน) และงดอาหารแสลง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (จากสมอไทย), Flavonoids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Calcium oxalate (เพชรสังฆาต), Anthraquinones (โกฐน้ำเต้า) และ Piperine</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::93",
+      "itemNo": "91",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ริดสีดวงทวารหนัก</span></div><div class=\"fc-para\">ยาริดสีดวงมหากาฬ (มดยอบคั่ว + ขอบชะนางแดง/ขาว + โกฐ 5 + เทียน 5 + เครื่องเทศร้อน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการริดสีดวงทวารหนัก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets และควรระวังการใช้ในหญิงตั้งครรภ์และหญิงให้นมบุตร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Sesquiterpenes &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Oleo-gum-resins (จากมดยอบ), Essential oils (จากโกฐ-เทียน-เครื่องเทศ) และ Piperine</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::94",
+      "itemNo": "92",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาเลือดงาม (ขิง ตะไคร้ สะระแหน่ กระชาย กะเพรา ไพล กานพลู ดีปลี พริกไทย เจตมูลเพลิง ชะเอม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดประจำเดือน ช่วยให้ประจำเดือนมาเป็นปกติ และแก้มุตกิด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และผู้ที่มีเลือดออกมากผิดปกติหลังคลอด, ระวังการใช้ต่อเนื่องนานในผู้ป่วยตับ/ไตเพราะอาจเกิดพิษสะสมจากการบูร</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Essential oils (Eugenol, Citral, Camphor, Borneol), Phenylbutanoids (ไพล), Piperine และ Plumbagin</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::95",
+      "itemNo": "93",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช</span></div><div class=\"fc-para\">ยาไฟห้ากอง (เจตมูลเพลิงแดง + เหง้าขิง + พริกไทยล่อน + สารส้มสะตุ + ฝักส้มป่อย เท่ากัน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ขับน้ำคาวปลาในเรือนไฟ ช่วยให้มดลูกเข้าอู่</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงที่ผ่าคลอด และหญิงที่มีเลือดออกมากผิดปกติหลังคลอด</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Naphthoquinones (Plumbagin), Piperine, Gingerols, Saponins (ส้มป่อย) และ Potassium aluminum sulfate</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::96",
+      "itemNo": "94",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · สูติศาสตร์นรีเวช · ปรับธาตุ</span></div><div class=\"fc-para\">ยาปลูกไฟธาตุ (พริกไทยล่อน 50% + ดีปลี + ช้าพลู + ผักแพวแดง + ขิง + แห้วหมู)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำรุงไฟธาตุ ขับโลหิตระดู และบำรุงน้ำนม (ใช้แทนการอยู่ไฟหลังคลอด)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้มีไข้ หญิงตั้งครรภ์ หญิงผ่าคลอด และผู้มีเลือดออกมากผิดปกติหลังคลอด, ระวังพริกไทยสูงร่วมกับ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b> (อาจแสบร้อนยอดอก)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids / Piperamides เด่น (Piperine จากพริกไทย 50% และดีปลี) ร่วมกับ Essential oils และ Sesquiterpenes</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::97",
+      "itemNo": "95",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาเขียวหอม (กลุ่มใบไม้เย็น + ว่าน + จันทน์แดง/ขาว + เกสร 4)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ ร้อนในกระหายน้ำ และแก้พิษหัด พิษอีสุกอีใส (ชโลมตัวในเด็กเล็ก 2–6 ปี, ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้แพ้ละอองเกสรดอกไม้, ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้เกิน 3 วันไม่ดีขึ้นให้ปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Flavonoids, Polyphenols, Volatile oils/Sesquiterpenes (Santalol, Eugenol) และ Chlorophylls</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::98",
+      "itemNo": "96",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · แก้ไข้</span></div><div class=\"fc-para\">ยาประสะจันทน์แดง (แก่นจันทน์แดง 50% + รากเหมือดคน/มะปรางหวาน/มะนาว + จันทน์เทศ/ฝาง)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไข้ตัวร้อน (ไข้พิษ) แก้ร้อนใน กระหายน้ำ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้แพ้ละอองเกสรดอกไม้, ไม่แนะนำในผู้สงสัยไข้เลือดออก (บดบังอาการ) และหากใช้เกิน 3 วันอาการไม่ดีขึ้นควรปรึกษาแพทย์</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Homoisoflavonoids / Neoflavonoids (Santalin, Pterocarpin จากจันทน์แดง 50%, Brazilin จากฝาง) และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::99",
+      "itemNo": "97",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมกานพลู (รากชะเอมเทศ 48% + บ๊วย 16% + มะนาวดอง + กานพลู/พิมเสน/เมนทอล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (ยาลูกกลอน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่มีข้อห้ามใช้หรือข้อควรระวังเฉพาะระบุไว้ แต่อาการไม่พึงประสงค์ที่พบได้คือ ท้องเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponins (Glycyrrhizin จากชะเอมเทศ 48%), Organic acids และ Monoterpenes/Phenylpropanoids (Menthol, Borneol, Eugenol)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::100",
+      "itemNo": "98",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอผสมมะนาวดอง (มะนาวดองแห้ง + บ๊วย 70% + ชะเอมเทศ/ไทย + กานพลู/อบเชย + เมนทอล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ ทำให้ชุ่มคอ (ยาลูกกลอน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ต้องจำกัดโซเดียม (โรคไต, ความดันโลหิตสูง) หากใช้ต่อเนื่องนาน และไม่ควรใช้ติดต่อกันเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Organic acids &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Limonoids (จากมะนาวดอง/บ๊วย), Glycyrrhizin และ Volatile oils (Menthol, Eugenol, Cinnamaldehyde)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::101",
+      "itemNo": "99",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาแก้ไอพื้นบ้านอีสาน (มะขามป้อม + ชะเอมไทย/เทศ + สมอไทย + ขมิ้นอ้อย + เกลือ/สารส้ม)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ (ยาน้ำรับประทาน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ระวังในผู้ที่ต้องจำกัดโซเดียมต่อวัน (โรคไต, ความดันโลหิตสูง) หากใช้ต่อเนื่องนาน และไม่ควรใช้ติดต่อกันเกิน 15 วัน</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Vitamin C (มะขามป้อม/สมอไทย), Saponins (ชะเอม), Curcuminoids (ขมิ้นอ้อย) และ Sodium salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::102",
+      "itemNo": "100",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ทางเดินหายใจ</span></div><div class=\"fc-para\">ยาอำมฤควาที (รากชะเอมเทศ 50% + โกฐพุงปลา + เทียนขาว + ลูกผักชีลา + มะขามป้อม + สมอพิเภก)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการไอ ขับเสมหะ (ละลายน้ำมะนาวแทรกเกลือใช้จิบหรือกวาดคอ; ตัดไคร้เครือออกแล้ว)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรใช้น้ำมะนาวแทรกเกลือกับผู้ป่วยที่ต้องจำกัดการใช้เกลือโซเดียม</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Triterpenoid saponins (Glycyrrhizin จากชะเอมเทศ 50%), Tannins (ตรีผลา/โกฐพุงปลา) และ Volatile oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::103",
+      "itemNo": "101",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงโลหิต</span></div><div class=\"fc-para\">ยาบำรุงโลหิต (แก่นฝางเสน + ดอกคำไทย + ครั่ง + เบญจกูล + เกสร/โกฐ/เทียน/ตรีผลา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บำรุงโลหิต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในผู้แพ้ละอองเกสรดอกไม้ และระวังการรับประทานร่วมกับ Anticoagulants/Antiplatelets</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Homoisoflavonoids (Brazilin จากฝาง), Chalcones/Quinochalcones (Carthamin จากคำไทย), Tannins และ Alkaloids</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::104",
+      "itemNo": "102",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาแก้ลมแก้เส้น (เมล็ดพริกไทย 53% + ใบกัญชา 27% + เจตมูลเพลิง + ขิง + เทียน 3)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมในเส้น บรรเทาอาการปวดกล้ามเนื้อที่มีอาการมือเท้าชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ หญิงให้นมบุตร และผู้มีไข้, ระวังในโรคแผลเปื่อยเพปติก/กรดไหลย้อน (ยารสร้อน), ผู้ป่วยเบาหวานใช้น้ำต้มสุกแทนน้ำผึ้ง และอาจเวียนศีรษะ งุนงง คอแห้ง แสบร้อนกลางอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine จากพริกไทย 53%), Phytocannabinoids (จากใบกัญชา 27%) และ Plumbagin/Gingerols</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::105",
+      "itemNo": "103",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาแก้ลมอัมพฤกษ์ (ไพล ขมิ้นอ้อย ข่า กระเทียม เจตมูลเพลิง พริกไทย การบูร กุ่มบก/น้ำ เกลือสินเธาว์)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดตามเส้นเอ็น กล้ามเนื้อ มือ เท้า ตึงหรือชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์ ผู้มีไข้ และเด็ก, ระวังการใช้ต่อเนื่องในผู้ป่วยตับ/ไต (การบูรสะสม) และผู้ที่จำกัดการใช้เกลือ (มีเกลือสินเธาว์) อาจเกิดแสบร้อนยอดอก</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phenylbutanoids (จากไพล), Essential oils/Camphor (การบูร), Piperine, Plumbagin และ Sodium salts</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::106",
+      "itemNo": "104",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อ · กษัย</span></div><div class=\"fc-para\">ยากษัยเส้น (ดีปลี + ขิง + รากช้าพลู + โคคลาน + กำลังวัวเถลิง + เถาวัลย์เปรียง + ไพล + การบูร)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> บรรเทาอาการปวดหลัง ปวดเอว ปวดเมื่อยตามร่างกาย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้กับหญิงตั้งครรภ์ หญิงให้นมบุตร และเด็ก, ระวังผู้แพ้เกสรดอกไม้ Anticoagulants/Antiplatelets และการบูรสะสมในตับ/ไตเมื่อใช้ต่อเนื่อง (อาจแสบร้อนยอดอก)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperamides (Piperine), Isoflavonoids (เถาวัลย์เปรียง), Phenylbutanoids (ไพล), Anthraquinones (โกฐน้ำเต้า) และ Camphor</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::107",
+      "itemNo": "105",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาทำลายพระสุเมรุ (พริกไทยล่อน 65% + หัสคุณเทศ + การบูร + สมอ + กัญชา + ขิง + เบญจกูล)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมเปลี่ยวดำ ใช้เป็นยาเสริมเพื่อฟื้นฟูอาการกล้ามเนื้ออ่อนแรงจากโรคลมอัมพฤกษ์ อัมพาต</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ผู้มีไข้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวังความดันสูง/หัวใจเต้นผิดจังหวะที่คุมไม่ได้ PUD/GERD ผู้สูงอายุ Anticoagulants/Antiplatelets และพริกไทยสูงต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Piperine alkaloids (พริกไทย 65%), Cannabinoids (กัญชา), Camphor และ Essential oils</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::108",
+      "itemNo": "106",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อและกระดูก</span></div><div class=\"fc-para\">ยาสเปรย์กระดูกไก่ดำ (สารสกัด EtOH ใบกระดูกไก่ดำ + การบูร + เมนทอล + น้ำมันเปปเปอร์มิ้นท์)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> พ่นแก้ปวดกล้ามเนื้อ แก้ฟกช้ำ แก้เคล็ดขัดยอก และการอักเสบของกล้ามเนื้อ</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้บริเวณดวงตา ผิวอ่อน และแผลเปิด (ยาใช้ภายนอกสำหรับพ่นผิวหนัง)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Lignans/Flavonoids/Alkaloids (จากกระดูกไก่ดำ Justicia gendarussa) ร่วมกับ Monoterpenes (Camphor, Menthol, Methyl salicylate)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::109",
+      "itemNo": "107",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · กล้ามเนื้อ · กษัย</span></div><div class=\"fc-para\">ยาอัมฤตย์โอสถ (ผลพริกไทย 50% + ช่อดอกกัญชา 13% + เปลือกหอยเผา 4 ชนิด + สมุนไพร 16 ชนิด)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้ลมกษัย บรรเทาอาการปวดเมื่อยตึงกล้ามเนื้อที่เป็นเรื้อรัง (ควรเริ่มขนาดต่ำแล้วค่อยปรับขึ้น)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ผู้มีไข้ และอายุ &lt</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">16 ปี, ระวัง Anticoagulants/Antiplatelets, พริกไทยต่อ <b class=\"fc-kw-blue\">Phenytoin</b>/Propranolol/Theophylline/<b class=\"fc-kw-blue\">Rifampicin</b>, ความดัน/หัวใจคุมไม่ได้ PUD/GERD ผู้สูงอายุ และห้ามขับขี่ยานพาหนะ (ง่วงซึม)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Alkaloids (Piperine 50%), Phytocannabinoids (THC/CBD จากช่อดอกกัญชา 13%) และ Calcium carbonate (เปลือกหอยเผา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::110",
+      "itemNo": "108",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงธาตุ ปรับธาตุ</span></div><div class=\"fc-para\">ยาตรีเกสรมาส (เปลือกฝิ่นต้น + เกสรบัวหลวง + ลูกมะตูมอ่อน 1:1:1)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> แก้อ่อนเพลีย ปรับธาตุในผู้ป่วยที่เพิ่งฟื้นจากการเจ็บป่วย เช่น ไข้ ท้องเสีย</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ไม่ควรรับประทานติดต่อกันเกิน 1 เดือน (หากใช้เกินขนาดอาจทำให้ท้องผูก) และระวังการใช้ในผู้ป่วยที่แพ้ละอองเกสรดอกไม้</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Furanocoumarins (Marmelosin จากมะตูมอ่อน), Flavonoids (จากเกสรบัวหลวง) และ Tannins (เปลือกฝิ่นต้น, ฝาดสมาน)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::111",
+      "itemNo": "109",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · บำรุงธาตุ ปรับธาตุ</span></div><div class=\"fc-para\"><span class=\"fc-lbl-slate\">ยาตรีพิกัด (ตรีผลา:</span> สมอไทย/พิเภก/มะขามป้อม + ตรีกฏุก: ขิง/พริกไทย/ดีปลี + ตรีสาร: เจตมูลเพลิง/ช้าพลู/สะค้าน)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ปรับสมดุลธาตุ (รวม 9 ตัวยาอย่างละเท่ากัน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์และผู้ที่มีไข้, ระวังในผู้ที่ร้อนในง่ายและฤดูร้อน (ธาตุไฟกำเริบ) และระวังพริกไทย/ดีปลีต่อ <b class=\"fc-kw-blue\">Phenytoin</b>, Propranolol, Theophylline และ <b class=\"fc-kw-blue\">Rifampicin</b></div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Tannins (ตรีผลา), Piperine &amp</div></div><div class=\"fc-li\"><span class=\"fc-dot\"></span><div class=\"fc-li-body\">Gingerols (ตรีกฏุก) และ Plumbagin (เจตมูลเพลิงแดงในตรีสาร)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::112",
+      "itemNo": "110",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · ผิวหนังและเล็บ</span></div><div class=\"fc-para\">ยาแก้โรคเชื้อราที่เล็บ (น้ำประสานทอง 3 g + น้ำมะนาว 10 mL, Suspension 12 mL)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> หยดแก้โรคเชื้อราที่เล็บ (ใช้ต่อเนื่องวันละ 2 ครั้ง นานถึง 6 เดือน; เตรียมสดไม่เก็บเกิน 1 เดือน)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในผู้แพ้น้ำประสานทอง/น้ำมะนาว ห้ามใช้บริเวณขอบตา เนื้อเยื่ออ่อน หรือแผลเปิด (ห้ามรับประทาน), อาจแสบระคายเคืองและทำให้ผิวบริเวณที่ทามีสีเข้มขึ้น แห้ง คัน ตุ่มพอง</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Inorganic Borate salt (Sodium tetraborate decahydrate / Borax) ร่วมกับ Citric acid/Organic acids จากน้ำมะนาว</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
+      "mainCategory": "19. Herbal Medicine"
+    },
+    {
+      "id": "19. Herbal Medicine::113",
+      "itemNo": "111",
+      "group": "19. Herbal Medicine",
+      "subTopic": "บัญชียาหลักสมุนไพร 2566: ออกไม่บ่อย",
+      "track": "Clinic",
+      "question": "<div class=\"fc-ctx-row\"><span class=\"fc-ctx-tag\">ออกไม่บ่อย · นอนไม่หลับ</span></div><div class=\"fc-para\">ยาประสะกัญชา (ใบกัญชา 50% + พริกไทย 12.5% + ขิง/ดีปลี/จันทน์/สะเดา/คนทีเขมา)</div><div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\">ฤทธิ์/ข้อบ่งใช้คืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวังคืออะไร?</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\">กลุ่มสารสำคัญคืออะไร?</div></div>",
+      "questionImage": "",
+      "answer": "<div class=\"fc-li\"><span class=\"fc-num-pill\">1</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">ฤทธิ์/ข้อบ่งใช้:</span> ช่วยให้นอนหลับ (แนะนำให้ใช้ในผู้ที่รับประทานอาหารไม่ได้ นอนไม่หลับ)</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">2</span><div class=\"fc-li-body\"><span class=\"fc-lbl-red\"><b class=\"fc-kw-red\">ข้อห้ามใช้</b>/ข้อควรระวัง:</span> ห้ามใช้ในหญิงตั้งครรภ์/ให้นมบุตร ห้ามใช้ร่วมกับยากดประสาทส่วนกลาง (ยานอนหลับ ยากันชัก) และแอลกอฮอล์, ระวัง Anticoagulants/Antiplatelets ง่วงซึมห้ามขับรถ และระวังใช้ร่วมตำรับอื่นที่มีกัญชา</div></div><div class=\"fc-li\"><span class=\"fc-num-pill\">3</span><div class=\"fc-li-body\"><span class=\"fc-lbl-slate\">กลุ่มสารสำคัญ:</span> Phytocannabinoids (THC/CBD จากใบกัญชา 50%), Piperine/Gingerols และ Limonoids/Terpenoids (ใบสะเดา/คนทีเขมา)</div></div>",
+      "answerImage": "",
+      "note": "บัญชียาหลักสมุนไพร 2566",
       "mainCategory": "19. Herbal Medicine"
     },
     {
