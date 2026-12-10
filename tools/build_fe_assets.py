@@ -436,8 +436,15 @@ def compile_spell_vfx(spell_id: str, cat_folder: str, spell_patterns: list[str])
     dirs = sorted([d for d in sp_root.iterdir() if d.is_dir()], key=lambda d: d.name.lower())
     target = None
     for pat in spell_patterns:
+        pat_l = pat.lower()
         for d in dirs:
-            if pat.lower() in d.name.lower():
+            if d.name.lower().startswith(pat_l):
+                target = d
+                break
+        if target:
+            break
+        for d in dirs:
+            if pat_l in d.name.lower():
                 target = d
                 break
         if target:
@@ -445,15 +452,46 @@ def compile_spell_vfx(spell_id: str, cat_folder: str, spell_patterns: list[str])
     if not target:
         return None
 
-    frames_png = sorted([p for p in target.glob("*.png") if "_b_" in p.name.lower() or "_o_" in p.name.lower() or re.search(r"_\d+\.png$", p.name.lower())])
-    b_frames = sorted([p for p in target.glob("*.png") if "_b_" in p.name.lower()])
-    o_frames = sorted([p for p in target.glob("*.png") if "_o_" in p.name.lower()])
-    chosen = b_frames if len(b_frames) >= 4 else (o_frames if len(o_frames) >= 4 else frames_png)
+    def collect_frames(folder: Path) -> list[Path]:
+        all_pngs = sorted([p for p in folder.glob("*.png") if not any(k in p.name.lower() for k in ("sheet", "preview", "grid", "icon"))])
+        b_fr = [p for p in all_pngs if "_b_" in p.name.lower()]
+        o_fr = [p for p in all_pngs if "_o_" in p.name.lower()]
+        num_fr = [p for p in all_pngs if re.search(r"_\d+\.png$", p.name.lower())]
+        if len(b_fr) >= 4:
+            return b_fr
+        if len(o_fr) >= 4:
+            return o_fr
+        if len(num_fr) >= 4:
+            return num_fr
+        return all_pngs if len(all_pngs) >= 4 else []
+
+    chosen = collect_frames(target)
+    if not chosen:
+        subdirs = sorted([d for d in target.iterdir() if d.is_dir()], key=lambda d: (
+            0 if "ranged" in d.name.lower() else (1 if "csa" in d.name.lower() else (2 if "spell" in d.name.lower() else (3 if "melee" in d.name.lower() else 4))),
+            d.name.lower(),
+        ))
+        for sd in subdirs:
+            chosen = collect_frames(sd)
+            if chosen:
+                break
+            for ssd in sorted([x for x in sd.iterdir() if x.is_dir()], key=lambda x: x.name.lower()):
+                chosen = collect_frames(ssd)
+                if chosen:
+                    break
+            if chosen:
+                break
+    if not chosen:
+        all_rec = sorted([p for p in target.rglob("*.png") if not any(k in p.name.lower() for k in ("sheet", "preview", "grid", "icon"))])
+        b_rec = [p for p in all_rec if "_b_" in p.name.lower()]
+        o_rec = [p for p in all_rec if "_o_" in p.name.lower()]
+        chosen = b_rec if len(b_rec) >= 4 else (o_rec if len(o_rec) >= 4 else all_rec)
     if not chosen:
         return None
 
-    step = max(1, len(chosen) // 10)
-    picked = chosen[::step][:10]
+    max_frames = 12
+    step = max(1, len(chosen) // max_frames)
+    picked = chosen[::step][:max_frames]
     loaded = [remove_chroma_key(Image.open(p)).resize((240, 160), Image.Resampling.NEAREST) for p in picked]
     strip = Image.new("RGBA", (240 * len(loaded), 160), (0, 0, 0, 0))
     for i, im in enumerate(loaded):
@@ -731,31 +769,40 @@ def build_all():
         primary_wdir_str = meta.pop("_wdir")
         cc_img = compile_class_card(cid, [cname, cid.replace("_", " ")])
 
+        primary_entry = {
+            "sprite": f"assets/fe/sprites/{cid}.png",
+            "spriteMeta": f"assets/fe/sprites/{cid}.json",
+            "fw": meta["fw"],
+            "fh": meta["fh"],
+        }
+        wdir_to_meta = {primary_wdir_str: primary_entry}
         weapon_sprites = {}
-        if wtypes:
-            weapon_sprites[wtypes[0]] = {
-                "sprite": f"assets/fe/sprites/{cid}.png",
-                "spriteMeta": f"assets/fe/sprites/{cid}.json",
-                "fw": meta["fw"],
-                "fh": meta["fh"],
-            }
-        used_wdirs = {primary_wdir_str}
-        for wt in wtypes[1:]:
+        matched_any_primary = False
+        for wt in wtypes:
             w_sub = find_matching_weapon_subfolder(anim_dir_path, wt)
-            if w_sub and str(w_sub) not in used_wdirs:
-                var_id = f"{cid}__{wt}"
-                vmeta = compile_sprite_animation(var_id, cat, pats, weaps, save_idle=False, explicit_w_dir=w_sub)
-                if vmeta:
-                    vmeta.pop("_animdir", None)
-                    vmeta.pop("_wdir", None)
-                    used_wdirs.add(str(w_sub))
-                    weapon_sprites[wt] = {
-                        "sprite": f"assets/fe/sprites/{var_id}.png",
-                        "spriteMeta": f"assets/fe/sprites/{var_id}.json",
-                        "fw": vmeta["fw"],
-                        "fh": vmeta["fh"],
-                    }
-                    weapon_variant_count += 1
+            if w_sub:
+                w_key = str(w_sub)
+                if w_key in wdir_to_meta:
+                    weapon_sprites[wt] = dict(wdir_to_meta[w_key])
+                    if w_key == primary_wdir_str:
+                        matched_any_primary = True
+                else:
+                    var_id = f"{cid}__{wt}"
+                    vmeta = compile_sprite_animation(var_id, cat, pats, weaps, save_idle=False, explicit_w_dir=w_sub)
+                    if vmeta:
+                        vmeta.pop("_animdir", None)
+                        vmeta.pop("_wdir", None)
+                        entry = {
+                            "sprite": f"assets/fe/sprites/{var_id}.png",
+                            "spriteMeta": f"assets/fe/sprites/{var_id}.json",
+                            "fw": vmeta["fw"],
+                            "fh": vmeta["fh"],
+                        }
+                        wdir_to_meta[w_key] = entry
+                        weapon_sprites[wt] = entry
+                        weapon_variant_count += 1
+        if wtypes and not matched_any_primary and wtypes[0] not in weapon_sprites:
+            weapon_sprites[wtypes[0]] = dict(primary_entry)
 
         classes_dict[cid] = {
             "id": cid,
@@ -1303,7 +1350,7 @@ def build_all():
 
         if any(k in s for k in ("lancereaver", "axereaver", "swordreaver", "reaver")):
             traits.append("reaver")
-        if any(k in s for k in ("runesword", "light brand", "wind sword", "sonic sword", "levin sword", "flame lance", "bolt axe", "bolt naginata", "shining bow")):
+        if any(k in s for k in ("runesword", "light brand", "wind sword", "sonic sword", "levin sword", "flame sword", "earth sword", "earthsword", "flame lance", "bolt axe", "bolt naginata", "shining bow", "rune bow")):
             traits.append("magic")
         if any(k in s for k in ("brave", "dire thunder", "celica's gale", "amiti")):
             traits.append("brave")
@@ -1418,17 +1465,266 @@ def build_all():
         icon_p = compile_icon(sid, ["Special - Skill Icons", "Special - LT Skills (17+ Colors)"], spats, SKILLS_DIR)
         skills_dict[sid] = {"id": sid, "name": sname, "desc": sdesc, "proc": sproc, "icon": icon_p or ""}
 
-    # 6. Spell VFX Strips
+    # 6. Spell & Signature Weapon VFX Strips
+    SPELL_SPECS = [
+        # Generic Fallbacks
+        ("anima", "1. Anima", ["[Fire] Arcfire", "Elfire"]),
+        ("light", "2. Light", ["[Light] Divine Sigil", "[Light] Dimensional Light", "[Light] Aureola"]),
+        ("dark", "3. Dark", ["[Dark] Flux", "[Dark] Dark Energy Burst"]),
+        ("breath", "4. Breath", ["[Breath] Fire Breath {SHYUTERz", "[Breath] Dragon Breath"]),
+        # Anima: Fire
+        ("fire", "1. Anima", ["[Fire] Fire {SkidMarc25", "[Fire] Fire {MisakaMikoto"]),
+        ("elfire", "1. Anima", ["[Fire] Elfire {SkidMarc25", "[Fire] Elfire - SNES"]),
+        ("bolganone", "1. Anima", ["[Fire] Bolganone - Heroes", "[Fire] Bolganone - DS"]),
+        ("forblaze", "1. Anima", ["[Fire] Prominence - FE6 Forblaze", "[Fire] Forblaze Remake"]),
+        ("meteor", "1. Anima", ["[Fire] Meteor (Slower)", "[Fire] Meteor {Blazer"]),
+        ("ragnarok", "1. Anima", ["[Anima] Ragnarok v2", "[Anima] Ragnarok {Arch"]),
+        ("inferno", "1. Anima", ["[Fire] Inferno", "[Fire] Flare"]),
+        # Anima: Thunder
+        ("thunder", "1. Anima", ["[Thunder] Thunder - DS", "[Thunder] Thunder  Thoron"]),
+        ("thoron", "1. Anima", ["[Thunder] Thoron - Heroes", "[Thunder] Thoron {Arch}"]),
+        ("bolting", "1. Anima", ["[Thunder] Super Thunderstorm", "[Thunder] Static Thoron"]),
+        ("mjolnir", "1. Anima", ["[Thunder] Dark Thunder Plus", "[Thunder] Thundaga"]),
+        # Anima: Wind
+        ("wind", "1. Anima", ["[Wind] Wind {Arch}", "[Wind] Wind - SNES"]),
+        ("elwind", "1. Anima", ["[Wind] Razor - Arcwind", "[Wind] Arcwind - DS Excalibur Lite"]),
+        ("aircalibur", "1. Anima", ["[Wind] Aircalibur FE7rip", "[Wind] Aircalibur Rip"]),
+        ("excalibur", "1. Anima", ["[Wind] FE8 Excalibur", "[Wind] Excalibur (Extra Frames)"]),
+        ("giga_excalibur", "1. Anima", ["[Wind] Giga Excalibur", "[Wind] Super Excalibur"]),
+        ("forseti", "1. Anima", ["[Wind] Forseti"]),
+        ("shaver", "1. Anima", ["[Wind] Shaver {Blazer", "[Wind] Shaver - DS"]),
+        # Anima: Ice / Aurora
+        ("ice", "1. Anima", ["[Ice] Blizzard - Heroes", "[Ice] Cryosphere", "[Ice] Aqua {Alusq}"]),
+        ("fimbulvetr", "1. Anima", ["[Ice] Glacies", "[Ice] Ex. Ice"]),
+        ("aurora", "1. Anima", ["[Ice] Frostbite - Lite", "[Ice] Icicle Queen", "[Ice] Hail"]),
+        # Light
+        ("aura", "2. Light", ["[Light] Aura {SHYUTERz}", "[Light] Thani - DS Aura"]),
+        ("aureola", "2. Light", ["[Light] Aureola Remake", "[Light] Aureola {SHYUTERz}"]),
+        ("luce", "2. Light", ["[Light] Luce"]),
+        ("ivaldi", "2. Light", ["[Light] Ivaldi"]),
+        ("naga", "2. Light", ["[Light] Naga"]),
+        ("starlight", "2. Light", ["[Light] Starlight"]),
+        ("thani", "2. Light", ["[Light] Thani - DS Aura"]),
+        ("sagittae", "2. Light", ["[Light] Sagittae"]),
+        ("holy", "2. Light", ["[Light] Final Fantasy 5 - Holy", "[Light] Eyes of God"]),
+        ("valaura", "2. Light", ["[Light] Valaura", "[Light] Valhall"]),
+        # Dark
+        ("flux", "3. Dark", ["[Dark] Flux"]),
+        ("luna", "3. Dark", ["[Dark] Dark Spikes {SHYUTERz}", "[Dark] Dark Spikes Slowed"]),
+        ("nosferatu", "3. Dark", ["[Dark] Blood Tome {SHYUTERz}", "[Dark] Blood Sigil"]),
+        ("eclipse", "3. Dark", ["[Dark] Dark Energy Burst", "[Dark] Crimson Eye"]),
+        ("fenrir", "3. Dark", ["[Dark] Darkness Edge", "[Dark] Revenge of the Devil"]),
+        ("gespenst", "3. Dark", ["[Dark] Gespenst"]),
+        ("gleipnir", "3. Dark", ["[Dark] Duskalibur {SHYUTERz}", "[Dark] Extinction"]),
+        ("apocalypse", "3. Dark", ["[Dark] Apocalypse {SHYUTERz}", "[Dark] Apocalypse {Camus"]),
+        ("naglfar", "3. Dark", ["[Dark] Naglfar"]),
+        ("ereshkigal", "3. Dark", ["[Dark] FE 7 Ereshkigal", "[Dark] FE7if Ereshkigal"]),
+        ("imhullu", "3. Dark", ["[Dark] Imhullu"]),
+        ("worm", "3. Dark", ["[Dark] Worm"]),
+        ("swarm", "3. Dark", ["[Dark] Swarm"]),
+        ("ruin", "3. Dark", ["[Dark] Ruin", "[Dark] El Nino"]),
+        # Breath
+        ("divine_breath", "4. Breath", ["[Breath] FE6 Divine Breath Remade", "[Breath] FE6 Divine Breath"]),
+        ("dark_breath", "4. Breath", ["[Breath] Dark Breath"]),
+        # Physical Weapon Signature & Legendary VFX
+        ("sword_wave", "5. Other", ["[Other] Sword Wave"]),
+        ("ragnell_wave", "5. Other", ["[Other] Ragnell Wave", "[Other] Radiant Alondite"]),
+        ("alondite_wave", "5. Other", ["[Other] Alondite Wave"]),
+        ("eckesachs_wave", "5. Other", ["[Other] Eckesachs Wave", "[Other] Eckesachs Ranged"]),
+        ("exaccus_wave", "5. Other", ["[Other] Exaccus FE8"]),
+        ("gurgurant_wave", "5. Other", ["[Other] Gurgurant Wave"]),
+        ("binding_blade", "1. Anima", ["[Fire] Binding Blade Fire"]),
+        ("parthia_fire", "1. Anima", ["[Fire] Parthia"]),
+        ("rapid_arrow", "5. Other", ["[Other] Rapid Fire Arrow", "[Other] Group Arrow"]),
+        ("javelin_rain", "2. Light", ["[Light] Javelin Rain"]),
+        ("hard_light_sword", "2. Light", ["[Light] Hard Light Sword"]),
+        ("hard_light_lance", "2. Light", ["[Light] Hard Light Lance"]),
+        ("hard_light_axe", "2. Light", ["[Light] Hard Light Axe"]),
+        ("hard_light_arrow", "2. Light", ["[Light] Hard Light Arrows"]),
+        ("nightmare_axe", "5. Other", ["[Other] Nightmare Axe"]),
+        ("judgement_cuts", "5. Other", ["[Other] Judgement Cuts"]),
+    ]
     spells_dict = {}
-    for sp_id, cat, pats in [
-        ("anima", "1. Anima", ["Arcfire", "Elfire", "Bolting"]),
-        ("light", "2. Light", ["Aura", "Aureola", "Artemis"]),
-        ("dark", "3. Dark", ["Apocalypse", "Luna", "Flux"]),
-        ("breath", "4. Breath", ["Fire Breath", "Dragon Breath", "Divine Breath"]),
-    ]:
+    for sp_id, cat, pats in SPELL_SPECS:
         sp_meta = compile_spell_vfx(sp_id, cat, pats)
         if sp_meta:
             spells_dict[sp_id] = sp_meta
+
+    def assign_item_spell_vfx(it: dict) -> str:
+        if it.get("kind") != "weapon":
+            return ""
+        iid = it["id"].lower()
+        s = f"{iid} {it['name']}".lower()
+        wt = it.get("type", "")
+        traits = it.get("traits") or []
+
+        def pick(*keys):
+            for k in keys:
+                if k in spells_dict:
+                    return k
+            return ""
+
+        if wt == "anima":
+            if any(k in s for k in ("aurora", "snow", "frost", "winter", "silent night")):
+                return pick("aurora", "fimbulvetr", "ice", "anima")
+            if "fimbulvetr" in s or "glacies" in s:
+                return pick("fimbulvetr", "ice", "anima")
+            if any(k in s for k in ("ice", "blizz", "north star")):
+                return pick("ice", "fimbulvetr", "anima")
+            if any(k in s for k in ("giga_excalibur", "giga excalibur", "gigascalibur")):
+                return pick("giga_excalibur", "excalibur", "aircalibur", "anima")
+            if "excalibur" in s or "grafcalibur" in s:
+                return pick("excalibur", "aircalibur", "wind", "anima")
+            if "forseti" in s:
+                return pick("forseti", "excalibur", "wind", "anima")
+            if "aircalibur" in s or "air " in s:
+                return pick("aircalibur", "elwind", "wind", "anima")
+            if "shaver" in s:
+                return pick("shaver", "elwind", "wind", "anima")
+            if "elwind" in s:
+                return pick("elwind", "wind", "anima")
+            if "wind" in s:
+                return pick("wind", "elwind", "anima")
+            if "mjolnir" in s or "mj_lnir" in iid or "mjölnir" in s or "valaskj" in s:
+                return pick("mjolnir", "bolting", "thoron", "anima")
+            if "bolting" in s or "spark" in s:
+                return pick("bolting", "thoron", "thunder", "anima")
+            if "thoron" in s:
+                return pick("thoron", "thunder", "anima")
+            if "thunder" in s:
+                return pick("thunder", "thoron", "anima")
+            if "forblaze" in s or "valflame" in s or "v_in_m_inen" in iid or "väinämöinen" in s:
+                return pick("forblaze", "bolganone", "elfire", "anima")
+            if "meteor" in s:
+                return pick("meteor", "forblaze", "bolganone", "anima")
+            if "ragnarok" in s:
+                return pick("ragnarok", "meteor", "forblaze", "anima")
+            if "elfire" in s or "ember" in s:
+                return pick("elfire", "fire", "anima")
+            if "fire" in s:
+                return pick("fire", "anima")
+            return pick("anima", "elfire")
+
+        if wt == "light":
+            if "aureola" in s:
+                return pick("aureola", "luce", "aura", "light")
+            if "aura" in s and "valaura" not in s:
+                return pick("aura", "aureola", "light")
+            if "valaura" in s or "arclight" in s or "brave light" in s:
+                return pick("valaura", "aura", "light")
+            if "luce" in s:
+                return pick("luce", "aureola", "light")
+            if "ivaldi" in s:
+                return pick("ivaldi", "aura", "light")
+            if "naga" in s:
+                return pick("naga", "aureola", "light")
+            if "starlight" in s:
+                return pick("starlight", "aura", "light")
+            if "thani" in s:
+                return pick("thani", "aura", "light")
+            if "sagittae" in s:
+                return pick("sagittae", "light")
+            if any(k in s for k in ("divine", "shine", "purge", "exordium", "biblion", "bishop", "animabane")):
+                return pick("holy", "light")
+            if "butterfly" in s:
+                return pick("light", "aura")
+            return pick("light", "holy")
+
+        if wt == "dark":
+            if "apocalypse" in s:
+                return pick("apocalypse", "dark")
+            if "naglfar" in s:
+                return pick("naglfar", "apocalypse", "dark")
+            if "gespenst" in s:
+                return pick("gespenst", "apocalypse", "dark")
+            if "gleipnir" in s or "brynhildr" in s or "loptyr" in s:
+                return pick("gleipnir", "apocalypse", "dark")
+            if "ereshkigal" in s:
+                return pick("ereshkigal", "gespenst", "dark")
+            if "imhullu" in s:
+                return pick("imhullu", "dark")
+            if "luna" in s:
+                return pick("luna", "dark")
+            if any(k in s for k in ("nosferatu", "aversa", "blood drain")):
+                return pick("nosferatu", "dark")
+            if "eclipse" in s or "liv_gar" in iid or "élivágar" in s:
+                return pick("eclipse", "dark")
+            if "fenrir" in s or iid == "dark_hel" or "grimoire" in s:
+                return pick("fenrir", "dark")
+            if "worm" in s or "jormungand" in s or "slime" in s:
+                return pick("worm", "dark")
+            if "swarm" in s:
+                return pick("swarm", "dark")
+            if any(k in s for k in ("ruin", "collapse", "corrupt", "carreau", "cursed")):
+                return pick("ruin", "dark")
+            if "flux" in s:
+                return pick("flux", "dark")
+            return pick("dark", "flux")
+
+        if wt == "breath":
+            if "dark" in s:
+                return pick("dark_breath", "breath")
+            if "divine" in s or "light" in s:
+                return pick("divine_breath", "breath")
+            return pick("breath")
+
+        # Magic physical weapons
+        if "magic" in traits:
+            if "flame" in s:
+                return pick("elfire", "fire", "sword_wave")
+            if "bolt" in s or "levin" in s or "sonic" in s:
+                return pick("thunder", "bolting", "sword_wave")
+            if "wind" in s:
+                return pick("elwind", "wind", "sword_wave")
+            if "light brand" in s or "shining" in s:
+                return pick("aura", "light", "sword_wave")
+            if "earth" in s:
+                return pick("nosferatu", "sword_wave")
+            return pick("sword_wave", "dark")
+
+        # Iconic / Legendary / Ranged Physical Weapons
+        if "ragnell" in s:
+            return pick("ragnell_wave", "sword_wave")
+        if "alondite" in s or "ettard" in s:
+            return pick("alondite_wave", "sword_wave")
+        if "eckesachs" in s:
+            return pick("eckesachs_wave", "sword_wave")
+        if "exaccus" in s:
+            return pick("exaccus_wave", "sword_wave")
+        if "gurgurant" in s:
+            return pick("gurgurant_wave", "sword_wave")
+        if "binding blade" in s:
+            return pick("binding_blade", "sword_wave")
+        if "parthia" in s:
+            return pick("parthia_fire", "rapid_arrow")
+        if any(k in s for k in ("audhulma", "durandal", "balmung", "balmunk", "falchion", "sol katti", "beloved zofia", "amiti")):
+            return pick("judgement_cuts", "hard_light_sword", "sword_wave")
+        if any(k in s for k in ("vidofnir", "gradivus", "gungnir", "maltet", "g_e_bolg", "gae bolg", "siegmund", "fensalir")):
+            return pick("hard_light_lance", "javelin_rain")
+        if any(k in s for k in ("javelin", "short spear", "spear", "pilum")):
+            return pick("javelin_rain", "hard_light_lance")
+        if any(k in s for k in ("garm", "armads", "helswath", "hauteclere", "basilikos", "basiliskos")):
+            return pick("nightmare_axe", "hard_light_axe")
+        if any(k in s for k in ("tomahawk", "hand axe", "hatchet", "short axe")):
+            return pick("hard_light_axe")
+        if any(k in s for k in ("nidhogg", "mulagir", "murgleis", "reinfleche", "reinefleche", "beacon bow", "bright bow")):
+            return pick("hard_light_arrow", "rapid_arrow")
+        if any(k in s for k in ("brave bow", "longbow", "quick bow", "short bow", "greatbow")):
+            return pick("rapid_arrow")
+        if it.get("rank") == "S":
+            if wt == "sword":
+                return pick("hard_light_sword", "sword_wave")
+            if wt == "lance":
+                return pick("hard_light_lance", "javelin_rain")
+            if wt == "axe":
+                return pick("hard_light_axe", "nightmare_axe")
+            if wt == "bow":
+                return pick("hard_light_arrow", "rapid_arrow")
+        return ""
+
+    for it in items_list:
+        it["spellVfx"] = assign_item_spell_vfx(it)
+    print(f"Compiled {len(spells_dict)} spell/weapon VFX strips; mapped spellVfx onto {sum(1 for i in items_list if i.get('spellVfx'))} items.")
 
     # 7. Biomes & Tower of Valni
     biomes = compile_biomes()

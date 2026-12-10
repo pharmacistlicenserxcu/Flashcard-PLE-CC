@@ -83,11 +83,11 @@
     if (panelEl) {
       panelEl.classList.toggle('is-boss', !!isBoss);
       if (animKind === 'hurt') {
-        panelEl.classList.remove('hp-hurt', 'hp-heal');
+        panelEl.classList.remove('hp-hurt', 'hp-heal', 'is-hit');
         void panelEl.offsetWidth;
-        panelEl.classList.add('hp-hurt');
+        panelEl.classList.add('hp-hurt', 'is-hit');
       } else if (animKind === 'heal') {
-        panelEl.classList.remove('hp-hurt', 'hp-heal');
+        panelEl.classList.remove('hp-hurt', 'hp-heal', 'is-hit');
         void panelEl.offsetWidth;
         panelEl.classList.add('hp-heal');
       }

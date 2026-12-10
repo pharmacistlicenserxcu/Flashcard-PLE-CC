@@ -744,14 +744,24 @@ body.fe-theme-active #studyView .subtopic-dropdown {
   background: linear-gradient(90deg, #9333ea 0%, #e11d48 100%);
 }
 .fe-hp-panel.hp-hurt {
-  animation: feHpHurtPulse 0.28s ease-out;
+  animation: feHpHurtPulse 0.3s ease-out;
+}
+.fe-hp-panel.is-hit {
+  animation: feHpHurtPulse 0.3s ease-out, feHpHitShake 0.28s cubic-bezier(0.36, 0.07, 0.19, 0.97);
 }
 .fe-hp-panel.hp-heal .fe-hp-bar-track {
   box-shadow: 0 0 8px rgba(74, 222, 128, 0.65);
 }
 @keyframes feHpHurtPulse {
-  0% { background-color: rgba(239, 68, 68, 0.45); }
+  0% { background-color: rgba(239, 68, 68, 0.55); }
   100% { background-color: transparent; }
+}
+@keyframes feHpHitShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  45% { transform: translateX(4px); }
+  70% { transform: translateX(-2px); }
+  85% { transform: translateX(2px); }
 }
 
 /* Synced EXP Bar (Docked cleanly under 3:2 Battle Stage) */

@@ -19,10 +19,12 @@ All original spriters and creators retain credit for their respective works:
 - **bishop ([Monk-Reskin] Bald with Bishop Hat [M] by RRSKAI)**: F2U/F2E
 - **blader_f ([FE7 Lyn-Variant] T1 Blader Myrmidon V2 [F] by Leo_Link)**: F2U/E
 - **boss_demon_king ([Boss-Base] [U] Vanilla Demon King +FE6-7)**: IS, Marlon0024, SHYUTERz
+- **boss_demon_king__dark ([Boss-Base] [U] Vanilla Demon King +FE6-7)**: IS, Marlon0024, SHYUTERz
 - **boss_duma ([Boss-Base] Fell God Duma by Jotari)**: F2U/F2E
 - **boss_fire_dragon ([Boss-Base] [U] Vanilla FE7 Fire Dragon +FE8)**: IS, Marlon0024, SHYUTERz
 - **boss_ice_dragon ([Dragon-Custom] [U] Elibian Nights Ice Dragon by SqRtOfPi)**: SqRtOfPi, shadowofchaos, Marlon0024
 - **boss_idunn ([Boss-Base] [U] Vanilla FE6 Idunn +FE7-8)**: IS, Marlon0024, SHYUTERz
+- **boss_idunn__dark ([Boss-Base] [U] Vanilla FE6 Idunn +FE7-8)**: IS, Marlon0024, SHYUTERz
 - **brave_nomad ([FE7 Lyn-Style] Brave Lyn Nomad [F] by RedBean)**: F2U/F2E
 - **brave_nomad__sword ([FE7 Lyn-Style] Brave Lyn Nomad [F] by RedBean)**: F2U/F2E
 - **brawler ([Brawler] Martial Monk [F] by SteamingTofu)**: F2U/F2E
@@ -83,6 +85,7 @@ All original spriters and creators retain credit for their respective works:
 - **grand_mahout ([Cavalry-Custom] [U] Grand Mahout by Orihara_Saki)**: 制作者/Creator
 - **grappler ([Brawler] Claw Grappler [F] by Dora Drago)**: F2U/F2E
 - **great_knight ([Paladin-Custom] [M] Leo's Great Knight by Leo_Link)**: Animation by Leo_Link.
+- **great_knight__lance ([Paladin-Custom] [M] Leo's Great Knight by Leo_Link)**: Animation by Leo_Link.
 - **great_knight__sword ([Paladin-Custom] [M] Leo's Great Knight by Leo_Link)**: Animation by Leo_Link.
 - **greil_hero ([FE9 Lord Custom] Greil Hero [M] by Cipher Lee)**: F2U/F2E
 - **greil_hero__sword ([FE9 Lord Custom] Greil Hero [M] by Cipher Lee)**: F2U/F2E
@@ -193,6 +196,7 @@ All original spriters and creators retain credit for their respective works:
 - **trickster ([Rogue-Reskin] Trickster [M] by Leo_Link)**: F2U/F2E
 - **trickster__light ([Rogue-Reskin] Trickster [M] by Leo_Link)**: F2U/F2E
 - **troubadour ([Troubadour-Base] Vanilla FE7 +Swords [F] by TBA)**: F2U/F2E
+- **troubadour__light ([Troubadour-Base] Vanilla FE7 +Swords [F] by TBA)**: F2U/F2E
 - **trueblade ([Swordmaster-Custom] Ryoma [M] by Dejais)**: F2U/F2E
 - **valkyr_griffon ([Griffon] Valkyr [F] by DatonDemand, Ayr, What's anAubin)**: F2U/F2E
 - **valkyr_griffon__light ([Griffon] Valkyr [F] by DatonDemand, Ayr, What's anAubin)**: F2U/F2E
@@ -349,6 +353,70 @@ All original spriters and creators retain credit for their respective works:
 - **hero_zephiel (Zephiel.png)**: Vanilla FE06
 
 ## Spells
+- **aircalibur ([Wind] Aircalibur FE7rip {Arch, Blazer})**: Arch, Blazer
+- **alondite_wave ([Other] Alondite Wave {lovemachine, Mikey Seregon, The_Big_Dededester})**: lovemachine, Mikey Seregon, The_Big_Dededester
 - **anima ([Fire] Arcfire {SkidMarc25, Alice})**: Animations ported from Pokémon Ranger series by SkidMarc25.
-- **breath ([Breath] Fire Breath - Heroes {Norikins})**: Norikins
-- **dark ([Dark] Apocalypse - FE8 {SHYUTERz}  1)**: SHYUTERz
+- **apocalypse ([Dark] Apocalypse {SHYUTERz})**: SHYUTERz
+- **aura ([Light] Aura {SHYUTERz})**: SHYUTERz
+- **aureola ([Light] Aureola Remake {SHYUTERz})**: SHYUTERz
+- **aurora ([Ice] Frostbite - Lite {Struedelmuffin, Alusq, 7743})**: Struedelmuffin, Alusq, 7743
+- **binding_blade ([Fire] Binding Blade Fire {SHYUTERz, IS})**: SHYUTERz, IS
+- **bolganone ([Fire] Bolganone - Heroes {Norikins})**: Norikins
+- **bolting ([Thunder] Super Thunderstorm {SHYUTERz})**: SHYUTERz
+- **breath ([Breath] Fire Breath {SHYUTERz, IS})**: SHYUTERz, IS
+- **dark ([Dark] Flux {SkidMarc25, Alice})**: Animations ported from Pokémon Ranger series by SkidMarc25.
+- **dark_breath ([Breath] Dark Breath {SHYUTERz})**: SHYUTERz
+- **divine_breath ([Breath] FE6 Divine Breath Remade {SHYUTERz, IS})**: SHYUTERz, IS
+- **eckesachs_wave ([Other] Eckesachs Wave {SHYUTERz, IS})**: SHYUTERz, IS
+- **eclipse ([Dark] Dark Energy Burst {SHYUTERz})**: SHYUTERz
+- **elfire ([Fire] Elfire {SkidMarc25, Alice})**: Animations ported from Pokémon Ranger series by SkidMarc25.
+- **elwind ([Wind] Razor - Arcwind-Lite {Arch})**: Arch
+- **ereshkigal ([Dark] FE 7 Ereshkigal {SHYUTERz})**: SHYUTERz
+- **exaccus_wave ([Other] Exaccus FE8 {Dolkar})**: Dolkar
+- **excalibur ([Wind] FE8 Excalibur {SHYUTERz})**: SHYUTERz
+- **fenrir ([Dark] Darkness Edge {Windsweep})**: Windsweep
+- **fimbulvetr ([Ice] Glacies {Golden Sun, Mikey_Seregon})**: Golden Sun, Mikey_Seregon
+- **fire ([Fire] Fire {SkidMarc25, Alice})**: Animations ported from Pokémon Ranger series by SkidMarc25.
+- **flux ([Dark] Flux {SkidMarc25, Alice})**: Animations ported from Pokémon Ranger series by SkidMarc25.
+- **forblaze ([Fire] Prominence - FE6 Forblaze {DerTheVaporeon})**: DerTheVaporeon
+- **forseti ([Wind] Forseti - SNES {MisakaMikoto})**: MisakaMikoto
+- **gespenst ([Dark] Gespenst {SHYUTERz})**: SHYUTERz
+- **giga_excalibur ([Wind] Giga Excalibur {SHYUTERz})**: SHYUTERz
+- **gleipnir ([Dark] Duskalibur {SHYUTERz})**: SHYUTERz
+- **gurgurant_wave ([Other] Gurgurant Wave {lovemachine, Mikey Seregon})**: lovemachine, Mikey Seregon
+- **hard_light_arrow ([Light] Hard Light Arrows {SkidMarc25, Jj09})**: SkidMarc25, Jj09
+- **hard_light_axe ([Light] Hard Light Axe {SkidMarc25, Jj09})**: SkidMarc25, Jj09
+- **hard_light_lance ([Light] Hard Light Lance {SkidMarc25, Jj09})**: SkidMarc25, Jj09
+- **hard_light_sword ([Light] Hard Light Sword {SkidMarc25, Jj09})**: SkidMarc25, Jj09
+- **holy ([Light] Final Fantasy 5 - Holy {Square Enix})**: Square Enix
+- **ice ([Ice] Blizzard - Heroes {Norikins})**: Norikins
+- **imhullu ([Dark] Imhullu - Heroes {Norikins})**: Norikins
+- **inferno ([Fire] Inferno {Teraspark})**: Teraspark
+- **ivaldi ([Light] Ivaldi (SHYUTERz))**: Animation by SHYUTERz
+- **javelin_rain ([Light] Javelin Rain {Scraiza})**: Scraiza
+- **judgement_cuts ([Other] Judgement Cuts {Seliost1})**: Seliost1
+- **light ([Light] Divine Sigil {SHYUTERz})**: SHYUTERz
+- **luce ([Light] Luce {SHYUTERz})**: SHYUTERz
+- **luna ([Dark] Dark Spikes {SHYUTERz})**: SHYUTERz
+- **meteor ([Fire] Meteor (Slower) {SHYUTERz, HIROTO, Fenreir, Jj09})**: SHYUTERz, HIROTO, Fenreir, Jj09
+- **mjolnir ([Thunder] Dark Thunder Plus {SHYUTERz})**: SHYUTERz
+- **naga ([Light] Naga {SHYUTERz})**: SHYUTERz
+- **naglfar ([Dark] Naglfar {SHYUTERz, IS})**: SHYUTERz, IS
+- **nightmare_axe ([Other] Nightmare Axe {Seliost1})**: Seliost1
+- **nosferatu ([Dark] Blood Tome {SHYUTERz})**: SHYUTERz
+- **parthia_fire ([Fire] Parthia {7743})**: 7743
+- **ragnarok ([Anima] Ragnarok v2 {Seal, Sacred War})**: Seal, Sacred War
+- **ragnell_wave ([Other] Ragnell Wave {lovemachine, Mikey Seregon, The_Big_Dededester})**: lovemachine, Mikey Seregon, The_Big_Dededester
+- **rapid_arrow ([Other] Rapid Fire Arrow {SHYUTERz})**: SHYUTERz
+- **ruin ([Dark] Ruin {Orihara_Saki})**: Orihara_Saki
+- **sagittae ([Light] Sagittae {HyperGammaSpaces})**: HyperGammaSpaces
+- **shaver ([Wind] Shaver {Blazer, BwdYeti})**: Blazer, BwdYeti
+- **starlight ([Light] Starlight {Blazer, Jubby})**: Blazer, Jubby
+- **swarm ([Dark] Swarm {Blazer, Jubby})**: Blazer, Jubby
+- **sword_wave ([Other] Sword Wave {lovemachine, Mikey Seregon})**: lovemachine, Mikey Seregon
+- **thani ([Light] Thani - DS Aura {Mikey Seregon})**: Mikey Seregon
+- **thoron ([Thunder] Thoron - Heroes {Norikins})**: Norikins
+- **thunder ([Thunder] Thunder - DS {Mikey Seregon})**: Mikey Seregon
+- **valaura ([Light] Valaura {SHYUTERz})**: SHYUTERz
+- **wind ([Wind] Wind {Arch})**: Arch
+- **worm ([Dark] Worm {Arch})**: Arch

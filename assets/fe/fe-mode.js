@@ -173,6 +173,10 @@
           skillData: h.skillData,
           portrait: hero?.portrait,
           spellType: h.spellType,
+          weaponType: h.weaponType,
+          weaponId: h.weaponId,
+          isEffective: !!h.isEffective,
+          isBrave: !!h.isBrave,
           onHit() {
             if (!h.dodged) {
               enemy.hp = Math.max(0, enemy.hp - h.dmg);
@@ -255,6 +259,8 @@
             damage: res.dmg,
             dodged: res.dodged,
             isBlocked: res.blocked,
+            weaponType: res.enemyType,
+            spellType: res.spellType,
             onHit() {
               unit.hp = Math.max(0, unit.hp - res.dmg);
               if (res.miracleTriggered) {

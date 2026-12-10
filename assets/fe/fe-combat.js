@@ -218,12 +218,34 @@
       lck: sb.lck || 0,
       def: sb.def || 0,
       res: sb.res || 0,
+      avo: sb.avo || 0,
       paragon: ids.has('paragon'),
       renewal: ids.has('renewal'),
       miracle: ids.has('miracle'),
       greatShield: ids.has('great_shield'),
       adept: ids.has('adept'),
     };
+  }
+
+  function computeHitRates(catalog, unit, enemy, weaponDef, matchup, passive) {
+    const tri = matchup.tri;
+    const sBonus = rankFromWexp(unit.wexp?.[weaponDef?.type] || 0) === 'S' ? 5 : 0;
+    const effSkl = (unit.stats.skl || 0) + (passive.skl || 0);
+    const effLck = (unit.stats.lck || 0) + (passive.lck || 0);
+    const effSpd = (unit.stats.spd || 0) + (passive.spd || 0);
+
+    const pAcc = (weaponDef?.hit || 85) + effSkl * 2 + Math.floor(effLck / 2) + (tri.hit || 0) + sBonus + (passive.hit || 0);
+    const eAvo = (enemy.stats.spd || 0) * 2 + (enemy.stats.lck || 0);
+    const pHit = Math.min(100, Math.max(25, Math.round(pAcc - eAvo)));
+
+    const eCls = catalog?.classes?.[enemy?.classId];
+    const eType = enemy?.weaponType || eCls?.weaponTypes?.[0] || 'axe';
+    const eDefaultWeapon = catalog?.items?.find((i) => i.kind === 'weapon' && i.type === eType && i.rank === (enemy.isBoss ? 'C' : 'E'));
+    const eAcc = (eDefaultWeapon?.hit || 78) + (enemy.stats.skl || 0) * 2 + Math.floor((enemy.stats.lck || 0) / 2) - (tri.hit || 0);
+    const pAvo = effSpd * 2 + effLck + (passive.avo || 0);
+    const eHit = Math.min(95, Math.max(15, Math.round(eAcc - pAvo)));
+
+    return { pHit, eHit, eDefaultWeapon, eType, sBonus };
   }
 
   const PROC_PRIORITY = ['lethality', 'aether', 'astra', 'dragon_fang', 'ignis', 'vengeance', 'sure_shot', 'luna', 'flare', 'sol', 'pierce'];
@@ -270,13 +292,12 @@
       baseDmg = enemy.isBoss ? Math.floor(baseDmg * 2.5) : enemy.hp;
     }
 
-    const hitRate = skillProc?.id === 'sure_shot'
-      ? 100
-      : Math.min(100, Math.max(55, (weaponDef.hit || 80) + effSkl * 2 + tri.hit + sBonus + passive.hit - (enemy.stats.spd || 0) * 2));
-    // Authentic FE 2RN (True Hit) roll; guaranteed hit on Sure Shot or 5x Streak
+    const rates = computeHitRates(catalog, unit, enemy, weaponDef, matchup, passive);
+    const hitRate = skillProc?.id === 'sure_shot' ? 100 : rates.pHit;
+    // Direct 1RN roll matching the exact displayed HIT percentage
     const guaranteedHit = skillProc?.id === 'sure_shot' || (streak > 0 && streak % 5 === 0) || hitRate >= 100;
-    const rn2 = ((Math.random() * 100) + (Math.random() * 100)) / 2;
-    const dodged = !guaranteedHit && (rn2 >= hitRate);
+    const roll = Math.random() * 100;
+    const dodged = !guaranteedHit && (roll >= hitRate);
     if (dodged) {
       return { dmg: 0, isCrit: false, dodged: true, hitRate, tri, magic: matchup.isMagicAtk };
     }
@@ -304,26 +325,27 @@
     const passive = computePassiveBonuses(catalog, unit, weaponDef);
     const tri = matchup.tri;
     const unitRank = rankFromWexp(unit.wexp?.[weaponDef.type] || 0);
-    const sBonus = unitRank === 'S' ? 5 : 0;
+    const rates = computeHitRates(catalog, unit, enemy, weaponDef, matchup, passive);
+    const sBonus = rates.sBonus;
     const effSkl = (unit.stats.skl || 0) + passive.skl;
 
     const defStat = (matchup.isPierceRes && matchup.isMagicAtk)
       ? 0
       : (matchup.isMagicAtk ? (enemy.stats.res || 0) : (enemy.stats.def || 0));
     const pDmg = Math.max(1, (unit.stats.atk || 0) + passive.atk + (weaponDef.mt || 0) * matchup.effMult + tri.dmg - defStat);
-    const pHit = Math.min(100, Math.max(55, (weaponDef.hit || 80) + effSkl * 2 + tri.hit + sBonus + passive.hit - (enemy.stats.spd || 0) * 2));
+    const pHit = rates.pHit;
     const pCrit = Math.min(85, Math.floor(effSkl / 2) + (weaponDef.crit || 0) + sBonus + passive.crit + Math.min(20, streak * 3));
 
     const eCls = catalog.classes?.[enemy.classId];
-    const eType = enemy?.weaponType || eCls?.weaponTypes?.[0] || 'axe';
+    const eType = rates.eType;
     const eMagic = isMagicType(eType) || enemy.classId?.includes('dragon') || enemy.classId?.includes('demon');
     const uDef = (unit.stats.def || 0) + passive.def;
     const uRes = (unit.stats.res || 0) + passive.res;
     const eDmg = Math.max(2, (enemy.stats.atk || 0) + 5 - tri.dmg - (eMagic ? uRes : uDef));
-    const eHit = Math.min(95, Math.max(25, 80 + (enemy.stats.skl || 0) * 2 - tri.hit - (((unit.stats.spd || 0) + passive.spd) * 2 + (unit.stats.lck || 0) + passive.lck)));
+    const eHit = rates.eHit;
     const eCrit = enemy.isBoss ? Math.max(5, Math.floor((enemy.stats.skl || 0) / 3)) : 0;
 
-    const eDefaultWeapon = catalog.items?.find((i) => i.kind === 'weapon' && i.type === eType && i.rank === (enemy.isBoss ? 'C' : 'E'));
+    const eDefaultWeapon = rates.eDefaultWeapon;
 
     return {
       pHit, pDmg, pCrit, pTri: tri.adv, pWeapon: weaponDef,
@@ -461,7 +483,11 @@
           dmg: calc.dmg,
           isCrit: calc.isCrit,
           dodged: !!calc.dodged,
-          spellType: calc.magic ? weaponDef.type : null,
+          spellType: weaponDef.spellVfx || (calc.magic ? (isMagicType(weaponDef.type) || weaponDef.type === 'breath' ? weaponDef.type : 'sword_wave') : null),
+          weaponType: weaponDef.type || 'sword',
+          weaponId: weaponDef.id || '',
+          isEffective: matchup.effMult > 1,
+          isBrave: !!matchup.isBrave,
           isSkill: i === 0 && !!skillProc,
           skillData: i === 0 ? skillProc : null,
         });
@@ -513,30 +539,33 @@
     executeUnsureTurn(catalog, state, unit, enemy) {
       state.combo = 0;
       const enemyCls = catalog.classes[enemy.classId];
-      const enemyType = enemy?.weaponType || enemyCls?.weaponTypes?.[0] || 'axe';
       const equipped = getEquippedWeapon(catalog, unit);
-      const unitWeapon = equipped ? equipped.def : null;
-      const unitType = unitWeapon ? unitWeapon.type : (getUnitCls(catalog, unit)?.weaponTypes?.[0] || 'sword');
-      const tri = getWeaponTriangleBonus(enemyType, unitType, null);
+      const unitWeapon = equipped ? equipped.def : { ...RUSTY_FALLBACK, type: getUnitCls(catalog, unit)?.weaponTypes?.[0] || 'sword' };
+      const matchup = computeWeaponMatchup(catalog, unit, enemy, unitWeapon);
       const passive = computePassiveBonuses(catalog, unit, unitWeapon);
+      const rates = computeHitRates(catalog, unit, enemy, unitWeapon, matchup, passive);
+      const enemyType = rates.eType;
+      const tri = matchup.tri;
 
       const uDef = (unit.stats.def || 0) + passive.def;
       const uRes = (unit.stats.res || 0) + passive.res;
-      const uSpd = (unit.stats.spd || 0) + passive.spd;
       const uLck = (unit.stats.lck || 0) + passive.lck;
 
       const blocked = passive.greatShield && Math.random() * 100 < uDef;
-      const dodgeChance = Math.min(70, Math.max(20, (uSpd * 2 + uLck) - ((enemy.stats.skl || 0) + 15 + tri.hit * 0.5)));
-      const dodged = !blocked && (Math.random() * 100 < dodgeChance);
+      const dodged = !blocked && (Math.random() * 100 >= rates.eHit);
 
       const magic = isMagicType(enemyType) || enemyCls?.id?.includes('dragon') || enemyCls?.id?.includes('demon');
-      const rawDmg = Math.max(2, (enemy.stats.atk || 0) + 5 + tri.dmg - (magic ? uRes : uDef));
+      const rawDmg = Math.max(2, (enemy.stats.atk || 0) + 5 - tri.dmg - (magic ? uRes : uDef));
       let dmg = (dodged || blocked) ? 0 : rawDmg;
       let miracleTriggered = false;
       if (dmg >= unit.hp && unit.hp > 1 && passive.miracle && (Math.random() * 100 < Math.max(12, uLck * 2))) {
         dmg = unit.hp - 1;
         miracleTriggered = true;
       }
+
+      const spellType = enemy.isEpicBoss
+        ? 'dark_breath'
+        : (rates.eDefaultWeapon?.spellVfx || (isMagicType(enemyType) ? enemyType : (enemyCls?.id?.includes('dragon') ? 'breath' : (enemyCls?.id?.includes('demon') ? 'dark' : null))));
 
       const uLvDiff = (enemy.lv || 1) - (unit.lv || 1);
       let trainingExp = uLvDiff <= -4 ? 3 : (uLvDiff >= 2 ? 5 : 4);
@@ -549,6 +578,7 @@
         dmg,
         trainingExp,
         enemyType,
+        spellType,
       };
     },
   };

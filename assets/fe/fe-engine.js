@@ -56,9 +56,15 @@
     enemyTickAcc: 0,
     idleClockMs: 0,
     playerFlashMs: 0,
+    playerFlashMaxMs: 280,
+    playerFlashKind: 'hit',
     enemyFlashMs: 0,
+    enemyFlashMaxMs: 280,
+    enemyFlashKind: 'hit',
     playerHurtMs: 0,
+    playerHurtMaxMs: 260,
     enemyHurtMs: 0,
+    enemyHurtMaxMs: 260,
     playerDodgeMs: 0,
     enemyDodgeMs: 0,
     playerKnockX: 0,
@@ -66,11 +72,14 @@
     hitStopMs: 0,
     shakeMs: 0,
     shakeMag: 0,
+    vignetteMs: 0,
     promoGlowMs: 0,
     levelUpVfxMs: 0,
     entranceAnim: null, // { type, elapsedMs, durMs, shockFired }
     enemyDefeatAnim: null, // { elapsedMs, durMs, lootLabel }
     shockwave: null, // { x, y, elapsedMs, durMs, color }
+    impactStar: null, // { x, y, color, isCrit, elapsedMs, durMs }
+    whooshVfx: null, // { x, y, dir, elapsedMs, durMs }
     spellVfx: null,
     slashVfx: null,
     lungeAnim: null, // { side, targetSide, elapsedMs, durMs, hitAtMs, act, maxDash }
@@ -173,6 +182,10 @@
     if (!classId || !weaponType) return classId;
     const cls = catalog?.classes?.[classId];
     if (cls?.weaponSprites?.[weaponType]) return `${classId}__${weaponType}`;
+    if (['anima', 'light', 'dark'].includes(weaponType) && cls?.weaponSprites) {
+      const magKey = ['anima', 'light', 'dark'].find((m) => cls.weaponSprites[m]);
+      if (magKey) return `${classId}__${magKey}`;
+    }
     return classId;
   }
 
@@ -188,7 +201,8 @@
     if (!cls) return Promise.resolve(null);
     if (metaCache.has(spriteKey)) return metaCache.get(spriteKey);
     const ws = (wt && cls.weaponSprites?.[wt]) ? cls.weaponSprites[wt] : cls;
-    const bundledMeta = window.FE_SPRITE_META?.[spriteKey] || (!wt ? window.FE_SPRITE_META?.[baseCid] : null);
+    const metaStem = ws.spriteMeta ? ws.spriteMeta.split('/').pop().replace(/\.json$/, '') : spriteKey;
+    const bundledMeta = window.FE_SPRITE_META?.[metaStem] || window.FE_SPRITE_META?.[spriteKey] || (!wt ? window.FE_SPRITE_META?.[baseCid] : null);
     const metaPromise = bundledMeta
       ? Promise.resolve(bundledMeta)
       : fetch(ws.spriteMeta).then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -704,8 +718,20 @@
 
   function checkHitFrameTrigger(side, animName, step, meta) {
     const act = state.currentAction;
-    if (!act || act.side !== side || act.hitFired) return;
+    if (!act || act.side !== side) return;
     const targetStep = animName === 'crit' ? meta.critHitStep : meta.hitStep;
+    if (act.dodged && !act.dodgeStarted) {
+      const preStep = Math.max(0, targetStep - 2);
+      if (step >= preStep) {
+        act.dodgeStarted = true;
+        resetAnim(act.targetSide, 'dodge');
+        if (!isReducedMotion()) {
+          if (act.targetSide === 'player') state.playerDodgeMs = 460;
+          else state.enemyDodgeMs = 460;
+        }
+      }
+    }
+    if (act.hitFired) return;
     if (step >= targetStep) {
       act.hitFired = true;
       fireActionImpact(act);
@@ -715,68 +741,114 @@
   function fireActionImpact(act) {
     const tx = act.targetSide === 'enemy' ? ENEMY_X : PLAYER_X;
     if (act.dodged) {
-      resetAnim(act.targetSide, 'dodge');
+      if (!act.dodgeStarted) {
+        act.dodgeStarted = true;
+        resetAnim(act.targetSide, 'dodge');
+        if (!isReducedMotion()) {
+          if (act.targetSide === 'player') state.playerDodgeMs = 460;
+          else state.enemyDodgeMs = 460;
+        }
+      }
       if (!isReducedMotion()) {
-        if (act.targetSide === 'player') state.playerDodgeMs = 380;
-        else state.enemyDodgeMs = 380;
-        spawnParticles(tx, GROUND_Y - 2, ['#e2e8f0', '#94a3b8'], 6, {
-          angleMin: -Math.PI, angleMax: 0, speedMin: 0.6, speedMax: 1.5, vyBias: -0.4, lifeMs: 260,
+        state.whooshVfx = {
+          x: tx,
+          y: GROUND_Y - 26,
+          dir: act.targetSide === 'player' ? 1 : -1,
+          elapsedMs: 0,
+          durMs: 280,
+        };
+        spawnParticles(tx, GROUND_Y - 2, ['#e2e8f0', '#93c5fd'], 8, {
+          angleMin: -Math.PI, angleMax: 0, speedMin: 0.7, speedMax: 1.8, vyBias: -0.5, lifeMs: 280,
         });
       }
       if (window.FEAudio) window.FEAudio.play('dodge');
-      addFloater(tx, 42, 'MISS!', '#93c5fd', 1.12);
+      addFloater(tx, 40, 'MISS!', '#7dd3fc', 1.24);
       if (typeof act.onHit === 'function') act.onHit();
       return;
     }
 
     if (act.isBlocked) {
       if (window.FEAudio) window.FEAudio.play('dodge');
-      addFloater(tx, 46, 'GUARD! 0', '#fde047', 1.05);
+      addFloater(tx, 46, 'GUARD! 0', '#fde047', 1.08);
       spawnParticles(tx, GROUND_Y - 22, ['#fde047', '#ffffff'], 8, { speedMin: 0.7, speedMax: 1.8 });
       if (typeof act.onHit === 'function') act.onHit();
       return;
     }
 
     const reduced = isReducedMotion();
-    state.hitStopMs = reduced ? 0 : (act.isCrit ? 95 : 55);
+    const flashDur = act.isCrit ? 360 : 280;
+    const hurtDur = reduced ? 0 : (act.isCrit ? 340 : 260);
+    const knock = reduced ? 0 : (act.isCrit ? 16 : 10);
+    state.hitStopMs = reduced ? 0 : (act.isCrit ? 110 : 65);
     if (act.targetSide === 'enemy') {
-      state.enemyFlashMs = 150;
-      state.enemyHurtMs = reduced ? 0 : 210;
-      state.enemyKnockX = reduced ? 0 : (act.isCrit ? -11 : -6);
+      state.enemyFlashMs = flashDur;
+      state.enemyFlashMaxMs = flashDur;
+      state.enemyFlashKind = act.isCrit ? 'crit' : 'hit';
+      state.enemyHurtMs = hurtDur;
+      state.enemyHurtMaxMs = hurtDur || 260;
+      state.enemyKnockX = -knock;
     } else {
-      state.playerFlashMs = 150;
-      state.playerHurtMs = reduced ? 0 : 210;
-      state.playerKnockX = reduced ? 0 : 6;
+      state.playerFlashMs = flashDur;
+      state.playerFlashMaxMs = flashDur;
+      state.playerFlashKind = act.isCrit ? 'crit' : 'hit';
+      state.playerHurtMs = hurtDur;
+      state.playerHurtMaxMs = hurtDur || 260;
+      state.playerKnockX = knock;
+      if (!reduced) state.vignetteMs = 260;
     }
 
-    // Mild, bounded canvas-only screen shake
+    // Mild, bounded canvas-only screen shake & impact rings/starburst
     if (!reduced) {
-      state.shakeMs = act.isCrit ? 200 : 120;
-      state.shakeMag = act.isCrit ? 3.5 : 2.0;
+      state.shakeMs = act.isCrit ? 240 : 150;
+      state.shakeMag = act.isCrit ? 4.2 : 2.5;
+      state.shockwave = {
+        x: tx,
+        y: GROUND_Y - 12,
+        elapsedMs: 0,
+        durMs: act.isCrit ? 320 : 240,
+        color: act.isCrit ? '#fde047' : (act.targetSide === 'enemy' ? '#93c5fd' : '#f87171'),
+      };
+      state.impactStar = {
+        x: tx,
+        y: GROUND_Y - 26,
+        isCrit: !!act.isCrit,
+        color: act.isCrit ? '#fde047' : (act.targetSide === 'enemy' ? '#ffffff' : '#fca5a5'),
+        elapsedMs: 0,
+        durMs: act.isCrit ? 220 : 160,
+      };
     }
 
-    if (act.spellType && catalog?.spells?.[act.spellType]) {
+    const hasSpell = !!(act.spellType && catalog?.spells?.[act.spellType]);
+    if (hasSpell) {
       ensureImg(catalog.spells[act.spellType].src);
-      state.spellVfx = { id: act.spellType, targetSide: act.targetSide, elapsedMs: 0, durMs: 400 };
-    } else {
+      state.spellVfx = { id: act.spellType, targetSide: act.targetSide, elapsedMs: 0, durMs: 500 };
+    }
+    const isPhysWep = ['sword', 'lance', 'axe', 'bow'].includes(act.weaponType);
+    if (!hasSpell || isPhysWep) {
       state.slashVfx = {
         x: tx,
         y: GROUND_Y - 26,
         side: act.side,
+        weaponType: act.weaponType || 'sword',
         isCrit: !!act.isCrit,
+        isEffective: !!act.isEffective,
+        isBrave: !!act.isBrave,
         elapsedMs: 0,
-        durMs: 260,
+        durMs: act.isCrit ? 300 : 260,
       };
     }
 
-    // Impact sparks
+    // Directional impact sparks away from attacker
+    const awayCenter = act.targetSide === 'enemy' ? Math.PI : 0;
     const sparkColors = act.isCrit
       ? ['#fde047', '#ffffff', '#f97316']
       : (act.targetSide === 'enemy' ? ['#ffffff', '#93c5fd', '#fde047'] : ['#fca5a5', '#ef4444', '#ffffff']);
-    spawnParticles(tx, GROUND_Y - 24, sparkColors, act.isCrit ? 16 : 10, {
-      speedMin: 0.9,
-      speedMax: act.isCrit ? 3.2 : 2.2,
-      vyBias: -0.7,
+    spawnParticles(tx, GROUND_Y - 24, sparkColors, act.isCrit ? 18 : 12, {
+      angleMin: awayCenter - 1.15,
+      angleMax: awayCenter + 1.15,
+      speedMin: 1.1,
+      speedMax: act.isCrit ? 3.6 : 2.6,
+      vyBias: -0.65,
       lifeMs: act.isCrit ? 440 : 320,
     });
 
@@ -788,7 +860,7 @@
 
     const label = act.isCrit ? `CRIT -${act.damage}!` : `-${act.damage}`;
     const color = act.isCrit ? '#fde047' : (act.targetSide === 'enemy' ? '#ffffff' : '#fca5a5');
-    addFloater(tx, 44, label, color, act.isCrit ? 1.32 : 1.05);
+    addFloater(tx, 44, label, color, act.isCrit ? 1.32 : 1.08);
 
     if (typeof act.onHit === 'function') act.onHit();
   }
@@ -809,6 +881,9 @@
     if (state.currentAction || !state.activeQueue.length) return;
     const next = state.activeQueue.shift();
     state.currentAction = next;
+    if (next.spellType && catalog?.spells?.[next.spellType]) {
+      ensureImg(catalog.spells[next.spellType].src);
+    }
     if (window.FEAudio && !next.dodged) {
       if (next.isSkill) window.FEAudio.play('skill');
       else if (next.spellType) window.FEAudio.play('magic');
@@ -918,11 +993,30 @@
     return { x: (1 - easeOut) * -52, y: bob, clipGround: false, alpha: Math.min(1, p * 3) };
   }
 
+  let tintCanvas = null;
+  let tintCtx = null;
+  function getTintContext(w, h) {
+    if (typeof document === 'undefined') return null;
+    if (!tintCanvas) {
+      tintCanvas = document.createElement('canvas');
+      tintCtx = tintCanvas.getContext('2d');
+    }
+    const cw = Math.max(16, Math.ceil(w));
+    const ch = Math.max(16, Math.ceil(h));
+    if (tintCanvas.width < cw) tintCanvas.width = cw;
+    if (tintCanvas.height < ch) tintCanvas.height = ch;
+    return tintCtx;
+  }
+
   function drawUnit(side) {
     const classId = side === 'player' ? state.playerClassId : state.enemyClassId;
     const baseX = side === 'player' ? PLAYER_X : ENEMY_X;
     const baseY = GROUND_Y;
     const flashMs = side === 'player' ? state.playerFlashMs : state.enemyFlashMs;
+    const flashMax = side === 'player' ? (state.playerFlashMaxMs || 280) : (state.enemyFlashMaxMs || 280);
+    const flashKind = side === 'player' ? state.playerFlashKind : state.enemyFlashKind;
+    const hurtMs = side === 'player' ? state.playerHurtMs : state.enemyHurtMs;
+    const hurtMax = side === 'player' ? (state.playerHurtMaxMs || 260) : (state.enemyHurtMaxMs || 260);
     const knockX = side === 'player' ? state.playerKnockX : state.enemyKnockX;
     const lunge = computeLungeOffset(side);
     const ent = computeEntranceOffset(side);
@@ -939,13 +1033,34 @@
     }
 
     const dodgeMs = side === 'player' ? state.playerDodgeMs : state.enemyDodgeMs;
-    const dodgeProg = dodgeMs > 0 ? Math.sin((1 - dodgeMs / 380) * Math.PI) : 0;
+    const dodgeProg = dodgeMs > 0 ? Math.sin((1 - dodgeMs / 460) * Math.PI) : 0;
     const dodgeDir = side === 'player' ? 1 : -1;
-    const dodgeX = dodgeProg * dodgeDir * 14;
-    const dodgeY = -dodgeProg * 4;
+    const dodgeX = dodgeProg * dodgeDir * 22;
+    const dodgeY = -dodgeProg * 6;
 
-    const totalX = baseX + lunge.x + knockX + ent.x + idleMo.x + dodgeX;
-    const totalY = baseY + lunge.y + ent.y + idleMo.y + defeatY + dodgeY;
+    const reduced = isReducedMotion();
+    let hurtX = 0, hurtY = 0, hurtSx = 1, hurtSy = 1;
+    if (hurtMs > 0 && !reduced) {
+      const decay = Math.min(1, hurtMs / Math.max(1, hurtMax));
+      const mag = hurtMax > 280 ? 4.5 : 3.0;
+      hurtX = Math.sin(hurtMs * 0.16) * mag * decay;
+      hurtY = Math.cos(hurtMs * 0.23) * 1.2 * decay;
+      if (hurtMs > hurtMax - 130) {
+        hurtSx = 0.9;
+        hurtSy = 1.07;
+      }
+    }
+
+    let flashColor = null;
+    let flashAlpha = 0;
+    if (flashMs > 0) {
+      const beat = Math.floor(Math.max(0, flashMax - flashMs) / 55);
+      flashColor = beat % 2 === 0 ? '#ffffff' : (flashKind === 'crit' ? '#fde047' : '#ef4444');
+      flashAlpha = beat % 2 === 0 ? 0.92 : 0.65;
+    }
+
+    const totalX = baseX + lunge.x + knockX + hurtX + ent.x + idleMo.x + dodgeX;
+    const totalY = baseY + lunge.y + hurtY + ent.y + idleMo.y + defeatY + dodgeY;
 
     const wType = side === 'player' ? state.playerWeaponType : state.enemyWeaponType;
     const bundle = getSpriteBundle(classId, wType);
@@ -960,10 +1075,7 @@
       const scale = contentH > 88 ? 88 / contentH : 1;
 
       let offsetX = 0, offsetY = 0;
-      if (animName === 'dodge' && bundle.meta.syntheticDodge) {
-        offsetX += side === 'player' ? 12 : -12;
-        offsetY -= 3;
-      } else if (animName === 'crit' && bundle.meta.syntheticCrit) {
+      if (animName === 'crit' && bundle.meta.syntheticCrit) {
         offsetY -= Math.sin((step / Math.max(1, seq.length)) * Math.PI) * 8;
       }
 
@@ -976,13 +1088,19 @@
           ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
           ctx.restore();
         }
-        if (dodgeProg > 0.15) {
-          ctx.save();
-          ctx.globalAlpha = 0.34 * dodgeProg;
-          ctx.translate(Math.round(totalX - dodgeDir * 7), Math.round(totalY));
-          ctx.scale(side === 'enemy' ? -scale : scale, scale);
-          ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
-          ctx.restore();
+        if (dodgeProg > 0.12) {
+          const ghosts = [
+            { dx: -dodgeDir * 8, dy: dodgeY * 0.5, a: 0.42 * dodgeProg },
+            { dx: -dodgeDir * 16, dy: dodgeY * 0.2, a: 0.22 * dodgeProg },
+          ];
+          for (const gh of ghosts) {
+            ctx.save();
+            ctx.globalAlpha = gh.a;
+            ctx.translate(Math.round(totalX + gh.dx), Math.round(baseY + gh.dy));
+            ctx.scale(side === 'enemy' ? -scale : scale, scale);
+            ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+            ctx.restore();
+          }
         }
       }
 
@@ -994,9 +1112,25 @@
       }
       ctx.globalAlpha = Math.min(ent.alpha, defeatAlpha);
       ctx.translate(Math.round(totalX + offsetX), Math.round(totalY + offsetY));
-      ctx.scale((side === 'enemy' ? -scale : scale) * idleMo.sx, scale * idleMo.sy);
-      if (flashMs > 0) ctx.filter = 'brightness(2.8) contrast(1.2)';
+      ctx.scale((side === 'enemy' ? -scale : scale) * idleMo.sx * hurtSx, scale * idleMo.sy * hurtSy);
       ctx.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+      if (flashColor && flashAlpha > 0) {
+        const tc = getTintContext(fw, fh);
+        if (tc) {
+          tc.clearRect(0, 0, fw, fh);
+          tc.globalCompositeOperation = 'source-over';
+          tc.imageSmoothingEnabled = false;
+          tc.drawImage(bundle.img, frameIdx * fw, 0, fw, fh, 0, 0, fw, fh);
+          tc.globalCompositeOperation = 'source-in';
+          tc.fillStyle = flashColor;
+          tc.fillRect(0, 0, fw, fh);
+          tc.globalCompositeOperation = 'source-over';
+          ctx.save();
+          ctx.globalAlpha = flashAlpha * Math.min(ent.alpha, defeatAlpha);
+          ctx.drawImage(tintCanvas, 0, 0, fw, fh, -anchorX, -anchorY, fw, fh);
+          ctx.restore();
+        }
+      }
       ctx.restore();
       return;
     }
@@ -1015,13 +1149,19 @@
           ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
           ctx.restore();
         }
-        if (dodgeProg > 0.15) {
-          ctx.save();
-          ctx.globalAlpha = 0.34 * dodgeProg;
-          ctx.translate(Math.round(totalX - dodgeDir * 7), Math.round(totalY));
-          ctx.scale(side === 'enemy' ? -scale : scale, scale);
-          ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
-          ctx.restore();
+        if (dodgeProg > 0.12) {
+          const ghosts = [
+            { dx: -dodgeDir * 8, dy: dodgeY * 0.5, a: 0.42 * dodgeProg },
+            { dx: -dodgeDir * 16, dy: dodgeY * 0.2, a: 0.22 * dodgeProg },
+          ];
+          for (const gh of ghosts) {
+            ctx.save();
+            ctx.globalAlpha = gh.a;
+            ctx.translate(Math.round(totalX + gh.dx), Math.round(baseY + gh.dy));
+            ctx.scale(side === 'enemy' ? -scale : scale, scale);
+            ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
+            ctx.restore();
+          }
         }
         ctx.save();
         if (ent.clipGround) {
@@ -1031,9 +1171,27 @@
         }
         ctx.globalAlpha = Math.min(ent.alpha, defeatAlpha);
         ctx.translate(Math.round(totalX), Math.round(totalY));
-        ctx.scale((side === 'enemy' ? -scale : scale) * idleMo.sx, scale * idleMo.sy);
-        if (flashMs > 0) ctx.filter = 'brightness(2.8)';
+        ctx.scale((side === 'enemy' ? -scale : scale) * idleMo.sx * hurtSx, scale * idleMo.sy * hurtSy);
         ctx.drawImage(repoBundle.canvas, -repoBundle.anchorX, -repoBundle.anchorY);
+        if (flashColor && flashAlpha > 0) {
+          const rw = repoBundle.canvas.width;
+          const rh = repoBundle.canvas.height;
+          const tc = getTintContext(rw, rh);
+          if (tc) {
+            tc.clearRect(0, 0, rw, rh);
+            tc.globalCompositeOperation = 'source-over';
+            tc.imageSmoothingEnabled = false;
+            tc.drawImage(repoBundle.canvas, 0, 0);
+            tc.globalCompositeOperation = 'source-in';
+            tc.fillStyle = flashColor;
+            tc.fillRect(0, 0, rw, rh);
+            tc.globalCompositeOperation = 'source-over';
+            ctx.save();
+            ctx.globalAlpha = flashAlpha * Math.min(ent.alpha, defeatAlpha);
+            ctx.drawImage(tintCanvas, 0, 0, rw, rh, -repoBundle.anchorX, -repoBundle.anchorY, rw, rh);
+            ctx.restore();
+          }
+        }
         ctx.restore();
       }
     }
@@ -1162,6 +1320,7 @@
       }
       if (state.playerDodgeMs > 0) state.playerDodgeMs = Math.max(0, state.playerDodgeMs - dtMs);
       if (state.enemyDodgeMs > 0) state.enemyDodgeMs = Math.max(0, state.enemyDodgeMs - dtMs);
+      if (state.vignetteMs > 0) state.vignetteMs = Math.max(0, state.vignetteMs - dtMs);
 
       if (state.entranceAnim) {
         const ea = state.entranceAnim;
@@ -1308,28 +1467,148 @@
         if (state.spellVfx.elapsedMs >= state.spellVfx.durMs) state.spellVfx = null;
       }
 
-      // Melee Slash Arc VFX
+      // Weapon-Specific Physical Impact VFX
       if (state.slashVfx) {
         const sv = state.slashVfx;
         sv.elapsedMs += dtMs;
         const prog = Math.min(1, sv.elapsedMs / sv.durMs);
+        const wType = sv.weaponType || 'sword';
+        const priCol = sv.isCrit ? '#fde047' : (sv.side === 'enemy' ? '#f87171' : (wType === 'axe' ? '#fb923c' : (wType === 'bow' ? '#4ade80' : '#93c5fd')));
         ctx.save();
         ctx.globalAlpha = Math.max(0, 1 - prog);
         ctx.translate(sv.x, sv.y);
         if (sv.side === 'player') ctx.scale(-1, 1);
-        ctx.strokeStyle = sv.isCrit ? '#fde047' : (sv.side === 'enemy' ? '#f87171' : '#93c5fd');
-        ctx.lineWidth = sv.isCrit ? 4 : 3;
-        ctx.beginPath();
-        ctx.arc(0, 0, 18 + prog * 11, -Math.PI * 0.45, Math.PI * 0.4);
-        ctx.stroke();
-        ctx.strokeStyle = '#ffffff';
-        ctx.lineWidth = 1.5;
-        ctx.beginPath();
-        ctx.moveTo(-14, -14);
-        ctx.lineTo(14 * prog + 6, 14 * prog + 6);
-        ctx.stroke();
+
+        if (sv.isEffective) {
+          ctx.strokeStyle = '#fde047';
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.arc(0, 0, 22 + prog * 14, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        if (wType === 'lance') {
+          const tip = -28 + prog * 44;
+          ctx.strokeStyle = priCol;
+          ctx.lineWidth = sv.isCrit ? 4 : 3;
+          ctx.beginPath();
+          ctx.moveTo(tip - 24, 0);
+          ctx.lineTo(tip + 8, 0);
+          ctx.stroke();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(tip - 16, 0);
+          ctx.lineTo(tip + 10, 0);
+          ctx.stroke();
+          ctx.strokeStyle = priCol;
+          ctx.lineWidth = 1.4;
+          ctx.beginPath();
+          ctx.ellipse(2, 0, 4 + prog * 9, 10 + prog * 14, 0, 0, Math.PI * 2);
+          ctx.stroke();
+        } else if (wType === 'axe') {
+          ctx.strokeStyle = priCol;
+          ctx.lineWidth = sv.isCrit ? 5.5 : 4.2;
+          ctx.beginPath();
+          ctx.arc(-4, -2, 20 + prog * 10, -Math.PI * 0.72, Math.PI * 0.35);
+          ctx.stroke();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.arc(-4, -2, 18 + prog * 9, -Math.PI * 0.55, Math.PI * 0.25);
+          ctx.stroke();
+          // Ground cleave dust wave
+          ctx.strokeStyle = '#fed7aa';
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.ellipse(2, 22, 8 + prog * 18, 3 + prog * 4, 0, 0, Math.PI * 2);
+          ctx.stroke();
+        } else if (wType === 'bow') {
+          const ax = -26 + prog * 28;
+          const ay = -16 + prog * 16;
+          ctx.strokeStyle = priCol;
+          ctx.lineWidth = 2.4;
+          ctx.beginPath();
+          ctx.moveTo(ax - 12, ay - 7);
+          ctx.lineTo(ax + 4, ay + 2);
+          ctx.stroke();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 1.5;
+          const r = 8 + prog * 10;
+          ctx.beginPath();
+          ctx.moveTo(-r, 0); ctx.lineTo(r, 0);
+          ctx.moveTo(0, -r); ctx.lineTo(0, r);
+          ctx.stroke();
+        } else {
+          // Sword crescent + cross on Crit/Brave
+          ctx.strokeStyle = priCol;
+          ctx.lineWidth = sv.isCrit ? 4.2 : 3.2;
+          ctx.beginPath();
+          ctx.arc(0, 0, 18 + prog * 11, -Math.PI * 0.45, Math.PI * 0.4);
+          ctx.stroke();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(-14, -14);
+          ctx.lineTo(14 * prog + 6, 14 * prog + 6);
+          if (sv.isCrit || sv.isBrave) {
+            ctx.moveTo(14, -14);
+            ctx.lineTo(-14 * prog - 6, 14 * prog + 6);
+          }
+          ctx.stroke();
+        }
         ctx.restore();
         if (sv.elapsedMs >= sv.durMs) state.slashVfx = null;
+      }
+
+      // Impact Starburst
+      if (state.impactStar) {
+        const st = state.impactStar;
+        st.elapsedMs += dtMs;
+        const p = Math.min(1, st.elapsedMs / st.durMs);
+        const rays = st.isCrit ? 8 : 6;
+        const maxR = (st.isCrit ? 22 : 15) * Math.sin(p * Math.PI * 0.85 + 0.25);
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, 1 - p);
+        ctx.translate(st.x, st.y);
+        ctx.strokeStyle = st.color;
+        ctx.lineWidth = st.isCrit ? 2.2 : 1.6;
+        for (let i = 0; i < rays; i++) {
+          const ang = (Math.PI * 2 * i) / rays + p * 0.4;
+          ctx.beginPath();
+          ctx.moveTo(Math.cos(ang) * 3, Math.sin(ang) * 3);
+          ctx.lineTo(Math.cos(ang) * maxR, Math.sin(ang) * maxR);
+          ctx.stroke();
+        }
+        ctx.fillStyle = '#ffffff';
+        ctx.beginPath();
+        ctx.arc(0, 0, Math.max(1.5, (st.isCrit ? 6 : 4) * (1 - p)), 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+        if (st.elapsedMs >= st.durMs) state.impactStar = null;
+      }
+
+      // Dodge Wind Whoosh Arc
+      if (state.whooshVfx) {
+        const wh = state.whooshVfx;
+        wh.elapsedMs += dtMs;
+        const p = Math.min(1, wh.elapsedMs / wh.durMs);
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, (1 - p) * 0.85);
+        ctx.translate(wh.x, wh.y);
+        ctx.scale(wh.dir, 1);
+        ctx.strokeStyle = '#bae6fd';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(4, 0, 14 + p * 12, -Math.PI * 0.45, Math.PI * 0.45);
+        ctx.stroke();
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.arc(-2, -3, 10 + p * 10, -Math.PI * 0.35, Math.PI * 0.35);
+        ctx.stroke();
+        ctx.restore();
+        if (wh.elapsedMs >= wh.durMs) state.whooshVfx = null;
       }
 
       // Impact & Dust Particles
@@ -1387,6 +1666,16 @@
       }
 
       ctx.restore();
+
+      // Player hit red edge vignette (outside screen-shake transform)
+      if (state.vignetteMs > 0 && !isReducedMotion()) {
+        const va = Math.min(0.42, (state.vignetteMs / 260) * 0.42);
+        const vg = ctx.createRadialGradient(NATIVE_W / 2, NATIVE_H / 2, 50, NATIVE_W / 2, NATIVE_H / 2, NATIVE_W * 0.65);
+        vg.addColorStop(0, 'rgba(239, 68, 68, 0)');
+        vg.addColorStop(1, `rgba(239, 68, 68, ${va.toFixed(3)})`);
+        ctx.fillStyle = vg;
+        ctx.fillRect(0, 0, NATIVE_W, NATIVE_H);
+      }
     }
 
     renderIdlePreviews(state.idleClockMs);
@@ -1461,6 +1750,11 @@
         canvas.height = NATIVE_H;
         ctx = canvas.getContext('2d');
         ctx.imageSmoothingEnabled = false;
+      }
+      if (catalog?.spells) {
+        for (const k of ['anima', 'light', 'dark', 'breath', 'aura', 'aurora', 'sword_wave']) {
+          if (catalog.spells[k]?.src) ensureImg(catalog.spells[k].src);
+        }
       }
       if (!rafId) {
         lastTs = 0;
@@ -1537,6 +1831,11 @@
         state.currentAction = null;
         resetAnim('player', 'idle');
         resetAnim('enemy', 'idle');
+      }
+      for (const a of actions || []) {
+        if (a?.spellType && catalog?.spells?.[a.spellType]?.src) {
+          ensureImg(catalog.spells[a.spellType].src);
+        }
       }
       state.activeQueue.push(...actions);
       startNextQueuedAction();
