@@ -578,6 +578,33 @@
     .card.flipped .question-text,
     .card.flipped #qImgWrap { display: none !important; }
 
+    /* ── Instant flip (No 3D Animation) mode ── */
+    body.no-anim .card,
+    body.no-anim .card .card-face {
+      transition: none !important;
+      transform: none !important;
+      backface-visibility: visible !important;
+    }
+    body.no-anim .card .card-face-front { display: flex !important; }
+    body.no-anim .card .card-face-back { display: none !important; }
+    body.no-anim .card.flipped { transform: none !important; }
+    body.no-anim .card.flipped .card-face-front { display: none !important; }
+    body.no-anim .card.flipped .card-face-back { display: flex !important; transform: none !important; }
+
+    .btn-flip-anim-toggle {
+      display: inline-flex; align-items: center; gap: 4px;
+      height: 34px; padding: 0 10px; border-radius: 8px;
+      background: var(--bg); border: 1px solid var(--border);
+      color: var(--ink-soft); cursor: pointer; font-family: inherit;
+      font-size: 12px; font-weight: 600; white-space: nowrap; flex-shrink: 0;
+      transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease), transform 0.12s var(--ease);
+    }
+    .btn-flip-anim-toggle:hover { background: var(--card); border-color: var(--border-dark); color: var(--ink); }
+    .btn-flip-anim-toggle:active { transform: scale(0.97); }
+    .btn-flip-anim-toggle.is-instant {
+      background: var(--accent); color: #fff; border-color: var(--accent);
+    }
+
     .card-eyebrow {
       display: flex; align-items: center; justify-content: space-between;
       margin-bottom: 12px; flex-shrink: 0;
@@ -1775,6 +1802,7 @@
       
       <div class="topbar-right">
         <button type="button" class="fe-topbar-toggle" id="feTopbarToggleBtn" onclick="window.FEGameMode && window.FEGameMode.toggle()" title="เปิด/ปิดโหมดเกม Fire Emblem">⚔️ FE ON</button>
+        <button type="button" class="btn-flip-anim-toggle" id="btnToggleFlipAnim" onclick="toggleFlipAnimation()" title="สลับเอฟเฟกต์พลิกการ์ด (3D / ทันที)" aria-pressed="false">🔄 3D พลิก</button>
         <button class="icon-btn" id="btnOpenCardNav" onclick="openCardNavigatorModal()" title="ค้นหาและเลือกข้อ">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         </button>
@@ -3731,6 +3759,7 @@ window.google.script.run = (function() {
 
   const LS_KEY = 'fc_session_token_ple';
   const LS_TRACK = 'fc_current_track';
+  const LS_FLIP_NO_ANIM = 'pharmacu_fc_no_anim_v1';
 
   // ─── 1-to-1 TOPIC-MATCHED EMOJIS (ตรงกับ 16 กลุ่มโรคคลินิก และ 12 หมวดผลิตภัณฑ์) ───
   const CLINIC_EMOJIS = [
@@ -4889,6 +4918,29 @@ window.google.script.run = (function() {
       }
     }
   }
+
+  function applyFlipAnimPreference(isNoAnim) {
+    const enabledNoAnim = Boolean(isNoAnim);
+    document.body.classList.toggle('no-anim', enabledNoAnim);
+    const btn = document.getElementById('btnToggleFlipAnim');
+    if (btn) {
+      btn.classList.toggle('is-instant', enabledNoAnim);
+      btn.setAttribute('aria-pressed', enabledNoAnim ? 'true' : 'false');
+      btn.textContent = enabledNoAnim ? '⚡ พลิกทันที' : '🔄 3D พลิก';
+      btn.title = enabledNoAnim
+        ? 'โหมดพลิกทันที (ไม่มีแอนิเมชัน 3D) — คลิกเพื่อเปิด 3D พลิก'
+        : 'โหมด 3D พลิก — คลิกเพื่อเปลี่ยนเป็นพลิกทันที';
+    }
+  }
+
+  function toggleFlipAnimation() {
+    const nextNoAnim = !document.body.classList.contains('no-anim');
+    try { localStorage.setItem(LS_FLIP_NO_ANIM, nextNoAnim ? '1' : '0'); } catch (_) {}
+    applyFlipAnimPreference(nextNoAnim);
+    showToast(nextNoAnim ? '⚡ เปลี่ยนเป็นพลิกการ์ดทันที (ปิดแอนิเมชัน 3D)' : '🔄 เปิดแอนิเมชัน 3D พลิกการ์ดแล้ว');
+  }
+
+  try { applyFlipAnimPreference(localStorage.getItem(LS_FLIP_NO_ANIM) === '1'); } catch (_) {}
 
   function flipCard() {
     if (isReviewFinished || (studyMethod === 'smart' && smartQueue.length === 0)) return;
