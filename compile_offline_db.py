@@ -202,12 +202,17 @@ SAP_TAB_NAMES = [
     and t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES
 ]
 
-CC2_EXPLICIT_TABS = ["CC2"]
+CC2_EXPLICIT_TABS = [
+    "1. ฉลากช่วย",
+    "2. ขนาดยาเด็กและผู้ใหญ่",
+    "3. อายุขั้นต่ำและข้อจำกัดในเด็ก",
+    "4. ยาห้ามใช้ในหญิงตั้งครรภ์",
+]
 
-CC2_TAB_NAMES = [
+CC2_TAB_NAMES = [t for t in CC2_EXPLICIT_TABS if t in existing_titles] + [
     t for t in existing_titles
-    if (t in CC2_EXPLICIT_TABS or t.upper().startswith('CC2') or 'OSPE' in t.upper())
-    and t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES and t not in SAP_TAB_NAMES
+    if (t.upper().startswith('CC2') or 'OSPE' in t.upper())
+    and t not in CC2_EXPLICIT_TABS and t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES and t not in SAP_TAB_NAMES
 ]
 
 OTHER_DATA_TABS = [
