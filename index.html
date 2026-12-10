@@ -50,6 +50,11 @@
       --sap-border: #FDE68A;
       --sap-pill: #B45309;
 
+      --cc2: #0D9488;
+      --cc2-soft: #CCFBF1;
+      --cc2-border: #99F6E4;
+      --cc2-pill: #0F766E;
+
       --all-track: #1C2320;
       --all-soft: #EFECE4;
       --all-border: #D0CCC2;
@@ -261,7 +266,7 @@
 
     /* ══ TRACK SWITCHER TABS ══ */
     .track-tabs-bar {
-      display: grid; grid-template-columns: repeat(4, 1fr);
+      display: grid; grid-template-columns: repeat(5, 1fr);
       background: var(--bg); border: 1px solid var(--border);
       border-radius: 12px; padding: 4px; gap: 4px; margin-bottom: 16px;
     }
@@ -272,6 +277,10 @@
       transition: color 0.15s var(--ease), background-color 0.15s var(--ease), border-color 0.15s var(--ease), box-shadow 0.15s var(--ease);
       display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap;
     }
+    @media (max-width: 520px) {
+      .track-tabs-bar { padding: 3px; gap: 3px; }
+      .track-tab-btn { font-size: 11.5px; padding: 7px 3px; gap: 3px; }
+    }
     .track-tab-btn:hover { color: var(--ink); background: rgba(28, 35, 32, 0.04); }
     .track-tab-btn.active {
       background: var(--card); color: var(--ink); border-color: var(--border);
@@ -280,6 +289,7 @@
     .track-tab-btn.clinic.active { color: var(--clinic-pill); }
     .track-tab-btn.product.active { color: var(--product-pill); }
     .track-tab-btn.sap.active { color: var(--sap-pill); }
+    .track-tab-btn.cc2.active { color: var(--cc2-pill); }
 
     /* ══ STUDY METHOD SWITCHER ══ */
     .study-mode-segmented {
@@ -470,6 +480,7 @@
     }
     .progress-fill.product-fill { background: var(--product); }
     .progress-fill.sap-fill { background: var(--sap); }
+    .progress-fill.cc2-fill { background: var(--cc2); }
     .progress-fill.smart-fill { background: var(--accent); }
     .progress-count {
       font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600;
@@ -616,6 +627,7 @@
     .tag.clinic-tag { color: var(--clinic-pill); background: var(--clinic-soft); border: 1px solid var(--clinic-border); }
     .tag.product-tag { color: var(--product-pill); background: var(--product-soft); border: 1px solid var(--product-border); }
     .tag.sap-tag { color: var(--sap-pill); background: var(--sap-soft); border: 1px solid var(--sap-border); }
+    .tag.cc2-tag { color: var(--cc2-pill); background: var(--cc2-soft); border: 1px solid var(--cc2-border); }
     .tag.smart-tag { color: #1D4ED8; background: var(--smart-soft); border: 1px solid var(--smart-border); }
 
     .card-status-dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--card); flex-shrink: 0; }
@@ -917,6 +929,7 @@
     .random-section-header.clinic { border-color: var(--clinic-border); background: var(--clinic-soft); color: var(--clinic); }
     .random-section-header.product { border-color: var(--product-border); background: var(--product-soft); color: var(--product); }
     .random-section-header.sap { border-color: var(--sap-border); background: var(--sap-soft); color: var(--sap); }
+    .random-section-header.cc2 { border-color: var(--cc2-border); background: var(--cc2-soft); color: var(--cc2); }
 
     .random-tree-node { border: 1px solid var(--border); border-radius: 11px; margin-bottom: 6px; overflow: hidden; background: var(--card); }
     .random-tree-head {
@@ -1019,12 +1032,14 @@
     .deck-card.clinic-card:hover { border-color: var(--clinic); }
     .deck-card.product-card:hover { border-color: var(--product); }
     .deck-card.sap-card:hover { border-color: var(--sap); }
+    .deck-card.cc2-card:hover { border-color: var(--cc2); }
 
     .deck-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
     .deck-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
     .deck-dot.clinic { background: var(--clinic); }
     .deck-dot.product { background: var(--product); }
     .deck-dot.sap { background: var(--sap); }
+    .deck-dot.cc2 { background: var(--cc2); }
     
     .deck-pct-badge {
       font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; font-size: 11.5px; font-weight: 500;
@@ -1039,6 +1054,7 @@
     .deck-bar-fill.clinic-fill { background: var(--clinic); }
     .deck-bar-fill.product-fill { background: var(--product); }
     .deck-bar-fill.sap-fill { background: var(--sap); }
+    .deck-bar-fill.cc2-fill { background: var(--cc2); }
 
     .lobby-quick-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(136px, 1fr)); gap: 8px; margin-bottom: 20px; }
     @media (max-width: 640px) {
@@ -1704,6 +1720,9 @@
       <button class="track-tab-btn sap" id="btnTrackSAP" onclick="switchTrack('sap')">
         SAP
       </button>
+      <button class="track-tab-btn cc2" id="btnTrackCC2" onclick="switchTrack('cc2')">
+        CC2
+      </button>
       <button class="track-tab-btn all" id="btnTrackAll" onclick="switchTrack('all')">
         ทั้งหมด
       </button>
@@ -2105,11 +2124,12 @@
       </div>
       
       <div class="guide-card">
-        <h4>โครงสร้างเนื้อหา 3 สายวิชา</h4>
+        <h4>โครงสร้างเนื้อหา 4 สายวิชา</h4>
         <ul>
           <li><b style="color:var(--clinic);">Clinic (PLE-CC):</b> เภสัชกรรมคลินิก 16 กลุ่มโรค</li>
           <li><b style="color:var(--product);">Product (PLE-Product):</b> เภสัชอุตสาหกรรมและผลิตภัณฑ์ 12 หมวด</li>
           <li><b style="color:var(--sap);">SAP:</b> เภสัชศาสตร์สังคม กฎหมาย และการบริหาร</li>
+          <li><b style="color:var(--cc2);">CC2:</b> ทักษะปฏิบัติการวิชาชีพและฉลากช่วย (PLE-CC2 / OSPE)</li>
         </ul>
       </div>
 
@@ -2619,6 +2639,7 @@
               <option value="Clinic">Clinic (16 หมวด)</option>
               <option value="Product">Product (12 หมวด)</option>
               <option value="SAP">SAP</option>
+              <option value="CC2">CC2</option>
             </select>
           </div>
         </div>
@@ -3172,7 +3193,7 @@ function mergeLiveSheetCards(sheetName, liveCards) {
     }
   }
 
-  const byTrack = { all: [], clinic: [], product: [], sap: [] };
+  const byTrack = { all: [], clinic: [], product: [], sap: [], cc2: [] };
   const seen = Object.fromEntries(Object.keys(byTrack).map(key => [key, new Set()]));
   for (const cards of Object.values(decks)) {
     for (const card of cards) {
@@ -3801,12 +3822,14 @@ window.google.script.run = (function() {
   ];
 
   const SAP_EMOJIS = ['⚖️','📋','💼','🏥','🏷️','📊'];
+  const CC2_EMOJIS = ['🏷️','🥼','📋','💊'];
 
   function normalizeTrack(t) {
     if (!t) return 'clinic';
     const s = String(t).toLowerCase().trim();
     if (s.includes('prod')) return 'product';
     if (s.includes('sap') || s.includes('สังคม')) return 'sap';
+    if (s.includes('cc2') || s.includes('ospe')) return 'cc2';
     return 'clinic';
   }
 
@@ -3819,6 +3842,7 @@ window.google.script.run = (function() {
     }
     if (norm === 'product') return PRODUCT_EMOJIS[numIdx % PRODUCT_EMOJIS.length] || '🧪';
     if (norm === 'sap') return SAP_EMOJIS[numIdx % SAP_EMOJIS.length] || '💼';
+    if (norm === 'cc2') return CC2_EMOJIS[numIdx % CC2_EMOJIS.length] || '🏷️';
     return CLINIC_EMOJIS[numIdx % CLINIC_EMOJIS.length] || '🩺';
   }
 
@@ -4211,6 +4235,7 @@ window.google.script.run = (function() {
     document.getElementById('btnTrackClinic').classList.toggle('active', track === 'clinic');
     document.getElementById('btnTrackProduct').classList.toggle('active', track === 'product');
     document.getElementById('btnTrackSAP').classList.toggle('active', track === 'sap');
+    document.getElementById('btnTrackCC2').classList.toggle('active', track === 'cc2');
     document.getElementById('btnTrackAll').classList.toggle('active', track === 'all');
 
     const descEl = document.getElementById('lobbyGreetingTrackDesc');
@@ -4225,9 +4250,12 @@ window.google.script.run = (function() {
     } else if (track === 'sap') {
       titleEl.textContent = 'เภสัชศาสตร์สังคมและบริหาร';
       descEl.textContent = 'กฎหมายและการบริหาร · SAP';
+    } else if (track === 'cc2') {
+      titleEl.textContent = 'ทักษะปฏิบัติการวิชาชีพ (PLE-CC2)';
+      descEl.textContent = 'ฉลากช่วยและทักษะ OSPE · CC2';
     } else {
       titleEl.textContent = 'คลังข้อสอบทุกสายวิชา';
-      descEl.textContent = 'รวม Clinic, Product และ SAP';
+      descEl.textContent = 'รวม Clinic, Product, SAP และ CC2';
     }
 
     buildLobby();
@@ -4237,6 +4265,7 @@ window.google.script.run = (function() {
     if (currentTrack === 'clinic') return categories.filter(c => normalizeTrack(c.track) === 'clinic');
     if (currentTrack === 'product') return categories.filter(c => normalizeTrack(c.track) === 'product');
     if (currentTrack === 'sap') return categories.filter(c => normalizeTrack(c.track) === 'sap');
+    if (currentTrack === 'cc2') return categories.filter(c => normalizeTrack(c.track) === 'cc2');
     return categories;
   }
 
@@ -4304,8 +4333,8 @@ window.google.script.run = (function() {
         : Object.values(userProgress).filter(p => p.category === cat.name && p.status === 'มั่นใจ').length;
       const pct     = cat.count ? Math.round((confCat / cat.count) * 100) : 0;
       const pctBadgeClass = pct > 0 ? '' : 'zero';
-      const cardClass = norm === 'product' ? 'product-card' : norm === 'sap' ? 'sap-card' : 'clinic-card';
-      const fillClass = norm === 'product' ? 'product-fill' : norm === 'sap' ? 'sap-fill' : 'clinic-fill';
+      const cardClass = norm === 'product' ? 'product-card' : norm === 'sap' ? 'sap-card' : norm === 'cc2' ? 'cc2-card' : 'clinic-card';
+      const fillClass = norm === 'product' ? 'product-fill' : norm === 'sap' ? 'sap-fill' : norm === 'cc2' ? 'cc2-fill' : 'clinic-fill';
       const savedPos = getSavedStudyPosition(cat.name, null);
       const countText = (savedPos && savedPos.index > 0 && cat.count > 0)
         ? `ถึงข้อ ${Math.min(savedPos.index + 1, cat.count)}/${cat.count}`
@@ -4634,7 +4663,7 @@ window.google.script.run = (function() {
     
     const catObj = categories.find(c => c.name === catName);
     const norm = normalizeTrack((catObj ? catObj.track : track));
-    const trackLabel = norm === 'product' ? 'PLE-Product' : norm === 'sap' ? 'SAP' : 'PLE-CC';
+    const trackLabel = norm === 'product' ? 'PLE-Product' : norm === 'sap' ? 'SAP' : norm === 'cc2' ? 'PLE-CC2' : 'PLE-CC';
     document.getElementById('studyDeckName').textContent = (catName ? `${catName}` : 'ทุกกลุ่มวิชา');
     document.getElementById('studyDeckSub').textContent  = catObj ? `${catObj.count} ข้อ (${trackLabel})` : `(${trackLabel})`;
     document.getElementById('sheetCurrentGroupLabel').textContent = catName || 'ทั้งหมด';
@@ -4833,7 +4862,7 @@ window.google.script.run = (function() {
     if (studyMethod === 'smart') {
       tagEl.className = 'tag smart-tag';
     } else {
-      tagEl.className = `tag ${norm === 'product' ? 'product-tag' : norm === 'sap' ? 'sap-tag' : 'clinic-tag'}`;
+      tagEl.className = `tag ${norm === 'product' ? 'product-tag' : norm === 'sap' ? 'sap-tag' : norm === 'cc2' ? 'cc2-tag' : 'clinic-tag'}`;
     }
 
     const qTextEl = document.getElementById('questionText');
@@ -5702,6 +5731,16 @@ window.google.script.run = (function() {
       sapCats.forEach((cat, idx) => renderRandomTreeNode(tree, cat, `s_${idx}`));
     }
 
+    // 4. CC2 Track
+    const cc2Cats = categories.filter(c => normalizeTrack(c.track) === 'cc2');
+    if (cc2Cats.length) {
+      const hCc2 = document.createElement('div');
+      hCc2.className = 'random-section-header cc2';
+      hCc2.innerHTML = `<span>CC2 (OSPE / ฉลากช่วย)</span><span style="font-size:11px;">${cc2Cats.length} หมวด</span>`;
+      tree.appendChild(hCc2);
+      cc2Cats.forEach((cat, idx) => renderRandomTreeNode(tree, cat, `cc2_${idx}`));
+    }
+
     document.getElementById('randomModal').classList.add('show');
   }
 
@@ -6028,6 +6067,12 @@ window.google.script.run = (function() {
         sapCats.forEach(cat => { html += renderIndexCatHtml(cat, 'sap'); });
       }
 
+      const cc2Cats = categories.filter(c => normalizeTrack(c.track) === 'cc2');
+      if (cc2Cats.length) {
+        html += '<div style="font-size:12.5px; font-weight:600; color:var(--cc2); background:var(--cc2-soft); padding:8px 12px; border-radius:8px; margin:16px 0 8px; border:1px solid var(--cc2-border);">Practical Competency (PLE-CC2 / ฉลากช่วย)</div>';
+        cc2Cats.forEach(cat => { html += renderIndexCatHtml(cat, 'cc2'); });
+      }
+
       content.innerHTML = html || '<p style="color:var(--ink-faint); text-align:center; padding:20px;">กำลังโหลดสารบัญ...</p>';
       modal.classList.add('show');
     } else {
@@ -6036,7 +6081,7 @@ window.google.script.run = (function() {
   }
 
   function renderIndexCatHtml(cat, trackType) {
-    const badgeColor = trackType === 'product' ? 'var(--product)' : trackType === 'sap' ? 'var(--sap)' : 'var(--clinic)';
+    const badgeColor = trackType === 'product' ? 'var(--product)' : trackType === 'sap' ? 'var(--sap)' : trackType === 'cc2' ? 'var(--cc2)' : 'var(--clinic)';
     let out = `
       <div style="padding:12px 0; border-bottom:1px solid var(--border);">
         <div style="font-size:13.5px; font-weight:600; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between; align-items:center;" onclick="toggleIndexPanel(); enterStudyFromDeck('${cat.name.replace(/'/g,"\\'")}', 'standard', null, '${cat.track}')">

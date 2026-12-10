@@ -6,7 +6,10 @@ from googleapiclient.discovery import build
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-DEFAULT_CREDS_FILE = 'C:/Users/thana/Desktop/PLE-CC/gemini-sheets-editor-497118-060a7f15daf9.json'
+DEFAULT_CREDS_FILE = os.environ.get(
+    'PLE_CC_GCP_SA_FILE',
+    os.path.join(os.path.expanduser('~'), '.secrets', 'gcp', 'gemini-sheets-editor-497118-060a7f15daf9.json'),
+)
 DEFAULT_PRIVATE_SID = '1doPJ0TPKTV2ESuplOvSq-AO_mOLflVynCdjyYjgY4Bo'
 OUTPUT_JS = os.path.join(os.path.dirname(__file__), 'flashcard-data-offline.js')
 
@@ -199,20 +202,30 @@ SAP_TAB_NAMES = [
     and t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES
 ]
 
+CC2_EXPLICIT_TABS = ["CC2"]
+
+CC2_TAB_NAMES = [
+    t for t in existing_titles
+    if (t in CC2_EXPLICIT_TABS or t.upper().startswith('CC2') or 'OSPE' in t.upper())
+    and t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES and t not in SAP_TAB_NAMES
+]
+
 OTHER_DATA_TABS = [
     t for t in existing_titles
-    if t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES and t not in SAP_TAB_NAMES
+    if t not in CLINIC_TAB_NAMES and t not in PRODUCT_TAB_NAMES and t not in SAP_TAB_NAMES and t not in CC2_TAB_NAMES
     and not any(t.lower().startswith(p) for p in SYSTEM_SKIP_PREFIXES)
 ]
 
 valid_clinic = [t for t in CLINIC_TAB_NAMES if t in existing_titles]
 valid_product = [t for t in PRODUCT_TAB_NAMES if t in existing_titles]
 valid_sap = [t for t in SAP_TAB_NAMES if t in existing_titles]
+valid_cc2 = [t for t in CC2_TAB_NAMES if t in existing_titles]
 
 all_ordered_tabs = (
     [(t, 'Clinic') for t in valid_clinic]
     + [(t, 'Product') for t in valid_product]
     + [(t, 'SAP') for t in valid_sap]
+    + [(t, 'CC2') for t in valid_cc2]
     + [(t, 'Clinic') for t in OTHER_DATA_TABS]
 )
 
@@ -831,6 +844,8 @@ def infer_track_for_group(group_name, fallback_track):
         return 'Product'
     if group_name in SAP_TAB_NAMES or 'law' in group_name.lower() or 'sap' in group_name.lower():
         return 'SAP'
+    if group_name in CC2_TAB_NAMES or 'cc2' in group_name.lower() or 'ospe' in group_name.lower():
+        return 'CC2'
     return fallback_track
 
 grouped_cards_buffer = {}
@@ -840,7 +855,7 @@ compiled_sources = set()
 
 # Pre-seed known empty category tabs so 0-card categories remain visible
 for title, track in target_tabs:
-    if title in CLINIC_TAB_NAMES or title in PRODUCT_TAB_NAMES or title in SAP_TAB_NAMES:
+    if title in CLINIC_TAB_NAMES or title in PRODUCT_TAB_NAMES or title in SAP_TAB_NAMES or title in CC2_TAB_NAMES:
         grouped_cards_buffer.setdefault(title, [])
         grouped_subtopics_buffer.setdefault(title, set())
         grouped_track_buffer.setdefault(title, track)
@@ -862,7 +877,7 @@ for title, track in target_tabs:
     # Check if this tab is a valid Flashcard sheet (Row 2 Col B has 'คำถาม' or 'Question', or known tab)
     hdr_cells = rows[1].get('values', [])
     hdr_b = (hdr_cells[1].get('formattedValue') or hdr_cells[1].get('userEnteredValue', {}).get('stringValue', '')) if len(hdr_cells) > 1 else ''
-    is_known_tab = (title in CLINIC_TAB_NAMES or title in PRODUCT_TAB_NAMES or title in SAP_TAB_NAMES)
+    is_known_tab = (title in CLINIC_TAB_NAMES or title in PRODUCT_TAB_NAMES or title in SAP_TAB_NAMES or title in CC2_TAB_NAMES)
     if not is_known_tab and ('คำถาม' not in hdr_b and 'Question' not in hdr_b):
         continue
 
@@ -914,7 +929,7 @@ for title, track in target_tabs:
         track_col = get_val(7).strip()
         actual_track = track
         if track_col:
-            for valid_t in ['Clinic', 'Product', 'SAP']:
+            for valid_t in ['Clinic', 'Product', 'SAP', 'CC2']:
                 if track_col.lower() == valid_t.lower():
                     actual_track = valid_t
                     break
@@ -922,7 +937,7 @@ for title, track in target_tabs:
         # Column I (index 8): Main Category / Multi-Category (comma/semicolon/pipe separated)
         colI = get_val(8).strip()
         if colI:
-            if colI in CLINIC_TAB_NAMES or colI in PRODUCT_TAB_NAMES or colI in SAP_TAB_NAMES:
+            if colI in CLINIC_TAB_NAMES or colI in PRODUCT_TAB_NAMES or colI in SAP_TAB_NAMES or colI in CC2_TAB_NAMES:
                 target_groups = [colI]
             else:
                 target_groups = [g.strip() for g in re.split(r'[,;|]', colI) if g.strip()]
@@ -1003,7 +1018,7 @@ for grp_name, cards_list in grouped_cards_buffer.items():
     print(f"  {status_icon} [{grp_track:7}] {grp_name:30}: {len(cards_list):3} cards, {len(subtopics_set):2} subtopics")
 
 # ── Reorder categories_list according to canonical order ──
-canonical_order = CLINIC_TAB_NAMES + PRODUCT_TAB_NAMES + SAP_TAB_NAMES
+canonical_order = CLINIC_TAB_NAMES + PRODUCT_TAB_NAMES + SAP_TAB_NAMES + CC2_TAB_NAMES
 tab_order = {t: idx for idx, t in enumerate(canonical_order)}
 categories_list.sort(key=lambda c: (tab_order.get(c.get('name', ''), 999), c.get('name', '')))
 
@@ -1012,9 +1027,10 @@ offline_all_cards = {
     'clinic': [],
     'product': [],
     'sap': [],
+    'cc2': [],
     'all': []
 }
-seen_by_track = {'clinic': set(), 'product': set(), 'sap': set(), 'all': set()}
+seen_by_track = {'clinic': set(), 'product': set(), 'sap': set(), 'cc2': set(), 'all': set()}
 
 for cat in categories_list:
     grp_name = cat['name']
