@@ -3822,7 +3822,7 @@ window.google.script.run = (function() {
   ];
 
   const SAP_EMOJIS = ['⚖️','📋','💼','🏥','🏷️','📊'];
-  const CC2_EMOJIS = ['🏷️','💊','👶','🤰'];
+  const CC2_EMOJIS = ['🏷️','💊','👶','🤰','🚨','⚗️','🧴','📑','⚖️'];
 
   function normalizeTrack(t) {
     if (!t) return 'clinic';
@@ -4252,7 +4252,7 @@ window.google.script.run = (function() {
       descEl.textContent = 'กฎหมายและการบริหาร · SAP';
     } else if (track === 'cc2') {
       titleEl.textContent = 'ทักษะปฏิบัติการวิชาชีพ (PLE-CC2)';
-      descEl.textContent = '4 หมวดทักษะ · ฉลากช่วย, ขนาดยา, อายุขั้นต่ำ และหญิงตั้งครรภ์';
+      descEl.textContent = '9 หมวดทักษะ · ฉลากช่วย, ขนาดยา, Red Flags, Compounding และกฎหมายร้านยา';
     } else {
       titleEl.textContent = 'คลังข้อสอบทุกสายวิชา';
       descEl.textContent = 'รวม Clinic, Product, SAP และ CC2';
@@ -5736,7 +5736,7 @@ window.google.script.run = (function() {
     if (cc2Cats.length) {
       const hCc2 = document.createElement('div');
       hCc2.className = 'random-section-header cc2';
-      hCc2.innerHTML = `<span>CC2 (ฉลากช่วย · ขนาดยา · หญิงตั้งครรภ์)</span><span style="font-size:11px;">${cc2Cats.length} หมวด</span>`;
+      hCc2.innerHTML = `<span>CC2 (ทักษะปฏิบัติการ / OSPE)</span><span style="font-size:11px;">${cc2Cats.length} หมวด</span>`;
       tree.appendChild(hCc2);
       cc2Cats.forEach((cat, idx) => renderRandomTreeNode(tree, cat, `cc2_${idx}`));
     }
@@ -6069,7 +6069,7 @@ window.google.script.run = (function() {
 
       const cc2Cats = categories.filter(c => normalizeTrack(c.track) === 'cc2');
       if (cc2Cats.length) {
-        html += '<div style="font-size:12.5px; font-weight:600; color:var(--cc2); background:var(--cc2-soft); padding:8px 12px; border-radius:8px; margin:16px 0 8px; border:1px solid var(--cc2-border);">Practical Competency (PLE-CC2 · ฉลากช่วย · ขนาดยา · หญิงตั้งครรภ์)</div>';
+        html += '<div style="font-size:12.5px; font-weight:600; color:var(--cc2); background:var(--cc2-soft); padding:8px 12px; border-radius:8px; margin:16px 0 8px; border:1px solid var(--cc2-border);">Practical Competency (PLE-CC2 · 9 หมวดทักษะ)</div>';
         cc2Cats.forEach(cat => { html += renderIndexCatHtml(cat, 'cc2'); });
       }
 

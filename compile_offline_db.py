@@ -207,6 +207,11 @@ CC2_EXPLICIT_TABS = [
     "2. ขนาดยาเด็กและผู้ใหญ่",
     "3. อายุขั้นต่ำและข้อจำกัดในเด็ก",
     "4. ยาห้ามใช้ในหญิงตั้งครรภ์",
+    "5. Red Flags เกณฑ์ส่งต่อแพทย์",
+    "6. โกร่งและการบดผสม (Compounding)",
+    "7. Levigating Agent & Mold Lubricant",
+    "8. การจำแนกประเภทยา",
+    "9. กฎหมายยาและข้อกำหนดร้านยา",
 ]
 
 CC2_TAB_NAMES = [t for t in CC2_EXPLICIT_TABS if t in existing_titles] + [
