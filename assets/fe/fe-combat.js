@@ -518,7 +518,8 @@
           : Math.max(8, Math.min(10, 9 + Math.round(lvDiff * 0.5)));
       }
       if (passive.paragon) baseExp = Math.round(baseExp * 1.5);
-      const goldEarned = enemyDefeated ? (enemy.isBoss ? 180 + state.chapter * 35 : 45 + state.chapter * 8) : 12;
+      const rewardChapter = state.mode === 'replay' ? state.replayChapter : state.chapter;
+      const goldEarned = enemyDefeated ? (enemy.isBoss ? 180 + rewardChapter * 35 : 45 + rewardChapter * 8) : 12;
 
       return {
         hits,

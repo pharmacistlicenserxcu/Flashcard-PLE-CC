@@ -212,7 +212,7 @@
           </div>
           <span class="fe-dlg-skip">แตะปิด</span>
         </div>
-        <div class="fe-lvup-popup" id="feLevelUpPopup" onclick="window.FEUI.hideLevelUpPopup()"></div>
+        <button type="button" aria-label="ปิดผลการอัปเลเวล" class="fe-lvup-popup" id="feLevelUpPopup" onclick="window.FEUI.hideLevelUpPopup()"></button>
       </div>
 
       <div class="fe-exp-row" id="feExpRow" onclick="window.FEUI.openActiveProfile()" title="ค่าประสบการณ์ตัวละคร">
@@ -228,8 +228,9 @@
           <button type="button" class="fe-hero-selector-btn" id="feHeroSelectorBtn" onclick="window.FEUI.openModal('barracks')" title="เปิดคลังตัวละคร Hero Compendium">
             <img id="feSelectorPort" class="fe-pixel" src="" alt="">
             <span id="feSelectorLabel">Lyn · Myrmidon (5/5)</span>
-            <span class="fe-selector-caret">เปลี่ยนตัว ▾</span>
+            <span class="fe-selector-caret">▾</span>
           </button>
+          <button class="fe-nav-btn" type="button" onclick="FEUI.openActiveProfile()">สถานะ</button>
           <div class="fe-quick-skills" id="feQuickSkills" onclick="window.FEUI.openActiveProfile()" title="คลิกเพื่อจัดสกิลที่สวมใส่"></div>
           <button type="button" class="fe-revive-pill" id="feReviveQuickBtn" onclick="window.FEUI.reviveAllKo()" style="display:none;" title="ใช้ Gold ชุบชีวิตตัวละครที่ KO ทันที"></button>
         </div>
@@ -357,32 +358,36 @@
     if (window.FEAudio) window.FEAudio.play('levelUp');
 
     const statLabels = [
-      ['hp', 'HP'], ['atk', 'ATK'], ['skl', 'SKL'], ['spd', 'SPD'],
-      ['lck', 'LCK'], ['def', 'DEF'], ['res', 'RES'],
+      ['hp', 'HP'], ['atk', 'Atk'], ['skl', 'Skill'], ['spd', 'Spd'],
+      ['lck', 'Luck'], ['def', 'Def'], ['res', 'Res'],
     ];
     const statsHtml = statLabels.map(([k, lbl], idx) => {
       const val = lu.newStats ? lu.newStats[k] : '';
       const gain = lu.gains && lu.gains[k] ? lu.gains[k] : 0;
       const oldVal = typeof val === 'number' ? Math.max(0, val - gain) : val;
-      return `<div class="fe-lv-cell" data-lv-cell="${idx}" data-new-val="${val}" data-gain="${gain}">
+      return `<span class="fe-lv-cell" data-lv-cell="${idx}" data-new-val="${val}" data-gain="${gain}">
         <span>${lbl}</span>
         <b>${oldVal}</b>
-        <span class="fe-lv-plus" style="opacity:0;">${gain ? `+${gain} ★` : '&nbsp;'}</span>
-      </div>`;
+        <span class="fe-lv-plus" style="opacity:0;">${gain ? `+${gain}↑` : '&nbsp;'}</span>
+      </span>`;
     }).join('');
 
     el.innerHTML = `
-      <div class="fe-lv-head">
+      <span class="level-sheet">
+        <span class="level-caption">Level Up!</span>
+        <span class="level-class">${esc(cls?.name || 'Hero')} <strong>Lv ${lu.oldLv} ▸ ${lu.lv}</strong></span>
+        <span class="fe-lv-grid">${statsHtml}</span>
+      </span>
+      <span class="level-hero">
         ${hero?.portrait ? `<img class="fe-pixel" src="${resolveImg(hero.portrait)}" alt="">` : ''}
-        <div>
-          <div class="fe-lv-kicker">★ LEVEL UP! ★</div>
-          <div class="fe-lv-name">${esc(hero?.name || 'Hero')} · ${esc(cls?.name || '')}</div>
-          <div class="fe-lv-num">LV ${lu.oldLv || Math.max(1, lu.lv - 1)} → <b>LV ${lu.lv}</b></div>
-        </div>
-      </div>
-      <div class="fe-lv-grid">${statsHtml}</div>
+        <strong>${esc(hero?.name || 'Hero')}</strong>
+      </span>
     `;
     el.classList.add('show');
+
+    if (matchMedia('(max-width:959px)').matches && !el.closest('.collapsed')) {
+      el.scrollIntoView({block:'nearest'});
+    }
 
     // Staggered GBA Stat-Up reveals + crystalline "Ding!" ping per gained stat
     let dingPitch = 0;
@@ -401,7 +406,7 @@
           if (plusEl) plusEl.style.opacity = '1';
           if (window.FEAudio) window.FEAudio.play('statUp', dingPitch++);
         }
-      }, 240 + idx * 160);
+      }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 240 + idx * 160);
       levelUpStatTimers.push(t);
     });
 
@@ -560,7 +565,7 @@
         chBadge.textContent = `Tower F${state.towerFloor} · ${state.towerWave}/${state.towerMaxWaves}`;
       } else {
         chBadge.className = 'fe-badge';
-        chBadge.textContent = `Ch.${state.chapter} · ${state.wave}/${state.maxWaves}`;
+        chBadge.textContent = state.mode === 'replay' ? `ย้อนบท ${state.replayChapter} · ${state.replayWave}/${state.maxWaves}` : `Ch.${state.chapter} · ${state.wave}/${state.maxWaves}`;
       }
     }
     const bBadge = document.getElementById('feBiomeBadge');
@@ -729,6 +734,9 @@
   function openModal(name, extra) {
     ensureArenaDOM();
     activeModal = name;
+    // Finish queued hits before the player selects a different encounter.
+    if (name === 'chapters') window.FEEngine.enqueueSequence([]);
+    document.getElementById('feModalBackdrop').dataset.screen = name;
     if (window.FEAudio) {
       window.FEAudio.play('openMenu');
       if (window.FEAudio.setContext) {
@@ -748,10 +756,12 @@
     const bodyEl = document.getElementById('feModalBody');
     if (bodyEl) bodyEl.scrollTop = 0;
     document.getElementById('feModalBackdrop')?.classList.add('show');
+    if (name === 'chapters') bodyEl.querySelector('.atlas-nav [aria-pressed=true]')?.focus();
   }
 
   function closeModal() {
     activeModal = null;
+    document.getElementById('feModalBody').onkeydown = null;
     vaultInspectId = null;
     window.FEEngine?.clearIdleCanvases?.();
     document.getElementById('feModalBackdrop')?.classList.remove('show');
@@ -1253,13 +1263,13 @@
           const val = unit.stats[k] || 0;
           const cap = caps[k] || 30;
           const isCap = val >= cap;
-          return `<div class="fe-gba-stat-item"><span class="lbl">${lbl}</span><span class="val ${isCap ? 'fe-stat-capped' : ''}">${val}<small style="opacity:0.6;font-size:0.78em;">/${cap}</small></span></div>`;
+          return `<div class="fe-gba-stat-item"><span class="lbl">${lbl}</span><i class="stat-track" style="--amount:${Math.min(100,100*val/cap)}%"></i><span class="val ${isCap ? 'fe-stat-capped' : ''}">${val}<small style="opacity:0.6;font-size:0.78em;">/${cap}</small></span></div>`;
         };
         rightContent += `
           <div class="fe-gba-stat-grid">
-            ${sCell('Str', 'atk')}
+            ${sCell('Atk', 'atk')}
             <div class="fe-gba-stat-item"><span class="lbl">Kills</span><span class="val">${unit.kills}</span></div>
-            ${sCell('Mag', 'atk')}
+            ${sCell('Res', 'res')}
             <div class="fe-gba-stat-item"><span class="lbl">Wins</span><span class="val">${unit.wins}</span></div>
             ${sCell('Skill', 'skl')}
             <div class="fe-gba-stat-item"><span class="lbl">Tier</span><span class="val">${cls.tier}</span></div>
@@ -1268,7 +1278,7 @@
             ${sCell('Luck', 'lck')}
             <div class="fe-gba-stat-item"><span class="lbl">Cond</span><span class="val" style="${unit.retreated ? 'color:#f87171;' : ''}">${unit.retreated ? 'KO' : 'Ready'}</span></div>
             ${sCell('Def', 'def')}
-            <div class="fe-gba-stat-item"><span class="lbl">Res</span><span class="val ${unit.stats.res >= caps.res ? 'fe-stat-capped' : ''}">${unit.stats.res}<small style="opacity:0.6;font-size:0.78em;">/${caps.res}</small></span></div>
+            <div class="fe-gba-stat-item"><span class="lbl">LV</span><span class="val">${unit.lv}</span></div>
             ${sCell('HP', 'hp')}
             <div class="fe-gba-stat-item"><span class="lbl">EXP</span><span class="val">${unit.exp}/100</span></div>
           </div>
@@ -1466,7 +1476,7 @@
       const leftTitle = isShop ? 'Anna — Outrealm Armory' : resolved.hero?.name;
 
       titleEl.innerHTML = isShop
-        ? `<img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/shop.png" alt=""><span>Anna's Armory (${catalog.items.length} ไอเท็ม · อาวุธถาวร ∞)</span><span class="fe-badge gold"><img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt="">${state.gold}G</span>`
+        ? `<img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/shop.png" alt=""><span>Anna's Armory</span><span class="fe-badge gold"><img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt="">${state.gold}G</span>`
         : `<img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/bag.png" alt=""><span>Bag & Convoy</span><span class="fe-badge gold"><img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/gold.png" alt="">${state.gold}G</span>`;
 
       const catTabs = isShop
@@ -1577,6 +1587,7 @@
       bodyEl.innerHTML = `
         <div class="fe-gba-supply-shell">
           <div class="fe-supply-left">
+            ${isShop ? '<div class="armory-sign">ARMORY <span>◆</span> ร้านค้า</div>' : ''}
             <div class="fe-supply-portrait">
               ${leftPort ? `<img class="fe-pixel" src="${leftPort}" alt="">` : ''}
               <div style="min-width:0;flex:1;">
@@ -1629,33 +1640,17 @@
 
     // ─── 4. CHAPTERS & TOWER OF VALNI ───
     if (activeModal === 'chapters') {
-      titleEl.innerHTML = `<img class="fe-btn-icon fe-pixel" src="assets/fe/ui/icons/map.png" alt=""><span>Campaign Map & Tower of Valni</span>`;
-      let html = `
-        <div class="fe-list-row" style="border-color:rgba(212,175,55,0.45);">
-          <div>
-            <div style="font-weight:700;color:#fde68a;">Main Campaign: Chapter ${state.chapter} (Wave ${state.wave}/${state.maxWaves})</div>
-            <div style="font-size:11.5px;color:#94a3b8;">ทุกๆ 5 Chapters (Ch.5, 10, 15...) พบ Epic Dragon Boss ดรอปของแรร์</div>
-          </div>
-          ${state.mode === 'tower' ? `<button type="button" class="fe-btn-sm" onclick="window.FEUI.exitTower()">กลับ Chapter ${state.chapter}</button>` : `<span class="fe-badge">กำลังลุยอยู่</span>`}
-        </div>
-        <div style="font-size:13px;font-weight:700;color:#ddd6fe;margin:10px 0 6px;">Tower of Valni (หอคอยฟาร์มเลเวลและ Gold)</div>
-      `;
-      for (const fl of catalog.towerFloors) {
-        const active = state.mode === 'tower' && state.towerFloor === fl.floor;
-        html += `<div class="fe-list-row">
-          <div>
-            <div><b>${esc(fl.name)}</b> <span style="color:#93c5fd;">(แนะนำ LV ${fl.recommendedLv}+)</span></div>
-            <div style="font-size:11px;color:#94a3b8;">ศัตรู ${fl.waves} ตัว · รางวัลเคลียร์ ${150 * fl.floor}G</div>
-          </div>
-          <button type="button" class="fe-btn-sm ${active ? 'gold' : ''}" onclick="window.FEUI.enterTower(${fl.floor})">${active ? 'กำลังลุย' : 'เข้าชั้นนี้'}</button>
-        </div>`;
-      }
-      bodyEl.innerHTML = html;
+      window.FEAtlas.open(titleEl, bodyEl, catalog, state, (mode, n) => {
+        window.FEProgression.travel(catalog, state, mode, n);
+        ctxRef.saveAndRefresh();
+        closeModal();
+      });
     }
   }
 
   document.addEventListener('keydown', (e) => {
     if (!activeModal) return;
+    e.stopPropagation();
     if (e.key === 'Escape') {
       closeModal();
       return;
@@ -2086,28 +2081,6 @@
       showToast('ขายไอเท็ม', res.msg);
       ctxRef.saveAndRefresh();
       renderModalContent();
-    },
-    enterTower(floorNum) {
-      const st = ctxRef.getState();
-      const fl = ctxRef.catalog.towerFloors.find((f) => f.floor === floorNum);
-      if (!fl) return;
-      st.mode = 'tower';
-      st.towerFloor = fl.floor;
-      st.towerWave = 1;
-      st.towerMaxWaves = fl.waves;
-      st.biomeId = fl.biome;
-      st.currentEnemy = window.FEProgression.spawnNextEnemy(ctxRef.catalog, st);
-      ctxRef.saveAndRefresh();
-      closeModal();
-      showToast(`Tower of Valni Floor ${fl.floor}`, 'โหมดฟาร์มเลเวลเริ่มต้นแล้ว');
-    },
-    exitTower() {
-      const st = ctxRef.getState();
-      st.mode = 'chapter';
-      st.biomeId = window.FEProgression.pickBiomeForChapter(ctxRef.catalog, st.chapter).id;
-      st.currentEnemy = window.FEProgression.spawnNextEnemy(ctxRef.catalog, st);
-      ctxRef.saveAndRefresh();
-      closeModal();
     },
     exportSave() {
       const code = window.FECloud.exportCode(ctxRef.getState());

@@ -211,7 +211,6 @@
               window.FEUI.showToast('Weapon Rank Up', `${hero?.name} ใช้ ${ru.type.toUpperCase()} ถึงระดับ <b>${ru.rank}</b>`);
             }
             if (lvUps.length) {
-              if (window.FEAudio) window.FEAudio.play('levelUp');
               window.FEEngine.triggerLevelUpVfx();
               const latest = lvUps[lvUps.length - 1];
               window.FEUI.showLevelUpPopup(hero, resolvedHero.cls, latest);
@@ -224,7 +223,9 @@
               }
               window.FEEngine.triggerEnemyDefeat(lootText);
               const ev = window.FEProgression.handleEnemyDefeated(catalog, saveState, unit, enemy);
-              if (ev.recruitedHero) {
+              if (ev.replayCleared) {
+                window.FEUI.showToast('ผ่านบท ' + ev.replayCleared, 'กลับสู่บท ' + saveState.chapter);
+              } else if (ev.recruitedHero) {
                 if (window.FEAudio) window.FEAudio.play('recruit');
                 window.FEUI.showToast(`Recruit: ${ev.recruitedHero.name}`, `${ev.recruitedHero.title} เข้าร่วม Hero Compendium แล้ว`);
                 window.FEEngine.showDialogue(ev.recruitedHero.name, ev.recruitedHero.portrait, ev.recruitedHero.quotes?.recruit, 4200);
@@ -239,7 +240,7 @@
               pendingSpawnTimer = setTimeout(() => {
                 pendingSpawnTimer = null;
                 saveAndRefresh();
-                maybeShowBossIntro(nextEnemy);
+                if (saveState.currentEnemy === nextEnemy) maybeShowBossIntro(nextEnemy);
               }, 380);
               window.FECloud.scheduleCloudSave(currentUsername, saveState);
               window.FEUI.updateExpAndBadgesOnly(saveState, unit);
@@ -273,7 +274,6 @@
               const lvUps = window.FEProgression.grantExpAndLevelUp(catalog, unit, res.trainingExp);
               window.FEEngine.floatText('player', `+${res.trainingExp} EXP`, '#93c5fd');
               if (lvUps.length) {
-                if (window.FEAudio) window.FEAudio.play('levelUp');
                 window.FEEngine.triggerLevelUpVfx();
                 window.FEUI.showLevelUpPopup(hero, resolvedHero.cls, lvUps[lvUps.length - 1]);
               }
@@ -288,6 +288,7 @@
                   window.FEUI.showToast('Party Relay', `${hero?.name} ถอยทัพ — ส่ง <b>${nh?.name}</b> ลงสู้ต่อ`);
                 } else {
                   if (saveState.mode === 'tower') saveState.towerWave = 1;
+                  else if (saveState.mode === 'replay') saveState.replayWave = 1;
                   else saveState.wave = 1;
                   window.FEProgression.healEntireParty(saveState);
                   saveState.currentEnemy = window.FEProgression.spawnNextEnemy(catalog, saveState);

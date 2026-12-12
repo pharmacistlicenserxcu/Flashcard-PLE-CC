@@ -174,7 +174,7 @@ body.fe-theme-active #studyView .subtopic-dropdown {
     align-items: stretch;
     align-content: stretch;
     padding: 10px 18px 12px;
-    overflow: auto;
+    overflow-y: auto;
   }
   body.fe-theme-active #studyView .study-viewport > #feBattleArena {
     grid-column: 1;
@@ -1420,21 +1420,22 @@ body.fe-theme-active #studyView .subtopic-dropdown {
 
 .fe-podium-carousel {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.05fr) minmax(0, 2fr) minmax(0, 1.05fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 4fr) minmax(0, 1.25fr) minmax(0, 1fr);
   align-items: end;
   gap: 6px;
   width: 100%;
   min-height: 176px;
 }
 .fe-podium-carousel:has(> :nth-child(3):last-child) {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3.4fr) minmax(0, 1fr);
 }
 .fe-podium-carousel:has(> :only-child) {
-  grid-template-columns: minmax(0, 240px);
+  grid-template-columns: minmax(0, 360px);
   justify-content: center;
 }
 
 .fe-podium-card {
+  min-width: 0;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1503,31 +1504,31 @@ body.fe-theme-active #studyView .subtopic-dropdown {
   position: relative;
   z-index: 1;
   width: 100%;
-  height: 82px;
+  height: 64px;
   display: flex;
   align-items: flex-end;
   justify-content: center;
   margin-bottom: 10px;
 }
 .fe-podium-card[data-position="0"] .fe-podium-sprite-slot {
-  height: 126px;
-  margin-bottom: 8px;
+  height: clamp(178px, 28vh, 240px);
+  margin-bottom: 2px;
 }
-.fe-podium-canvas {
-  width: 136px;
-  height: 106px;
-  max-width: 100%;
-  object-fit: contain;
-}
+.fe-podium-canvas,
 .fe-podium-gif {
-  max-width: 150px;
-  max-height: 120px;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
+  object-position: center bottom;
 }
 .fe-podium-side-img {
-  max-width: 68px;
-  max-height: 68px;
+  max-width: min(100%, 54px);
+  max-height: 54px;
   object-fit: contain;
+}
+.fe-podium-card:is([data-position="-2"],[data-position="2"]) .fe-podium-side-img {
+  max-width: min(100%, 40px);
+  max-height: 40px;
 }
 .fe-podium-mini-name {
   position: relative;
@@ -2095,7 +2096,7 @@ body.fe-theme-active #studyView .subtopic-dropdown {
 @media (max-width: 720px) {
   .fe-gba-status-shell, .fe-gba-supply-shell { grid-template-columns: 1fr; }
   .fe-dex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .fe-podium-carousel { grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1fr); }
+  .fe-podium-carousel { grid-template-columns: minmax(0, 1fr) minmax(0, 3.4fr) minmax(0, 1fr); }
   .fe-podium-card[data-position="-2"],
   .fe-podium-card[data-position="2"] { display: none; }
   .fe-podium-stats-bar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -2126,9 +2127,16 @@ body.fe-theme-active #studyView .subtopic-dropdown {
   .fe-hp-bar-track { height: 6px; }
   .fe-hp-panel.is-boss .fe-hp-bar-track { height: 8px; }
   .fe-exp-row { padding: 4px 8px; }
-  .fe-podium-stage { grid-template-columns: 32px minmax(0, 1fr) 32px; padding: 12px 4px 8px; }
+  .fe-podium-stage { position: relative; display: block; padding: 12px 2px 8px; }
+  .fe-podium-stage .fe-podium-nav { position: absolute; top: 14%; z-index: 4; }
+  .fe-podium-nav:first-child { left: 6px; }
+  .fe-podium-nav:last-child { right: 6px; }
+  .fe-podium-carousel { gap: 1px; min-height: 0; }
+  .fe-podium-card { padding-inline: 1px; }
+  .fe-podium-side-img { max-height: 42px; }
+  .fe-podium-mini-name { font-size: 10px; }
   .fe-podium-nav { width: 32px; height: 32px; font-size: 18px; }
-  .fe-podium-card[data-position="0"] .fe-podium-sprite-slot { height: 104px; }
+  .fe-podium-card[data-position="0"] .fe-podium-sprite-slot { height: clamp(126px, 39vw, 190px); }
 }
 
 /* GBA Class Promotion Theater Overlay */
@@ -2307,3 +2315,205 @@ body.fe-theme-active #studyView .subtopic-dropdown {
     transition: none !important;
   }
 }
+/* Campaign field, inventory windows and level-up sequence */
+.fe-modal, .fe-stage-box, body.fe-theme-active #studyView {
+  --vellum: #fff0bf;
+  --enamel: repeating-linear-gradient(45deg,#ffffff05 0 2px,transparent 2px 5px),
+    linear-gradient(135deg,#344881,#192e64 70%,#172652);
+  --rim: inset 0 0 0 1px #fff0b2,inset 0 0 0 3px #876341,0 0 0 1px #151535,0 3px 0 #10122a88;
+}
+#studyView #btnToggleFlipAnim {width:32px;height:32px;padding:0;justify-content:center}
+body.fe-theme-active #studyView #btnToggleFlipAnim {color:white;background:#24365a;border-color:#9c8855}
+body.fe-theme-active #studyView #btnToggleFlipAnim.is-instant {color:#ffdf71;background:#102040}
+body.fe-theme-active #studyView {
+  background:linear-gradient(#faefd8ec,#e6d5afed),url("bgs/mountain.png") center/cover;
+}
+body.fe-theme-active #studyView .topbar,.fe-modal .fe-modal-head,
+#feBattleArena .fe-arena-bar,#feBattleArena .fe-quick-strip {
+  background:linear-gradient(#314674,#192950 50%,#142044);
+  border-bottom:2px solid #c7a461;
+}
+body.fe-theme-active #studyView .card-face {
+  background:radial-gradient(ellipse,#fffdf3,#faf0d6);
+  border:3px double #927142;border-radius:6px;
+  box-shadow:inset 0 0 0 3px #fffae4,inset 0 0 22px #c6935044,0 4px 12px #4b331e30;
+}
+body.fe-theme-active #studyView .card-face-back {background:radial-gradient(ellipse,#fffdf3,#f1e3c3)}
+body.fe-theme-active #studyView .card-eyebrow .tag {
+  background:var(--enamel);color:#fff3be;border:1px solid #b69254;border-radius:3px;
+  padding:5px 10px;text-shadow:1px 1px #141938
+}
+body.fe-theme-active #studyView .flip-hint {color:#725129;border-top:3px double #d2b883}
+body.fe-theme-active #studyView .actions .action-btn {
+  color:#fff9e6;text-shadow:1px 1px #151939;border:1px solid #452e2c;
+  box-shadow:var(--rim);border-radius:4px;min-height:38px;
+}
+body.fe-theme-active #studyView .actions .confident {background:linear-gradient(#396dae,#204384)}
+body.fe-theme-active #studyView .actions .unsure {background:linear-gradient(#ac5145,#7e312f)}
+body.fe-theme-active #studyView .actions .action-btn:hover {filter:brightness(1.16)}
+#feBattleArena :is(.fe-badge,.fe-nav-btn,.fe-hero-selector-btn,.fe-inv-btn),
+.fe-modal :is(button,input,select,.fe-dex-card,.fe-gba-item-row,.fe-podium-stage,.fe-podium-card) {
+  border-radius:3px;
+}
+#feBattleArena .fe-badge {background:none;border:none;padding:3px 6px;text-shadow:1px 1px #0a122d}
+#feBattleArena #feChBadge {background:#18234b;color:#ffde82;border-left:3px solid #f2cd77}
+#feBattleArena .fe-nav-btn,.fe-modal :is(.fe-tab-btn,.fe-cat-icon-btn) {
+  background:linear-gradient(#38538d,#1a2e63);color:#fff4d0;border-color:#94805d;
+}
+#feBattleArena .fe-nav-btn:hover,.fe-modal :is(.fe-tab-btn,.fe-cat-icon-btn):is(:hover,.active){
+  background:linear-gradient(#ffecaa,#d8a659);color:#262040;text-shadow:none;
+}
+.fe-modal-backdrop .fe-modal {
+  max-width:960px;border:3px double #ffdf91;border-radius:4px;
+  background:linear-gradient(#111f41bb,#0b1631e8),url("bgs/forest.png") center/cover;
+  box-shadow:0 0 0 2px #211834,0 16px 60px #000a;
+}
+.fe-modal .fe-modal-title {color:#ffe8a2;text-shadow:2px 2px #11132f}
+.fe-modal .fe-gba-status-shell {background:none;padding:0;border:none}
+.fe-modal :is(.fe-status-left,.fe-status-right,.fe-supply-bag-box,.fe-supply-portrait,.fe-supply-right,.fe-podium-spotlight-meta,.atlas-info){
+  background:var(--enamel);border:1px solid #392641;box-shadow:var(--rim);border-radius:4px;min-width:0;
+}
+.fe-modal .fe-status-left {padding:14px;gap:6px;background:linear-gradient(#483a6a44,#111e40cc),url("bgs/plains.png") center/cover}
+.fe-modal .fe-status-port-frame,.fe-modal .fe-podium-port-wrap {
+  background:repeating-linear-gradient(135deg,#ffefbc 0 2px,#ead79c 2px 4px);
+  border:4px double #9d753c;border-radius:2px;align-items:end;
+}
+.fe-modal .fe-status-port-frame {width:100%;height:172px}
+.fe-modal .fe-status-name-banner {
+  width:100%;background:linear-gradient(#fff7d1,#d6bb82);color:#362433;
+  font:bold 22px Georgia,serif;box-shadow:var(--rim);padding:5px;
+}
+.fe-modal .fe-status-name-banner:before,.fe-modal .fe-status-name-banner:after {content:" ◆ ";color:#a17c48;font-size:14px}
+.fe-modal .fe-status-lvhp,.fe-modal .fe-pedestal-box {background:#111f43bb;border-radius:2px}
+.fe-modal .fe-gba-stat-grid {gap:3px 14px}
+.fe-modal .fe-gba-stat-item {font-size:15px;background:#17245666;border-radius:0;border-bottom:1px solid #7184be55;text-shadow:1px 2px #151433}
+.fe-modal .fe-gba-stat-item .val {color:#effbff}
+.fe-modal .fe-gba-stat-item .fe-stat-capped {color:#9bffa6}
+.stat-track {flex:1;height:6px;background:repeating-linear-gradient(90deg,transparent 0 4px,#1a295b 4px 5px),linear-gradient(90deg,#94e7ee var(--amount),#10173b var(--amount));box-shadow:0 1px #7088cb}
+.fe-modal .fe-page-title,.armory-sign {font:bold 21px Georgia,serif;color:#ffe69a;text-shadow:2px 2px #141531}
+.armory-sign {padding:6px;text-align:center}
+.armory-sign span {color:#edb257}
+.fe-modal .fe-supply-right {padding:12px}
+.fe-modal .fe-supply-portrait {flex-wrap:wrap;padding:12px}
+.fe-modal .fe-supply-portrait img {width:100%;height:130px;object-fit:contain;border-radius:2px;background:linear-gradient(#15234733,#09183077),url("bgs/castle.png") center/cover}
+.fe-modal .fe-supply-item {background:#131f49aa;border:0;border-bottom:1px solid #637bb2;border-radius:1px;padding:10px}
+.fe-modal .fe-supply-item:is(:hover,:focus-within){background:#4461a9;box-shadow:inset 3px 0 #ffda67}
+.fe-modal .fe-podium-stage {background:linear-gradient(#14214333,#16275388),url("bgs/plains.png") center/cover;box-shadow:var(--rim)}
+.fe-modal .fe-podium-card {background:#111c3955}
+.fe-modal .fe-podium-card[data-position="0"] {background:#111c3999;border-color:#ffe09b}
+
+/* Level stats use the width of the battle canvas, even on small phones. */
+.fe-stage-box {container-type:inline-size}
+#feLevelUpPopup {
+  inset:0;width:100%;height:100%;border:0;padding:0;background:linear-gradient(transparent,#0a153344 23%,#0d153699);
+  box-shadow:none;text-align:left;color:#fff;font:bold 3.3cqw Georgia,serif;text-shadow:2px 2px #0b1338;
+}
+#feLevelUpPopup.show {display:block}
+.level-sheet {position:absolute;left:3%;bottom:7%;width:60%;z-index:1}
+.level-caption {display:block;color:#ffdf67;font:italic bold 6cqw Georgia,serif;margin:0 0 1cqw 2cqw;-webkit-text-stroke:.08cqw #763c24;text-shadow:2px 2px #66282c,3px 3px #251532}
+.level-class,#feLevelUpPopup .fe-lv-grid {
+  background:var(--enamel);box-shadow:var(--rim);border-radius:4px;padding:2cqw 2.4cqw;
+}
+.level-class {display:flex;align-items:center;justify-content:space-between;gap:1cqw;margin-bottom:2.3cqw}
+.level-class strong {color:#ffdf71;white-space:nowrap}
+#feLevelUpPopup .fe-lv-grid {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,5.9cqw);grid-auto-flow:column;gap:.2cqw 2cqw}
+#feLevelUpPopup .fe-lv-cell {
+  display:grid;grid-template-columns:1fr auto 7cqw;align-items:center;border:none;border-radius:0;opacity:1;
+  padding:0;background:linear-gradient(transparent 80%,#84a0de66 80% 86%,transparent 86%);box-shadow:none;
+}
+#feLevelUpPopup .fe-lv-cell span:first-child {font:bold 3.25cqw Georgia,serif;color:#ffe377}
+#feLevelUpPopup .fe-lv-cell b {font:bold 3.5cqw Georgia,serif}
+#feLevelUpPopup .fe-lv-plus {font:bold 3.1cqw Georgia,serif;color:#ffef77;text-align:right}
+.level-hero {position:absolute;right:0;bottom:0;width:41%;text-align:center}
+.level-hero img {display:block;width:100%;filter:drop-shadow(3px 3px 0 #121838aa)}
+.level-hero strong {position:absolute;bottom:2cqw;right:3cqw;padding:1cqw 4cqw;background:var(--enamel);box-shadow:var(--rim);color:#ffe69a}
+@media(prefers-reduced-motion:no-preference){
+  .show .level-hero {animation:hero-arrive .32s ease-out}
+  @keyframes hero-arrive {from{transform:translateX(65%);opacity:0}}
+}
+
+/* Campaign atlas */
+.atlas-nav,.atlas-step,.atlas-party {display:flex;align-items:center;gap:6px}
+.atlas-nav {margin-bottom:10px}
+.atlas-nav button:last-child {margin-left:auto}
+.atlas-layout {display:grid;grid-template-columns:minmax(0,1fr) 225px;gap:12px;align-items:center}
+.atlas-land {position:relative;box-shadow:0 0 0 2px #d1b36b,0 0 0 4px #12152d;isolation:isolate}
+.atlas-land>canvas {display:block;width:100%;transition:filter .4s}
+.atlas-land[data-phase="1"]>canvas {filter:sepia(.48) saturate(1.6) hue-rotate(-23deg)}
+.atlas-land[data-phase="2"]>canvas {filter:brightness(.7) hue-rotate(38deg)}
+.atlas-route button,.atlas-nav button,.atlas-info button {
+  background:linear-gradient(#364c80,#152451);border:1px solid #d9b979;color:#fff6d8;
+  padding:5px 12px;cursor:pointer;font-family:inherit;font-weight:700;font-size:14px;min-height:32px;
+}
+.atlas-route button {position:absolute;transform:translate(-50%,0);padding:1px 5px;min-height:23px;min-width:30px;font:bold 14px monospace}
+.tower .atlas-route button {transform:translate(-50%,-50%);left:50%;width:64px;min-height:27px}
+.atlas-layout button:disabled {opacity:.6;cursor:default;background:#2b2838;color:#ded8cc}
+.atlas-route .passed {background:#124742}
+.atlas-layout button:enabled:hover,.atlas-nav [aria-pressed=true],.atlas-route button[aria-pressed=true],.atlas-info .atlas-go {
+  background:linear-gradient(#ffefac,#daa74d);color:#24192e;box-shadow:0 0 0 1px #382440;
+}
+.atlas-token {position:absolute;width:13%;transform:translate(-50%,-87%);pointer-events:none;filter:drop-shadow(1px 2px 1px #0f1034)}
+.tower .atlas-token {transform:translate(-113%,-65%)}
+.atlas-token canvas {width:100%;display:block}
+.atlas-token:before {content:"▼";color:#fff280;position:absolute;left:50%;top:-5%;transform:translateX(-50%);text-shadow:1px 1px #201424}
+.atlas-info {padding:14px;text-align:center}
+.atlas-party {justify-content:center;background:#101d45;margin-bottom:10px}
+.atlas-party img {width:60px;height:50px;object-fit:contain}
+.atlas-step {justify-content:space-between;color:#ffdc84;font:bold 17px Georgia,serif}
+.atlas-info h3 {font:700 17px Georgia,serif;color:#fff3cc;margin:10px 0}
+.atlas-info p {font-size:13px;margin:6px 0}
+.atlas-view {width:100%;height:82px;object-fit:cover;border:2px ridge #e1c584}
+.atlas-info .atlas-go,.atlas-info .atlas-home {width:100%;font-weight:bold;margin-top:5px}
+@media(max-width:860px){
+  .atlas-layout {grid-template-columns:100%}
+  .atlas-view,.atlas-party {display:none}
+  .atlas-land.tower>canvas {height:max(320px,62vw);object-fit:cover}
+  .atlas-land.tower {overflow:hidden}
+  .tower .atlas-token {width:max(66px,13%)}
+  .atlas-nav button {padding:4px 7px;font-size:12px}
+  .atlas-info {padding:10px}
+  .atlas-info h3,.atlas-info p {margin:4px}
+  .atlas-route button {font-size:12px;min-width:24px;padding:1px 3px}
+  .fe-modal .fe-gba-supply-shell,.fe-modal .fe-gba-status-shell {grid-template-columns:minmax(0,1fr)}
+  .fe-modal .fe-supply-portrait img {width:30%;height:70px}
+  .fe-modal .fe-status-left {display:grid;grid-template-columns:40% minmax(0,1fr);padding:9px}
+  .fe-modal .fe-status-port-frame {grid-row:1/4;height:100%}
+  .fe-modal .fe-status-name-banner {font-size:17px}
+  .fe-modal .fe-status-lvhp {padding:4px;font-size:11px;gap:2px;flex-wrap:wrap}
+  .fe-modal .fe-gba-stat-grid {gap:2px 4px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fe-modal .fe-gba-stat-item {font-size:12px;padding:4px;gap:3px}
+  .fe-modal .fe-modal-body {padding:10px}
+  .fe-modal .fe-status-right {padding:10px}
+}
+body.fe-theme-active #studyView #randomBanner {
+  background:var(--enamel)!important;border:1px solid #bd9a58;border-radius:3px!important;color:#fff1ba!important;
+}
+.atlas-nav select {padding:5px;background:#152451;color:#fff2c2;border:1px solid #d9b979;max-width:130px}
+.atlas-view {object-position:50% 15%}
+.atlas-land.tower .atlas-token {transform:translate(-121%,-64%)}
+.fe-modal .fe-status-left,.fe-modal .fe-supply-portrait img {background-size:100% 160%;background-position:top}
+.fe-modal .fe-podium-stage {background-size:100% 220%;background-position:top}
+@media(max-width:959px){
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .stage {flex:none}
+  body.fe-theme-active:not(.fe-arena-collapsed) #studyView .card-wrap {min-height:clamp(285px,36dvh,425px)}
+  body.fe-theme-active #studyView #feBattleArena {max-width:480px}
+  #feBattleArena .fe-quick-strip {padding:4px;gap:4px;flex-wrap:nowrap;overflow-x:auto}
+  #feBattleArena .fe-quick-strip>div {flex:none;flex-wrap:nowrap!important}
+  #feBattleArena .fe-inv-btn:has(img) span:not(.fe-inv-uses),#feBattleArena #feSelectorLabel {display:none}
+  #feBattleArena .fe-inv-btn {padding:5px}
+  #feBattleArena .fe-hero-selector-btn {padding:2px 5px}
+  #feBattleArena .fe-arena-bar {padding:3px 6px;gap:2px}
+  body.fe-theme-active #studyView .card-scroll-inner {margin:8px 0 auto}
+  body.fe-theme-active #studyView .question-text {margin-top:5px}
+  body.fe-theme-active #studyView .card-body {flex:none}
+  body.fe-theme-active #studyView .card-face {padding:12px 14px}
+}
+@media(max-width:860px){
+  .atlas-nav {flex-wrap:wrap}
+  .atlas-nav select {max-width:95px;font-size:11px}
+  .atlas-nav button:last-child {font-size:11px}
+  .fe-modal .fe-supply-bag-box {min-height:0}
+  .fe-modal .armory-sign {display:none}
+  .fe-modal .fe-cat-icon-btn {padding:4px;gap:3px}
+}
+@media(prefers-reduced-motion:reduce){.atlas-land>canvas {transition:none}}

@@ -14,7 +14,7 @@ function doGet(e) {
 
     // 1. Action: Ping ตรวจสอบสถานะการเชื่อมต่อ (เสี้ยววินาที)
     if (action === 'ping') {
-      return jsonResponse_({ success: true, message: 'PharmaCU Flashcard API is Live 🚀', timestamp: new Date().toISOString() });
+      return jsonResponse_({ success: true, imageEditsVersion: 1, message: 'PharmaCU Flashcard API is Live 🚀', timestamp: new Date().toISOString() });
     }
 
     // 1.1 Action: แก้ไข/อัปเดต Flashcard (GET Fallback)
@@ -42,10 +42,20 @@ function doGet(e) {
       if (lastRow < 3) return jsonResponse_({ success: true, count: 0, cards: [] });
 
       // ดึงข้อมูลทั้งตารางในครั้งเดียว (เร็วมาก)
-      const values = sheet.getRange(3, 1, lastRow - 2, 8).getValues();
+      const range = sheet.getRange(3, 1, lastRow - 2, 9);
+      const values = range.getValues();
+      const formulas = range.getFormulas();
+      const drawingCells = new Set(sheet.getImages().map(image => image.getAnchorCell().getA1Notation()));
+      let inCellImages;
+      const readImage = (value, formula, row, col, letter) => {
+        const url = resolveImageUrl_(value, formula);
+        if (url) return { url, resolved: true };
+        if (!value && !formula && !drawingCells.has(letter + row)) return { url: '', resolved: true };
 
-      // ดึง In-Cell Images Map (จาก Cache หรือสแกน XLSX)
-      const inCellImages = getCachedInCellImages_();
+        if (!inCellImages) inCellImages = getCachedInCellImages_();
+        const embedded = inCellImages[sheetName + '_r' + row + '_c' + col] || '';
+        return { url: embedded, resolved: Boolean(embedded) };
+      };
 
       const cards = [];
       for (let i = 0; i < values.length; i++) {
@@ -54,9 +64,7 @@ function doGet(e) {
 
         const itemNo = String(row[0] || '').trim();
         const questionText = String(row[1] || '').trim();
-        let qVal = row[2];
         const answerText = String(row[3] || '').trim();
-        let aVal = row[4];
         const subtopic = String(row[5] || '').trim();
         const note = String(row[6] || '').trim();
         const track = String(row[7] || 'Clinic').trim();
@@ -64,10 +72,10 @@ function doGet(e) {
         if (!itemNo && !questionText) continue;
 
         // ดึง Image URL สำหรับคำถาม (Column C)
-        let qUrl = resolveImageUrl_(qVal, sheetName, rowNum, 2, inCellImages);
+        const questionImage = readImage(row[2], formulas[i][2], rowNum, 2, 'C');
 
         // ดึง Image URL สำหรับเฉลย (Column E)
-        let aUrl = resolveImageUrl_(aVal, sheetName, rowNum, 4, inCellImages);
+        const answerImage = readImage(row[4], formulas[i][4], rowNum, 4, 'E');
 
         cards.push({
           id: sheetName + '::' + rowNum,
@@ -76,10 +84,13 @@ function doGet(e) {
           subTopic: subtopic || sheetName,
           track: track,
           question: questionText,
-          questionImage: qUrl,
+          questionImage: questionImage.url,
+          questionImageResolved: questionImage.resolved,
           answer: answerText,
-          answerImage: aUrl,
-          note: note
+          answerImage: answerImage.url,
+          answerImageResolved: answerImage.resolved,
+          note: note,
+          mainCategory: String(row[8] || '').trim()
         });
       }
 
@@ -347,16 +358,8 @@ function handleCardUpdate_(data) {
     const editor = String(data.editorName || data.editorUsername || 'Admin');
     const newQuestion = String(data.question || '').replace(/\*\*/g, '').trim();
     const newAnswer = String(data.answer || data.explanation || '').replace(/\*\*/g, '').replace(/<br\s*\/?>/gi, '\n').trim();
-    let newQImg = String(data.questionImage || '').trim();
-    let newAImg = String(data.answerImage || '').trim();
-
-    // หากส่งรูปมาเป็น Base64 ให้เซฟลง Google Drive โฟลเดอร์ PLE_Flashcard_Images
-    if (newQImg.startsWith('data:image/')) {
-      newQImg = saveBase64ImageToDrive_(newQImg, sheetName, rowNum, 'Q');
-    }
-    if (newAImg.startsWith('data:image/')) {
-      newAImg = saveBase64ImageToDrive_(newAImg, sheetName, rowNum, 'A');
-    }
+    const newQImg = prepareCardImageEdit_(data.questionImageAction, data.questionImage, sheetName, rowNum, 'Q');
+    const newAImg = prepareCardImageEdit_(data.answerImageAction, data.answerImage, sheetName, rowNum, 'A');
 
     const newSubtopic = String(data.subtopic || data.subTopic || '').replace(/\*\*/g, '').trim();
     const newNote = String(data.note || '').replace(/\*\*/g, '').trim();
@@ -378,37 +381,30 @@ function handleCardUpdate_(data) {
       "Updated"
     ]);
 
-    // Format for Google Sheets cell:
-    // If we have a direct URL, format as =IMAGE("url") so Google Sheets renders the real picture!
-    const qImgCellValue = (newQImg && newQImg.startsWith('http')) ? `=IMAGE("${newQImg}")` : newQImg;
-    const aImgCellValue = (newAImg && newAImg.startsWith('http')) ? `=IMAGE("${newAImg}")` : newAImg;
+    // Write only the image cells the editor explicitly changed. Rewriting a
+    // CellImage value or a formula's displayed value can destroy the original.
+    targetSheet.getRange(rowNum, 1, 1, 2).setValues([[newItemNo, newQuestion]]);
+    targetSheet.getRange(rowNum, 4).setValue(newAnswer);
+    targetSheet.getRange(rowNum, 6, 1, 3).setValues([[newSubtopic, newNote, newTrack]]);
+    if (data.mainCategory != null || data.category != null) {
+      targetSheet.getRange(rowNum, 9).setValue(String(data.mainCategory ?? data.category).trim());
+    }
+    if (newQImg !== undefined) writeCardImage_(targetSheet, rowNum, 3, newQImg);
+    if (newAImg !== undefined) writeCardImage_(targetSheet, rowNum, 5, newAImg);
+    if (newQImg !== undefined || newAImg !== undefined) {
+      CacheService.getScriptCache().remove('in_cell_images_map');
+    }
 
-    const newMainCategory = String(data.mainCategory || data.category || oldValues[8] || sheetName).trim();
-
-    // เขียนทับคอลัมน์ A ถึง I (9 คอลัมน์) ในแถวที่ระบุ
-    const updateRow = [
-      newItemNo,        // Col A (1): เลขข้อ
-      newQuestion,      // Col B (2): คำถาม / โจทย์
-      qImgCellValue,    // Col C (3): รูปคำถาม
-      newAnswer,        // Col D (4): คำตอบ
-      aImgCellValue,    // Col E (5): รูปคำตอบ
-      newSubtopic,      // Col F (6): หัวข้อย่อย
-      newNote,          // Col G (7): หมายเหตุ
-      newTrack,         // Col H (8): สายวิชา (Clinic / Product / SAP)
-      newMainCategory   // Col I (9): หมวดใหญ่ (Category)
-    ];
-
-    targetSheet.getRange(rowNum, 1, 1, 9).setValues([updateRow]);
-
-    return {
+    const result = {
       success: true,
       message: `บันทึก Flashcard ลง Google Sheet แถวที่ ${rowNum} สำเร็จแล้ว`,
       cardId: cardId,
       sheet: sheetName,
-      row: rowNum,
-      questionImage: newQImg,
-      answerImage: newAImg
+      row: rowNum
     };
+    if (newQImg !== undefined) result.questionImage = newQImg;
+    if (newAImg !== undefined) result.answerImage = newAImg;
+    return result;
   } catch (err) {
     return { success: false, error: 'บันทึกลง Google Sheet ล้มเหลว: ' + err.toString() };
   }
@@ -547,6 +543,7 @@ function handleInsertCard_(data) {
     }
     const insertAtBase = (!isNaN(afterRow) && afterRow >= 2) ? afterRow : Math.max(targetSheet.getLastRow(), 2);
     targetSheet.insertRowAfter(insertAtBase);
+    CacheService.getScriptCache().remove('in_cell_images_map');
     const actualRow = insertAtBase + 1;
 
     let nextItemNo = String(data.itemNo || '').trim();
@@ -659,6 +656,7 @@ function handleDeleteCard_(data) {
 
     // ลบแถวออกจากชีต
     targetSheet.deleteRow(rowNum);
+    CacheService.getScriptCache().remove('in_cell_images_map');
 
     return {
       success: true,
@@ -729,41 +727,55 @@ function handleCardIssueReport_(data) {
 /**
  * ดึง Image URL อย่างฉลาด (รองรับทั้ง Object CellImage, URL ตรง, และ In-Cell Image Map)
  */
-function resolveImageUrl_(val, sheetName, rowNum, colIdx, inCellImages) {
-  if (!val) return inCellImages[sheetName + '_r' + rowNum + '_c' + colIdx] || '';
-  
-  // 1. ถ้าเป็น CellImage Object ใน Google Apps Script
-  if (typeof val === 'object') {
+function resolveImageUrl_(value, formula) {
+  const explicitUrl = normalizeCardImageUrl_(formula) || normalizeCardImageUrl_(value);
+  if (explicitUrl) return explicitUrl;
+  if (value && typeof value.getContentUrl === 'function') {
     try {
-      if (val.getContentUrl) {
-        const directUrl = val.getContentUrl();
-        if (directUrl) return directUrl;
-      }
-      if (val.getUrl) {
-        const u = val.getUrl();
-        if (u) return u;
-      }
+      return normalizeCardImageUrl_(value.getContentUrl());
     } catch(e) {}
-    return inCellImages[sheetName + '_r' + rowNum + '_c' + colIdx] || '';
   }
+  return '';
+}
 
-  const sVal = String(val).trim();
-  if (sVal === 'CellImage') {
-    return inCellImages[sheetName + '_r' + rowNum + '_c' + colIdx] || '';
+function normalizeCardImageUrl_(value) {
+  if (typeof value !== 'string') return '';
+  let url = value.trim();
+  if (url.startsWith('=')) {
+    const formula = url.match(/^=\s*IMAGE\s*\(\s*"((?:""|[^"])*)"\s*(?=[,;)])/i);
+    url = formula ? formula[1].replace(/""/g, '"').trim() : '';
   }
+  const drive = url.match(/^https?:\/\/drive\.google\.com\/(?:file\/d\/([\w-]+)|(?:open|uc)\?[^#]*\bid=([\w-]+))/i);
+  if (drive) return 'https://lh3.googleusercontent.com/d/' + (drive[1] || drive[2]);
+  if (/^https?:\/\/[^\s<>"']+$/i.test(url) || /^(?:\.\/)?images\/[\w%./-]+$/.test(url)) return url;
+  return '';
+}
 
-  // 2. ถ้าเป็นสูตร =IMAGE("url")
-  if (sVal.startsWith('=IMAGE(') || sVal.startsWith('=image(')) {
-    const match = sVal.match(/=IMAGE\s*\(\s*["']([^"']+)["']/i);
-    if (match && match[1]) return match[1];
+function prepareCardImageEdit_(action, value, sheetName, row, side) {
+  if (action === 'remove') return '';
+  if (action !== 'set') return undefined;
+  const raw = typeof value === 'string' ? value.trim() : '';
+  const url = /^data:image\/(?:png|jpeg|gif|webp);base64,/i.test(raw)
+    ? saveBase64ImageToDrive_(raw, sheetName, row, side)
+    : normalizeCardImageUrl_(raw);
+  if (!url) {
+    throw new Error('บันทึกรูป' + (side === 'Q' ? 'คำถาม' : 'เฉลย') + 'ไม่สำเร็จ กรุณาตรวจลิงก์หรืออัปโหลดอีกครั้ง');
   }
+  return url;
+}
 
-  // 3. ถ้าเป็น URL หรือ Path ปกติ
-  if (sVal.indexOf('http') === 0 || sVal.indexOf('images/') === 0 || sVal.indexOf('drive.google') !== -1) {
-    return sVal;
+function writeCardImage_(sheet, row, col, url) {
+  const cell = sheet.getRange(row, col);
+  if (/^https?:\/\//i.test(url)) {
+    cell.setFormula('=IMAGE("' + url.replace(/"/g, '""') + '")');
+  } else if (url) {
+    cell.setValue(url);
+  } else {
+    cell.clearContent();
   }
-
-  return inCellImages[sheetName + '_r' + rowNum + '_c' + colIdx] || '';
+  for (const image of sheet.getImages()) {
+    if (image.getAnchorCell().getA1Notation() === cell.getA1Notation()) image.remove();
+  }
 }
 
 /**

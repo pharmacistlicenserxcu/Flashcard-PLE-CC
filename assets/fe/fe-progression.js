@@ -415,12 +415,14 @@
 
   function spawnNextEnemy(catalog, state) {
     const isTower = state.mode === 'tower';
+    const chapter = state.mode === 'replay' ? state.replayChapter : state.chapter;
+    const wave = state.mode === 'replay' ? state.replayWave : state.wave;
     const levelBase = isTower
       ? Math.max(1, (state.towerFloor - 1) * 3 + Math.floor(state.towerWave / 2))
-      : Math.max(1, (state.chapter - 1) * 2 + Math.floor(state.wave / 2));
+      : Math.max(1, (chapter - 1) * 2 + Math.floor(wave / 2));
 
-    const isBoss = isTower ? state.towerWave >= state.towerMaxWaves : state.wave >= state.maxWaves;
-    const isEpicBoss = !isTower && isBoss && state.chapter % 5 === 0;
+    const isBoss = isTower ? state.towerWave >= state.towerMaxWaves : wave >= state.maxWaves;
+    const isEpicBoss = !isTower && isBoss && chapter % 5 === 0;
     const recentSet = new Set(Array.isArray(state.recentEnemyIds) ? state.recentEnemyIds : []);
 
     if (!isTower && isBoss && !isEpicBoss) {
@@ -428,8 +430,8 @@
       const owned = new Set(state.units.map((u) => u.id));
       const pool = catalog.heroes.filter((h) => !owned.has(h.id));
       const chosen = pool.length
-        ? pool[(state.chapter - 1) % pool.length]
-        : catalog.heroes[(state.chapter * 3) % catalog.heroes.length];
+        ? pool[(chapter - 1) % pool.length]
+        : catalog.heroes[(chapter * 3) % catalog.heroes.length];
       const cls = catalog.classes[chosen.classId];
       const stats = scaleEnemyStats(cls.base, levelBase + 2, true, false);
       const weaponType = (cls.weaponTypes || ['sword'])[0];
@@ -461,7 +463,7 @@
       const regularPool = catalog.enemies.filter((e) => !e.isEpicBoss);
       const epicPool = catalog.enemies.filter((e) => e.isEpicBoss);
       const chosen = isEpicBoss && epicPool.length
-        ? epicPool[(Math.floor(state.chapter / 5) - 1) % epicPool.length]
+        ? epicPool[(Math.floor(chapter / 5) - 1) % epicPool.length]
         : regularPool[(state.towerFloor * 7 + state.towerWave) % regularPool.length];
       const cls = catalog.classes[chosen.classId];
       const stats = scaleEnemyStats(cls.base, levelBase + 3, true, isEpicBoss);
@@ -584,7 +586,7 @@
 
     // Pool C (20%): Classic Monsters
     const regularPool = catalog.enemies.filter((e) => !e.isEpicBoss);
-    const chosen = pickNonRepeating(regularPool, recentSet) || regularPool[((isTower ? state.towerFloor * 7 + state.towerWave : state.chapter * 11 + state.wave)) % regularPool.length];
+    const chosen = pickNonRepeating(regularPool, recentSet) || regularPool[((isTower ? state.towerFloor * 7 + state.towerWave : chapter * 11 + wave)) % regularPool.length];
     const cls = catalog.classes[chosen.classId];
     const stats = scaleEnemyStats(cls.base, levelBase, false, false);
     const wList = cls.weaponTypes?.length ? cls.weaponTypes : ['axe'];
@@ -711,6 +713,27 @@
     return null;
   }
 
+  // Preserve the campaign encounter while travelling, including partially depleted HP.
+  function travel(catalog, state, mode, number) {
+    const floor = catalog.towerFloors.find(f => f.floor === number);
+    if (mode === 'tower' && !floor) return;
+    if (mode === 'replay' && !(Number.isInteger(number) && number > 0 && number < state.chapter)) return;
+    if (state.mode === 'chapter') state.campaignEnemy = state.currentEnemy;
+    state.mode = mode;
+    if (mode === 'tower') {
+      state.towerFloor = number;
+      state.towerWave = 1;
+      state.towerMaxWaves = floor.waves;
+      state.biomeId = floor.biome;
+    } else {
+      state.replayChapter = mode === 'replay' ? number : null;
+      state.replayWave = 1;
+      state.biomeId = pickBiomeForChapter(catalog, state.replayChapter || state.chapter).id;
+    }
+    state.currentEnemy = (mode === 'chapter' && state.campaignEnemy) || spawnNextEnemy(catalog, state);
+    if (mode === 'chapter') delete state.campaignEnemy;
+  }
+
   function handleEnemyDefeated(catalog, state, activeUnit, enemy) {
     activeUnit.kills = (activeUnit.kills || 0) + 1;
     activeUnit.wins = (activeUnit.wins || 0) + 1;
@@ -725,9 +748,21 @@
       biomeChanged: false,
     };
 
+    if (state.mode === 'replay') {
+      if (enemy.isBoss) {
+        events.replayCleared = state.replayChapter;
+        travel(catalog, state, 'chapter');
+      } else {
+        state.replayWave++;
+        state.currentEnemy = spawnNextEnemy(catalog, state);
+      }
+      return events;
+    }
     if (state.mode === 'tower') {
       if (state.towerWave >= state.towerMaxWaves) {
         events.towerCleared = true;
+        state.clearedFloors ||= {};
+        state.clearedFloors[state.towerFloor] = true;
         state.towerWave = 1;
         state.gold += 150 * state.towerFloor;
         healEntireParty(state);
@@ -1167,6 +1202,7 @@
     grantExpAndLevelUp,
     healEntireParty,
     findAlivePartyMember,
+    travel,
     handleEnemyDefeated,
     hasMasterSeal,
     promoteUnit,
