@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gout &amp; Hyperuricemia Management — Clinical Reference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F6F5F1;
+      --paper: #FFFFFF;
+      --ink: #1C2320;
+      --ink-soft: #525A54;
+      --border: #E4E2DA;
+      --border-strong: #C9C6BA;
+      --accent: #0E7490;
+      --accent-soft: #ECFEFF;
+      --accent-border: #A5F3FC;
+      --ok: #15803D;
+      --ok-soft: #F0FDF4;
+      --ok-border: #BBF7D0;
+      --warn: #A16207;
+      --warn-soft: #FEF9C3;
+      --warn-border: #FDE047;
+      --amber-soft: #FEF3C7;
+      --amber-border: #FDE68A;
+      --danger: #B91C1C;
+      --danger-soft: #FEF2F2;
+      --danger-border: #FECACA;
+      --drug: #1D4ED8;
+      --drug-soft: #EFF6FF;
+      --drug-border: #BFDBFE;
+      --font-thai: 'Bai Jamjuree', 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { font-size: 14.5px; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-thai);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Semantic 4-Color Highlight System */
+    .hl-drug {
+      color: var(--drug); background: var(--drug-soft); border: 1px solid var(--drug-border);
+      border-radius: 4px; padding: 0 4px; font-weight: 600;
+      box-decoration-break: clone; -webkit-box-decoration-break: clone;
+    }
+    .hl-adr {
+      color: var(--danger); background: var(--danger-soft); border: 1px solid var(--danger-border);
+      border-radius: 4px; padding: 0 4px; font-weight: 600;
+      box-decoration-break: clone; -webkit-box-decoration-break: clone;
+    }
+    .hl-benefit {
+      color: var(--ok); background: var(--ok-soft); border: 1px solid var(--ok-border);
+      border-radius: 4px; padding: 0 4px; font-weight: 600;
+      box-decoration-break: clone; -webkit-box-decoration-break: clone;
+    }
+    .hl-key {
+      color: #854D0E; background: var(--warn-soft); border: 1px solid var(--warn-border);
+      border-radius: 4px; padding: 0 4px; font-weight: 600;
+      box-decoration-break: clone; -webkit-box-decoration-break: clone;
+    }
+    .color-legend {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+      padding: 8px 12px; margin: 8px 0 14px; background: var(--bg);
+      border: 1px solid var(--border); border-radius: 8px; font-size: 0.8rem; color: var(--ink-soft);
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+    .legend-swatch { width: 10px; height: 10px; border-radius: 3px; border: 1px solid transparent; display: inline-block; }
+    .legend-swatch.drug { background: var(--drug-soft); border-color: var(--drug); }
+    .legend-swatch.adr { background: var(--danger-soft); border-color: var(--danger); }
+    .legend-swatch.benefit { background: var(--ok-soft); border-color: var(--ok); }
+    .legend-swatch.key { background: var(--warn-soft); border-color: var(--warn); }
+
+    /* Sticky Chapter Navigation */
+    .chapter-nav {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border); padding: 8px 16px;
+      display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center;
+    }
+    .tab-btn {
+      height: 32px; padding: 0 11px; font-family: var(--font-thai); font-size: 0.8rem; font-weight: 500;
+      background: var(--bg); color: var(--ink-soft); border: 1px solid var(--border); border-radius: 6px; cursor: pointer;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--ink); }
+    .tab-btn.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; font-weight: 600; }
+    .tab-btn.all-btn { color: var(--accent); border-color: var(--accent); background: var(--paper); }
+    .tab-btn.all-btn.active { background: var(--accent); color: #FFFFFF; }
+    .font-ctrl { display: inline-flex; gap: 4px; margin-left: 6px; padding-left: 8px; border-left: 1px solid var(--border); }
+    .font-btn {
+      width: 28px; height: 28px; border: 1px solid var(--border); border-radius: 6px;
+      background: var(--paper); color: var(--ink-soft); font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; cursor: pointer;
+    }
+
+    /* Editorial Page Card */
+    .editorial-page {
+      max-width: 960px; margin: 20px auto; background: var(--paper);
+      border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px;
+    }
+    .editorial-page.hidden { display: none; }
+    .chapter-header {
+      display: flex; align-items: flex-start; gap: 16px;
+      padding-bottom: 16px; border-bottom: 1.5px solid var(--ink);
+    }
+    .chapter-num {
+      font-family: var(--font-mono); font-variant-numeric: tabular-nums;
+      font-size: 2.35rem; font-weight: 600; line-height: 1; color: var(--accent); letter-spacing: -0.04em; flex-shrink: 0;
+    }
+    .chapter-kicker {
+      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+      color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase;
+    }
+    .chapter-title { margin: 2px 0 4px; font-size: 1.42rem; font-weight: 700; line-height: 1.32; color: var(--ink); }
+    .chapter-subtitle { margin: 0; font-size: 0.88rem; color: var(--ink-soft); }
+    .section-heading {
+      margin: 24px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border-strong);
+      font-size: 1.02rem; font-weight: 700; color: var(--ink);
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    }
+    .section-tag {
+      font-family: var(--font-mono); font-size: 0.69rem; font-weight: 600;
+      color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase;
+    }
+    .class-heading {
+      margin: 20px 0 8px; padding: 7px 12px; border-radius: 6px;
+      background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent);
+      font-size: 0.92rem; font-weight: 700;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
+    }
+    .class-sub { font-size: 0.78rem; font-weight: 500; color: var(--ink-soft); }
+
+    /* Thai Distributed Justification */
+    p { margin: 8px 0 12px; font-size: 0.92rem; text-align: justify; text-justify: inter-character; text-align-last: left; }
+    ul, ol { margin: 6px 0 12px; padding-left: 20px; font-size: 0.9rem; }
+    li { margin-bottom: 5px; }
+    .callout, .callout li, .info-card li, .flow-step {
+      text-align: justify; text-justify: inter-character; text-align-last: left;
+    }
+
+    /* Grids & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 12px 0; }
+    .info-card {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 0.87rem;
+    }
+    .info-card h4 { margin: 0 0 6px; font-size: 0.9rem; font-weight: 700; color: var(--ink); }
+    .info-card ul { margin: 4px 0 0; padding-left: 18px; font-size: 0.85rem; }
+
+    /* Callouts */
+    .callout {
+      padding: 12px 14px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg); margin: 12px 0; font-size: 0.89rem; line-height: 1.65;
+    }
+    .callout.teal { background: var(--accent-soft); border-color: var(--accent-border); color: var(--ink); }
+    .callout.warn { background: var(--amber-soft); border-color: var(--amber-border); color: #78350F; }
+    .callout.danger { background: var(--danger-soft); border-color: var(--danger-border); color: #7F1D1D; }
+    .callout-title { font-weight: 700; margin-bottom: 5px; display: block; text-align: left; }
+
+    /* Flow Steps */
+    .flow-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 12px 0 16px; }
+    .flow-step {
+      background: var(--paper); border: 1px solid var(--border-strong); border-radius: 8px;
+      padding: 10px 12px; font-size: 0.83rem; line-height: 1.55;
+    }
+    .flow-step .step-idx {
+      font-family: var(--font-mono); font-size: 0.68rem; font-weight: 600; color: var(--accent);
+      display: inline-block; padding: 1px 6px; border-radius: 4px; background: var(--accent-soft); margin-bottom: 6px;
+    }
+    .flow-step strong { display: block; color: var(--ink); margin-bottom: 3px; font-size: 0.86rem; text-align: left; }
+
+    /* Tables — Unified Single Thai Font */
+    .table-wrap { overflow-x: auto; margin: 8px 0 16px; }
+    .med-table {
+      width: 100%; min-width: 720px; border-collapse: collapse;
+      font-family: var(--font-thai); font-variant-numeric: tabular-nums; font-size: 0.84rem; line-height: 1.58;
+    }
+    .med-table.compact { min-width: 540px; }
+    .med-table thead th {
+      text-align: left; font-weight: 700; color: var(--ink); background: var(--bg);
+      border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); padding: 8px 9px; vertical-align: bottom;
+    }
+    .med-table tbody td {
+      padding: 9px 9px; border-bottom: 1px solid var(--border); vertical-align: top;
+      color: var(--ink); font-family: var(--font-thai); font-variant-numeric: tabular-nums; text-align: left;
+    }
+    .med-table tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+    .drug-brand { font-size: 0.76rem; color: var(--ink-soft); display: block; margin-top: 3px; }
+    .dose-cell { font-variant-numeric: tabular-nums; }
+    .badge-chip {
+      display: inline-block; font-family: var(--font-thai); font-variant-numeric: tabular-nums;
+      font-size: 0.71rem; font-weight: 600; padding: 2px 6px; border-radius: 4px;
+      border: 1px solid var(--border); background: var(--bg); color: var(--ink-soft); white-space: nowrap;
+    }
+    .badge-chip.teal { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+    .badge-chip.warn { background: var(--warn-soft); border-color: var(--warn-border); color: #854D0E; }
+    .badge-chip.danger { background: var(--danger-soft); border-color: var(--danger-border); color: var(--danger); }
+    .badge-chip.ok { background: var(--ok-soft); border-color: var(--ok-border); color: var(--ok); }
+    .badge-chip.mono { font-family: var(--font-mono); font-size: 0.69rem; }
+
+    /* Figures */
+    figure { margin: 14px 0; padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--paper); }
+    figure img { width: 100%; height: auto; display: block; border-radius: 6px; cursor: zoom-in; }
+    .figure-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0 16px; }
+    .figure-grid figure { margin: 0; display: flex; flex-direction: column; }
+    .figure-photo-frame {
+      background: #F8F8F6; border-radius: 6px; overflow: hidden; height: 260px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .figure-photo-frame img { width: 100%; height: 100%; object-fit: contain; border-radius: 0; }
+    figcaption { margin-top: 8px; font-size: 0.78rem; color: var(--ink-soft); line-height: 1.5; text-align: center; }
+    .img-credit { display: block; font-size: 0.7rem; color: #78807A; margin-top: 2px; }
+
+    /* Widgets */
+    .rx-widget-card {
+      border: 1px solid var(--border-strong); border-radius: 10px;
+      background: var(--paper); padding: 14px 16px; margin: 14px 0;
+    }
+    .widget-hint {
+      font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 10px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
+    }
+    .moa-btn-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+    .moa-btn {
+      display: flex; align-items: center; gap: 10px; text-align: left; padding: 9px 11px;
+      font-family: var(--font-thai); border: 1px solid var(--border-strong); border-radius: 8px;
+      background: var(--bg); color: var(--ink); cursor: pointer;
+    }
+    .moa-btn:hover { border-color: var(--accent); background: var(--paper); }
+    .moa-num {
+      width: 24px; height: 24px; border-radius: 999px; background: var(--accent); color: #FFFFFF;
+      font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .moa-label { display: flex; flex-direction: column; min-width: 0; }
+    .moa-title { font-size: 0.82rem; font-weight: 700; line-height: 1.25; }
+    .moa-sub { font-size: 0.71rem; color: var(--ink-soft); line-height: 1.25; margin-top: 2px; }
+    .moa-btn.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+    .moa-btn.active .moa-num { background: #FFFFFF; color: var(--accent); }
+    .moa-btn.active .moa-sub { color: #CFFAFE; }
+
+    .dt-btn-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .rx-dt-btn {
+      padding: 6px 11px; font-family: var(--font-thai); font-size: 0.8rem; font-weight: 500;
+      border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg); color: var(--ink); cursor: pointer;
+    }
+    .rx-dt-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .rx-dt-btn.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; font-weight: 600; }
+    .panel-step-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+    .panel-step-head strong { font-size: 0.94rem; }
+
+    /* Active Recall */
+    .rx-btn-recall {
+      height: 30px; padding: 0 11px; font-family: var(--font-thai); font-size: 0.78rem; font-weight: 600;
+      border-radius: 6px; border: 1px solid var(--accent); background: var(--paper); color: var(--accent); cursor: pointer;
+    }
+    .rx-btn-recall:hover { background: var(--accent-soft); }
+    .rx-btn-recall.active { background: var(--accent); color: #FFFFFF; }
+    body.recall-mode .rx-recall-toggle,
+    body.recall-mode .rx-recall-toggle span {
+      background: var(--ink) !important; color: transparent !important; border-color: var(--ink) !important;
+      border-radius: 4px; padding: 0 5px; cursor: pointer; user-select: none;
+    }
+    body.recall-mode .rx-recall-toggle.revealed,
+    body.recall-mode .rx-recall-toggle.revealed span {
+      background: #CCFBF1 !important; color: var(--accent) !important; border-color: var(--accent-border) !important; user-select: auto;
+    }
+
+    /* Mini Flip Cards */
+    .flip-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 10px 0 6px; }
+    .rx-flip-card {
+      border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); padding: 12px 14px; cursor: pointer;
+    }
+    .rx-flip-card:hover { border-color: var(--accent); background: var(--paper); }
+    .rx-flip-q { font-size: 0.86rem; font-weight: 600; color: var(--ink); text-align: left; }
+    .rx-flip-hint { display: block; margin-top: 6px; font-size: 0.72rem; color: var(--ink-soft); }
+    .rx-flip-a {
+      display: none; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border-strong);
+      font-size: 0.84rem; color: var(--accent); font-weight: 500; line-height: 1.6;
+      text-align: justify; text-justify: inter-character; text-align-last: left;
+    }
+    .rx-flip-card.flipped { border-color: var(--accent); background: var(--accent-soft); }
+    .rx-flip-card.flipped .rx-flip-a { display: block; }
+    .rx-flip-card.flipped .rx-flip-hint { display: none; }
+
+    .doc-footer {
+      margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--border);
+      font-size: 0.77rem; color: var(--ink-soft); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+
+    @media (max-width: 760px) {
+      .editorial-page { margin: 8px; padding: 16px; border-radius: 10px; }
+      .grid-2, .grid-3, .flip-grid, .figure-grid { grid-template-columns: 1fr; }
+      .moa-btn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .flow-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .chapter-num { font-size: 1.9rem; }
+      .chapter-title { font-size: 1.2rem; }
+      .chapter-nav { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; }
+      .tab-btn, .font-ctrl { flex-shrink: 0; }
+      .figure-photo-frame { height: 220px; }
+    }
+    @media (max-width: 460px) {
+      .flow-strip, .moa-btn-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+
+    /* A4 Print Support */
+    @media print {
+      @page { size: A4 portrait; margin: 11mm 10mm; }
+      body { background: #FFFFFF !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .chapter-nav, .no-print, .rx-dt-btn, .moa-btn, [data-rx-branch], .rx-flip-hint { display: none !important; }
+      .editorial-page {
+        display: block !important; max-width: 100% !important; margin: 0 !important;
+        padding: 0 !important; border: none !important; border-radius: 0 !important;
+      }
+      .print-break { break-before: page; page-break-before: always; }
+      [data-rx-panel] { display: block !important; margin-top: 8px !important; break-inside: avoid; page-break-inside: avoid; }
+      .rx-flip-a { display: block !important; }
+      .rx-recall-toggle, .rx-recall-toggle span { background: transparent !important; color: inherit !important; padding: 0 !important; }
+      .hl-drug { background: #EFF6FF !important; color: #1D4ED8 !important; }
+      .hl-adr { background: #FEF2F2 !important; color: #B91C1C !important; }
+      .hl-benefit { background: #F0FDF4 !important; color: #15803D !important; }
+      .hl-key { background: #FEF9C3 !important; color: #854D0E !important; }
+      .table-wrap { overflow: visible !important; }
+      .med-table, .med-table.compact { min-width: 0 !important; font-size: 0.72rem; }
+      .med-table thead th, .med-table tbody td { padding: 5px 6px; }
+      table, figure, .callout, .info-card, .rx-flip-card { break-inside: avoid; page-break-inside: avoid; }
+      .figure-photo-frame { height: 200px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="no-print" style="margin:0;padding:0">
+    <nav class="chapter-nav" aria-label="บทเรียน Gout และ Hyperuricemia">
+      <button id="tab-01" class="tab-btn active" type="button" onclick="selectChapter('01')">01 Pathophysiology</button>
+      <button id="tab-02" class="tab-btn" type="button" onclick="selectChapter('02')">02 Pharmacology</button>
+      <button id="tab-03" class="tab-btn" type="button" onclick="selectChapter('03')">03 Drug Details</button>
+      <button id="tab-04" class="tab-btn" type="button" onclick="selectChapter('04')">04 Pharmacotherapy</button>
+      <button id="tab-05" class="tab-btn" type="button" onclick="selectChapter('05')">05 Summary</button>
+      <button id="tab-all" class="tab-btn all-btn" type="button" onclick="selectChapter('all')">แสดงทั้งหมด</button>
+      <span class="font-ctrl" aria-label="ขนาดตัวอักษร">
+        <button type="button" class="font-btn" onclick="adjustFont(-1)" title="ลดขนาดตัวอักษร">A-</button>
+        <button type="button" class="font-btn" onclick="adjustFont(1)" title="เพิ่มขนาดตัวอักษร">A+</button>
+      </span>
+    </nav>
+  </header>
+
+  <!-- ==================== CHAPTER 01: PATHOPHYSIOLOGY ==================== -->
+  <article id="chapter-01" class="editorial-page">
+    <header class="chapter-header">
+      <div class="chapter-num">01</div>
+      <div>
+        <div class="chapter-kicker">PLE-CC1 &amp; PLE-CC2 · Clinic · 1.4 Gout</div>
+        <h1 class="chapter-title">Pathophysiology ของ Gout และ Hyperuricemia</h1>
+        <p class="chapter-subtitle">โรคข้ออักเสบจากผลึก Monosodium Urate ที่เกิดจากกรดยูริกเกินจุดอิ่มตัวเป็นเวลานาน</p>
+      </div>
+    </header>
+
+    <h2 class="section-heading">
+      <span>1.1 กลไกการเกิดผลึก MSU และการอักเสบ</span>
+      <span class="section-tag">Pathogenesis</span>
+    </h2>
+    <p>
+      กรดยูริกเป็นผลผลิตสุดท้ายของการสลาย purine ในมนุษย์ เนื่องจากร่างกายขาดเอนไซม์ uricase เมื่อระดับกรดยูริกในเลือดสูงเกินจุดอิ่มตัวที่ <span class="hl-key">6.8 mg/dL</span> (ที่ 37°C) และยิ่งตกตะกอนง่ายขึ้นในข้อส่วนปลายที่อุณหภูมิต่ำกว่า เช่น ข้อโคนนิ้วหัวแม่เท้า (1st MTP หรือ podagra) จะเกิดผลึก monosodium urate รูปเข็มสะสมในข้อและเนื้อเยื่อรอบข้อ
+    </p>
+
+    <div class="flow-strip" aria-label="ลำดับกลไกการเกิดโรคเกาต์">
+      <div class="flow-step">
+        <span class="step-idx">STEP 1</span>
+        <strong>Hyperuricemia &gt; 6.8 mg/dL</strong>
+        ประมาณ 90% เกิดจากขับออกทางไตลดลงผ่าน URAT1/GLUT9/ABCG2 และประมาณ 10% จากการสร้างเกิน
+      </div>
+      <div class="flow-step">
+        <span class="step-idx">STEP 2</span>
+        <strong>MSU Crystal Deposition</strong>
+        ตกตะกอนเป็นผลึกรูปเข็มใน synovial fluid และกระดูกอ่อน โดยเฉพาะข้อส่วนปลายที่เย็นกว่า
+      </div>
+      <div class="flow-step">
+        <span class="step-idx">STEP 3</span>
+        <strong>NLRP3 &amp; IL-1β Cascade</strong>
+        Macrophage กลืนผลึกแล้วกระตุ้น NLRP3 inflammasome หลั่ง IL-1β เรียก neutrophil เข้าข้อจำนวนมาก
+      </div>
+      <div class="flow-step">
+        <span class="step-idx">STEP 4</span>
+        <strong>Acute Flare → Tophi</strong>
+        ปวดบวมแดงร้อนเฉียบพลัน หากไม่ลดกรดยูริกจะสะสมเป็นก้อน tophi และทำลายกระดูกข้อถาวร
+      </div>
+    </div>
+
+    <div class="figure-grid">
+      <figure>
+        <div class="figure-photo-frame">
+          <img src="./images/infographics/gout-msu-crystals-real.webp" alt="MSU crystals under polarized light microscopy" loading="lazy">
+        </div>
+        <figcaption>
+          ภาพที่ 1.1: ผลึก monosodium urate (MSU) รูปเข็มในน้ำไขข้อภายใต้ polarized light microscopy แสดง negative birefringence (ขนานแกนสีเหลือง ตั้งฉากสีน้ำเงิน)
+          <span class="img-credit">ที่มา: Wikimedia Commons · Ed Uthman, MD (CC BY 2.0)</span>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="figure-photo-frame">
+          <img src="./images/infographics/gout-tophus-podagra-real.webp" alt="Gout podagra and chronic tophi illustration" loading="lazy">
+        </div>
+        <figcaption>
+          ภาพที่ 1.2: ลักษณะทางคลินิกของโรคเกาต์ ทั้งข้อโคนนิ้วหัวแม่เท้าอักเสบเฉียบพลัน (podagra) และก้อน tophi สะสมเรื้อรังรอบข้อ
+          <span class="img-credit">ที่มา: Wikimedia Commons · scientificanimations.com (CC BY-SA 4.0)</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 class="section-heading">
+      <span>1.2 ระยะของโรคและการแยกโรคข้ออักเสบเฉียบพลัน</span>
+      <span class="section-tag">Stages &amp; Differential</span>
+    </h2>
+
+    <div class="callout teal">
+      <span class="callout-title">4 ระยะธรรมชาติของโรคเกาต์</span>
+      <ol style="margin:0;padding-left:20px">
+        <li><strong>Asymptomatic Hyperuricemia:</strong> ยูริก &gt; 6.8 mg/dL โดยยังไม่เคยมีข้ออักเสบหรือก้อน tophi</li>
+        <li><strong>Acute Gout Flare:</strong> ข้อเดียวปวดบวมแดงร้อนรุนแรง สูงสุดใน 12–24 ชม. พบบ่อยที่ 1st MTP (podagra), ข้อเท้า, เข่า</li>
+        <li><strong>Intercritical Gout:</strong> ช่วงสงบไม่มีอาการระหว่างรอบกำเริบ หากไม่รักษาความถี่กำเริบจะมากขึ้น</li>
+        <li><strong>Chronic Tophaceous Gout:</strong> พบ tophi ใต้ผิวหนัง/ใบหู/ข้อ และมี bone erosion จากภาพรังสี</li>
+      </ol>
+    </div>
+
+    <div class="table-wrap">
+      <table class="med-table compact">
+        <thead>
+          <tr>
+            <th style="width:22%">รายการเปรียบเทียบ</th>
+            <th style="width:26%">Gout (MSU)</th>
+            <th style="width:26%">Pseudogout (CPPD)</th>
+            <th style="width:26%">Septic Arthritis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>รูปร่างผลึก / ผลตรวจ</strong></td>
+            <td><span class="hl-key">รูปเข็ม (needle-shaped)</span></td>
+            <td>รูปสี่เหลี่ยมขนมเปียกปูน (rhomboid)</td>
+            <td>ไม่พบผลึก · Gram stain / culture บวก</td>
+          </tr>
+          <tr>
+            <td><strong>Birefringence</strong></td>
+            <td><span class="hl-key">Strongly negative</span> (ขนานแกน = เหลือง)</td>
+            <td>Weakly positive (ขนานแกน = น้ำเงิน)</td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td><strong>ข้อที่พบบ่อย</strong></td>
+            <td>1st MTP (podagra), ข้อเท้า, เข่า</td>
+            <td>ข้อเข่า, ข้อมือ, pubic symphysis</td>
+            <td>ข้อใหญ่ข้อเดียว (เข่า, สะโพก)</td>
+          </tr>
+          <tr>
+            <td><strong>ความเร่งด่วน</strong></td>
+            <td>คุมอักเสบ + วางแผน ULT</td>
+            <td>คุมอักเสบ (ไม่มี ULT เฉพาะ)</td>
+            <td><span class="hl-adr">ภาวะฉุกเฉิน ส่งต่อทันที</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc-footer">
+      <span>อ้างอิง: 2026 Thai Rheumatism Association Gout Guideline (พ.ศ. 2569) · ACR 2020</span>
+      <span class="badge-chip mono">Chapter 01 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 02: PHARMACOLOGY ==================== -->
+  <article id="chapter-02" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">02</div>
+      <div>
+        <div class="chapter-kicker">Mechanism of Action &amp; Drug Effects on Urate</div>
+        <h2 class="chapter-title">Pharmacology ของยารักษา Gout</h2>
+        <p class="chapter-subtitle">แยกชัดเจนระหว่างยาลดอักเสบระยะเฉียบพลันกับยาลดกรดยูริกระยะยาว (ULT)</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>2a แผนภาพกลไกและตำแหน่งออกฤทธิ์ของยา</span>
+      <span class="section-tag">Interactive MoA</span>
+    </h3>
+
+    <figure>
+      <img src="./images/infographics/gout-uric-moa.webp" alt="Purine Metabolism, MSU Crystal Inflammation and Gout Drug Targets" loading="lazy">
+      <figcaption>ภาพที่ 2.1: กระบวนการสร้าง-ขับกรดยูริก การอักเสบจากผลึก MSU และจุดออกฤทธิ์ของยาหมายเลข 1–6 ที่ตรงกับปุ่มด้านล่าง (คลิกภาพเพื่อซูม)</figcaption>
+    </figure>
+
+    <div class="rx-widget-card" data-rx-widget="decision-tree">
+      <div class="widget-hint">
+        <span>กดเลือกหมายเลขให้ตรงกับแผนภาพเพื่อดูกลไกและกลุ่มยาที่เกี่ยวข้อง</span>
+        <span class="badge-chip teal">6 ตำแหน่งเป้าหมาย</span>
+      </div>
+      <div class="moa-btn-grid">
+        <button type="button" class="moa-btn active" data-rx-branch="step-1">
+          <span class="moa-num">1</span>
+          <span class="moa-label">
+            <span class="moa-title">Xanthine Oxidase</span>
+            <span class="moa-sub">Allopurinol · Febuxostat</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-2">
+          <span class="moa-num">2</span>
+          <span class="moa-label">
+            <span class="moa-title">Renal URAT1 / GLUT9</span>
+            <span class="moa-sub">Uricosurics · Losartan</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-3">
+          <span class="moa-num">3</span>
+          <span class="moa-label">
+            <span class="moa-title">Microtubules / NLRP3</span>
+            <span class="moa-sub">Colchicine</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-4">
+          <span class="moa-num">4</span>
+          <span class="moa-label">
+            <span class="moa-title">COX-2 / PGE2</span>
+            <span class="moa-sub">NSAIDs · Etoricoxib</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-5">
+          <span class="moa-num">5</span>
+          <span class="moa-label">
+            <span class="moa-title">PLA2 / NF-κB Cytokines</span>
+            <span class="moa-sub">Glucocorticoids PO/IM/IA</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-6">
+          <span class="moa-num">6</span>
+          <span class="moa-label">
+            <span class="moa-title">Melanocortin / Cortisol</span>
+            <span class="moa-sub">ACTH (IM)</span>
+          </span>
+        </button>
+      </div>
+
+      <div data-rx-panel="step-1" class="callout teal" style="margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 1: Xanthine Oxidase (XO)</strong>
+          <span class="badge-chip teal">ULT — ลดการสร้าง</span>
+        </div>
+        <span class="hl-drug">Allopurinol</span> และ <span class="hl-drug">Febuxostat</span> ยับยั้งการเปลี่ยน hypoxanthine → xanthine → uric acid ใช้ได้ทั้งกลุ่ม underexcretion และ overproduction <span class="hl-benefit">และปลอดภัยกว่า uricosuric ในผู้ที่มีนิ่วไต</span>
+      </div>
+
+      <div data-rx-panel="step-2" class="callout teal" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 2: Renal URAT1 / GLUT9</strong>
+          <span class="badge-chip teal">ULT — เพิ่มการขับออก</span>
+        </div>
+        <span class="hl-drug">Benzbromarone</span>, <span class="hl-drug">Dotinurad</span>, <span class="hl-drug">Probenecid</span> และผลรองของ <span class="hl-drug">Losartan</span> ยับยั้งการดูดกลับกรดยูริกที่ท่อไตส่วนต้น จึงขับยูริกออกทางปัสสาวะเพิ่มขึ้น <span class="hl-adr">ระวังนิ่วไต</span> และแนะนำดื่มน้ำมาก ๆ
+      </div>
+
+      <div data-rx-panel="step-3" class="callout warn" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 3: Microtubule Polymerization &amp; NLRP3</strong>
+          <span class="badge-chip warn">Acute Flare &amp; Prophylaxis</span>
+        </div>
+        <span class="hl-drug">Colchicine</span> จับกับ tubulin ยับยั้งการประกอบตัวของ microtubules ลดการเคลื่อนตัวของ neutrophil และลดการกระตุ้น NLRP3 inflammasome ไม่ลดระดับกรดยูริก <span class="hl-key">ได้ผลดีที่สุดเมื่อเริ่มเร็วภายใน 24–36 ชม.</span>
+      </div>
+
+      <div data-rx-panel="step-4" class="callout warn" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 4: COX-2 / PGE2</strong>
+          <span class="badge-chip warn">Acute Flare</span>
+        </div>
+        <span class="hl-drug">NSAIDs</span> (เช่น Naproxen, Indomethacin) และ <span class="hl-drug">Etoricoxib</span> ยับยั้งการสร้าง prostaglandins ในข้อที่อักเสบ <span class="hl-benefit">ลดปวดบวมเร็วเทียบเท่า colchicine และ steroid</span> แต่ต้อง <span class="hl-adr">เลี่ยงใน CKD, GI bleed และ CVD</span>
+      </div>
+
+      <div data-rx-panel="step-5" class="callout teal" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 5: PLA2 &amp; NF-κB Cytokines</strong>
+          <span class="badge-chip teal">Acute Flare — ปลอดภัยสุดใน CKD</span>
+        </div>
+        <span class="hl-drug">Glucocorticoids</span> (Prednisolone PO, Triamcinolone IM/IA, Betamethasone IM) กดทั้ง COX/LOX และ cytokines หลัก <span class="hl-benefit">เหมาะที่สุดในผู้สูงอายุและ CKD ที่ใช้ NSAIDs หรือ Colchicine ไม่ได้</span>
+      </div>
+
+      <div data-rx-panel="step-6" class="callout" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 6: Melanocortin / Cortisol</strong>
+          <span class="badge-chip">Alternative</span>
+        </div>
+        <span class="hl-drug">ACTH</span> กระตุ้นต่อมหมวกไตให้หลั่ง cortisol และออกฤทธิ์ต้านอักเสบผ่าน melanocortin receptors <span class="hl-key">เป็นยากำพร้า ราคาสูง</span> ใช้เมื่อมีข้อห้ามต่อยาลำดับแรกทั้ง 3 กลุ่ม (เห็นพ้อง 98% ในไทย 2569)
+      </div>
+    </div>
+
+    <h3 class="section-heading">
+      <span>2b ยาที่เพิ่มและลดระดับกรดยูริกในเลือด</span>
+      <span class="section-tag">Drug Effects</span>
+    </h3>
+
+    <div class="grid-2">
+      <div class="info-card" style="background:var(--danger-soft);border-color:var(--danger-border)">
+        <h4 style="color:var(--danger)">ยาและปัจจัยที่เพิ่มกรดยูริก</h4>
+        <ul>
+          <li><span class="hl-adr">Thiazide และ Loop diuretics</span> (แนวทางไทย 2569 แนะนำเลี่ยง thiazide หากมีทางเลือกอื่น)</li>
+          <li>Low-dose <span class="hl-drug">Aspirin</span> (ขนาดต่ำลดการขับออก; สามารถใช้ต่อได้หากมีข้อบ่งชี้ CVD)</li>
+          <li>ยารักษาวัณโรค: <span class="hl-drug">Pyrazinamide</span>, <span class="hl-drug">Ethambutol</span></li>
+          <li>ยากดภูมิ: <span class="hl-drug">Cyclosporine</span>, <span class="hl-drug">Tacrolimus</span></li>
+          <li>Niacin, แอลกอฮอล์ (โดยเฉพาะเบียร์), เครื่องดื่มหวานน้ำตาลฟรุกโตสสูง</li>
+        </ul>
+      </div>
+      <div class="info-card" style="background:var(--ok-soft);border-color:var(--ok-border)">
+        <h4 style="color:var(--ok)">ยาที่มีผลรองช่วยลดกรดยูริก</h4>
+        <ul>
+          <li><span class="hl-benefit">Losartan</span> (แนะนำเป็นยาลดความดันตัวเลือกในผู้ป่วยเกาต์ที่มีข้อบ่งชี้)</li>
+          <li><span class="hl-benefit">Fenofibrate</span> (เหมาะเป็นยาลดไขมันเสริมหากมี TG สูงร่วมด้วย)</li>
+          <li><span class="hl-benefit">SGLT2 inhibitors</span> (ช่วยขับกรดยูริกผ่านการแลกเปลี่ยนกับน้ำตาลที่ท่อไต)</li>
+          <li>Vitamin C ขนาดต่ำ (ผลลดกรดยูริกเล็กน้อยเท่านั้น ไม่ทดแทน ULT)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="doc-footer">
+      <span>หลักการสำคัญ: แยกให้ชัดว่า Colchicine/NSAIDs/Steroid ลดการอักเสบเท่านั้น ไม่ลดระดับกรดยูริก</span>
+      <span class="badge-chip mono">Chapter 02 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 03: DRUG DETAILS & MEDCHEM ==================== -->
+  <article id="chapter-03" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">03</div>
+      <div>
+        <div class="chapter-kicker">MedChem SAR &amp; Detailed Pharmacology</div>
+        <h2 class="chapter-title">โครงสร้างเคมี XOI และรายละเอียดรายกลุ่มยา</h2>
+        <p class="chapter-subtitle">เปรียบเทียบ Allopurinol vs Febuxostat และขนาดยาตาม Thai Gout Guideline 2569</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>3.1 เปรียบเทียบโครงสร้างเคมี: Purine Analog กับ Non-Purine</span>
+      <span class="section-tag">MedChem</span>
+    </h3>
+
+    <figure>
+      <img src="./images/infographics/gout-xoi-medchem.webp" alt="Allopurinol vs Febuxostat Chemical Structure" loading="lazy">
+      <figcaption>ภาพที่ 3.1: โครงสร้างเคมีของ Allopurinol (pyrazolo-pyrimidine ซึ่งเป็น purine analog) เทียบกับ Febuxostat (thiazole non-purine) ที่อธิบายความต่างด้าน HLA-B*58:01 และเภสัชจลนศาสตร์</figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table class="med-table compact">
+        <thead>
+          <tr>
+            <th style="width:20%">ยา / กลุ่มเคมี</th>
+            <th style="width:28%">โครงสร้างเด่นและการกำจัด</th>
+            <th style="width:52%">ผลทางคลินิกที่ออกสอบ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="hl-drug">Allopurinol</span><span class="drug-brand">Purine analog</span></td>
+            <td>Pyrazolopyrimidine → เปลี่ยนเป็น active metabolite <span class="hl-key">Oxypurinol</span> ขับออกทางไต</td>
+            <td>ใน CKD <span class="hl-adr">Oxypurinol สะสมเพิ่มความเสี่ยง SCAR/DRESS</span> จึงต้องเริ่มต่ำและปรับตาม CrCl · สัมพันธ์กับ <span class="hl-adr">HLA-B*58:01</span> และห้ามใช้ร่วม <span class="hl-adr">Azathioprine / 6-MP</span></td>
+          </tr>
+          <tr>
+            <td><span class="hl-drug">Febuxostat</span><span class="drug-brand">Non-purine thiazole</span></td>
+            <td>2-Arylthiazole ไม่มีวง purine กำจัดผ่านตับเป็นหลัก</td>
+            <td><span class="hl-benefit">ไม่แพ้ข้ามกลุ่ม HLA-B*58:01</span> และไม่ต้องปรับขนาดใน CrCl ≥ 30 · แต่ <span class="hl-adr">ยังคงยับยั้งเมแทบอลิซึม Azathioprine / 6-MP</span> จึงห้ามใช้ร่วมกันเช่นเดิม</td>
+          </tr>
+          <tr>
+            <td><span class="hl-drug">Dotinurad</span><span class="drug-brand">Selective URAT1i</span></td>
+            <td>ยารุ่นใหม่ในแนวทางไทย 2569 จำเพาะต่อ URAT1 สูง</td>
+            <td><span class="hl-benefit">ประสิทธิภาพลดยูริกสูง (SUCRA อันดับต้น)</span> กระทบ ABCG2/OAT1/3 น้อยกว่า uricosuric รุ่นเดิม</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-heading">
+      <span>3.2 รายละเอียดยา 5 คอลัมน์มาตรฐาน</span>
+      <button type="button" id="btnRecallAll" class="rx-btn-recall no-print" onclick="toggleRecallMode()">ฝึกจำ Active Recall</button>
+    </div>
+
+    <div class="color-legend" aria-label="คำอธิบายสีไฮไลต์">
+      <span class="legend-item"><span class="legend-swatch drug"></span>สีน้ำเงิน = ชื่อยา</span>
+      <span class="legend-item"><span class="legend-swatch adr"></span>สีแดง = ADR เด่น / ข้อห้าม</span>
+      <span class="legend-item"><span class="legend-swatch benefit"></span>สีเขียว = ประโยชน์หลัก / จุดเด่น</span>
+      <span class="legend-item"><span class="legend-swatch key"></span>สีเหลือง = ตัวเลข / จุดจำออกสอบ</span>
+    </div>
+
+    <!-- CLASS 1: ACUTE FLARE -->
+    <div class="class-heading">
+      <span>Class 1: ยารักษาเกาต์กำเริบเฉียบพลัน</span>
+      <span class="class-sub">ขนาดยาตามตารางที่ 3 แนวทางไทย พ.ศ. 2569</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:20%">ขนาดยา / ปรับไต-ตับ</th>
+            <th style="width:21%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">DDI สำคัญ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Colchicine</span></span><span class="drug-brand">0.6 mg tab</span>Acute flare และ prophylaxis</td>
+            <td class="dose-cell"><strong>Flare:</strong> <span class="hl-key">1.2 mg stat → 0.6 mg ที่ 1 ชม.</span> (หรือ 1.2 mg → 0.6 mg ที่ 1 &amp; 12 ชม.; หรือ 0.5–0.6 mg q8–12h)<br><strong>Prophylaxis:</strong> 0.5–0.6 mg OD–BID</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">ท้องเสีย คลื่นไส้ อาเจียน; พิษรุนแรงเกิด <span class="hl-adr">กดไขกระดูกและ myopathy</span></span></td>
+            <td><span class="hl-adr">Severe hepatic/renal</span> ที่ใช้ร่วม strong CYP3A4/P-gp inhibitor; ลดขนาดใน CrCl &lt; 30</td>
+            <td><span class="hl-adr">CYP3A4 / P-gp inhibitors:</span> Clarithromycin, Cyclosporine, Amiodarone, Verapamil, Diltiazem, Ketoconazole, Statins</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Etoricoxib / NSAIDs</span></span><span class="drug-brand">Arcoxia, Naprosyn</span>Acute gout flare</td>
+            <td class="dose-cell"><span class="hl-key">Etoricoxib 120 mg OD ≤ 8 วัน</span><br>Naproxen 750 mg → 250 mg q8h<br>Indomethacin 50 mg TID จนหาย</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">Etoricoxib 120 mg ทน GI ดีกว่า Indomethacin</span>; แต่ระวัง <span class="hl-adr">HTN, บวมน้ำ, AKI, GI bleed</span></span></td>
+            <td><span class="hl-adr">eGFR &lt; 30</span>, Active PUD/GI bleed, IHD/Stroke/PAD, uncontrolled HTN</td>
+            <td>Triple Whammy (ACEi/ARB + Diuretic), Warfarin, Lithium, MTX; เลี่ยงซ้อน oral NSAIDs 2 ชนิด</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Glucocorticoids</span></span><span class="drug-brand">Prednisolone, Triamcinolone</span>Acute flare (เหมาะกับ CKD/GI risk)</td>
+            <td class="dose-cell">PO: <span class="hl-key">Prednisolone 30–35 mg/day × 4–5 วัน</span><br>IM: Triamcinolone 40 mg / Betamethasone 7 mg<br>IA: Triamcinolone 20–40 mg</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ปลอดภัยต่อไตและ GI มากกว่า NSAIDs</span>; <span class="hl-adr">น้ำตาลสูงใน DM, บวมน้ำ</span>, นอนไม่หลับ</span></td>
+            <td><span class="hl-adr">Septic arthritis</span> (โดยเฉพาะ IA injection), การติดเชื้อระบบที่ไม่คุม</td>
+            <td>ติดตามระดับน้ำตาลในเลือด (BG) ในผู้ป่วย DM; ไม่จำเป็นต้อง taper เมื่อใช้ PO ระยะสั้น 4–5 วัน</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">ACTH</span></span><span class="drug-brand">ยากำพร้า</span>Refractory flare เมื่อยาลำดับแรก CI</td>
+            <td class="dose-cell"><span class="hl-key">100 IU IM ครั้งเดียว</span> (หากไม่ดีขึ้นซ้ำได้ใน 1–2 วัน)</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">น้ำตาลสูง ความดันสูง น้ำคั่ง ราคาแพง</span></td>
+            <td>การติดเชื้อรุนแรง, แผลกระเพาะเฉียบพลัน, severe HF</td>
+            <td>ใช้เฉพาะเมื่อใช้ Colchicine, NSAIDs และ Glucocorticoids ไม่ได้</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLASS 2: XOIs -->
+    <div class="class-heading">
+      <span>Class 2: Xanthine Oxidase Inhibitors (XOI)</span>
+      <span class="class-sub">ขนาดเริ่มต้นและการปรับตามตารางที่ 4 แนวทางไทย พ.ศ. 2569</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:20%">ขนาดเริ่มต้น / ปรับเพิ่ม</th>
+            <th style="width:21%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">DDI สำคัญ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Allopurinol</span></span><span class="drug-brand">Zyloric, Purinol</span>First-line ULT มาตรฐาน</td>
+            <td class="dose-cell">CrCl ≥ 60: เริ่ม <span class="hl-key">100 mg/day</span> (+100)<br>CrCl &lt; 60: เริ่ม <span class="hl-key">50 mg/day</span> (+50)<br>CrCl &lt; 30: <span class="hl-key">1.5 mg/mL GFR</span><br>Max: 800–900 mg/day</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-adr">SCAR (SJS/TEN/DRESS)</span> พบมากช่วง 1–3 เดือนแรก โดยเฉพาะ <span class="hl-adr">HLA-B*58:01 บวก</span>, ผื่น, AST/ALT สูง</span></td>
+            <td>แพ้ยา Allopurinol, <span class="hl-adr">ผลตรวจ HLA-B*58:01 เป็นบวก</span> (ควรเลี่ยงไปใช้ทางเลือกอื่น)</td>
+            <td><span class="hl-adr">Azathioprine / 6-MP:</span> กดไขกระดูกถึงตาย (ห้ามใช้ร่วม หรือลดขนาดลง 75%); Warfarin; Ampicillin (เพิ่มผื่น)</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Febuxostat</span></span><span class="drug-brand">Feburic</span>ULT ทางเลือกเมื่อแพ้/ไม่ตอบสนอง Allopurinol</td>
+            <td class="dose-cell">เริ่ม <span class="hl-key">40 mg OD</span> (+40 mg)<br>Max: <span class="hl-key">80–120 mg/day</span><br>CrCl ≥ 30: ไม่ต้องปรับขนาด</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ไม่แพ้ข้าม HLA-B*58:01, ลดยูริกแรง</span>; ระวัง AST/ALT สูง, <span class="hl-adr">CV mortality warning (CARES vs FAST)</span></span></td>
+            <td><span class="hl-adr">ใช้ร่วม Azathioprine / 6-MP</span>; ระวังสูงในผู้ป่วย established CVD</td>
+            <td><span class="hl-adr">Azathioprine / 6-MP</span> (ห้ามใช้ร่วม); Theophylline (เพิ่มระดับ)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLASS 3: URICOSURICS -->
+    <div class="class-heading">
+      <span>Class 3: Uricosuric Agents (URAT1 Inhibitors)</span>
+      <span class="class-sub">แนะนำดื่มน้ำเพียงพอ · ระวังนิ่วกรดยูริกในทางเดินปัสสาวะ</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:20%">ขนาดเริ่มต้น / สูงสุด</th>
+            <th style="width:21%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">DDI / ข้อควรระวัง</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Benzbromarone</span></span><span class="drug-brand">Desuric</span>ULT เพิ่มขับยูริก (ใช้ร่วม XOI ได้)</td>
+            <td class="dose-cell">เริ่ม <span class="hl-key">50 mg OD</span> (+50)<br>Max: <span class="hl-key">200 mg/day</span><br>ใช้ได้จน CrCl ~20–30</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-adr">Severe hepatotoxicity</span> (ต้องติดตาม AST/ALT), นิ่วไต, ท้องเสีย</span></td>
+            <td><span class="hl-adr">โรคตับ / AST-ALT สูง</span>, ประวัตินิ่วไต, eGFR &lt; 20</td>
+            <td>CYP2C9 inhibitor (เพิ่ม INR กับ Warfarin); ดื่มน้ำมาก ๆ เพื่อป้องกันนิ่วไต</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Dotinurad</span></span><span class="drug-brand">Urece (ใหม่ในไทย 2569)</span>Selective URAT1 inhibitor</td>
+            <td class="dose-cell">เริ่ม <span class="hl-key">0.5 mg OD</span> (+0.5)<br>Max: <span class="hl-key">4 mg/day</span></td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ประสิทธิภาพสูง (SUCRA เด่น) และผลข้างเคียงตับน้อยกว่า Benzbromarone</span>; ระวังนิ่วไต</span></td>
+            <td>นิ่วไตที่ยังไม่ได้รักษา, severe renal impairment</td>
+            <td>ติดตาม serum urate, Cr, AST/ALT และดื่มน้ำเพียงพอ</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Probenecid</span></span><span class="drug-brand">Benemid</span>Uricosuric ดั้งเดิม</td>
+            <td class="dose-cell">เริ่ม <span class="hl-key">250–500 mg BID</span> (+500)<br>Max: <span class="hl-key">2,000 mg/day</span></td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">นิ่วไต, คลื่นไส้, ผื่นแพ้, GI upset สูงสุดในกลุ่ม uricosuric</span></td>
+            <td><span class="hl-adr">CrCl &lt; 50 mL/min (ยาไม่ได้ผล)</span>, นิ่วไต, blood dyscrasia</td>
+            <td>ยับยั้ง OAT1/3 เพิ่มระดับ Penicillin, Cephalosporin, <span class="hl-adr">MTX</span>; Low-dose ASA ต้านฤทธิ์ยา</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc-footer">
+      <span>กดปุ่ม "ฝึกจำ Active Recall" เพื่อปิดแถบชื่อยาและ ADR สำหรับทบทวนก่อนสอบ</span>
+      <span class="badge-chip mono">Chapter 03 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 04: PHARMACOTHERAPY ==================== -->
+  <article id="chapter-04" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">04</div>
+      <div>
+        <div class="chapter-kicker">Thai Guideline 2569 First</div>
+        <h2 class="chapter-title">Pharmacotherapy อ้างอิงแนวทางไทย พ.ศ. 2569</h2>
+        <p class="chapter-subtitle">เกณฑ์เริ่ม ULT เป้าหมาย Treat-to-Target การป้องกันกำเริบ และจุดต่างจาก ACR 2020</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>4a เกณฑ์เริ่มยาลดกรดยูริกและเปรียบเทียบ Thai 2569 กับ ACR 2020</span>
+      <span class="section-tag">Indications</span>
+    </h3>
+
+    <div class="grid-2">
+      <div class="info-card" style="background:var(--accent-soft);border-color:var(--accent-border)">
+        <h4 style="color:var(--accent)">เกณฑ์เริ่ม ULT (เห็นพ้อง 100%)</h4>
+        <ul>
+          <li><strong>แนะนำอย่างยิ่ง:</strong> กำเริบ <span class="hl-key">≥ 2 ครั้ง/ปี</span>, มีก้อน <span class="hl-key">tophi</span> จากการตรวจร่างกาย, หรือมีการทำลายข้อจากภาพรังสี</li>
+          <li><strong>เกาต์ครั้งแรก (แนะนำแบบมีเงื่อนไข):</strong> พบร่วมกับ <span class="hl-key">นิ่วในไต</span>, <span class="hl-key">CKD ระยะ ≥ 3</span>, หรือยูริกในเลือด <span class="hl-key">≥ 9 mg/dL</span></li>
+          <li><strong>เป้าหมาย Treat-to-Target:</strong> ลดกรดยูริกให้ <span class="hl-key">&lt; 6 mg/dL</span> (เห็นพ้อง 98%)</li>
+          <li><strong>เริ่ม ULT ระหว่าง flare:</strong> <span class="hl-benefit">สามารถทำได้</span> (เห็นพ้อง 91%) พร้อมยาต้านอักเสบคุมอาการ</li>
+        </ul>
+      </div>
+      <div class="info-card" style="background:var(--amber-soft);border-color:var(--amber-border)">
+        <h4 style="color:#78350F">จุดสำคัญด้านความปลอดภัยและ Prophylaxis</h4>
+        <ul>
+          <li><strong>Asymptomatic hyperuricemia (&gt; 6.8 mg/dL):</strong> <span class="hl-adr">ไม่แนะนำให้เริ่ม ULT</span> (เห็นพ้อง 100%)</li>
+          <li><strong>ตรวจยีน HLA-B*58:01:</strong> พิจารณาตรวจก่อนเริ่ม <span class="hl-drug">Allopurinol</span> ในผู้ป่วยไทยรายใหม่ (เห็นพ้อง 77%)</li>
+          <li><strong>Flare Prophylaxis:</strong> ให้ยาป้องกันจนยูริกถึงเป้า <span class="hl-key">ร่วมกับไม่มีอาการกำเริบอย่างน้อย 6 เดือน</span> (เห็นพ้อง 91%)</li>
+          <li><strong>ติดตามผล:</strong> ตรวจ <span class="hl-key">Uric acid, Cr, AST, ALT ทุก 3–6 เดือน</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="med-table compact">
+        <thead>
+          <tr>
+            <th style="width:24%">ประเด็น</th>
+            <th style="width:38%">Thai Gout Guideline 2569</th>
+            <th style="width:38%">ACR 2020</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ยาลดกรดยูริกตัวแรก</strong></td>
+            <td>XOI (<span class="hl-drug">Allopurinol</span> / <span class="hl-drug">Febuxostat</span>) หรือ Uricosuric (<span class="hl-drug">Benzbromarone</span>, <span class="hl-drug">Dotinurad</span>, <span class="hl-drug">Probenecid</span>) เมื่อไม่มีข้อห้าม</td>
+            <td>แนะนำ <span class="hl-drug">Allopurinol</span> เป็นอันดับแรกสำหรับทุกกลุ่มรวมถึง CKD ≥ 3</td>
+          </tr>
+          <tr>
+            <td><strong>ระยะเวลา Prophylaxis</strong></td>
+            <td>จนยูริก &lt; 6 mg/dL ร่วมกับไม่กำเริบอย่างน้อย <span class="hl-key">6 เดือน</span></td>
+            <td>แนะนำ <span class="hl-key">3–6 เดือน</span> (ขยายได้ถ้ายังกำเริบ)</td>
+          </tr>
+          <tr>
+            <td><strong>HLA-B*58:01</strong></td>
+            <td>แนะนำพิจารณาตรวจในผู้ป่วยไทยทุกรายก่อนเริ่ม Allopurinol</td>
+            <td>แนะนำเฉพาะเชื้อสายเอเชียตะวันออกเฉียงใต้/แอฟริกัน-อเมริกัน</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="section-heading">
+      <span>4b เลือกสูตรยาตามสถานการณ์ผู้ป่วย</span>
+      <span class="section-tag">Decision Tree</span>
+    </h3>
+
+    <div class="rx-widget-card" data-rx-widget="decision-tree">
+      <div class="widget-hint">
+        <span>เลือกสถานการณ์ทางคลินิกเพื่อดูแผนการรักษาที่เหมาะสม</span>
+        <span class="badge-chip teal">5 สถานการณ์</span>
+      </div>
+      <div class="dt-btn-row">
+        <button type="button" class="rx-dt-btn active" data-rx-branch="flare-std">Acute Flare ทั่วไป</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="flare-ckd">Acute Flare + CKD / GI Bleed</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="ult-neg">เริ่ม ULT (HLA-B*58:01 ลบ)</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="ult-pos">HLA-B*58:01 บวก / แพ้ Allopurinol</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="special">นิ่วไต / HTN / Asymptomatic</button>
+      </div>
+
+      <div data-rx-panel="flare-std" class="callout teal" style="margin:0">
+        <div class="panel-step-head">
+          <strong>Acute Gout Flare ผู้ป่วยทั่วไป</strong>
+          <span class="badge-chip ok">1st-line เท่าเทียมกัน</span>
+        </div>
+        เลือกตัวใดตัวหนึ่งตามโรคร่วม: <span class="hl-drug">Colchicine</span> ขนาดต่ำ (1.2 mg → 0.6 mg ที่ 1 ชม.) หรือ <span class="hl-drug">NSAIDs / Etoricoxib 120 mg</span> (≤ 8 วัน) หรือ <span class="hl-drug">Prednisolone 30–35 mg/day</span> นาน 4–5 วัน ร่วมกับ <span class="hl-benefit">ประคบเย็นบริเวณข้อ</span> (<span class="hl-adr">ห้ามประคบร้อน</span> เพราะเพิ่มการอักเสบ)
+      </div>
+
+      <div data-rx-panel="flare-ckd" class="callout warn" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>Acute Flare + CKD (eGFR &lt; 30) หรือประวัติ GI Bleed</strong>
+          <span class="badge-chip warn">Safety Priority</span>
+        </div>
+        <span class="hl-benefit">ตัวเลือกที่ปลอดภัยที่สุดคือ Glucocorticoids</span> (<span class="hl-drug">Prednisolone 30–35 mg × 4–5 วัน</span> หรือ <span class="hl-drug">IA/IM Triamcinolone</span>) <span class="hl-adr">หลีกเลี่ยง NSAIDs และ Etoricoxib</span> และหากใช้ Colchicine ต้องลดขนาดและหลีกเลี่ยงการซ้ำใน 14 วัน
+      </div>
+
+      <div data-rx-panel="ult-neg" class="callout teal" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>เริ่ม ULT เมื่อผล HLA-B*58:01 ปกติ / ลบ</strong>
+          <span class="badge-chip teal">Start Low, Go Slow</span>
+        </div>
+        เริ่ม <span class="hl-drug">Allopurinol</span> ตาม CrCl (<span class="hl-key">100 mg</span> ถ้า ≥ 60 · <span class="hl-key">50 mg</span> ถ้า &lt; 60 · <span class="hl-key">1.5 mg/mL GFR</span> ถ้า &lt; 30) ปรับเพิ่มทุก 2–4 สัปดาห์จนยูริก &lt; 6 mg/dL ให้ร่วมกับ Colchicine 0.5–0.6 mg/day เป็น prophylaxis <span class="hl-key">อย่างน้อย 6 เดือนหลังถึงเป้าและไม่กำเริบ</span>
+      </div>
+
+      <div data-rx-panel="ult-pos" class="callout danger" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>HLA-B*58:01 บวก หรือมีประวัติแพ้ Allopurinol</strong>
+          <span class="badge-chip danger">เลี่ยง Allopurinol</span>
+        </div>
+        <ul>
+          <li><span class="hl-adr">ห้ามใช้ Allopurinol</span> เนื่องจากเสี่ยง SCAR/SJS/TEN/DRESS สูง</li>
+          <li>เปลี่ยนเป็น <span class="hl-drug">Febuxostat</span> (40 → 80–120 mg OD; ระวังในผู้ป่วย established CVD) หรือ <span class="hl-drug">Benzbromarone</span> / <span class="hl-drug">Dotinurad</span> (หากไม่มีนิ่วไตและตับปกติ)</li>
+        </ul>
+      </div>
+
+      <div data-rx-panel="special" class="callout" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ผู้ป่วยมีนิ่วไต / ความดันโลหิตสูง / Asymptomatic Hyperuricemia</strong>
+          <span class="badge-chip">Comorbidity</span>
+        </div>
+        <ul>
+          <li><strong>นิ่วไต:</strong> <span class="hl-adr">เลี่ยง Uricosuric</span> (Benzbromarone/Dotinurad/Probenecid) ให้เลือก <span class="hl-drug">XOI</span></li>
+          <li><strong>ความดันโลหิตสูง:</strong> แนะนำพิจารณา <span class="hl-benefit">Losartan</span> และ <span class="hl-adr">หลีกเลี่ยง Thiazide diuretic</span></li>
+          <li><strong>Asymptomatic (&gt; 6.8 mg/dL):</strong> <span class="hl-adr">ไม่เริ่ม ULT</span> ให้ปรับอาหาร ลดแอลกอฮอล์ และลดน้ำหนัก</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="section-heading">
+      <span>4c การปรับพฤติกรรมและการติดตามผล</span>
+      <span class="section-tag">Lifestyle &amp; KPI</span>
+    </h3>
+    <div class="grid-2">
+      <div class="info-card">
+        <h4>การดูแลไม่ใช้ยา (เห็นพ้อง 98%)</h4>
+        <ul>
+          <li><span class="hl-adr">หลีกเลี่ยงแอลกอฮอล์ทุกชนิด</span> โดยเฉพาะเบียร์และเหล้า</li>
+          <li>จำกัดเนื้อแดง เครื่องใน อาหารทะเล เครื่องดื่มหวาน และน้ำผลไม้ที่มีฟรุกโตสสูง</li>
+          <li>ลดน้ำหนักให้อยู่ในเกณฑ์ปกติและดื่มน้ำให้เพียงพอ</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>ตัวชี้วัดและเกณฑ์ติดตาม (KPI ไทย 2569)</h4>
+        <ul>
+          <li>ตรวจ <span class="hl-key">Serum uric acid, Cr, AST, ALT</span> ทุก <span class="hl-key">3–6 เดือน</span></li>
+          <li>ผู้ป่วยที่กิน ULT อยู่เดิมแล้วเกิด flare <span class="hl-benefit">ห้ามหยุด ULT</span> ให้เพิ่มยาต้านอักเสบคุมอาการ</li>
+          <li>หากใช้ XOI แล้วยังไม่ถึงเป้า สามารถเพิ่มขนาดยา เปลี่ยนกลุ่ม หรือ <span class="hl-benefit">ใช้ XOI + Uricosuric ร่วมกันได้</span> (เห็นพ้อง 96%)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="doc-footer">
+      <span>อ้างอิง: 2026 Thai Rheumatism Association Gout Guideline (พ.ศ. 2569) · ตารางที่ 3 และ 4</span>
+      <span class="badge-chip mono">Chapter 04 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 05: SUMMARY ==================== -->
+  <article id="chapter-05" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">05</div>
+      <div>
+        <div class="chapter-kicker">Key Takeaways</div>
+        <h2 class="chapter-title">จุดสำคัญสรุปรวม</h2>
+        <p class="chapter-subtitle">ประเด็นออกสอบ PLE-CC Red Flags สำหรับ OSPE และบัตรทบทวน Active Recall</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>5.1 สรุปประเด็นหลัก 8 ข้อ</span>
+      <span class="section-tag">Core Pearls</span>
+    </h3>
+    <div class="callout teal">
+      <ol style="margin:0;padding-left:20px">
+        <li><strong>ผลึก MSU ใน Gout:</strong> รูปเข็ม <span class="hl-key">strongly negative birefringence</span> (ขนานแกน = สีเหลือง) · Pseudogout เป็นรูป rhomboid positive (ขนานแกน = สีน้ำเงิน)</li>
+        <li><strong>Acute flare 1st-line:</strong> <span class="hl-drug">Colchicine</span>, <span class="hl-drug">NSAIDs/Etoricoxib</span>, <span class="hl-drug">Glucocorticoids</span> และ <span class="hl-benefit">ประคบเย็น</span></li>
+        <li><strong>Colchicine ขนาดต่ำได้ผลเท่าขนาดสูง:</strong> <span class="hl-key">1.2 mg stat → 0.6 mg ที่ 1 ชม.</span> ลดท้องเสียได้ชัดกว่า</li>
+        <li><strong>เกณฑ์เริ่ม ULT ไทย 2569:</strong> กำเริบ ≥ 2 ครั้ง/ปี, มี tophi, ข้อถูกทำลาย; ครั้งแรกร่วมกับนิ่วไต/CKD ≥ 3/ยูริก ≥ 9 mg/dL</li>
+        <li><strong>เป้าหมาย Treat-to-Target:</strong> ลดยูริก <span class="hl-key">&lt; 6 mg/dL</span> และให้ prophylaxis จนถึงเป้า + ไม่กำเริบ <span class="hl-key">≥ 6 เดือน</span></li>
+        <li><strong>MedChem XOI:</strong> <span class="hl-drug">Allopurinol</span> (purine analog, <span class="hl-adr">HLA-B*58:01</span>) vs <span class="hl-drug">Febuxostat</span> (non-purine, <span class="hl-benefit">ไม่แพ้ข้าม</span>)</li>
+        <li><strong>Asymptomatic hyperuricemia (&gt; 6.8 mg/dL):</strong> <span class="hl-adr">ไม่เริ่ม ULT</span> (เห็นพ้อง 100%)</li>
+        <li><strong>Uricosuric ใหม่ในไทย 2569:</strong> <span class="hl-drug">Dotinurad</span> (0.5 → 4 mg OD) Selective URAT1i ประสิทธิภาพสูง</li>
+      </ol>
+    </div>
+
+    <h3 class="section-heading">
+      <span>5.2 กับดักข้อสอบ PLE-CC</span>
+      <span class="section-tag">Exam Traps</span>
+    </h3>
+    <div class="callout danger">
+      <ul style="margin:0;padding-left:20px">
+        <li><span class="hl-adr">ห้ามหยุด ULT ระหว่าง acute flare</span> หากผู้ป่วยทานอยู่เดิม และแนวทางไทย 2569 อนุญาตให้เริ่ม ULT ระหว่าง flare ได้พร้อมยาต้านอักเสบ</li>
+        <li>ทั้ง <span class="hl-drug">Allopurinol</span> และ <span class="hl-drug">Febuxostat</span> <span class="hl-adr">ห้ามใช้ร่วม Azathioprine / 6-MP</span> (เสี่ยงกดไขกระดูกถึงตาย)</li>
+        <li><span class="hl-drug">Colchicine</span> + Clarithromycin / Cyclosporine / Verapamil ก่อ <span class="hl-adr">พิษรุนแรงถึงตาย</span></li>
+        <li><span class="hl-adr">ห้ามประคบร้อนในเกาต์เฉียบพลัน</span> ทำให้อาการปวดบวมแย่ลง (ต้องประคบเย็นเท่านั้น)</li>
+        <li><span class="hl-drug">Probenecid</span> <span class="hl-adr">ไม่ได้ผลเมื่อ CrCl &lt; 50 mL/min</span> และห้ามใช้ในนิ่วไต</li>
+        <li>ยา <span class="hl-drug">Thiazide</span> เพิ่มกรดยูริก ควรเปลี่ยนเป็น <span class="hl-benefit">Losartan</span> เมื่อมีข้อบ่งชี้</li>
+      </ul>
+    </div>
+
+    <h3 class="section-heading">
+      <span>5.3 Red Flags สำหรับซักประวัติ OSPE</span>
+      <span class="section-tag">PLE-CC2</span>
+    </h3>
+    <div class="table-wrap">
+      <table class="med-table compact">
+        <thead>
+          <tr>
+            <th style="width:28%">อาการเตือน</th>
+            <th style="width:36%">ภาวะที่ต้องสงสัย</th>
+            <th style="width:36%">การจัดการทันที</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ผื่นขึ้น แผลในปาก/ตา ตาแดง ลอก มีไข้ หลังเริ่ม Allopurinol</td>
+            <td><span class="hl-adr">SCAR (SJS / TEN / DRESS)</span></td>
+            <td>หยุด Allopurinol ทันทีและไม่กลับมาใช้ซ้ำ ส่งต่อฉุกเฉิน</td>
+          </tr>
+          <tr>
+            <td>ไข้สูง หนาวสั่น ข้อเดียวบวมแดงร้อนจัด</td>
+            <td><span class="hl-adr">Septic arthritis</span></td>
+            <td>ส่งต่อโรงพยาบาลเพื่อเจาะน้ำในข้อ ห้ามฉีด steroid ก่อนแยกติดเชื้อ</td>
+          </tr>
+          <tr>
+            <td>ท้องเสียรุนแรง กล้ามเนื้ออ่อนแรง เลือดออกง่าย</td>
+            <td><span class="hl-adr">Colchicine toxicity</span></td>
+            <td>หยุด Colchicine ทันที ตรวจ CBC, CK และทบทวนยาคู่ CYP3A4/P-gp</td>
+          </tr>
+          <tr>
+            <td>ตาเหลือง ตัวเหลือง ปัสสาวะสีเข้ม อ่อนเพลีย</td>
+            <td><span class="hl-adr">Benzbromarone hepatotoxicity</span></td>
+            <td>หยุดยาทันที ส่งตรวจ AST/ALT และ bilirubin</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="section-heading">
+      <span>5.4 บัตรทบทวน Active Recall</span>
+      <span class="section-tag">Click to Flip</span>
+    </h3>
+    <div class="flip-grid">
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q1: ผลึก MSU ต่างจาก CPPD อย่างไรใต้ polarized light microscopy?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">MSU (Gout): รูปเข็ม strongly negative birefringence (ขนานแกน = สีเหลือง) · CPPD (Pseudogout): รูป rhomboid weakly positive (ขนานแกน = สีน้ำเงิน)</div>
+      </div>
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q2: ขนาดเริ่มต้นของ Allopurinol ตาม CrCl ในแนวทางไทย 2569 คือเท่าไร?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">CrCl ≥ 60 เริ่ม 100 mg/day (+100) · CrCl &lt; 60 เริ่ม 50 mg/day (+50) · CrCl &lt; 30 เริ่ม 1.5 mg/mL GFR</div>
+      </div>
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q3: เมื่อผล HLA-B*58:01 เป็นบวก ควรเปลี่ยนเป็นยาอะไร และยังห้ามใช้ร่วมยาใด?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">เลี่ยง Allopurinol ไปใช้ Febuxostat (ไม่แพ้ข้ามเพราะไม่มีวง purine) หรือ Benzbromarone/Dotinurad · Febuxostat ยังคงห้ามใช้ร่วม Azathioprine และ 6-MP</div>
+      </div>
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q4: ผู้ป่วย Asymptomatic hyperuricemia ยูริก 8.2 mg/dL ต้องเริ่ม ULT หรือไม่?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">ไม่ต้องเริ่ม (ไทย 2569 เห็นพ้อง 100% ไม่แนะนำ ULT ใน asymptomatic hyperuricemia) ให้ปรับอาหาร งดแอลกอฮอล์ และลดน้ำหนัก</div>
+      </div>
+    </div>
+
+    <div class="doc-footer">
+      <span>อ้างอิง: 2026 Thai Rheumatism Association Gout Guideline (พ.ศ. 2569) · ACR 2020 · AGREE · CONTACT · CARES · FAST</span>
+      <span class="badge-chip mono">Chapter 05 / 05</span>
+    </div>
+  </article>
+
+  <script>
+    const CHAPTERS = ['01', '02', '03', '04', '05'];
+    let recallActive = false;
+    let currentFontSize = 14.5;
+
+    function selectChapter(target) {
+      CHAPTERS.forEach((num, idx) => {
+        const page = document.getElementById('chapter-' + num);
+        if (!page) return;
+        const show = target === 'all' || target === num;
+        page.classList.toggle('hidden', !show);
+        page.classList.toggle('print-break', target === 'all' && idx > 0);
+      });
+      [...CHAPTERS, 'all'].forEach((k) => {
+        const btn = document.getElementById('tab-' + k);
+        if (btn) btn.classList.toggle('active', k === target);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleRecallMode() {
+      recallActive = !recallActive;
+      document.body.classList.toggle('recall-mode', recallActive);
+      const btn = document.getElementById('btnRecallAll');
+      if (btn) {
+        btn.classList.toggle('active', recallActive);
+        btn.textContent = recallActive ? 'แสดงคำตอบทั้งหมด' : 'ฝึกจำ Active Recall';
+      }
+      if (!recallActive) {
+        document.querySelectorAll('.rx-recall-toggle').forEach((el) => el.classList.remove('revealed'));
+      }
+    }
+
+    function adjustFont(delta) {
+      currentFontSize = Math.min(18, Math.max(12.5, currentFontSize + delta * 0.75));
+      document.documentElement.style.fontSize = currentFontSize + 'px';
+    }
+
+    document.addEventListener('click', function (e) {
+      if (window.__RX_RUNTIME_ENHANCED__) return;
+      const flipEl = e.target.closest && e.target.closest('[data-rx-widget="flip-card"]');
+      if (flipEl) { flipEl.classList.toggle('flipped'); return; }
+      const dtBtn = e.target.closest && e.target.closest('[data-rx-branch]');
+      if (dtBtn) {
+        const tree = dtBtn.closest('[data-rx-widget="decision-tree"]');
+        if (!tree) return;
+        const targetKey = dtBtn.getAttribute('data-rx-branch');
+        tree.querySelectorAll('[data-rx-branch]').forEach((b) => b.classList.toggle('active', b === dtBtn));
+        tree.querySelectorAll('[data-rx-panel]').forEach((p) => {
+          p.style.display = p.getAttribute('data-rx-panel') === targetKey ? 'block' : 'none';
+        });
+      }
+    });
+  </script>
+</body>
+</html>
