@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>คลังสรุปเนื้อหา — PLE-CC Flashcard</title>
+  <meta name="description" content="คลังสรุปเนื้อหาและตารางเปรียบเทียบยาสำหรับเตรียมสอบใบประกอบวิชาชีพเภสัชกรรม PLE-CC1 &amp; PLE-CC2">
+  <meta name="theme-color" content="#0E7490">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&family=Noto+Sans+Thai:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/infographic-hub.css">
+</head>
+<body>
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: LIBRARY CATALOG VIEW                                          -->
+  <!-- ===================================================================== -->
+  <div id="libraryView" class="hub-shell">
+    <header class="hub-topbar">
+      <div class="hub-topbar-inner">
+        <div class="hub-brand-group">
+          <a href="index.html" class="btn-outline-sm" title="กลับสู่หน้าหลัก PLE-CC Flashcard">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+            <span>หน้าหลัก</span>
+          </a>
+          <h1 class="hub-title">คลังสรุปเนื้อหา</h1>
+        </div>
+        <div class="hub-actions">
+          <a id="btnAdminStudioTop" href="infographic-studio.html" class="btn-admin-studio hidden">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            <span>จัดการเนื้อหา</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hub-filter-bar" aria-label="ตัวกรองเอกสารสรุป">
+      <div class="hub-filter-inner">
+        <div class="filter-row">
+          <div class="pill-group" id="topTagPills" role="tablist" aria-label="หมวดคลังหลัก">
+            <button type="button" class="filter-pill active" data-top-tag="">ทั้งหมด</button>
+            <button type="button" class="filter-pill" data-top-tag="CC">CC1</button>
+            <button type="button" class="filter-pill" data-top-tag="IP">IP1</button>
+            <button type="button" class="filter-pill" data-top-tag="PC">PC1</button>
+            <button type="button" class="filter-pill" data-top-tag="CLASSROOM">RxCU POI</button>
+          </div>
+
+          <div class="pill-group" id="trackPills" role="group" aria-label="สายวิชา">
+            <button type="button" class="track-pill active" data-track="">ทุกสาย</button>
+            <button type="button" class="track-pill" data-track="Clinic">Clinic</button>
+            <button type="button" class="track-pill" data-track="Product">Product</button>
+            <button type="button" class="track-pill" data-track="SAP">SAP</button>
+          </div>
+        </div>
+
+        <div class="search-row">
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="ค้นหาชื่อเรื่อง โรค หรือกลุ่มยา"
+              autocomplete="off"
+            >
+            <button id="btnClearSearch" type="button" class="btn-clear-search hidden" aria-label="ล้างคำค้นหา">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg>
+            </button>
+          </div>
+          <div id="catalogSummaryText" class="catalog-summary">กำลังโหลดรายการสรุป</div>
+        </div>
+      </div>
+    </section>
+
+    <main class="hub-main">
+      <div id="cardsGrid" class="cards-grid" aria-live="polite"></div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <svg class="empty-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+        <h2>ไม่พบเอกสารสรุปที่ตรงกับเงื่อนไข</h2>
+        <p>ลองเปลี่ยนตัวกรองหมวดวิชา หรือล้างคำค้นหาเพื่อดูรายการทั้งหมด</p>
+        <button id="btnResetFilters" type="button" class="btn-primary-teal">แสดงทั้งหมด</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: ISOLATED DOCUMENT READER VIEW (?slug=...)                     -->
+  <!-- ===================================================================== -->
+  <div id="readerView" class="reader-shell hidden">
+    <header class="reader-topbar">
+      <div class="reader-left">
+        <button id="btnBackToLibrary" type="button" class="btn-outline-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+          <span>คลังสรุป</span>
+        </button>
+        <button id="btnToggleChapterSidebar" type="button" class="btn-outline-sm hidden" aria-controls="chapterSidebar" aria-expanded="true" title="เปิดหรือซ่อนสารบัญบทเรียน">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+          <span>สารบัญ</span>
+        </button>
+        <div class="reader-doc-meta">
+          <span id="readerTopTagBadge" class="badge-top-tag">CC1</span>
+          <span id="readerTrackBadge" class="badge-track">Clinic</span>
+          <h2 id="readerDocTitle" class="reader-doc-title">กำลังโหลดเอกสาร</h2>
+        </div>
+      </div>
+
+      <div class="reader-right">
+        <button id="btnToggleReadComplete" type="button" class="btn-checklist" title="บันทึกความคืบหน้าการอ่าน">
+          <span id="readCompleteIcon" class="btn-check-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg>
+          </span>
+          <span id="readCompleteLabel">ทำเครื่องหมายว่าอ่านจบ</span>
+        </button>
+
+        <button id="btnToggleInkToolbar" type="button" class="btn-outline-sm btn-note-reader" aria-pressed="false" title="เปิดหรือปิดเครื่องมือขีดเขียนโน้ตบนเอกสาร">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span>จดโน้ต</span>
+          <span id="inkHasDot" class="note-has-dot hidden" aria-hidden="true"></span>
+        </button>
+
+        <button id="btnPrintReader" type="button" class="btn-outline-sm" title="พิมพ์หรือบันทึกเป็น PDF ขนาด A4">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>พิมพ์ A4</span>
+        </button>
+
+        <a id="btnPracticeFlashcard" href="index.html" class="btn-outline-sm" title="เปิดชุด Flashcard ที่ตรงกับหัวข้อนี้">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 6V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"/></svg>
+          <span>ทบทวน Flashcard</span>
+        </a>
+
+        <a id="btnPracticeTopic" href="https://rxcumcq.pharmacistlicense-rxcu.workers.dev/" target="_blank" rel="noopener" class="btn-practice-quiz">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="10 8 16 12 10 16 10 8"/></svg>
+          <span>ฝึกทำข้อสอบหัวข้อนี้</span>
+        </a>
+
+        <a id="btnEditInStudio" href="infographic-studio.html" class="btn-admin-edit hidden">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span>แก้ไข</span>
+        </a>
+      </div>
+    </header>
+
+    <div id="readerLoadingBanner" class="reader-loading">
+      <div class="spinner-teal"></div>
+      <span>กำลังโหลดเอกสารสรุปเนื้อหา</span>
+    </div>
+
+    <div id="readerErrorState" class="empty-state hidden">
+      <svg class="empty-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <h2 id="readerErrorTitle">ไม่พบเอกสารสรุปนี้</h2>
+      <p id="readerErrorDesc">เอกสารอาจถูกซ่อนชั่วคราวหรือลิงก์ไม่ถูกต้อง</p>
+      <a href="infographics.html" class="btn-primary-teal">กลับไปยังคลังสรุปเนื้อหา</a>
+    </div>
+
+    <div id="readerBody" class="reader-body">
+      <aside id="chapterSidebar" class="chapter-sidebar hidden" aria-label="สารบัญบทเรียน">
+        <div class="chapter-sidebar-head">
+          <span class="chapter-sidebar-title">สารบัญบทเรียน</span>
+          <button id="btnCloseChapterSidebar" type="button" class="btn-sidebar-close" aria-label="ปิดสารบัญ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+        <nav id="chapterNavList" class="chapter-nav-list" role="tablist" aria-label="เลือกบทเรียน"></nav>
+        <div id="chapterSidebarFooter" class="chapter-sidebar-footer">
+          <button id="btnShowAllChapters" type="button" class="btn-show-all-ch">แสดงทั้งหมด</button>
+          <div id="chapterFontRow" class="font-size-row hidden">
+            <span class="font-size-label">ขนาดตัวอักษร</span>
+            <div class="font-size-controls">
+              <button id="btnFontDec" type="button" class="btn-font-step" title="ลดขนาดตัวอักษร">A-</button>
+              <button id="btnFontInc" type="button" class="btn-font-step" title="เพิ่มขนาดตัวอักษร">A+</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <div id="chapterSidebarScrim" class="chapter-sidebar-scrim hidden" aria-hidden="true"></div>
+
+      <div id="readerFrameWrap" class="reader-frame-wrap">
+        <div class="info-ink-toolbar" id="infoInkToolbar" role="toolbar" aria-label="เครื่องมือจดโน้ต">
+          <div class="quiz-ink-toolbar-row">
+            <div class="quiz-ink-group">
+              <div class="quiz-ink-segmented" role="group" aria-label="โหมดปากกา">
+                <button type="button" class="ink-tool-btn" id="inkToolHand" aria-label="เลื่อน" title="เลื่อนหน้าจอและกดปุ่มได้ (Apple Pencil เขียนได้ทันที)">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v0"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+                </button>
+                <button type="button" class="ink-tool-btn active" id="inkToolPen" aria-label="ปากกา" title="ปากกา">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                </button>
+                <button type="button" class="ink-tool-btn" id="inkToolHighlighter" aria-label="ไฮไลต์" title="ปากกาไฮไลต์">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+                </button>
+                <button type="button" class="ink-tool-btn" id="inkToolEraser" aria-label="ยางลบทั้งเส้น" title="ยางลบทั้งเส้น">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg>
+                </button>
+              </div>
+
+              <div class="quiz-ink-color-group">
+                <button type="button" id="inkPaletteButton" class="ink-color-dot-btn active" aria-label="เลือกสีหมึก" aria-haspopup="true" aria-expanded="false" aria-controls="inkPalette" title="เลือกสี"><span></span></button>
+                <div id="inkPalette" role="dialog" aria-label="สีหมึก"></div>
+              </div>
+
+              <div class="ink-size-control" title="ปรับขนาดปากกาและยางลบ">
+                <div class="ink-size-preview-wrap">
+                  <span class="ink-size-preview-dot" id="inkSizePreviewDot" style="width:4px;height:4px;background:#1C2320;"></span>
+                </div>
+                <button type="button" class="ink-size-preset" id="inkSizePresetS" data-ink-preset="S">S</button>
+                <button type="button" class="ink-size-preset active" id="inkSizePresetM" data-ink-preset="M">M</button>
+                <button type="button" class="ink-size-preset" id="inkSizePresetL" data-ink-preset="L">L</button>
+                <input type="range" class="ink-size-slider" id="inkSizeSlider" min="1.5" max="10" step="0.5" value="3" aria-label="ขนาดเส้น">
+                <span class="ink-size-val" id="inkSizeValueLabel">3px</span>
+              </div>
+            </div>
+
+            <div class="quiz-ink-group quiz-ink-quick-actions">
+              <button type="button" class="ink-tool-btn outlined" id="btnInkUndo" aria-label="ย้อนกลับ" title="ย้อนกลับ" disabled>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+              </button>
+              <button type="button" class="ink-tool-btn outlined" id="btnInkRedo" aria-label="ทำซ้ำ" title="ทำซ้ำ" disabled>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7"/></svg>
+              </button>
+              <button type="button" class="ink-tool-btn outlined" id="btnInkVisibility" aria-label="ซ่อนหรือแสดงเส้น" title="ซ่อนหรือแสดงเส้น">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+              <details class="reset-note-menu" id="inkResetMenu">
+                <summary aria-label="ล้างรอยโน้ต" title="ล้างรอยโน้ต">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M9 6V3h6v3M5 6l1 14q0 1 1 1h10q1 0 1-1l1-14M10 10v7m4-7v7"/></svg>
+                </summary>
+                <div class="reset-options">
+                  <button type="button" id="btnInkClearChapter">ล้างเฉพาะบทนี้</button>
+                  <button type="button" id="btnInkClearAll">ล้างทุกบทในเรื่องนี้</button>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <iframe
+          id="infographicFrame"
+          title="ตัวอ่านเอกสารสรุปเนื้อหา"
+          sandbox="allow-scripts allow-modals allow-popups allow-same-origin"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div id="hubToast" class="hub-toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="assets/lobby-art/subjects.js"></script>
+  <script src="assets/lobby-art/subject-icon-helper.js"></script>
+  <script src="assets/infographic-hub.js"></script>
+</body>
+</html>

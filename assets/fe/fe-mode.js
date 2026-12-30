@@ -12,17 +12,35 @@
   let enabled = true;
   let pendingSpawnTimer = null;
 
+  const FE_TOGGLE_ICON_SVG =
+    '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/></svg>';
+
+  function updateToggleButton(btn, baseClass, labelText) {
+    if (!btn) return;
+    btn.className = baseClass + (enabled ? '' : ' off');
+    btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+    let labelEl = btn.querySelector('.fe-toggle-label');
+    if (!labelEl) {
+      btn.innerHTML =
+        FE_TOGGLE_ICON_SVG +
+        '<span class="fe-toggle-label"></span>' +
+        '<span class="fe-status-dot" aria-hidden="true"></span>';
+      labelEl = btn.querySelector('.fe-toggle-label');
+    }
+    labelEl.textContent = labelText;
+  }
+
   function syncToggleButtons() {
-    const lobbyBtn = document.getElementById('feLobbyToggleBtn');
-    if (lobbyBtn) {
-      lobbyBtn.className = 'fe-lobby-toggle ' + (enabled ? '' : 'off');
-      lobbyBtn.textContent = enabled ? 'โหมดเกม Fire Emblem: เปิด' : 'โหมดเกม Fire Emblem: ปิด';
-    }
-    const topBtn = document.getElementById('feTopbarToggleBtn');
-    if (topBtn) {
-      topBtn.className = 'fe-topbar-toggle ' + (enabled ? '' : 'off');
-      topBtn.textContent = enabled ? 'FE ON' : 'FE OFF';
-    }
+    updateToggleButton(
+      document.getElementById('feLobbyToggleBtn'),
+      'fe-lobby-toggle',
+      enabled ? 'โหมดเกม FE: เปิด' : 'โหมดเกม FE: ปิด'
+    );
+    updateToggleButton(
+      document.getElementById('feTopbarToggleBtn'),
+      'fe-topbar-toggle',
+      enabled ? 'FE ON' : 'FE OFF'
+    );
     const arena = document.getElementById('feBattleArena');
     if (arena) arena.classList.toggle('hidden', !enabled);
     document.body.classList.toggle('fe-theme-active', enabled);

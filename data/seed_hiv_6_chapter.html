@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIV/AIDS & Opportunistic Infections — 6-Chapter Clinical Reference (K2D)</title>
+    <!-- Google Fonts: K2D -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=K2D:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['K2D', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: '#FFFFFF',
+                        canvas: '#F8FAFC',
+                        ink: '#0F172A',
+                        muted: '#475569',
+                        rule: '#CBD5E1',
+                        rulelight: '#E2E8F0',
+                        tealclin: '#0F766E',
+                        amberclin: '#B45309',
+                        crimsonclin: '#BE123C',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --base-font-size: 14.5px;
+        }
+        html {
+            font-size: var(--base-font-size);
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'K2D', sans-serif;
+            background-color: #F8FAFC;
+            color: #0F172A;
+            line-height: 1.75;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+        .editorial-page {
+            max-width: 920px;
+            margin: 1.75rem auto;
+            background-color: #FFFFFF;
+            border: 1px solid #CBD5E1;
+            padding: 2.5rem 2.75rem;
+        }
+        @media (max-width: 640px) {
+            .editorial-page {
+                padding: 1.5rem 1.25rem;
+                margin: 1rem 0.5rem;
+            }
+        }
+        .chapter-num {
+            font-size: 3.25rem;
+            font-weight: 800;
+            line-height: 1;
+            color: #0F766E;
+            letter-spacing: -0.04em;
+        }
+        .section-heading {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #0F172A;
+            letter-spacing: 0.02em;
+            border-bottom: 1.5px solid #0F172A;
+            padding-bottom: 0.35rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+        .section-tag {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #0F766E;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            shrink: 0;
+        }
+        .sub-heading {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #0F766E;
+            margin-top: 1.35rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        /* Minimalist Horizontal-Rule Medical Table */
+        .med-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+            line-height: 1.65;
+        }
+        .med-table thead th {
+            text-align: left;
+            font-weight: 700;
+            color: #0F172A;
+            border-top: 1.5px solid #0F172A;
+            border-bottom: 1.5px solid #0F172A;
+            padding: 0.6rem 0.55rem;
+            vertical-align: bottom;
+            background-color: #F8FAFC;
+        }
+        .med-table tbody td {
+            padding: 0.65rem 0.55rem;
+            border-bottom: 1px solid #E2E8F0;
+            vertical-align: top;
+            color: #0F172A;
+        }
+        .med-table tbody tr:last-child td {
+            border-bottom: 1.5px solid #0F172A;
+        }
+        /* Editorial Callout Blocks (Left Border Accent Only) */
+        .callout-teal {
+            border-left: 3px solid #0F766E;
+            padding: 0.8rem 1.1rem;
+            background-color: #F8FAFC;
+            border-top: 1px solid #E2E8F0;
+            border-right: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0;
+        }
+        .callout-amber {
+            border-left: 3px solid #B45309;
+            padding: 0.8rem 1.1rem;
+            background-color: #F8FAFC;
+            border-top: 1px solid #E2E8F0;
+            border-right: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0;
+        }
+        .callout-crimson {
+            border-left: 3px solid #BE123C;
+            padding: 0.8rem 1.1rem;
+            background-color: #F8FAFC;
+            border-top: 1px solid #E2E8F0;
+            border-right: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0;
+        }
+        /* Active Recall Mode for Drug Full Names (Chapter 3) */
+        .drug-fullname {
+            transition: all 0.2s ease;
+            border-radius: 2px;
+        }
+        body.recall-mode .drug-fullname {
+            background-color: #0F172A;
+            color: transparent;
+            user-select: none;
+            cursor: pointer;
+            padding: 0 4px;
+        }
+        body.recall-mode .drug-fullname:hover {
+            background-color: #334155;
+        }
+        body.recall-mode .drug-fullname.revealed {
+            background-color: transparent;
+            color: #0F766E;
+            user-select: auto;
+            padding: 0;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Print Rules for Clean A4 Publication Output */
+        @media print {
+            @page {
+                size: A4 portrait;
+                margin: 12mm 11mm;
+            }
+            html {
+                font-size: 11.5px !important;
+            }
+            body {
+                background-color: #FFFFFF !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            body.recall-mode .drug-fullname {
+                background-color: transparent !important;
+                color: #0F172A !important;
+                padding: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            main {
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .editorial-page {
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                border: none !important;
+            }
+            .editorial-page.print-break {
+                break-after: page;
+                page-break-after: always;
+            }
+            .editorial-page:last-of-type {
+                break-after: auto;
+                page-break-after: auto;
+            }
+            .med-table, .callout-teal, .callout-amber, .callout-crimson, svg {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Minimal Sticky Toolbar (Hidden on Print) -->
+    <header class="no-print sticky top-0 z-40 bg-white border-b border-rule">
+        <div class="max-w-6xl mx-auto px-4 py-2.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5">
+            <!-- Brand -->
+            <div class="flex items-center justify-between gap-3">
+                <div class="flex items-baseline gap-2.5">
+                    <span class="text-xs font-extrabold tracking-widest uppercase text-tealclin">PLE-CC1 &amp; CC2</span>
+                    <span class="text-rule">|</span>
+                    <h1 class="text-sm font-bold text-ink tracking-tight">HIV/AIDS &amp; Opportunistic Infections</h1>
+                </div>
+                <!-- Mobile Controls -->
+                <div class="flex lg:hidden items-center gap-1.5">
+                    <button onclick="adjustFont(-1)" class="px-2 py-1 text-xs font-semibold border border-rule text-ink hover:border-ink cursor-pointer" title="ลดขนาดตัวอักษร">A-</button>
+                    <button onclick="adjustFont(1)" class="px-2 py-1 text-xs font-semibold border border-rule text-ink hover:border-ink cursor-pointer" title="เพิ่มขนาดตัวอักษร">A+</button>
+                    <button onclick="window.print()" class="px-2.5 py-1 text-xs font-semibold bg-ink text-white hover:bg-tealclin transition cursor-pointer">PDF</button>
+                </div>
+            </div>
+
+            <!-- 6-Chapter Navigation & Desktop Controls -->
+            <div class="flex items-center justify-between gap-3">
+                <nav class="flex items-center gap-1 overflow-x-auto no-scrollbar" role="tablist" aria-label="เลือกบทเรียน">
+                    <button id="tab-01" onclick="selectChapter('01')" class="tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-semibold border border-ink bg-ink text-white cursor-pointer">01 Pathophysiology</button>
+                    <button id="tab-02" onclick="selectChapter('02')" class="tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-medium border border-rule text-muted hover:text-ink hover:border-ink cursor-pointer">02 Life Cycle</button>
+                    <button id="tab-03" onclick="selectChapter('03')" class="tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-medium border border-rule text-muted hover:text-ink hover:border-ink cursor-pointer">03 Drug Details</button>
+                    <button id="tab-04" onclick="selectChapter('04')" class="tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-medium border border-rule text-muted hover:text-ink hover:border-ink cursor-pointer">04 Pharmacotherapy</button>
+                    <button id="tab-05" onclick="selectChapter('05')" class="tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-medium border border-rule text-muted hover:text-ink hover:border-ink cursor-pointer">05 Pearls &amp; Traps</button>
+                    <button id="tab-06" onclick="selectChapter('06')" class="tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-medium border border-rule text-muted hover:text-ink hover:border-ink cursor-pointer">06 OI, PrEP &amp; PEP</button>
+                    <button id="tab-all" onclick="selectChapter('all')" class="tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-semibold border border-tealclin text-tealclin hover:bg-tealclin hover:text-white transition cursor-pointer">แสดงทั้งหมด (6 บท)</button>
+                </nav>
+
+                <div class="hidden lg:flex items-center gap-1.5 shrink-0">
+                    <button onclick="adjustFont(-1)" class="px-2 py-1 text-xs font-semibold border border-rule text-ink hover:border-ink transition cursor-pointer" title="ลดขนาดตัวอักษร">A-</button>
+                    <button onclick="adjustFont(1)" class="px-2 py-1 text-xs font-semibold border border-rule text-ink hover:border-ink transition cursor-pointer" title="เพิ่มขนาดตัวอักษร">A+</button>
+                    <button onclick="window.print()" class="ml-1 px-3 py-1 text-xs font-semibold bg-ink text-white hover:bg-tealclin transition cursor-pointer">พิมพ์ / บันทึก PDF</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pb-16">
+
+        <!-- ===================================================================== -->
+        <!-- CHAPTER 01: PATHOPHYSIOLOGY OF HIV                                    -->
+        <!-- ===================================================================== -->
+        <article id="chapter-01" class="editorial-page">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b-2 border-ink">
+                <div class="flex items-start gap-4">
+                    <div class="chapter-num">01</div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-tealclin">CLINICAL REFERENCE • VIROLOGY &amp; DIAGNOSIS</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-ink leading-tight mt-0.5">
+                            Pathophysiology of HIV (พยาธิสรีรวิทยาและการวินิจฉัย)
+                        </h2>
+                    </div>
+                </div>
+                <div class="text-xs text-muted sm:text-right shrink-0">
+                    <div>บทที่ 1 / 6</div>
+                    <div class="font-semibold text-ink">PLE-CC1 &amp; PLE-CC2</div>
+                </div>
+            </div>
+
+            <!-- 1.1 Viral Structure -->
+            <h3 class="section-heading">
+                <span>1.1 โครงสร้างไวรัส HIV และเอนไซม์สำคัญ</span>
+                <span class="section-tag">VIRAL STRUCTURE</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="border border-rulelight p-4 bg-canvas">
+                    <div class="text-xs font-bold uppercase text-tealclin mb-1">1. สารพันธุกรรม (Retrovirus)</div>
+                    <p class="text-ink">เป็น Enveloped Retrovirus ที่มีสารพันธุกรรมเป็น <strong>Single-stranded RNA (ssRNA) จำนวน 2 สาย</strong> บรรจุอยู่ในแกน Capsid (โปรตีน p24)</p>
+                </div>
+                <div class="border border-rulelight p-4 bg-canvas">
+                    <div class="text-xs font-bold uppercase text-tealclin mb-1">2. โปรตีนเปลือกหุ้ม (Envelope)</div>
+                    <p class="text-ink"><strong>gp120:</strong> จับกับตัวรับ CD4 และ Co-receptor (CCR5 / CXCR4)<br><strong>gp41:</strong> ทำหน้าที่เชื่อมเยื่อหุ้มไวรัสเข้ากับเซลล์เจ้าบ้าน (Fusion)</p>
+                </div>
+                <div class="border border-rulelight p-4 bg-canvas">
+                    <div class="text-xs font-bold uppercase text-tealclin mb-1">3. เอนไซม์หลัก 3 ชนิด</div>
+                    <p class="text-ink"><strong>Reverse Transcriptase:</strong> แปลง RNA → DNA<br><strong>Integrase:</strong> แทรก DNA เข้าสู่ Host DNA<br><strong>Protease:</strong> ตัดสายโปรตีนให้ไวรัสสมบูรณ์</p>
+                </div>
+            </div>
+
+            <!-- 1.2 Natural History of HIV Graph (Inline SVG) -->
+            <h3 class="section-heading">
+                <span>1.2 แผนภาพ Natural History of HIV (CD4+ T-Cell Count vs HIV RNA Viral Load)</span>
+                <span class="section-tag">DISEASE PROGRESSION</span>
+            </h3>
+            <div class="border border-rule p-4 bg-white">
+                <svg viewBox="0 0 820 265" class="w-full h-auto" aria-label="Natural History of HIV Graph">
+                    <!-- Phase Background Columns -->
+                    <rect x="75" y="25" width="150" height="190" fill="#F8FAFC"/>
+                    <rect x="225" y="25" width="355" height="190" fill="#FFFFFF"/>
+                    <rect x="580" y="25" width="170" height="190" fill="#FFF1F2" fill-opacity="0.55"/>
+
+                    <!-- Vertical Phase Dividers -->
+                    <line x1="225" y1="25" x2="225" y2="215" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 3"/>
+                    <line x1="580" y1="25" x2="580" y2="215" stroke="#BE123C" stroke-width="1" stroke-dasharray="4 3"/>
+
+                    <!-- Horizontal AIDS Threshold Line (CD4 = 200) -->
+                    <line x1="75" y1="175" x2="750" y2="175" stroke="#BE123C" stroke-width="1" stroke-dasharray="3 3"/>
+                    <text x="82" y="170" font-size="10" font-weight="700" fill="#BE123C" font-family="K2D, sans-serif">AIDS Threshold (CD4 &lt; 200 cells/mm³)</text>
+
+                    <!-- Axes -->
+                    <line x1="75" y1="25" x2="75" y2="215" stroke="#0F172A" stroke-width="1.5"/>
+                    <line x1="75" y1="215" x2="750" y2="215" stroke="#0F172A" stroke-width="1.5"/>
+                    <line x1="750" y1="25" x2="750" y2="215" stroke="#0F172A" stroke-width="1.5"/>
+
+                    <!-- Left Y-Axis Labels (CD4) -->
+                    <text x="16" y="120" transform="rotate(-90 16 120)" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E" font-family="K2D, sans-serif">CD4+ T-Cell Count (cells/mm³)</text>
+                    <text x="68" y="42" text-anchor="end" font-size="9.5" fill="#475569" font-family="K2D, sans-serif">1,000</text>
+                    <text x="68" y="108" text-anchor="end" font-size="9.5" fill="#475569" font-family="K2D, sans-serif">500</text>
+                    <text x="68" y="178" text-anchor="end" font-size="9.5" font-weight="700" fill="#BE123C" font-family="K2D, sans-serif">200</text>
+                    <text x="68" y="215" text-anchor="end" font-size="9.5" fill="#475569" font-family="K2D, sans-serif">0</text>
+
+                    <!-- Right Y-Axis Labels (Viral Load) -->
+                    <text x="802" y="120" transform="rotate(90 802 120)" text-anchor="middle" font-size="11" font-weight="700" fill="#BE123C" font-family="K2D, sans-serif">HIV RNA Viral Load (copies/mL)</text>
+                    <text x="758" y="42" font-size="9.5" fill="#475569" font-family="K2D, sans-serif">10⁷</text>
+                    <text x="758" y="108" font-size="9.5" fill="#475569" font-family="K2D, sans-serif">10⁴</text>
+                    <text x="758" y="178" font-size="9.5" fill="#475569" font-family="K2D, sans-serif">10²</text>
+
+                    <!-- Phase Headers -->
+                    <text x="150" y="17" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A" font-family="K2D, sans-serif">1. Acute HIV (0–12 สัปดาห์)</text>
+                    <text x="402" y="17" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A" font-family="K2D, sans-serif">2. Clinical Latency (2–10+ ปี)</text>
+                    <text x="665" y="17" text-anchor="middle" font-size="11" font-weight="700" fill="#BE123C" font-family="K2D, sans-serif">3. AIDS (OI &amp; Death)</text>
+
+                    <!-- CD4 Curve (Deep Teal) -->
+                    <path d="M75,45 Q115,48 135,112 Q165,78 225,85 L580,175 Q650,195 745,210" fill="none" stroke="#0F766E" stroke-width="2.5"/>
+                    <text x="295" y="102" font-size="10.5" font-weight="700" fill="#0F766E" font-family="K2D, sans-serif">CD4+ T-Cells ค่อย ๆ ลดลง</text>
+
+                    <!-- Viral Load Curve (Crimson) -->
+                    <path d="M75,205 Q105,195 132,38 Q165,135 225,132 L540,122 Q635,95 745,35" fill="none" stroke="#BE123C" stroke-width="2.5"/>
+                    <text x="142" y="42" font-size="10" font-weight="700" fill="#BE123C" font-family="K2D, sans-serif">Peak Viremia</text>
+                    <text x="395" y="146" font-size="10" font-weight="700" fill="#B45309" font-family="K2D, sans-serif">Viral Set Point</text>
+
+                    <!-- X-Axis Time Labels -->
+                    <text x="150" y="236" text-anchor="middle" font-size="10" fill="#475569" font-family="K2D, sans-serif">สัปดาห์ (Weeks)</text>
+                    <text x="402" y="236" text-anchor="middle" font-size="10" fill="#475569" font-family="K2D, sans-serif">ปี (Years — ไม่มีอาการแต่แพร่เชื้อได้)</text>
+                    <text x="665" y="236" text-anchor="middle" font-size="10" font-weight="700" fill="#BE123C" font-family="K2D, sans-serif">ติดเชื้อฉวยโอกาส (OIs)</text>
+                </svg>
+            </div>
+
+            <!-- 1.3 Diagnosis, Window Period & U=U -->
+            <h3 class="section-heading">
+                <span>1.3 การตรวจวินิจฉัย (Window Period) และหลักการ U=U</span>
+                <span class="section-tag">DIAGNOSIS &amp; U=U</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <div class="md:col-span-7 overflow-x-auto">
+                    <table class="med-table">
+                        <thead>
+                            <tr>
+                                <th class="w-[36%]">วิธีตรวจคัดกรอง</th>
+                                <th class="w-[26%]">Window Period</th>
+                                <th class="w-[38%]">สารที่ตรวจพบและจุดเด่น</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-bold">NAT (HIV RNA / PCR)</td>
+                                <td class="font-bold text-tealclin">10–14 วัน</td>
+                                <td>ตรวจสารพันธุกรรมไวรัสโดยตรง เร็วที่สุด (ใช้ยืนยันในทารกแรกเกิดและช่วง Acute)</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold">4th-Gen Ag/Ab Combo</td>
+                                <td class="font-bold text-tealclin">14–21 วัน</td>
+                                <td>ตรวจ <strong>p24 Antigen + HIV-1/2 Antibody</strong> เป็นวิธีมาตรฐานหลักในโรงพยาบาล</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold">3rd-Gen Antibody</td>
+                                <td>3–12 สัปดาห์</td>
+                                <td>ตรวจเฉพาะ Antibody (IgM / IgG) ใช้ในชุดตรวจ Rapid test ทั่วไป</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="md:col-span-5">
+                    <div class="callout-teal h-full space-y-2 text-sm">
+                        <div class="text-xs font-bold uppercase tracking-wider text-tealclin">หลักการ U=U (Undetectable = Untransmittable)</div>
+                        <p>ผู้ติดเชื้อที่กินยาต้านไวรัสสม่ำเสมอจนระดับ HIV RNA Viral Load <strong>&lt; 200 copies/mL ต่อเนื่องอย่างน้อย 6 เดือน</strong> จะไม่สามารถถ่ายทอดเชื้อ HIV ทางเพศสัมพันธ์ได้ <strong>100%</strong></p>
+                        <p class="text-xs text-muted border-t border-rulelight pt-2"><strong>ข้อควรระวัง (Exam Note):</strong> U=U ป้องกันเฉพาะเชื้อ HIV เท่านั้น <strong>ไม่สามารถป้องกันโรคติดต่อทางเพศสัมพันธ์อื่น ๆ (STIs)</strong> เช่น ซิฟิลิส หนองใน หรือไวรัสตับอักเสบ จึงยังควรใช้ถุงยางอนามัย</p>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ===================================================================== -->
+        <!-- CHAPTER 02: PHARMACOLOGY OF HIV DRUGS & LIFE CYCLE                    -->
+        <!-- ===================================================================== -->
+        <article id="chapter-02" class="editorial-page hidden">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b-2 border-ink">
+                <div class="flex items-start gap-4">
+                    <div class="chapter-num">02</div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-tealclin">CLINICAL REFERENCE • MECHANISM OF ACTION</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-ink leading-tight mt-0.5">
+                            Pharmacology of HIV Drugs ผูกกับ HIV Life Cycle
+                        </h2>
+                    </div>
+                </div>
+                <div class="text-xs text-muted sm:text-right shrink-0">
+                    <div>บทที่ 2 / 6</div>
+                    <div class="font-semibold text-ink">PLE-CC1 &amp; PLE-CC2</div>
+                </div>
+            </div>
+
+                        <!-- 2.1 7-Step HIV Life Cycle Medical Illustration + Interactive Mechanism Explorer -->
+            <h3 class="section-heading">
+                <span>2.1 แผนภาพวงจรชีวิตเชื้อ HIV 7 ขั้นตอนและตำแหน่งออกฤทธิ์ของกลุ่มยา ARV</span>
+                <span class="section-tag">7-STEP LIFE CYCLE</span>
+            </h3>
+            <figure class="my-4 border border-rule bg-white p-3">
+                <img src="./images/infographics/hiv-life-cycle-moa.webp"
+                     alt="HIV-1 Life Cycle 7 Steps and Antiretroviral (ARV) Drug Inhibition Targets"
+                     loading="lazy"
+                     class="w-full h-auto block cursor-zoom-in rounded-sm">
+                <figcaption class="mt-2.5 pt-2 border-t border-rulelight text-xs text-muted flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                    <span><strong>ภาพที่ 2.1:</strong> วงจรชีวิตเชื้อ HIV-1 ทั้ง 7 ขั้นตอนภายใน CD4+ T-lymphocyte พร้อมตำแหน่งยับยั้ง (⊣) ของยากลุ่ม ARV แต่ละคลาส</span>
+                    <span class="text-tealclin font-semibold shrink-0">คลิกที่ภาพเพื่อขยายซูมได้</span>
+                </figcaption>
+            </figure>
+
+            <!-- Interactive 7-Step Mechanism Explorer -->
+            <div data-rx-widget="decision-tree" class="my-4 border border-rule bg-canvas p-4 rounded-sm no-print">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-tealclin mb-2">🎯 Interactive: กดเลือกขั้นตอน 1–7 เพื่อดูกลไกและจุดออกสอบ</div>
+                <div class="flex flex-wrap gap-1.5 mb-3">
+                    <button type="button" data-dt-target="lc-1" class="px-2.5 py-1 text-xs font-bold border border-ink bg-ink text-white rounded-sm cursor-pointer">1. Binding</button>
+                    <button type="button" data-dt-target="lc-2" class="px-2.5 py-1 text-xs font-semibold border border-rule bg-white text-ink rounded-sm cursor-pointer">2. Fusion</button>
+                    <button type="button" data-dt-target="lc-3" class="px-2.5 py-1 text-xs font-semibold border border-rule bg-white text-ink rounded-sm cursor-pointer">3. Reverse Trans.</button>
+                    <button type="button" data-dt-target="lc-4" class="px-2.5 py-1 text-xs font-semibold border border-rule bg-white text-ink rounded-sm cursor-pointer">4. Integration</button>
+                    <button type="button" data-dt-target="lc-5" class="px-2.5 py-1 text-xs font-semibold border border-rule bg-white text-ink rounded-sm cursor-pointer">5. Replication</button>
+                    <button type="button" data-dt-target="lc-6" class="px-2.5 py-1 text-xs font-semibold border border-rule bg-white text-ink rounded-sm cursor-pointer">6. Assembly</button>
+                    <button type="button" data-dt-target="lc-7" class="px-2.5 py-1 text-xs font-semibold border border-rule bg-white text-ink rounded-sm cursor-pointer">7. Maturation</button>
+                </div>
+                <div data-dt-panel="lc-1" class="callout-teal text-sm">
+                    <strong>1. Binding (การยึดเกาะ):</strong> gp120 บนเปลือกไวรัสจับตัวรับ <code>CD4</code> และ co-receptor (<code>CCR5</code> หรือ <code>CXCR4</code>)<br>
+                    <span class="text-crimsonclin font-bold">ยาต้าน:</span> <strong>Fostemsavir (FTR)</strong> จับ gp120 · <strong>Ibalizumab (IBA)</strong> จับ CD4 · <strong>Maraviroc (MVC)</strong> บล็อก CCR5 (ต้องตรวจ R5 tropism ก่อนใช้!)
+                </div>
+                <div data-dt-panel="lc-2" class="callout-teal text-sm hidden">
+                    <strong>2. Fusion (การหลอมรวมเยื่อหุ้ม):</strong> <code>gp41</code> เปลี่ยนโครงรูปดึงเยื่อหุ้มไวรัสหลอมรวมกับเยื่อหุ้ม CD4+ T-cell<br>
+                    <span class="text-crimsonclin font-bold">ยาต้าน:</span> <strong>Enfuvirtide (T-20)</strong> ยาฉีด SC จับ gp41 ป้องกันการหลอมรวม (มักพบ injection-site reaction)
+                </div>
+                <div data-dt-panel="lc-3" class="callout-teal text-sm hidden">
+                    <strong>3. Reverse Transcription:</strong> เอนไซม์ <code>Reverse Transcriptase</code> แปลง viral <code>ssRNA → dsDNA</code><br>
+                    <span class="text-crimsonclin font-bold">ยาต้าน:</span> <strong>NRTIs/NtRTIs</strong> (TDF, TAF, 3TC, FTC, ABC — จับ active site, คลุม HIV-1/2 &amp; HBV บางตัว) และ <strong>NNRTIs</strong> (EFV, RPV, DOR — จับ allosteric site, คลุมเฉพาะ HIV-1)
+                </div>
+                <div data-dt-panel="lc-4" class="callout-teal text-sm hidden">
+                    <strong>4. Integration (การแทรกเข้าจีโนม):</strong> viral dsDNA เข้าสู่ Nucleus และแทรกเข้า <code>Host DNA</code> ด้วยเอนไซม์ <code>Integrase</code><br>
+                    <span class="text-crimsonclin font-bold">ยาต้าน:</span> <strong>INSTIs (ลงท้าย -tegravir)</strong> เช่น DTG, BIC, RAL, CAB (จับ Mg²⁺ ที่ active site → <strong>ห้ามกินพร้อมธาตุประจุบวก Fe/Ca/Mg/Al</strong> ต้องเว้นระยะ!)
+                </div>
+                <div data-dt-panel="lc-5" class="callout-amber text-sm hidden">
+                    <strong>5. Replication (Transcription &amp; Translation):</strong> เซลล์เจ้าบ้านถอดรหัส proviral DNA เป็น <code>mRNA</code> และแปลรหัสเป็นสาย <code>viral polyproteins</code> ยังไม่มียา ARV หลักที่ยับยั้งขั้นตอนนี้อย่างจำเพาะในเวชปฏิบัติ
+                </div>
+                <div data-dt-panel="lc-6" class="callout-teal text-sm hidden">
+                    <strong>6. Assembly (การประกอบแคปซิด):</strong> ส่วนประกอบไวรัสและสาย RNA รวมตัวประกอบเป็น capsid ใต้เยื่อหุ้มเซลล์<br>
+                    <span class="text-crimsonclin font-bold">ยาต้าน:</span> <strong>Lenacapavir</strong> (Capsid Inhibitor) ฉีด SC ทุก 6 เดือน ออกฤทธิ์รบกวนทั้ง capsid assembly/disassembly และ nuclear import
+                </div>
+                <div data-dt-panel="lc-7" class="callout-teal text-sm hidden">
+                    <strong>7. Budding &amp; Maturation:</strong> ไวรัสอ่อนแตกหน่อออกจากเซลล์ จากนั้นเอนไซม์ <code>HIV Protease</code> ตัด polyproteins จนกลายเป็น <strong>Mature infectious HIV</strong><br>
+                    <span class="text-crimsonclin font-bold">ยาต้าน:</span> <strong>PIs (ลงท้าย -navir)</strong> เช่น Darunavir/r, Atazanavir/r, Lopinavir/r (มักเสริม booster <code>Ritonavir/Cobicistat</code> → ระวัง Drug Interaction CYP3A4 สูง!)
+                </div>
+            </div>
+
+            <!-- 2.2 Molecular Comparison: NRTIs vs NNRTIs -->
+            <h3 class="section-heading">
+                <span>2.2 เปรียบเทียบกลไกระดับโมเลกุล: NRTIs vs NNRTIs</span>
+                <span class="section-tag">MOLECULAR MECHANISM</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[24%]">หัวข้อเปรียบเทียบ</th>
+                            <th class="w-[38%]">NRTIs / NtRTIs (Nucleoside/Nucleotide)</th>
+                            <th class="w-[38%]">NNRTIs (Non-Nucleoside)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">ตำแหน่งที่จับบนเอนไซม์ RT</td>
+                            <td>จับที่ <strong>Active site</strong> (Competitive inhibitor) ทำให้เกิด Chain termination</td>
+                            <td>จับที่ <strong>Allosteric site</strong> (Non-competitive inhibitor) ทำให้เอนไซม์เสียรูป</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">การกระตุ้น (Phosphorylation)</td>
+                            <td><strong>ต้องผ่าน Phosphorylation ภายในเซลล์</strong> 3 ขั้นตอน (ยกเว้น TDF/TAF ผ่านแค่ 2 ขั้นตอนเพราะมีหมู่ฟอสเฟตอยู่แล้ว)</td>
+                            <td><strong>ไม่ต้องผ่าน Phosphorylation</strong> สามารถออกฤทธิ์ยับยั้งเอนไซม์ได้ทันที</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">ขอบเขตการออกฤทธิ์</td>
+                            <td>ออกฤทธิ์ต่อ <strong>HIV-1, HIV-2 และ HBV</strong> (เฉพาะ TDF, TAF, 3TC, FTC)</td>
+                            <td>ออกฤทธิ์เฉพาะ <strong>HIV-1 เท่านั้น</strong> (ไม่คลุม HIV-2 และ HBV)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 2.3 Suffix Mnemonics -->
+            <h3 class="section-heading">
+                <span>2.3 ตารางสูตรช่วยจำคำลงท้ายชื่อยา (Suffix Mnemonics) 6 กลุ่ม</span>
+                <span class="section-tag">SUFFIX MNEMONICS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[22%]">กลุ่มยา ARV</th>
+                            <th class="w-[26%]">คำลงท้าย / เอกลักษณ์ชื่อยา</th>
+                            <th class="w-[52%]">ตัวอย่างยาสำคัญ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-tealclin">1. INSTIs</td>
+                            <td class="font-bold">ลงท้าย <code>-tegravir</code></td>
+                            <td>Dolutegravir (DTG), Bictegravir (BIC), Raltegravir (RAL), Elvitegravir (EVG), Cabotegravir (CAB)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">2. PIs</td>
+                            <td class="font-bold">ลงท้าย <code>-navir</code></td>
+                            <td>Darunavir (DRV), Atazanavir (ATV), Lopinavir (LPV), Ritonavir (RTV)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">3. NNRTIs</td>
+                            <td class="font-bold">มี <code>-vir-</code> ตรงกลาง / <code>-virine</code></td>
+                            <td>Efavirenz (EFV), Nevirapine (NVP), Rilpivirine (RPV), Doravirine (DOR)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">4. NRTIs / NtRTIs</td>
+                            <td class="font-bold"><code>-vudine</code>, <code>-citabine</code>, Tenofovir</td>
+                            <td>Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine (FTC), Abacavir (ABC), Zidovudine (AZT), Stavudine (d4T)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">5. PK Boosters</td>
+                            <td class="font-bold">ต่อท้ายด้วย <code>/r</code> หรือ <code>/c</code></td>
+                            <td>Ritonavir (RTV /r), Cobicistat (COBI /c) — ยับยั้ง CYP3A4 เพิ่มระดับยาหลัก</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">6. Entry &amp; Capsid</td>
+                            <td class="font-bold">กลุ่มเฉพาะ (Salvage therapy)</td>
+                            <td>Maraviroc (MVC), Enfuvirtide (ENF), Fostemsavir (FTR), Ibalizumab (IBA), Lenacapavir (LEN)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- ===================================================================== -->
+        <!-- CHAPTER 03: DETAILED PHARMACOLOGY OF ARVs (FULL NAME + ABBREVIATION)  -->
+        <!-- ===================================================================== -->
+        <article id="chapter-03" class="editorial-page hidden">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b-2 border-ink">
+                <div class="flex items-start gap-4">
+                    <div class="chapter-num">03</div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-tealclin">CLINICAL REFERENCE • DRUG-BY-DRUG PROFILES</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-ink leading-tight mt-0.5">
+                            Pharmacology ของยาต้านไวรัส (ชื่อเต็ม + ชื่อย่อ + ADR + DDI)
+                        </h2>
+                    </div>
+                </div>
+                <div class="text-xs text-muted sm:text-right shrink-0">
+                    <div>บทที่ 3 / 6</div>
+                    <div class="font-semibold text-ink">PLE-CC1 &amp; PLE-CC2</div>
+                </div>
+            </div>
+
+            <!-- Interactive Active Recall Bar for Drug Names -->
+            <div class="no-print mt-5 p-3.5 border border-tealclin bg-canvas flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-tealclin">โหมดทบทวนความจำ (Active Recall Mode)</div>
+                    <p class="text-xs text-muted">กดปุ่มด้านขวาเพื่อซ่อนชื่อเต็มของยาทุกตัวในบทที่ 3 แล้วลองทายจากชื่อย่อ (คลิกที่แถบดำเพื่อเปิดเฉลยทีละตัว)</p>
+                </div>
+                <button id="btn-recall" onclick="toggleRecallMode()" class="shrink-0 px-3.5 py-1.5 text-xs font-bold border border-tealclin text-tealclin bg-white hover:bg-tealclin hover:text-white transition cursor-pointer">
+                    ฝึกจำชื่อย่อ (ซ่อนชื่อเต็ม)
+                </button>
+            </div>
+
+            <!-- Group 1: NRTIs / NtRTIs -->
+            <h3 class="section-heading">
+                <span>กลุ่มที่ 1: NRTIs / NtRTIs (Nucleoside &amp; Nucleotide Reverse Transcriptase Inhibitors)</span>
+                <span class="section-tag">8 DRUGS</span>
+            </h3>
+            <div class="callout-amber mb-3 text-sm">
+                <strong>Class ADR (พิษประจำกลุ่ม):</strong> เกิด <strong>Lactic acidosis และ Hepatic steatosis</strong> จากการยับยั้ง Mitochondrial DNA polymerase-gamma<br>
+                <strong>ลำดับความรุนแรงของพิษไมโทคอนเดรีย:</strong> <span class="font-bold text-crimsonclin">d4T &gt; ddI = AZT &gt; TDF / ABC / 3TC / FTC</span>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[14%]">ชื่อย่อ</th>
+                            <th class="w-[26%]">ชื่อเต็มยา (Full Name)</th>
+                            <th class="w-[60%]">อาการไม่พึงประสงค์เด่น (ADRs), การปรับขนาดยา และ DDIs</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">TDF</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Tenofovir Disoproxil Fumarate</span></td>
+                            <td>พิษต่อไต <strong>Fanconi syndrome</strong> (Proximal tubulopathy: เสียฟอสเฟต/น้ำตาลในปัสสาวะ), ลดมวลกระดูก (BMD loss); <strong>เลี่ยงหาก CrCl &lt; 60 mL/min</strong>; คลุม HBV</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">TAF</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Tenofovir Alafenamide</span></td>
+                            <td>ระดับยาในพลาสมาต่ำกว่า TDF 90% <strong>ปลอดภัยต่อไตและกระดูก</strong> ใช้ได้ถึง <strong>CrCl ≥ 30 mL/min</strong>; ระวังน้ำหนักตัวเพิ่มและระดับไขมัน (LDL/TG) สูงขึ้นเล็กน้อย; คลุม HBV</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">3TC</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Lamivudine</span></td>
+                            <td>ปลอดภัยสูงมาก ผลข้างเคียงน้อย คลุมเชื้อ HBV; ต้องปรับลดขนาดยาเมื่อ <strong>CrCl &lt; 50 mL/min</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">FTC</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Emtricitabine</span></td>
+                            <td>ปลอดภัยสูง คลุมเชื้อ HBV (อาจพบฝ่ามือฝ่าเท้าคล้ำได้เล็กน้อย); <strong>ห้ามใช้คู่กับ 3TC</strong> เพราะโครงสร้างซ้ำซ้อนและแย่งเอนไซม์กัน</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">ABC</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Abacavir</span></td>
+                            <td><strong class="text-crimsonclin">ต้องตรวจยีน HLA-B*5701 ก่อนเริ่มยาทุกราย!</strong> (เสี่ยง Fatal Hypersensitivity Reaction — หากแพ้ห้าม Re-challenge ตลอดชีวิต); <strong>ไม่ต้องปรับขนาดในโรคไต</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">AZT / ZDV</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Zidovudine</span></td>
+                            <td>กดไขกระดูก (<strong>Macrocytic anemia Hb &lt; 8 g/dL</strong>, Neutropenia), Lipoatrophy, เล็บคล้ำ; ห้ามใช้คู่ d4T</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">d4T</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Stavudine</span></td>
+                            <td>พิษต่อไมโทคอนเดรียสูงสุด เกิด <strong>Lipoatrophy (หน้าตอบ แขนขาลีบ)</strong> และ Peripheral neuropathy; สัมพันธ์กับยีน <strong>HLA-B*4001</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">ddI</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Didanosine</span></td>
+                            <td><strong>ตับอ่อนอักเสบเฉียบพลัน (Pancreatitis)</strong> และปลายประสาทอักเสบ; ห้ามใช้คู่ d4T หรือ TDF</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Group 2: NNRTIs -->
+            <h3 class="section-heading">
+                <span>กลุ่มที่ 2: NNRTIs (Non-Nucleoside Reverse Transcriptase Inhibitors)</span>
+                <span class="section-tag">4 DRUGS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[14%]">ชื่อย่อ</th>
+                            <th class="w-[26%]">ชื่อเต็มยา (Full Name)</th>
+                            <th class="w-[60%]">อาการไม่พึงประสงค์เด่น (ADRs), การรับประทาน และ DDIs</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">EFV</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Efavirenz</span></td>
+                            <td><strong>CNS side effects</strong> (ฝันร้าย มึนงง ซึมเศร้า — แนะนำ<strong>กินก่อนนอนขณะท้องว่าง</strong>); สัมพันธ์กับยีน <strong>CYP2B6*6</strong> (Slow metabolizer); เป็น CYP3A4 inducer</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">NVP</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Nevirapine</span></td>
+                            <td><strong>SJS / TEN และตับอักเสบรุนแรง</strong> (สัมพันธ์ยีน <strong>HLA-B*3505</strong>); <span class="text-crimsonclin font-semibold">ห้ามเริ่มหาก หญิง CD4 &gt; 250 หรือ ชาย CD4 &gt; 400</span>; ต้องเริ่ม Lead-in 200 mg OD × 14 วันแรก</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">RPV</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Rilpivirine</span></td>
+                            <td><strong>ต้องกินพร้อมอาหาร ≥ 390 kcal</strong>; <span class="text-crimsonclin font-semibold">ห้ามใช้ร่วมกับ PPIs เด็ดขาด</span>; ห้ามเริ่มหาก <strong>VL &gt; 100,000 หรือ CD4 &lt; 200</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">DOR</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Doravirine</span></td>
+                            <td>กินไม่ขึ้นกับอาหาร ปฏิกิริยาระหว่างยา (DDI) น้อยกว่าและผลข้างเคียงต่อระบบประสาทน้อยกว่า EFV</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Group 3: INSTIs -->
+            <h3 class="section-heading">
+                <span>กลุ่มที่ 3: INSTIs (Integrase Strand Transfer Inhibitors)</span>
+                <span class="section-tag">5 DRUGS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[14%]">ชื่อย่อ</th>
+                            <th class="w-[26%]">ชื่อเต็มยา (Full Name)</th>
+                            <th class="w-[60%]">อาการไม่พึงประสงค์เด่น (ADRs), การรับประทาน และ DDIs</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">DTG</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Dolutegravir</span></td>
+                            <td>ยาหลัก 1st-line, High genetic barrier; น้ำหนักเพิ่ม, นอนไม่หลับ; ยับยั้ง <strong>OCT2/MATE1 ทำให้ค่า SCr ขึ้นหลอก 0.1–0.2 mg/dL</strong> (ไม่ต้องหยุดยา); <strong>DDI:</strong> แยกเวลา Polyvalent cations (ก่อน 2 ชม./หลัง 6 ชม.) &amp; คู่ Rifampicin ต้องเพิ่มเป็น <strong>50 mg BID</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">BIC</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Bictegravir</span></td>
+                            <td>อยู่ในเม็ดรวม <strong>BIC/TAF/FTC</strong> กินวันละครั้ง High genetic barrier; <span class="text-crimsonclin font-semibold">ห้ามใช้ร่วมกับ Rifampicin เด็ดขาด</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">RAL</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Raltegravir</span></td>
+                            <td>กินวันละ 2 ครั้ง (400 mg BID); ระวังระดับเอนไซม์กล้ามเนื้อ <strong>CPK สูง</strong> / ปวดกล้ามเนื้อ</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">EVG</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Elvitegravir</span></td>
+                            <td>ต้อง Boost ด้วย Cobicistat (EVG/c) และ<strong>ต้องกินพร้อมอาหาร</strong> (มี DDI สูงจาก Cobicistat)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">CAB</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Cabotegravir</span></td>
+                            <td>ยาฉีดออกฤทธิ์นาน (<strong>CAB-LA</strong>) ใช้ฉีดคู่กับ Rilpivirine-LA ทุก 1–2 เดือน หรือใช้เป็น PrEP แบบฉีด</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Group 4: PIs & PK Boosters -->
+            <h3 class="section-heading">
+                <span>กลุ่มที่ 4: PIs (Protease Inhibitors) และ PK Boosters</span>
+                <span class="section-tag">4 ENTRIES</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[14%]">ชื่อย่อ</th>
+                            <th class="w-[26%]">ชื่อเต็มยา (Full Name)</th>
+                            <th class="w-[60%]">อาการไม่พึงประสงค์เด่น (ADRs), การรับประทาน และ DDIs</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">DRV</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Darunavir</span></td>
+                            <td>แรงที่สุดและกำแพงดื้อยาสูงสุดในกลุ่ม PI, ต้องกินพร้อมอาหาร; โครงสร้างมีหมู่ <strong>Sulfonamide</strong> (ระวังในผู้มีประวัติแพ้ยาซัลฟารุนแรง)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">ATV</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Atazanavir</span></td>
+                            <td>ยับยั้ง UGT1A1 ทำให้เกิด <strong>Indirect Hyperbilirubinemia (ตาเหลืองตัวเหลืองแต่ไม่อันตราย)</strong>, นิ่วในไต, กินพร้อมอาหาร, ระวังการใช้ร่วมกับ PPIs</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">LPV/r</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Lopinavir / Ritonavir</span></td>
+                            <td>ท้องเสียบ่อย, ดื้ออินซูลิน, <strong>Severe Hypertriglyceridemia</strong> (TG &gt; 500 mg/dL ให้ Fibrate); <span class="text-crimsonclin font-semibold">ห้ามใช้คู่ Simvastatin / Lovastatin</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">RTV / COBI</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Ritonavir (/r) &amp; Cobicistat (/c)</span></td>
+                            <td><strong>Strong CYP3A4 inhibitors</strong> ใช้เป็น PK Booster เพิ่มระดับยาหลัก (COBI ไม่มีฤทธิ์ต้าน HIV และยับยั้ง MATE1 ทำให้ SCr ขึ้นหลอกได้)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Group 5: Entry & Capsid Inhibitors -->
+            <h3 class="section-heading">
+                <span>กลุ่มที่ 5: Entry Inhibitors &amp; Capsid Inhibitor (ยาเฉพาะกลุ่มดื้อยาหลายขนาน)</span>
+                <span class="section-tag">5 DRUGS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[14%]">ชื่อย่อ</th>
+                            <th class="w-[26%]">ชื่อเต็มยา (Full Name)</th>
+                            <th class="w-[60%]">กลไกและข้อบ่งใช้สำคัญ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">MVC</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Maraviroc</span></td>
+                            <td><strong>CCR5 antagonist</strong> — ต้องตรวจ Tropism assay ยืนยันว่าเป็นเชื้อ R5-tropic ก่อนเริ่มยา</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">ENF / T-20</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Enfuvirtide</span></td>
+                            <td><strong>Fusion inhibitor (gp41)</strong> — บริหารยาด้วยการฉีดเข้าใต้ผิวหนัง (SC) วันละ 2 ครั้ง (ระวังปฏิกิริยาบริเวณที่ฉีด)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">FTR</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Fostemsavir</span></td>
+                            <td><strong>gp120 attachment inhibitor</strong> — จับกับโปรตีน gp120 ของไวรัสโดยตรง ป้องกันการจับ CD4</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">IBA</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Ibalizumab</span></td>
+                            <td><strong>CD4 post-attachment monoclonal antibody (IV)</strong> — จับตัวรับ CD4 ป้องกันเชื้อเข้าเซลล์</td>
+                        </tr>
+                        <tr>
+                            <td class="font-extrabold text-tealclin">LEN</td>
+                            <td class="font-semibold"><span class="drug-fullname" onclick="revealSelf(this)">Lenacapavir</span></td>
+                            <td><strong>First-in-class Capsid inhibitor (Multi-stage)</strong> — ออกฤทธิ์ยับยั้งหลายระยะของวงจรไวรัส ฉีด SC ทุก 6 เดือน</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- ===================================================================== -->
+        <!-- CHAPTER 04: PHARMACOTHERAPY OF HIV                                    -->
+        <!-- ===================================================================== -->
+        <article id="chapter-04" class="editorial-page hidden">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b-2 border-ink">
+                <div class="flex items-start gap-4">
+                    <div class="chapter-num">04</div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-tealclin">CLINICAL REFERENCE • THERAPEUTICS</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-ink leading-tight mt-0.5">
+                            Pharmacotherapy of HIV (สูตรมาตรฐาน คนท้อง เด็ก และกลุ่มพิเศษ)
+                        </h2>
+                    </div>
+                </div>
+                <div class="text-xs text-muted sm:text-right shrink-0">
+                    <div>บทที่ 4 / 6</div>
+                    <div class="font-semibold text-ink">PLE-CC1 &amp; PLE-CC2</div>
+                </div>
+            </div>
+
+            <!-- 4.1 Treat All & Adult Standard -->
+            <h3 class="section-heading">
+                <span>4.1 นโยบาย Treat All, Same-Day ART และสูตรมาตรฐานผู้ใหญ่</span>
+                <span class="section-tag">ADULT ART</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div class="callout-teal text-sm">
+                    <div class="text-xs font-bold uppercase text-tealclin mb-1">Treat All &amp; Same-Day ART</div>
+                    <p>เริ่มยาต้านไวรัสทันทีหลังวินิจฉัยโดยไม่ต้องรอผล CD4 เพื่อลดการอักเสบและลดการแพร่เชื้อ</p>
+                    <p class="mt-1.5 text-crimsonclin font-semibold">ข้อยกเว้นห้ามเริ่มทันที (กัน Fatal IRIS):<br>• Cryptococcal Meningitis → ชะลอ 4–6 สัปดาห์<br>• TB Meningitis → ชะลอ 4–8 สัปดาห์</p>
+                </div>
+                <div class="callout-amber text-sm">
+                    <div class="text-xs font-bold uppercase text-amberclin mb-1">Thai First-Line Regimen (สูตรมาตรฐานผู้ใหญ่)</div>
+                    <p><strong>Preferred:</strong> <span class="font-extrabold text-tealclin">TLD (TDF 300 + 3TC 300 + DTG 50 mg OD)</span></p>
+                    <p class="mt-1.5"><strong>Alternative:</strong> TAF/FTC/DTG, BIC/TAF/FTC, หรือ TLE (TDF/3TC/EFV 400–600 mg)</p>
+                </div>
+            </div>
+
+            <!-- 4.2 Pregnancy & PMTCT -->
+            <h3 class="section-heading">
+                <span>4.2 หญิงตั้งครรภ์และการป้องกันการถ่ายทอดจากแม่สู่ลูก (PMTCT)</span>
+                <span class="section-tag">PREGNANCY &amp; PMTCT</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[24%]">ระยะเวลา (Phase)</th>
+                            <th class="w-[76%]">แนวทางการให้ยาต้านไวรัสและการดูแลตามมาตรฐานไทย</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-tealclin">1. Antepartum<br><span class="text-xs font-normal text-muted">(ขณะตั้งครรภ์)</span></td>
+                            <td>สูตรแนะนำอันดับ 1 คือ <strong>TDF + 3TC (หรือ FTC) + DTG 50 mg OD</strong> (ปลอดภัยตลอดการตั้งครรภ์และรักษาระดับยาได้ดีมาก)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">2. Intrapartum<br><span class="text-xs font-normal text-muted">(ขณะคลอด)</span></td>
+                            <td>รับประทานยาต้านไวรัสสูตรเดิมต่อเนื่องตามปกติ; <strong>หาก VL &gt; 1,000 copies/mL</strong> ให้พิจารณาผ่าตัดคลอด (Elective C-section) ร่วมกับให้ <strong>IV AZT (Zidovudine)</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">3. Postpartum &amp; Infant<br><span class="text-xs font-normal text-muted">(หลังคลอดและทารก)</span></td>
+                            <td><strong class="text-crimsonclin">ห้ามให้นมแม่เด็ดขาด 100% ในประเทศไทย (No Breastfeeding)</strong><br>• <strong>ทารกเสี่ยงต่ำ (Standard risk):</strong> ให้ <strong>AZT syrup นาน 4 สัปดาห์</strong><br>• <strong>ทารกเสี่ยงสูง (High risk — แม่ VL &gt; 50 หรือกินยา &lt; 12 สัปดาห์):</strong> ให้ <strong>Triple ARV (AZT + 3TC + NVP) นาน 6 สัปดาห์</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 4.3 Pediatric HIV & Special Comorbidities -->
+            <h3 class="section-heading">
+                <span>4.3 เด็ก (Pediatric HIV) และกลุ่มโรคร่วมพิเศษ (HBV, CKD, TB)</span>
+                <span class="section-tag">SPECIAL POPULATIONS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[24%]">กลุ่มผู้ป่วยพิเศษ</th>
+                            <th class="w-[36%]">สูตรยาที่แนะนำ / การปรับยา</th>
+                            <th class="w-[40%]">เหตุผลทางคลินิกและข้อควรระวัง</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">เด็ก (Pediatric HIV)</td>
+                            <td><strong>ABC + 3TC + DTG</strong> (ปรับขนาดตามน้ำหนักตัว)<br>ทารกเล็ก: <strong>AZT + 3TC + LPV/r</strong></td>
+                            <td>หลีกเลี่ยง TDF ในเด็กเล็กเนื่องจากมีผลต่อการเจริญเติบโตของมวลกระดูก</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">HIV + HBV Co-infection</td>
+                            <td>ต้องมี <strong>TDF (หรือ TAF) + 3TC (หรือ FTC)</strong> ในสูตรเสมอ</td>
+                            <td><span class="text-crimsonclin font-semibold">ห้ามหยุด TDF/3TC กะทันหัน</span> เพราะเสี่ยงเกิด Severe HBV Flare ตับวายเฉียบพลัน และห้ามใช้สูตร 2 ยา (DTG/3TC)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">HIV + โรคไต (CKD)</td>
+                            <td>CrCl &lt; 60: เลี่ยง TDF → เปลี่ยนเป็น <strong>TAF (ใช้ได้ถึง CrCl ≥ 30)</strong> หรือ <strong>ABC</strong></td>
+                            <td>ก่อนเปลี่ยนเป็น Abacavir (ABC) ต้องตรวจยีน <strong>HLA-B*5701</strong> เสมอ; ปรับขนาด 3TC เมื่อ CrCl &lt; 50</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">HIV + วัณโรค (TB)<br><span class="text-xs font-normal text-muted">(กิน Rifampicin)</span></td>
+                            <td>เพิ่ม <strong>DTG เป็น 50 mg BID</strong> ตลอดช่วงกิน Rifampicin <strong>+ กิน BID ต่ออีก 2 สัปดาห์หลังหยุด Rifampicin</strong> (หรือใช้ EFV 600 mg OD)</td>
+                            <td>Rifampicin เป็น Strong UGT1A1/CYP3A4 inducer ลดระดับ DTG ลงครึ่งหนึ่ง; ห้ามใช้ BIC, RPV หรือ Boosted PIs ร่วมกับ Rifampicin</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- ===================================================================== -->
+        <!-- CHAPTER 05: HIGH-YIELD PEARLS & EXAM TRAPS                            -->
+        <!-- ===================================================================== -->
+        <article id="chapter-05" class="editorial-page hidden">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b-2 border-ink">
+                <div class="flex items-start gap-4">
+                    <div class="chapter-num">05</div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-tealclin">CLINICAL REFERENCE • HIGH-YIELD EXAM PEARLS</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-ink leading-tight mt-0.5">
+                            Pharmacotherapy of HIV — จุดจำสำคัญและกับดักข้อสอบ
+                        </h2>
+                    </div>
+                </div>
+                <div class="text-xs text-muted sm:text-right shrink-0">
+                    <div>บทที่ 5 / 6</div>
+                    <div class="font-semibold text-ink">PLE-CC1 &amp; PLE-CC2</div>
+                </div>
+            </div>
+
+            <!-- 5.1 Critical DDIs & Contraindicated NRTI Pairs -->
+            <h3 class="section-heading">
+                <span>5.1 กฎเหล็ก DDI ที่ออกสอบทุกปี และคู่ NRTIs ที่ห้ามใช้ร่วมกัน</span>
+                <span class="section-tag">CRITICAL DDIs</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="callout-amber space-y-2 text-sm">
+                    <div class="text-xs font-bold uppercase tracking-wider text-amberclin">กฎเหล็ก DDI ที่ต้องจำแม่น</div>
+                    <ul class="space-y-1.5">
+                        <li><strong>• DTG + Polyvalent Cations (Mg, Al, Ca, Fe, Zn):</strong> จับคีเลตลดการดูดซึม → กิน <strong>DTG ก่อน 2 ชม. หรือหลัง 6 ชม.</strong> <em>(ข้อยกเว้น: Ca หรือ Fe กินพร้อม DTG ได้หากกินพร้อมอาหารมื้อใหญ่)</em></li>
+                        <li><strong>• RPV + PPIs:</strong> <span class="text-crimsonclin font-semibold">ห้ามใช้ร่วมกันเด็ดขาด</span> (ลดกรดทำให้ RPV ไม่ดูดซึม)</li>
+                        <li><strong>• PIs (/r, /c) + Statins:</strong> <span class="text-crimsonclin font-semibold">ห้าม Simvastatin / Lovastatin เด็ดขาด</span> (เสี่ยง Rhabdomyolysis) → เลือกใช้ <strong>Pitavastatin, Rosuvastatin</strong> หรือ Atorvastatin ≤ 20 mg</li>
+                    </ul>
+                </div>
+                <div class="callout-crimson space-y-2 text-sm">
+                    <div class="text-xs font-bold uppercase tracking-wider text-crimsonclin">คู่ NRTIs ที่ห้ามใช้ร่วมกัน (Contraindicated)</div>
+                    <ul class="space-y-1.5">
+                        <li><strong>• d4T + AZT:</strong> แย่งเอนไซม์ <strong>Thymidine kinase</strong> (Antagonism ต้านฤทธิ์กันเอง)</li>
+                        <li><strong>• FTC + 3TC:</strong> แย่งเอนไซม์ <strong>Deoxycytidine kinase</strong> และโครงสร้างซ้ำซ้อน</li>
+                        <li><strong>• ddI + d4T:</strong> เสริมพิษไมโทคอนเดรียรุนแรง (Pancreatitis, Lactic acidosis, Neuropathy)</li>
+                        <li><strong>• TDF + ddI:</strong> เพิ่มระดับ ddI ในเลือด → เสี่ยง Pancreatitis และ CD4 ลดลง</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5.2 Pharmacogenetics Table -->
+            <h3 class="section-heading">
+                <span>5.2 ตารางเภสัชพันธุศาสตร์ (Pharmacogenetics) 4 ยีนหลัก</span>
+                <span class="section-tag">PHARMACOGENETICS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[22%]">ยีน (Allele)</th>
+                            <th class="w-[24%]">ยาต้านไวรัส</th>
+                            <th class="w-[54%]">อาการไม่พึงประสงค์จำเพาะและข้อปฏิบัติ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-crimsonclin">HLA-B*5701</td>
+                            <td class="font-semibold">Abacavir (ABC)</td>
+                            <td>Fatal Hypersensitivity Reaction → ตรวจก่อนเริ่มยาทุกราย ห้าม Re-challenge ตลอดชีวิต</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-crimsonclin">HLA-B*3505</td>
+                            <td class="font-semibold">Nevirapine (NVP)</td>
+                            <td>SJS / TEN และ Hepatotoxicity รุนแรงในประชากรไทย</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-amberclin">HLA-B*4001</td>
+                            <td class="font-semibold">Stavudine (d4T)</td>
+                            <td>Lipoatrophy (ไขมันใต้ผิวหนังฝ่อ หน้าตอบ แขนขาลีบ)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-tealclin">CYP2B6*6</td>
+                            <td class="font-semibold">Efavirenz (EFV)</td>
+                            <td>Slow metabolizer → พิษทางระบบประสาท (ฝันร้าย มึนงง ซึมเศร้า)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 5.3 Treatment Failure & Special Clinical Scenarios -->
+            <h3 class="section-heading">
+                <span>5.3 นิยาม Treatment Failure และสถานการณ์พิเศษที่ออกสอบจริง (OSCE)</span>
+                <span class="section-tag">CLINICAL SCENARIOS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[26%]">หัวข้อ / สถานการณ์</th>
+                            <th class="w-[74%]">แนวทางการประเมินและการจัดการที่ถูกต้อง</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">นิยาม Treatment Failure<br><span class="text-xs font-normal text-muted">(3 ด้าน)</span></td>
+                            <td><strong>1. Virological (เกิดก่อนและไวสุด):</strong> VL &gt; 200 copies/mL (หลังรักษา ≥ 6 เดือน) หรือ &gt; 1,000 copies/mL ซ้ำ 2 ครั้ง<br><strong>2. Immunological:</strong> CD4 ลดลง &gt; 50% จากค่าสูงสุด หรือต่ำกว่า Baseline<br><strong>3. Clinical:</strong> เกิดโรคติดเชื้อฉวยโอกาส (OI) ใหม่หรือกลับมาเป็นซ้ำ (WHO Stage 4)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">ถือศีลอดรอมฎอน<br><span class="text-xs font-normal text-muted">(Ramadan Fasting)</span></td>
+                            <td>ปรับเวลากินสูตรวันละครั้ง (TLD) มารวบกินช่วงกลางคืนหลังเปิดบวช (Iftar) หรือก่อนนอน</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">ผ่าตัดฉุกเฉิน (NPO)<br><span class="text-xs font-normal text-muted">(Emergency Surgery)</span></td>
+                            <td><strong>หยุดยา ARV ทุกตัวชั่วคราวพร้อมกัน</strong> (เพื่อป้องกัน Monotherapy) และเริ่มกินสูตรเดิมทันทีที่ผู้ป่วยรับประทานทางปากได้</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">ถอดรหัสสูตร GPO-vir</td>
+                            <td><strong>GPO-vir S</strong> = d4T + 3TC + NVP (เสี่ยงหน้าตอบ/Lipoatrophy)<br><strong>GPO-vir Z</strong> = AZT + 3TC + NVP (เสี่ยงซีด Macrocytic anemia)<br><strong>GPO-vir T</strong> = TDF + 3TC + EFV</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">การจัดการ AZT Anemia</td>
+                            <td>หากพบ Hb <strong>&lt; 8 g/dL</strong> จากยา AZT (เช่น กิน GPO-vir Z) → <strong class="text-crimsonclin">เปลี่ยน AZT เป็น TDF หรือ TAF ทันที</strong> (ห้ามให้แค่ธาตุเหล็กแล้วกินต่อ)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- ===================================================================== -->
+        <!-- CHAPTER 06: OPPORTUNISTIC INFECTIONS (OI) + PrEP & PEP                -->
+        <!-- ===================================================================== -->
+        <article id="chapter-06" class="editorial-page hidden">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b-2 border-ink">
+                <div class="flex items-start gap-4">
+                    <div class="chapter-num">06</div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-tealclin">CLINICAL REFERENCE • PREVENTION &amp; OIs</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-ink leading-tight mt-0.5">
+                            PrEP, PEP และ Opportunistic Infections (OI)
+                        </h2>
+                    </div>
+                </div>
+                <div class="text-xs text-muted sm:text-right shrink-0">
+                    <div>บทที่ 6 / 6</div>
+                    <div class="font-semibold text-ink">PLE-CC1 &amp; PLE-CC2</div>
+                </div>
+            </div>
+
+            <!-- Part 1: PrEP & PEP (First as requested) -->
+            <h3 class="section-heading">
+                <span>ส่วนที่ 1: PrEP (ก่อนสัมผัสเชื้อ) และ PEP (หลังสัมผัสเชื้อฉุกเฉิน)</span>
+                <span class="section-tag">PrEP &amp; PEP</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[18%]">หัวข้อเทียบ</th>
+                            <th class="w-[41%]">PrEP (Pre-Exposure Prophylaxis)</th>
+                            <th class="w-[41%]">PEP (Post-Exposure Prophylaxis)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">ข้อบ่งใช้</td>
+                            <td>ผู้ที่มีผลเลือด HIV ลบ แต่มีความเสี่ยงสูงต่อการรับเชื้อ</td>
+                            <td>หลังสัมผัสเชื้อฉุกเฉิน (เช่น เข็มตำ, ถุงยางอนามัยแตก, ถูกล่วงละเมิด)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">สูตรยาหลัก</td>
+                            <td><strong>TDF / FTC (300/200 mg)</strong> (ยา 2 ตัว)</td>
+                            <td><strong>TDF + 3TC (หรือ FTC) + DTG 50 mg OD</strong> (ยา 3 ตัว)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">วิธีรับประทาน</td>
+                            <td><strong>Daily PrEP:</strong> กินวันละ 1 เม็ดทุกวัน<br><strong>On-Demand (2-1-1) เฉพาะ MSM:</strong> 2 เม็ดก่อนมีเพศสัมพันธ์ 2–24 ชม. → 1 เม็ดที่ 24 ชม. → 1 เม็ดที่ 48 ชม.</td>
+                            <td>เริ่มให้เร็วที่สุด <strong>ภายใน ≤ 72 ชั่วโมง</strong> (ดีที่สุดภายใน ≤ 2 ชม.) และรับประทานต่อเนื่องจนครบ <strong>28 วันเต็ม</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">การตรวจแล็บ</td>
+                            <td>ตรวจ <strong>HIV Negative, eGFR (ไต), HBsAg</strong> ก่อนเริ่มเสมอ (<span class="text-crimsonclin font-semibold">ถ้ามี HBV ห้ามกินแบบ 2-1-1</span> เสี่ยง HBV Flare)</td>
+                            <td>ตรวจ HIV baseline ก่อนเริ่มยา และตรวจเลือดติดตามซ้ำที่ <strong>1 เดือน และ 3 เดือน</strong>หลังสัมผัสเชื้อ</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Part 2: CD4 Risk Ladder & Primary Prophylaxis -->
+            <h3 class="section-heading">
+                <span>ส่วนที่ 2: CD4 Risk Ladder, Primary Prophylaxis และเกณฑ์หยุดยาป้องกัน</span>
+                <span class="section-tag">PRIMARY PROPHYLAXIS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[16%]">ระดับ CD4</th>
+                            <th class="w-[20%]">โรค OI ที่เสี่ยง</th>
+                            <th class="w-[42%]">สูตรยา Primary Prophylaxis</th>
+                            <th class="w-[22%]">เกณฑ์หยุดยาป้องกัน</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-tealclin">&lt; 200<br><span class="text-xs font-normal text-muted">(หรือ Oral thrush)</span></td>
+                            <td class="font-semibold">PCP</td>
+                            <td><strong>TMP/SMX 1 DS OD</strong> (แพ้ซัลฟา: Dapsone 100 mg OD — ตรวจ G6PD ก่อน)</td>
+                            <td>CD4 &gt; 200 ต่อเนื่อง <strong>&gt; 3 เดือน</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-amberclin">&lt; 100<br><span class="text-xs font-normal text-muted">(Toxo IgG+)</span></td>
+                            <td class="font-semibold">Toxoplasmosis</td>
+                            <td><strong>TMP/SMX 1 DS OD</strong> (ป้องกันได้ทั้ง PCP และ Toxo ในเม็ดเดียว)</td>
+                            <td>CD4 &gt; 200 ต่อเนื่อง <strong>&gt; 3 เดือน</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-amberclin">&lt; 100</td>
+                            <td class="font-semibold">Cryptococcosis</td>
+                            <td><strong>Screen Serum CrAg</strong> (ถ้าบวกแต่ CSF ลบ → ให้ Fluconazole Pre-emptive)</td>
+                            <td>CD4 &gt; 100 ต่อเนื่อง &gt; 6 เดือน</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-crimsonclin">&lt; 50</td>
+                            <td class="font-semibold">MAC</td>
+                            <td><strong>Azithromycin 1,200 mg สัปดาห์ละ 1 ครั้ง</strong> (เฉพาะผู้ที่ยังไม่ได้เริ่ม ART)</td>
+                            <td>CD4 &gt; 100 ต่อเนื่อง <strong>&gt; 3 เดือน</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Part 3: Treatment of 6 Major OIs & ART Timing (IRIS) -->
+            <h3 class="section-heading">
+                <span>ส่วนที่ 3: ตารางสรุปการรักษา OIs สำคัญ 6 โรค และจังหวะเวลาเริ่ม ART (ป้องกัน IRIS)</span>
+                <span class="section-tag">OI TREATMENT &amp; IRIS</span>
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="med-table">
+                    <thead>
+                        <tr>
+                            <th class="w-[18%]">โรค OI</th>
+                            <th class="w-[26%]">จุดสังเกตจำเพาะ (Exam Clues)</th>
+                            <th class="w-[40%]">สูตรยารักษาหลักและระยะเวลา</th>
+                            <th class="w-[16%]">จังหวะเริ่ม ART</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">1. PCP<br><span class="text-xs font-normal text-muted italic">P. jirovecii</span></td>
+                            <td>ไอแห้ง หอบ, LDH &gt; 500, CXR Bilateral perihilar infiltrates (ไม่มี Ergosterol → ไม่ตอบต่อ Azoles)</td>
+                            <td><strong>High-dose TMP/SMX</strong> (TMP 15–20 mg/kg/d) <strong>× 21 วัน</strong><br>+ <strong>Prednisolone</strong> เมื่อ PaO₂ &lt; 70 หรือ A-a ≥ 35:<br><em>40 mg BID × 5d → 40 mg OD × 5d → 20 mg OD × 11d</em></td>
+                            <td class="font-bold text-tealclin">ภายใน 2 สัปดาห์</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">2. Cryptococcal Meningitis</td>
+                            <td>ปวดหัวรุนแรง คอแข็ง, ย้อม <strong>India ink (+)</strong>, CSF CrAg (+), ความดันในกะโหลก (ICP) สูง</td>
+                            <td><strong>Induction (2w):</strong> Ampho B + Flucytosine (5-FC)<br><strong>Consolidation (8w):</strong> Fluconazole 400–800 mg/d<br><strong>Maintenance (≥ 1y):</strong> Fluconazole 200 mg/d<br><strong>ลด ICP:</strong> ทำ <strong>Therapeutic LP</strong> (ห้าม Steroids/Mannitol)</td>
+                            <td class="font-bold text-crimsonclin">ชะลอ 4–6 สัปดาห์<br><span class="text-xs font-normal">(กัน Fatal IRIS!)</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">3. Cerebral Toxoplasmosis</td>
+                            <td>อ่อนแรง ชัก คล้าย Stroke; MRI พบ <strong>Ring-enhancing lesions</strong> ที่ Basal ganglia</td>
+                            <td><strong>Pyrimethamine + Sulfadiazine + Leucovorin</strong> (หรือ High-dose TMP/SMX) นาน <strong>6 สัปดาห์</strong></td>
+                            <td class="font-bold text-amberclin">ภายใน 2–3 สัปดาห์</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">4. Talaromycosis<br><span class="text-xs font-normal text-muted italic">T. marneffei</span></td>
+                            <td>ตุ่มบุ๋มตรงกลาง (<strong>Umbilicated papules</strong>), ย้อม Giemsa พบ <strong>Central transverse septum</strong></td>
+                            <td><strong>Ampho B × 2 สัปดาห์</strong> → <strong>Itraconazole 200 mg BID × 10 สัปดาห์</strong> → Secondary ppx 200 mg OD</td>
+                            <td class="font-bold text-tealclin">ภายใน 1–2 สัปดาห์</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">5. Disseminated MAC</td>
+                            <td>CD4 <strong>&lt; 50</strong>; ไข้เรื้อรัง, ท้องเสีย, ตับม้ามโต, ซีด, <strong>ALP สูงเด่น</strong></td>
+                            <td><strong>Clarithromycin</strong> 500 mg BID (หรือ Azithromycin) + <strong>Ethambutol</strong> 15 mg/kg OD นาน <strong>≥ 12 เดือน</strong></td>
+                            <td class="font-bold text-tealclin">ภายใน 1–2 สัปดาห์</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">6. CMV Retinitis</td>
+                            <td>ตามัว เห็นจุดลอย; ตรวจตาพบ <strong>Pizza pie appearance</strong> (ไม่มียา Primary ppx ให้ส่งตรวจตา)</td>
+                            <td><strong>Valganciclovir 900 mg BID × 14–21 วัน</strong> → Maintenance 900 mg OD (GI/Esophagitis ใช้ IV Ganciclovir)</td>
+                            <td class="font-bold text-tealclin">ภายใน 1–2 สัปดาห์</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Navigation, Font Size & Active Recall Script -->
+    <script>
+        const CHAPTERS = ['01', '02', '03', '04', '05', '06'];
+        let currentFontSize = 14.5;
+        let recallActive = false;
+
+        function selectChapter(target) {
+            CHAPTERS.forEach((num) => {
+                const page = document.getElementById(`chapter-${num}`);
+                if (!page) return;
+                if (target === 'all') {
+                    page.classList.remove('hidden');
+                    page.classList.add('print-break');
+                } else if (num === target) {
+                    page.classList.remove('hidden');
+                    page.classList.remove('print-break');
+                } else {
+                    page.classList.add('hidden');
+                    page.classList.remove('print-break');
+                }
+            });
+
+            [...CHAPTERS, 'all'].forEach((key) => {
+                const btn = document.getElementById(`tab-${key}`);
+                if (!btn) return;
+                if (key === target) {
+                    btn.className = 'tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-semibold border border-ink bg-ink text-white cursor-pointer';
+                } else if (key === 'all') {
+                    btn.className = 'tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-semibold border border-tealclin text-tealclin hover:bg-tealclin hover:text-white transition cursor-pointer';
+                } else {
+                    btn.className = 'tab-btn whitespace-nowrap px-2.5 py-1 text-xs font-medium border border-rule text-muted hover:text-ink hover:border-ink cursor-pointer';
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function adjustFont(delta) {
+            currentFontSize = Math.min(18, Math.max(12, currentFontSize + delta));
+            document.documentElement.style.setProperty('--base-font-size', `${currentFontSize}px`);
+        }
+
+        function toggleRecallMode() {
+            recallActive = !recallActive;
+            const btn = document.getElementById('btn-recall');
+            const names = document.querySelectorAll('.drug-fullname');
+
+            if (recallActive) {
+                document.body.classList.add('recall-mode');
+                names.forEach((el) => el.classList.remove('revealed'));
+                btn.textContent = 'แสดงชื่อเต็มทั้งหมด';
+                btn.className = 'shrink-0 px-3.5 py-1.5 text-xs font-bold border border-ink text-white bg-ink hover:bg-tealclin transition cursor-pointer';
+            } else {
+                document.body.classList.remove('recall-mode');
+                names.forEach((el) => el.classList.remove('revealed'));
+                btn.textContent = 'ฝึกจำชื่อย่อ (ซ่อนชื่อเต็ม)';
+                btn.className = 'shrink-0 px-3.5 py-1.5 text-xs font-bold border border-tealclin text-tealclin bg-white hover:bg-tealclin hover:text-white transition cursor-pointer';
+            }
+        }
+
+        function revealSelf(el) {
+            if (recallActive) {
+                el.classList.toggle('revealed');
+            }
+        }
+
+        // Lightweight Decision-Tree fallback when opened standalone outside infographic-hub.js
+        document.querySelectorAll('[data-rx-widget="decision-tree"]').forEach((box) => {
+            if (box.dataset.rxDtBound) return;
+            box.dataset.rxDtBound = '1';
+            const btns = box.querySelectorAll('[data-dt-target]');
+            const panels = box.querySelectorAll('[data-dt-panel]');
+            btns.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const id = btn.getAttribute('data-dt-target');
+                    btns.forEach((b) => {
+                        const active = b === btn;
+                        b.className = active
+                            ? 'px-2.5 py-1 text-xs font-bold border border-ink bg-ink text-white rounded-sm cursor-pointer'
+                            : 'px-2.5 py-1 text-xs font-semibold border border-rule bg-white text-ink rounded-sm cursor-pointer';
+                    });
+                    panels.forEach((p) => p.classList.toggle('hidden', p.getAttribute('data-dt-panel') !== id));
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osteoarthritis &amp; NSAIDs Pharmacology — Clinical Reference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F6F5F1;
+      --paper: #FFFFFF;
+      --ink: #1C2320;
+      --ink-soft: #525A54;
+      --border: #E4E2DA;
+      --border-strong: #C9C6BA;
+      --accent: #0E7490;
+      --accent-soft: #ECFEFF;
+      --accent-border: #A5F3FC;
+      --ok: #15803D;
+      --ok-soft: #F0FDF4;
+      --ok-border: #BBF7D0;
+      --warn: #A16207;
+      --warn-soft: #FEF9C3;
+      --warn-border: #FDE047;
+      --amber-soft: #FEF3C7;
+      --amber-border: #FDE68A;
+      --danger: #B91C1C;
+      --danger-soft: #FEF2F2;
+      --danger-border: #FECACA;
+      --drug: #1D4ED8;
+      --drug-soft: #EFF6FF;
+      --drug-border: #BFDBFE;
+      --font-thai: 'Bai Jamjuree', 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { font-size: 14.5px; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-thai);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Semantic 4-Color Highlight System */
+    .hl-drug {
+      color: var(--drug);
+      background: var(--drug-soft);
+      border: 1px solid var(--drug-border);
+      border-radius: 4px;
+      padding: 0 4px;
+      font-weight: 600;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    .hl-adr {
+      color: var(--danger);
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      border-radius: 4px;
+      padding: 0 4px;
+      font-weight: 600;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    .hl-benefit {
+      color: var(--ok);
+      background: var(--ok-soft);
+      border: 1px solid var(--ok-border);
+      border-radius: 4px;
+      padding: 0 4px;
+      font-weight: 600;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    .hl-key {
+      color: #854D0E;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-radius: 4px;
+      padding: 0 4px;
+      font-weight: 600;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    .color-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      padding: 8px 12px;
+      margin: 8px 0 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+    .legend-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      border: 1px solid transparent;
+      display: inline-block;
+    }
+    .legend-swatch.drug { background: var(--drug-soft); border-color: var(--drug); }
+    .legend-swatch.adr { background: var(--danger-soft); border-color: var(--danger); }
+    .legend-swatch.benefit { background: var(--ok-soft); border-color: var(--ok); }
+    .legend-swatch.key { background: var(--warn-soft); border-color: var(--warn); }
+
+    /* Sticky Chapter Navigation (hidden automatically inside Reader Shell) */
+    .chapter-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: center;
+      align-items: center;
+    }
+    .tab-btn {
+      height: 32px;
+      padding: 0 11px;
+      font-family: var(--font-thai);
+      font-size: 0.8rem;
+      font-weight: 500;
+      background: var(--bg);
+      color: var(--ink-soft);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--ink); }
+    .tab-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .tab-btn.all-btn {
+      color: var(--accent);
+      border-color: var(--accent);
+      background: var(--paper);
+    }
+    .tab-btn.all-btn.active { background: var(--accent); color: #FFFFFF; }
+    .font-ctrl {
+      display: inline-flex;
+      gap: 4px;
+      margin-left: 6px;
+      padding-left: 8px;
+      border-left: 1px solid var(--border);
+    }
+    .font-btn {
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--paper);
+      color: var(--ink-soft);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .font-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Editorial Page Card */
+    .editorial-page {
+      max-width: 960px;
+      margin: 20px auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+    }
+    .editorial-page.hidden { display: none; }
+    .chapter-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .chapter-num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 2.35rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+      flex-shrink: 0;
+    }
+    .chapter-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .chapter-title {
+      margin: 2px 0 4px;
+      font-size: 1.42rem;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--ink);
+    }
+    .chapter-subtitle {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+    }
+    .section-heading {
+      margin: 24px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-strong);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .section-tag {
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .class-heading {
+      margin: 20px 0 8px;
+      padding: 7px 12px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.92rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .class-sub {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+
+    /* Thai Distributed Justification on Prose Blocks */
+    p {
+      margin: 8px 0 12px;
+      font-size: 0.92rem;
+      text-align: justify;
+      text-justify: inter-character;
+      text-align-last: left;
+    }
+    ul, ol { margin: 6px 0 12px; padding-left: 20px; font-size: 0.9rem; }
+    li { margin-bottom: 5px; }
+    .callout, .callout li, .info-card li, .flow-step {
+      text-align: justify;
+      text-justify: inter-character;
+      text-align-last: left;
+    }
+
+    /* Grid Helpers */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 12px 0;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 12px 0;
+    }
+    .info-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.87rem;
+    }
+    .info-card h4 {
+      margin: 0 0 6px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .info-card ul { margin: 4px 0 0; padding-left: 18px; font-size: 0.85rem; }
+
+    /* Callouts */
+    .callout {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      margin: 12px 0;
+      font-size: 0.89rem;
+      line-height: 1.65;
+    }
+    .callout.teal { background: var(--accent-soft); border-color: var(--accent-border); color: var(--ink); }
+    .callout.warn { background: var(--amber-soft); border-color: var(--amber-border); color: #78350F; }
+    .callout.danger { background: var(--danger-soft); border-color: var(--danger-border); color: #7F1D1D; }
+    .callout-title {
+      font-weight: 700;
+      margin-bottom: 5px;
+      display: block;
+      text-align: left;
+    }
+
+    /* Pathway Steps */
+    .flow-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin: 12px 0 16px;
+    }
+    .flow-step {
+      background: var(--paper);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.83rem;
+      line-height: 1.55;
+    }
+    .flow-step .step-idx {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--accent);
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      margin-bottom: 6px;
+    }
+    .flow-step strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 3px;
+      font-size: 0.86rem;
+      text-align: left;
+    }
+
+    /* Tables — Unified Single Thai Font Across All Columns */
+    .table-wrap { overflow-x: auto; margin: 8px 0 16px; }
+    .med-table {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: collapse;
+      font-family: var(--font-thai);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.84rem;
+      line-height: 1.58;
+    }
+    .med-table.compact { min-width: 540px; }
+    .med-table thead th {
+      text-align: left;
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--bg);
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      padding: 8px 9px;
+      vertical-align: bottom;
+    }
+    .med-table tbody td {
+      padding: 9px 9px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink);
+      font-family: var(--font-thai);
+      font-variant-numeric: tabular-nums;
+      text-align: left;
+    }
+    .med-table tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+    .drug-brand { font-size: 0.76rem; color: var(--ink-soft); display: block; margin-top: 3px; }
+    .dose-cell { font-variant-numeric: tabular-nums; }
+    .badge-chip {
+      display: inline-block;
+      font-family: var(--font-thai);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.71rem;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+    .badge-chip.teal { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+    .badge-chip.warn { background: var(--warn-soft); border-color: var(--warn-border); color: #854D0E; }
+    .badge-chip.danger { background: var(--danger-soft); border-color: var(--danger-border); color: var(--danger); }
+    .badge-chip.ok { background: var(--ok-soft); border-color: var(--ok-border); color: var(--ok); }
+    .badge-chip.mono { font-family: var(--font-mono); font-size: 0.69rem; }
+
+    /* Figures & Clinical Photo Grid */
+    figure {
+      margin: 14px 0;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--paper);
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      cursor: zoom-in;
+    }
+    .figure-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 12px 0 16px;
+    }
+    .figure-grid figure { margin: 0; display: flex; flex-direction: column; }
+    .figure-photo-frame {
+      background: #F8F8F6;
+      border-radius: 6px;
+      overflow: hidden;
+      height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .figure-photo-frame.dark { background: #0C0E0D; }
+    .figure-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 0;
+    }
+    figcaption {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: var(--ink-soft);
+      line-height: 1.5;
+      text-align: center;
+    }
+    .img-credit {
+      display: block;
+      font-size: 0.7rem;
+      color: #78807A;
+      margin-top: 2px;
+    }
+
+    /* Interactive Widgets */
+    .rx-widget-card {
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: var(--paper);
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+    .widget-hint {
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* Chapter 02: Symmetrical 3x2 Interactive Mechanism Grid */
+    .moa-btn-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .moa-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-align: left;
+      padding: 9px 11px;
+      font-family: var(--font-thai);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--ink);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .moa-btn:hover { border-color: var(--accent); background: var(--paper); }
+    .moa-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .moa-label { display: flex; flex-direction: column; min-width: 0; }
+    .moa-title { font-size: 0.82rem; font-weight: 700; line-height: 1.25; }
+    .moa-sub { font-size: 0.71rem; color: var(--ink-soft); line-height: 1.25; margin-top: 2px; }
+    .moa-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .moa-btn.active .moa-num { background: #FFFFFF; color: var(--accent); }
+    .moa-btn.active .moa-sub { color: #CFFAFE; }
+
+    /* Chapter 04: Decision Tree Buttons */
+    .dt-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .rx-dt-btn {
+      padding: 6px 11px;
+      font-family: var(--font-thai);
+      font-size: 0.8rem;
+      font-weight: 500;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--ink);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .rx-dt-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .rx-dt-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .panel-step-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .panel-step-head strong { font-size: 0.94rem; }
+
+    /* Risk Score Cards (Chapter 04) */
+    .risk-tier {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 8px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.83rem;
+      align-items: start;
+    }
+    .risk-tier:last-child { border-bottom: none; padding-bottom: 0; }
+    .risk-tier-desc {
+      text-align: justify;
+      text-justify: inter-character;
+      text-align-last: left;
+    }
+
+    /* Active Recall */
+    .rx-btn-recall {
+      height: 30px;
+      padding: 0 11px;
+      font-family: var(--font-thai);
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: 6px;
+      border: 1px solid var(--accent);
+      background: var(--paper);
+      color: var(--accent);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .rx-btn-recall:hover { background: var(--accent-soft); }
+    .rx-btn-recall.active { background: var(--accent); color: #FFFFFF; }
+    body.recall-mode .rx-recall-toggle,
+    body.recall-mode .rx-recall-toggle span {
+      background: var(--ink) !important;
+      color: transparent !important;
+      border-color: var(--ink) !important;
+      border-radius: 4px;
+      padding: 0 5px;
+      cursor: pointer;
+      user-select: none;
+    }
+    body.recall-mode .rx-recall-toggle.revealed,
+    body.recall-mode .rx-recall-toggle.revealed span {
+      background: #CCFBF1 !important;
+      color: var(--accent) !important;
+      border-color: var(--accent-border) !important;
+      user-select: auto;
+    }
+
+    /* Mini Flip Cards */
+    .flip-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 10px 0 6px;
+    }
+    .rx-flip-card {
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--bg);
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .rx-flip-card:hover { border-color: var(--accent); background: var(--paper); }
+    .rx-flip-q { font-size: 0.86rem; font-weight: 600; color: var(--ink); text-align: left; }
+    .rx-flip-hint {
+      display: block;
+      margin-top: 6px;
+      font-size: 0.72rem;
+      color: var(--ink-soft);
+    }
+    .rx-flip-a {
+      display: none;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 0.84rem;
+      color: var(--accent);
+      font-weight: 500;
+      line-height: 1.6;
+      text-align: justify;
+      text-justify: inter-character;
+      text-align-last: left;
+    }
+    .rx-flip-card.flipped { border-color: var(--accent); background: var(--accent-soft); }
+    .rx-flip-card.flipped .rx-flip-a { display: block; }
+    .rx-flip-card.flipped .rx-flip-hint { display: none; }
+
+    /* Footer Note */
+    .doc-footer {
+      margin-top: 22px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.77rem;
+      color: var(--ink-soft);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 760px) {
+      .editorial-page { margin: 8px; padding: 16px; border-radius: 10px; }
+      .grid-2, .grid-3, .flip-grid, .figure-grid { grid-template-columns: 1fr; }
+      .moa-btn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .flow-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .chapter-num { font-size: 1.9rem; }
+      .chapter-title { font-size: 1.2rem; }
+      .chapter-nav { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; }
+      .tab-btn, .font-ctrl { flex-shrink: 0; }
+      .figure-photo-frame { height: 240px; }
+    }
+    @media (max-width: 460px) {
+      .flow-strip, .moa-btn-grid { grid-template-columns: 1fr; }
+      .risk-tier { grid-template-columns: 1fr; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+
+    /* A4 Print Support */
+    @media print {
+      @page { size: A4 portrait; margin: 11mm 10mm; }
+      body {
+        background: #FFFFFF !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .chapter-nav, .no-print, .rx-dt-btn, .moa-btn, [data-rx-branch], .rx-flip-hint { display: none !important; }
+      .editorial-page {
+        display: block !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        border-radius: 0 !important;
+      }
+      .print-break { break-before: page; page-break-before: always; }
+      [data-rx-panel] {
+        display: block !important;
+        margin-top: 8px !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .rx-flip-a { display: block !important; }
+      .rx-recall-toggle, .rx-recall-toggle span {
+        background: transparent !important;
+        color: inherit !important;
+        padding: 0 !important;
+      }
+      .hl-drug { background: #EFF6FF !important; color: #1D4ED8 !important; }
+      .hl-adr { background: #FEF2F2 !important; color: #B91C1C !important; }
+      .hl-benefit { background: #F0FDF4 !important; color: #15803D !important; }
+      .hl-key { background: #FEF9C3 !important; color: #854D0E !important; }
+      .table-wrap { overflow: visible !important; }
+      .med-table, .med-table.compact { min-width: 0 !important; font-size: 0.72rem; }
+      .med-table thead th, .med-table tbody td { padding: 5px 6px; }
+      table, figure, .callout, .info-card, .rx-flip-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .figure-photo-frame { height: 210px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="no-print" style="margin:0;padding:0">
+    <nav class="chapter-nav" aria-label="บทเรียน Osteoarthritis และ NSAIDs">
+      <button id="tab-01" class="tab-btn active" type="button" onclick="selectChapter('01')">01 Pathophysiology</button>
+      <button id="tab-02" class="tab-btn" type="button" onclick="selectChapter('02')">02 Pharmacology</button>
+      <button id="tab-03" class="tab-btn" type="button" onclick="selectChapter('03')">03 Drug Details</button>
+      <button id="tab-04" class="tab-btn" type="button" onclick="selectChapter('04')">04 Pharmacotherapy</button>
+      <button id="tab-05" class="tab-btn" type="button" onclick="selectChapter('05')">05 Summary</button>
+      <button id="tab-all" class="tab-btn all-btn" type="button" onclick="selectChapter('all')">แสดงทั้งหมด</button>
+      <span class="font-ctrl" aria-label="ขนาดตัวอักษร">
+        <button type="button" class="font-btn" onclick="adjustFont(-1)" title="ลดขนาดตัวอักษร">A-</button>
+        <button type="button" class="font-btn" onclick="adjustFont(1)" title="เพิ่มขนาดตัวอักษร">A+</button>
+      </span>
+    </nav>
+  </header>
+
+  <!-- ==================== CHAPTER 01: PATHOPHYSIOLOGY ==================== -->
+  <article id="chapter-01" class="editorial-page">
+    <header class="chapter-header">
+      <div class="chapter-num">01</div>
+      <div>
+        <div class="chapter-kicker">PLE-CC1 &amp; PLE-CC2 · Clinic · 1.1 Osteoarthritis</div>
+        <h1 class="chapter-title">Pathophysiology ของ Osteoarthritis</h1>
+        <p class="chapter-subtitle">ความผิดปกติของโครงสร้างข้อทั้งหมดจากความไม่สมดุลระหว่างการทำลายและการซ่อมแซมกระดูกอ่อนข้อ</p>
+      </div>
+    </header>
+
+    <h2 class="section-heading">
+      <span>1.1 กลไกการเสื่อมของข้อ</span>
+      <span class="section-tag">Pathogenesis</span>
+    </h2>
+    <p>
+      Osteoarthritis ไม่ได้เป็นเพียงการสึกหรอตามวัยของกระดูกอ่อนเท่านั้น แต่เป็นโรคของโครงสร้างข้อทั้งข้อ ครอบคลุม articular cartilage, subchondral bone, synovium, meniscus, ligament และกล้ามเนื้อรอบข้อ เมื่อแรงกดเชิงกลสูงกว่าความสามารถในการซ่อมแซมของ chondrocyte จะกระตุ้นเอนไซม์ย่อยสลายเมทริกซ์และการอักเสบระดับต่ำภายในข้ออย่างต่อเนื่อง
+    </p>
+
+    <div class="flow-strip" aria-label="ลำดับกลไกการเกิด OA">
+      <div class="flow-step">
+        <span class="step-idx">STEP 1</span>
+        <strong>Mechanical Stress &amp; Aging</strong>
+        แรงกดซ้ำ น้ำหนักตัวเกิน หรือบาดเจ็บข้อ ทำให้ chondrocyte เกิด micro-injury และตอบสนองต่อความเครียด
+      </div>
+      <div class="flow-step">
+        <span class="step-idx">STEP 2</span>
+        <strong>Cytokine Activation</strong>
+        กระตุ้น IL-1β, TNF-α และ IL-6 ภายในข้อ เพิ่มการแสดงออกของเอนไซม์ย่อยสลายกระดูกอ่อน
+      </div>
+      <div class="flow-step">
+        <span class="step-idx">STEP 3</span>
+        <strong>Matrix Degradation</strong>
+        MMPs และ ADAMTS ย่อย Aggrecan กับ Type II collagen จนกระดูกอ่อนแตกลายและบางลง
+      </div>
+      <div class="flow-step">
+        <span class="step-idx">STEP 4</span>
+        <strong>Whole-Joint Remodeling</strong>
+        Subchondral bone หนาตัว เกิด osteophytes และ secondary synovitis หลั่ง PGE2 กระตุ้นตัวรับความปวด
+      </div>
+    </div>
+
+    <figure>
+      <img src="./images/infographics/oa-knee-anatomy.webp" alt="Normal Knee Joint vs Osteoarthritic Knee Joint Diagram" loading="lazy">
+      <figcaption>ภาพที่ 1.1: เปรียบเทียบข้อเข่าปกติกับข้อเข่าเสื่อม แสดงการสึกหรอของกระดูกอ่อน ช่องข้อแคบลง subchondral sclerosis, osteophytes และ synovitis (คลิกภาพเพื่อซูม)</figcaption>
+    </figure>
+
+    <div class="figure-grid">
+      <figure>
+        <div class="figure-photo-frame dark">
+          <img src="./images/infographics/oa-knee-xray-real.webp" alt="Real Left Knee Osteoarthritis X-ray" loading="lazy">
+        </div>
+        <figcaption>
+          ภาพที่ 1.2: ภาพรังสี X-ray ผู้ป่วยข้อเข่าเสื่อมจริง พบ joint space narrowing ชัดเจน (ลูกศร) ร่วมกับ subchondral sclerosis และ osteophytes
+          <span class="img-credit">ที่มา: Wikimedia Commons · James Heilman, MD (CC BY-SA 3.0)</span>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="figure-photo-frame">
+          <img src="./images/infographics/oa-heberden-real.webp" alt="Real Patient Hands Showing Heberden Nodes" loading="lazy">
+        </div>
+        <figcaption>
+          ภาพที่ 1.3: ภาพมือผู้ป่วย OA จริง แสดงกระดูกงอก Heberden's nodes ที่ข้อ DIP และ Bouchard's nodes ที่ข้อ PIP ซึ่งมักพบไม่สมมาตร
+          <span class="img-credit">ที่มา: Wikimedia Commons · Drahreg01 (CC BY-SA 3.0)</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="callout teal">
+      <span class="callout-title">เชื่อมโยงกลไกกับการออกฤทธิ์ของยา</span>
+      อาการปวดใน OA มาจาก 2 แหล่งหลัก คือโครงสร้างข้อที่เสื่อมและ subchondral bone microfracture ร่วมกับ secondary synovitis ที่สร้าง PGE2 ผ่าน COX-2 ทำให้ปลายประสาทไวต่อความเจ็บปวด ดังนั้น <span class="hl-drug">NSAIDs</span> จึง <span class="hl-benefit">ลดปวดบวมได้ดีในระยะ acute flare</span> แต่ไม่ได้หยุดการเสื่อมของโครงสร้างข้อ
+    </div>
+
+    <h2 class="section-heading">
+      <span>1.2 ปัจจัยเสี่ยงและลักษณะแยกโรค OA กับ RA</span>
+      <span class="section-tag">Risk &amp; Differential</span>
+    </h2>
+
+    <div class="grid-2">
+      <div class="info-card">
+        <h4>ปัจจัยเสี่ยงที่ปรับได้</h4>
+        <ul>
+          <li>น้ำหนักเกินหรืออ้วน เพิ่มแรงกดต่อข้อเข่า <span class="hl-key">3–4 เท่า</span> ขณะเดิน</li>
+          <li>การบาดเจ็บข้อเดิม เช่น ACL หรือ meniscal tear และการใช้งานซ้ำ</li>
+          <li>กล้ามเนื้อ quadriceps อ่อนแรง ทำให้แรงกระแทกลงที่ข้อโดยตรง</li>
+          <li>แนวข้อผิดปกติ เช่น เข่าโก่ง varus หรือ valgus</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>ปัจจัยเสี่ยงที่ปรับไม่ได้</h4>
+        <ul>
+          <li>อายุมากขึ้น พบบ่อยหลังอายุ <span class="hl-key">50 ปี</span> และสูงชัดหลัง 65 ปี</li>
+          <li>เพศหญิง พบความชุกสูงกว่าชาย โดยเฉพาะข้อเข่าและข้อนิ้วมือ</li>
+          <li>พันธุกรรมและความผิดปกติแต่กำเนิดของข้อสะโพกหรือข้อเข่า</li>
+          <li>ความผิดปกติของโครงสร้าง collagen ในบางครอบครัว</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="med-table compact">
+        <thead>
+          <tr>
+            <th style="width:24%">ลักษณะทางคลินิก</th>
+            <th style="width:38%">Osteoarthritis</th>
+            <th style="width:38%">Rheumatoid Arthritis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ลักษณะอาการปวด</strong></td>
+            <td>Mechanical pain ปวดมากเมื่อใช้งาน พักแล้วดีขึ้น</td>
+            <td>Inflammatory pain ปวดแม้พัก ตื่นเช้าปวดมาก ขยับแล้วดีขึ้น</td>
+          </tr>
+          <tr>
+            <td><strong>Morning Stiffness</strong></td>
+            <td><span class="hl-key">น้อยกว่า 30 นาที</span> หรือฝืดสั้นหลังนั่งนาน</td>
+            <td><span class="hl-adr">มากกว่า 60 นาที</span> มักเกิน 1 ชั่วโมง</td>
+          </tr>
+          <tr>
+            <td><strong>ข้อที่พบบ่อย</strong></td>
+            <td>เข่า สะโพก กระดูกสันหลัง, DIP/PIP, CMC-1 มักไม่สมมาตร</td>
+            <td>ข้อเล็กสมมาตรทั้งสองข้าง ได้แก่ MCP, PIP, ข้อมือ มักเว้น DIP</td>
+          </tr>
+          <tr>
+            <td><strong>ตรวจร่างกายเด่น</strong></td>
+            <td>Crepitus, Heberden's nodes ที่ DIP, Bouchard's nodes ที่ PIP</td>
+            <td>ข้อบวมอุ่นกดเจ็บจาก synovitis นุ่มคล้ายฟองน้ำ, ulnar deviation</td>
+          </tr>
+          <tr>
+            <td><strong>ผลเลือดและ X-ray</strong></td>
+            <td>ESR/CRP ปกติ; joint space narrowing, osteophytes, sclerosis</td>
+            <td>ESR/CRP สูง, RF/anti-CCP บวก; periarticular osteopenia, erosion</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc-footer">
+      <span>อ้างอิง: Thai Knee OA Consensus 2562 (THKS) · Thai OA Guideline 2553 (TRA)</span>
+      <span class="badge-chip mono">Chapter 01 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 02: PHARMACOLOGY ==================== -->
+  <article id="chapter-02" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">02</div>
+      <div>
+        <div class="chapter-kicker">Mechanism of Action &amp; Class Comparison</div>
+        <h2 class="chapter-title">Pharmacology ของยา OA &amp; NSAIDs</h2>
+        <p class="chapter-subtitle">เชื่อมโยงวิถี Arachidonic Acid สู่ COX-1/COX-2 กับผลข้างเคียง GI, CV และ Renal</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>2a แผนภาพกลไกและตำแหน่งออกฤทธิ์ของยา</span>
+      <span class="section-tag">Interactive MoA</span>
+    </h3>
+
+    <figure>
+      <img src="./images/infographics/oa-cox-nsaids-moa.webp" alt="Arachidonic Acid COX-1 vs COX-2 Pathway and OA Drug Targets" loading="lazy">
+      <figcaption>ภาพที่ 2.1: วิถี Arachidonic Acid สู่ COX-1 และ COX-2 พร้อมจุดออกฤทธิ์ของยาหมายเลข 1–6 ที่ตรงกับปุ่มเลือกด้านล่าง (คลิกภาพเพื่อซูม)</figcaption>
+    </figure>
+
+    <div class="rx-widget-card" data-rx-widget="decision-tree">
+      <div class="widget-hint">
+        <span>กดเลือกหมายเลขให้ตรงกับแผนภาพเพื่อดูกลไกและกลุ่มยาที่ออกฤทธิ์</span>
+        <span class="badge-chip teal">6 ตำแหน่งเป้าหมาย</span>
+      </div>
+      <div class="moa-btn-grid">
+        <button type="button" class="moa-btn active" data-rx-branch="step-1">
+          <span class="moa-num">1</span>
+          <span class="moa-label">
+            <span class="moa-title">PLA2 → Arachidonic Acid</span>
+            <span class="moa-sub">IA Corticosteroids</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-2">
+          <span class="moa-num">2</span>
+          <span class="moa-label">
+            <span class="moa-title">COX-1 Constitutive</span>
+            <span class="moa-sub">Non-selective NSAIDs &amp; ASA</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-3">
+          <span class="moa-num">3</span>
+          <span class="moa-label">
+            <span class="moa-title">COX-2 Inducible &amp; Vascular</span>
+            <span class="moa-sub">Selective COX-2i</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-4">
+          <span class="moa-num">4</span>
+          <span class="moa-label">
+            <span class="moa-title">Local Joint / TRPV1</span>
+            <span class="moa-sub">Topical NSAIDs &amp; Capsaicin</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-5">
+          <span class="moa-num">5</span>
+          <span class="moa-label">
+            <span class="moa-title">CNS Pain Pathway</span>
+            <span class="moa-sub">Paracetamol · Tramadol · Duloxetine</span>
+          </span>
+        </button>
+        <button type="button" class="moa-btn" data-rx-branch="step-6">
+          <span class="moa-num">6</span>
+          <span class="moa-label">
+            <span class="moa-title">Cartilage &amp; Synovial Fluid</span>
+            <span class="moa-sub">SYSADOA &amp; IA HA</span>
+          </span>
+        </button>
+      </div>
+
+      <div data-rx-panel="step-1" class="callout teal" style="margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 1: PLA2 → Arachidonic Acid</strong>
+          <span class="badge-chip teal">IA Corticosteroids</span>
+        </div>
+        <span class="hl-drug">Triamcinolone acetonide</span> กระตุ้น lipocortin (annexin-1) ไปยับยั้ง PLA2 ที่ต้นน้ำ จึงตัดทั้ง COX และ LOX pathways พร้อมกัน <span class="hl-benefit">ลดอักเสบเฉียบพลันและน้ำในข้อได้เร็วและแรงที่สุด</span> เหมาะกับ acute knee OA flare ที่มี effusion
+      </div>
+
+      <div data-rx-panel="step-2" class="callout warn" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 2: COX-1 (Constitutive)</strong>
+          <span class="badge-chip warn">Non-selective NSAIDs &amp; ASA</span>
+        </div>
+        COX-1 สร้าง PGE2/PGI2 เพื่อปกป้องเยื่อบุกระเพาะอาหาร ขยาย renal afferent arteriole และสร้าง TXA2 ช่วยให้เกล็ดเลือดเกาะกลุ่ม การยับยั้ง COX-1 จึงนำไปสู่ <span class="hl-adr">GI ulcer/bleed</span>, <span class="hl-adr">AKI</span> และฤทธิ์ต้านเกล็ดเลือด
+      </div>
+
+      <div data-rx-panel="step-3" class="callout danger" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 3: COX-2 (Inducible &amp; Vascular)</strong>
+          <span class="badge-chip danger">Selective COX-2i</span>
+        </div>
+        ในข้ออักเสบ COX-2 สร้าง PGE2 ก่ออาการปวดบวม แต่ที่ผนังหลอดเลือดและ macula densa COX-2 สร้าง PGI2 ที่ขยายหลอดเลือดและต้านเกล็ดเลือด ดังนั้น <span class="hl-drug">Selective COX-2i</span> จึง <span class="hl-benefit">ถนอมเยื่อบุกระเพาะและเกล็ดเลือด</span> แต่ทำให้ TXA2 ไม่ถูกถ่วงดุล เกิด <span class="hl-adr">ภาวะลิ่มเลือดอุดตัน CV</span> และ <span class="hl-adr">บวมน้ำ/ความดันสูง</span> ได้
+      </div>
+
+      <div data-rx-panel="step-4" class="callout teal" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 4: Local Synovial &amp; TRPV1</strong>
+          <span class="badge-chip teal">Topical NSAIDs &amp; Capsaicin</span>
+        </div>
+        <span class="hl-drug">Topical NSAIDs</span> ซึมเข้าสู่ synovial fluid โดยตรง ดูดซึมเข้าระบบเพียง <span class="hl-key">1–7%</span> จึง <span class="hl-benefit">ปลอดภัยต่อ GI และไตสูงมาก</span> ส่วน <span class="hl-drug">Capsaicin</span> จับ TRPV1 ทำให้หมดคลัง Substance P และต้องทาสม่ำเสมอ <span class="hl-key">2–4 สัปดาห์</span> จึงเห็นผลชัด
+      </div>
+
+      <div data-rx-panel="step-5" class="callout" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 5: CNS Pain Pathway</strong>
+          <span class="badge-chip">Paracetamol · Tramadol · Duloxetine</span>
+        </div>
+        <span class="hl-drug">Paracetamol</span> ยับยั้ง COX ในระบบประสาทส่วนกลางเป็นหลัก จึง <span class="hl-benefit">ไม่กัดกระเพาะและไม่กระทบเกล็ดเลือด</span>; <span class="hl-drug">Tramadol</span> ออกฤทธิ์ mu-opioid อ่อนร่วมกับ SNRI; <span class="hl-drug">Duloxetine</span> เสริม descending pain inhibitory pathway สำหรับ chronic OA pain ที่มี central sensitization
+      </div>
+
+      <div data-rx-panel="step-6" class="callout teal" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>ตำแหน่งที่ 6: Cartilage &amp; Synovial Fluid</strong>
+          <span class="badge-chip teal">SYSADOA &amp; IA HA</span>
+        </div>
+        <span class="hl-drug">Glucosamine sulphate</span> เป็นสารตั้งต้นช่วยสังเคราะห์ proteoglycan; <span class="hl-drug">Diacerein</span> ผ่าน active metabolite rhein ยับยั้ง IL-1β; <span class="hl-drug">IA Hyaluronic acid</span> เติมความหนืดและความยืดหยุ่นให้ synovial fluid ลดแรงเสียดทานในข้อ
+      </div>
+    </div>
+
+    <h3 class="section-heading">
+      <span>2b เปรียบเทียบระดับกลุ่มยาและ Half-life</span>
+      <span class="section-tag">Class Comparison</span>
+    </h3>
+
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:21%">กลุ่มยา</th>
+            <th style="width:20%">COX Selectivity</th>
+            <th style="width:14%">GI Risk</th>
+            <th style="width:15%">CV Risk</th>
+            <th style="width:13%">Renal / BP</th>
+            <th style="width:17%">Antiplatelet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Non-selective NSAIDs</strong><span class="drug-brand">Ibuprofen, Naproxen, Diclofenac, Piroxicam</span></td>
+            <td>ยับยั้ง COX-1 และ COX-2</td>
+            <td><span class="badge-chip danger">สูง (Piroxicam)</span></td>
+            <td><span class="badge-chip warn">Naproxen ต่ำสุด</span></td>
+            <td><span class="badge-chip danger">AKI / HTN</span></td>
+            <td>ยับยั้งชั่วคราว (<span class="hl-adr">Ibuprofen บัง ASA</span>)</td>
+          </tr>
+          <tr>
+            <td><strong>Preferential COX-2i</strong><span class="drug-brand">Meloxicam, Nimesulide</span></td>
+            <td>เลือก COX-2 เด่นในขนาดต่ำ</td>
+            <td><span class="badge-chip warn">ปานกลาง</span></td>
+            <td><span class="badge-chip warn">ปานกลาง</span></td>
+            <td><span class="badge-chip danger">AKI / HTN</span></td>
+            <td>ผลต่อเกล็ดเลือดน้อย</td>
+          </tr>
+          <tr>
+            <td><strong>Selective COX-2i</strong><span class="drug-brand">Celecoxib, Etoricoxib</span></td>
+            <td>จำเพาะ COX-2 สูงมาก</td>
+            <td><span class="badge-chip ok">ต่ำ (Upper + Lower)</span></td>
+            <td><span class="badge-chip danger">สูง (CI ใน CVD)</span></td>
+            <td><span class="badge-chip danger">HTN / บวมน้ำ</span></td>
+            <td><span class="hl-benefit">ไม่กระทบเกล็ดเลือด</span></td>
+          </tr>
+          <tr>
+            <td><strong>Topical NSAIDs</strong><span class="drug-brand">Diclofenac gel, Piroxicam gel</span></td>
+            <td>จำกัดเฉพาะข้อเข่าและมือ</td>
+            <td><span class="badge-chip ok">ต่ำมาก (0.8%)</span></td>
+            <td><span class="badge-chip ok">ต่ำมาก</span></td>
+            <td><span class="badge-chip ok">ต่ำมาก</span></td>
+            <td>ไม่มีผลทางระบบ</td>
+          </tr>
+          <tr>
+            <td><strong>Paracetamol &amp; Adjuvants</strong><span class="drug-brand">Paracetamol, Tramadol, Duloxetine</span></td>
+            <td>CNS pathway</td>
+            <td><span class="badge-chip ok">ต่ำมาก</span></td>
+            <td><span class="badge-chip ok">ต่ำ</span></td>
+            <td><span class="badge-chip ok">ปลอดภัยต่อไต</span></td>
+            <td>ไม่มีผลต่อเกล็ดเลือด</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="figure-grid">
+      <figure>
+        <img src="./images/infographics/oa-ibuprofen-asa-ddi.webp" alt="Ibuprofen vs Aspirin COX-1 Competition" loading="lazy">
+        <figcaption>ภาพที่ 2.2: กลไก Ibuprofen แย่งจับ COX-1 แบบชั่วคราว บดบังการ acetylated ที่ Ser530 ของ Aspirin จึงต้องกิน ASA ก่อน ≥ 30 นาที หรือเว้น Ibuprofen ห่าง ≥ 8 ชม.</figcaption>
+      </figure>
+      <figure>
+        <img src="./images/infographics/oa-paracetamol-napqi.webp" alt="Paracetamol to NAPQI Hepatotoxicity" loading="lazy">
+        <figcaption>ภาพที่ 2.3: Paracetamol เกินขนาดทำให้อิ่มตัว Phase II จึงถูก CYP2E1 เปลี่ยนเป็น NAPQI ที่ทำลายเซลล์ตับ (antidote คือ N-acetylcysteine)</figcaption>
+      </figure>
+    </div>
+
+    <div class="callout">
+      <span class="callout-title">การแบ่งกลุ่ม Oral NSAIDs ตามค่า Half-life (แนวทางไทย พ.ศ. 2553)</span>
+      <div class="grid-3" style="margin-top:8px;margin-bottom:0">
+        <div class="info-card" style="background:var(--paper)">
+          <h4>Short: t1/2 = 1–8 ชม.</h4>
+          <ul>
+            <li><span class="hl-drug">Ibuprofen</span> 600–1,200 mg</li>
+            <li><span class="hl-drug">Diclofenac</span> 50–75 mg</li>
+            <li><span class="hl-drug">Nimesulide</span> 100–200 mg</li>
+          </ul>
+        </div>
+        <div class="info-card" style="background:var(--paper)">
+          <h4>Medium: t1/2 = 10–20 ชม.</h4>
+          <ul>
+            <li><span class="hl-drug">Naproxen</span> 250–500 mg</li>
+            <li><span class="hl-drug">Sulindac</span> 150–200 mg</li>
+            <li><span class="hl-drug">Loxoprofen</span> 60–120 mg</li>
+            <li><span class="hl-drug">Meloxicam</span> 7.5–15 mg</li>
+            <li><span class="hl-drug">Celecoxib</span> 200 mg</li>
+          </ul>
+        </div>
+        <div class="info-card" style="background:var(--paper)">
+          <h4>Long: t1/2 = 24–36 ชม.</h4>
+          <ul>
+            <li><span class="hl-drug">Piroxicam</span> 10 mg</li>
+            <li><span class="hl-drug">Nabumetone</span> 500–1,000 mg</li>
+            <li><span class="hl-drug">Etoricoxib</span> 60 mg</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc-footer">
+      <span>หลักการสำคัญ: ใช้ขนาดต่ำที่สุดที่ได้ผลและระยะเวลาสั้นที่สุด ห้ามสั่ง systemic NSAIDs ซ้ำกัน 2 ชนิด</span>
+      <span class="badge-chip mono">Chapter 02 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 03: DRUG DETAILS & MEDCHEM ==================== -->
+  <article id="chapter-03" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">03</div>
+      <div>
+        <div class="chapter-kicker">MedChem SAR &amp; Detailed Pharmacology</div>
+        <h2 class="chapter-title">โครงสร้างเคมี NSAIDs และรายละเอียดรายกลุ่มยา</h2>
+        <p class="chapter-subtitle">เชื่อมโยงโครงสร้างเคมีกับความจำเพาะ COX-2 การแพ้ยาข้ามกลุ่ม และข้อมูลทางคลินิกครบ 5 คอลัมน์</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>3.1 เปรียบเทียบโครงสร้างเคมีและ SAR ของ NSAIDs</span>
+      <span class="section-tag">MedChem</span>
+    </h3>
+
+    <figure>
+      <img src="./images/infographics/oa-nsaids-medchem.webp" alt="NSAIDs 6 Chemical Classes Structure Comparison" loading="lazy">
+      <figcaption>ภาพที่ 3.1: เปรียบเทียบโครงสร้างเคมีจริงของ NSAIDs ทั้ง 6 กลุ่มหลัก แสดงความต่างของหมู่ฟังก์ชันสำคัญ โดยเฉพาะ -SO2NH2 ใน Celecoxib เทียบกับ -SO2CH3 ใน Etoricoxib (คลิกภาพเพื่อซูม)</figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table class="med-table compact">
+        <thead>
+          <tr>
+            <th style="width:20%">กลุ่มเคมี</th>
+            <th style="width:25%">โครงสร้างและหมู่ฟังก์ชันเด่น</th>
+            <th style="width:18%">ตัวอย่างยา</th>
+            <th style="width:37%">ผลทางคลินิกที่ออกสอบ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Salicylate</strong></td>
+            <td>O-Acetyl ester บน benzoic acid</td>
+            <td><span class="hl-drug">Aspirin</span></td>
+            <td>หมู่ acetyl ถ่ายโอนให้ Ser530 ของ COX-1 แบบ <span class="hl-key">irreversible</span> จึงต้านเกล็ดเลือดยาวตลอดอายุเกล็ดเลือด 7–10 วัน</td>
+          </tr>
+          <tr>
+            <td><strong>Acetic Acid</strong></td>
+            <td>2,6-Dichlorophenyl amino phenylacetic acid</td>
+            <td><span class="hl-drug">Diclofenac</span></td>
+            <td>แรงต้านอักเสบสูงมาก วงแหวนบิดมุมทำให้จับ COX-2 ได้ดีขึ้น แต่ <span class="hl-adr">CV risk และพิษต่อตับสูง</span></td>
+          </tr>
+          <tr>
+            <td><strong>Propionic Acid</strong></td>
+            <td>α-Methylacetic acid (chiral center)</td>
+            <td><span class="hl-drug">Naproxen</span>, <span class="hl-drug">Ibuprofen</span></td>
+            <td>รูป <span class="hl-key">S-enantiomer</span> ออกฤทธิ์หลัก (Ibuprofen ขาย racemic แต่ R เปลี่ยนเป็น S ในร่างกายได้; Naproxen ขาย S บริสุทธิ์)</td>
+          </tr>
+          <tr>
+            <td><strong>Enolic Acid / Oxicam</strong></td>
+            <td>Acidic enol (ไม่มีหมู่ -COOH) + benzothiazine</td>
+            <td><span class="hl-drug">Meloxicam</span>, <span class="hl-drug">Piroxicam</span></td>
+            <td>ค่า pKa ใกล้กรดคาร์บอกซิลิก ทำให้มี <span class="hl-key">t1/2 ยาว</span> กินวันละครั้ง (<span class="hl-adr">Piroxicam เสี่ยง GI bleed สูงในผู้สูงอายุ</span>)</td>
+          </tr>
+          <tr>
+            <td><strong>COX-2 Sulfonamide</strong></td>
+            <td>Diarylpyrazole + หมู่ <span class="hl-adr">-SO2NH2</span></td>
+            <td><span class="hl-drug">Celecoxib</span>, <span class="hl-drug">Parecoxib</span></td>
+            <td>หมู่ sulfonamide ใหญ่พอดีกับ side pocket ของ COX-2 (~30 เท่า) แต่ <span class="hl-adr">ห้ามใช้ในผู้แพ้ Sulfonamide</span></td>
+          </tr>
+          <tr>
+            <td><strong>COX-2 Methylsulfone</strong></td>
+            <td>Bipyridine + หมู่ <span class="hl-benefit">-SO2CH3</span></td>
+            <td><span class="hl-drug">Etoricoxib</span></td>
+            <td>จำเพาะ COX-2 สูงสุด (~106–344 เท่า) <span class="hl-benefit">ไม่มีหมู่ sulfonamide จึงไม่แพ้ข้ามกลุ่ม Sulfa</span> แต่ <span class="hl-adr">HTN/บวมน้ำเด่น</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-heading">
+      <span>3.2 รายละเอียดยา 5 คอลัมน์มาตรฐาน</span>
+      <button type="button" id="btnRecallAll" class="rx-btn-recall no-print" onclick="toggleRecallMode()">ฝึกจำ Active Recall</button>
+    </div>
+
+    <div class="color-legend" aria-label="คำอธิบายสีไฮไลต์">
+      <span class="legend-item"><span class="legend-swatch drug"></span>สีน้ำเงิน = ชื่อยา</span>
+      <span class="legend-item"><span class="legend-swatch adr"></span>สีแดง = ADR เด่น / ข้อห้าม</span>
+      <span class="legend-item"><span class="legend-swatch benefit"></span>สีเขียว = ประโยชน์หลัก / จุดเด่น</span>
+      <span class="legend-item"><span class="legend-swatch key"></span>สีเหลือง = ตัวเลข / จุดจำออกสอบ</span>
+    </div>
+
+    <!-- CLASS 1 -->
+    <div class="class-heading">
+      <span>Class 1: Non-selective NSAIDs</span>
+      <span class="class-sub">ยับยั้ง COX-1 และ COX-2 · ทานหลังอาหารทันที</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:19%">ขนาดยา / ปรับไต-ตับ</th>
+            <th style="width:22%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">DDI สำคัญ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Ibuprofen</span></span><span class="drug-brand">Brufen, Gofen, Nurofen</span>ปวดข้อ OA เฉียบพลันหรือปานกลาง</td>
+            <td class="dose-cell">400 mg TID pc (OA <span class="hl-key">600–1,200 mg/day</span> ไทย 2553; max 2,400 mg/day)<br>eGFR &lt; 30: เลี่ยง</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">GI bleed ต่ำสุดในยาดั้งเดิม</span> (OR 2.28), แต่ยังเกิด <span class="hl-adr">GI ulcer, บวมน้ำ, HTN, AKI</span></span></td>
+            <td><span class="hl-adr">Active PUD/GI bleed</span>, <span class="hl-adr">eGFR &lt; 30</span>, CABG perioperative, AERD, <span class="hl-adr">ตั้งครรภ์ไตรมาส 3</span></td>
+            <td><span class="hl-adr">Low-dose ASA: แย่งจับ COX-1</span> (<span class="hl-key">ASA ก่อน ≥ 30 นาที หรือเว้น Ibuprofen ห่าง ≥ 8 ชม.</span>); Triple Whammy; Lithium; MTX</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Naproxen</span></span><span class="drug-brand">Naprosyn, Synflex</span>OA/RA เรื้อรังในกลุ่ม CV risk</td>
+            <td class="dose-cell">250–500 mg BID pc (max 1,000–1,250 mg/day)<br>eGFR &lt; 30: เลี่ยง</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">CV risk ต่ำสุดใน NSAIDs</span>; <span class="hl-adr">GI ulcer สูงกว่า Ibuprofen</span>, ท้องอืด, AKI</span></td>
+            <td><span class="hl-adr">Active GI bleed/PUD</span>, <span class="hl-adr">eGFR &lt; 30</span>, severe HF, NSAID allergy, ตั้งครรภ์ไตรมาส 3</td>
+            <td>Warfarin/DOAC/SSRI/Steroids เพิ่ม GI bleed; Triple Whammy; ลดฤทธิ์ยาลดความดัน; เพิ่มพิษ MTX/Lithium</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Diclofenac</span></span><span class="drug-brand">Voltaren (Na), Cataflam (K)</span>Acute OA flare ปวดอักเสบมาก</td>
+            <td class="dose-cell">50 mg BID–TID หรือ SR 75–100 mg OD (max <span class="hl-key">150 mg/day</span>)<br>โรคตับ/eGFR &lt; 30: เลี่ยง</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ลดปวดข้อเข่าแรงสุด</span>; <span class="hl-adr">Hepatotoxicity เด่นสุดในกลุ่ม</span>, <span class="hl-adr">CV risk สูงใกล้เคียง Coxibs</span></span></td>
+            <td><span class="hl-adr">Established IHD, Stroke, PAD</span>, HF (NYHA II–IV), Active PUD, โรคตับหรือไตวายรุนแรง</td>
+            <td>CYP2C9 substrate; เพิ่มระดับ Digoxin, Lithium, MTX; Triple Whammy; เพิ่มเลือดออกกับ Warfarin</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Piroxicam</span></span><span class="drug-brand">Feldene, Brexin</span>OA เรื้อรัง (ไม่เหมาะเป็นตัวแรก)</td>
+            <td class="dose-cell">10–20 mg OD pc (<span class="hl-key">t1/2 ~30–50 ชม.</span>)<br>ผู้สูงอายุ: เลี่ยงตาม Beers</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-adr">GI bleed สูงมาก, photosensitivity, SJS/TEN</span>, AKI/บวมน้ำ</span></td>
+            <td><span class="hl-adr">Active PUD/ประวัติ GI bleed</span>, eGFR &lt; 30, severe HF, ผู้สูงอายุความเสี่ยง GI</td>
+            <td>Warfarin (protein binding สูง + GI bleed), Lithium, MTX, Corticosteroids, SSRI, ACEi/ARB + Diuretic</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLASS 2 -->
+    <div class="class-heading">
+      <span>Class 2: Preferential &amp; Selective COX-2 Inhibitors</span>
+      <span class="class-sub">ลด GI risk แต่ยังมี CV และ Renal risk</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:19%">ขนาดยา / ปรับไต-ตับ</th>
+            <th style="width:22%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">DDI สำคัญ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Meloxicam</span></span><span class="drug-brand">Mobic</span>OA / RA (preferential COX-2i)</td>
+            <td class="dose-cell">7.5 mg OD pc (max <span class="hl-key">15 mg/day</span>; ขนาดสูงเสีย selectivity)<br>eGFR &lt; 30: เลี่ยง</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">GI ulcer ต่ำกว่า non-selective; ยังเกิด <span class="hl-adr">บวมน้ำ, HTN, AKI</span></span></td>
+            <td>Active PUD, severe renal/hepatic impairment, CABG perioperative, NSAID allergy</td>
+            <td>Warfarin, Triple Whammy, Lithium, MTX, SSRI/Steroids</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Celecoxib</span></span><span class="drug-brand">Celebrex, Cobix</span>OA ที่มี High GI risk</td>
+            <td class="dose-cell"><span class="hl-key">200 mg OD</span> หรือ 100 mg BID (max 400 mg/day)<br>Child-Pugh B: ลด 50%</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ลดทั้ง upper &amp; lower GI events</span>; ความดันขึ้นน้อยสุด; ระวัง <span class="hl-adr">MI/stroke</span></span></td>
+            <td><span class="hl-adr">แพ้ Sulfonamide (-SO2NH2)</span>, <span class="hl-adr">IHD, Stroke, PAD</span>, CABG perioperative, Child-Pugh C</td>
+            <td>CYP2C9 substrate (ลดขนาดกับ Fluconazole); <span class="hl-benefit">ไม่บังฤทธิ์ ASA</span>; CYP2D6 inhibitor; เพิ่ม INR กับ Warfarin</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Etoricoxib</span></span><span class="drug-brand">Arcoxia, Nucoxia</span>OA เรื้อรัง / Acute gout</td>
+            <td class="dose-cell">OA: <span class="hl-key">30–60 mg OD</span> (max 60 mg; RA 90 mg; Gout <span class="hl-key">120 mg ≤ 8 วัน</span>)<br>Child-Pugh B: ≤ 60 mg QOD</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ออกฤทธิ์เร็ว คุมปวดแรง ไม่แพ้ Sulfa</span>; <span class="hl-adr">HTN และบวมน้ำเด่นสุดใน Coxibs</span></span></td>
+            <td><span class="hl-adr">Uncontrolled HTN (&gt; 140/90)</span>, <span class="hl-adr">IHD, Stroke, PAD</span>, HF, Child-Pugh C, eGFR &lt; 30</td>
+            <td>CYP3A4 substrate (Rifampicin ลดระดับยา); เพิ่ม Ethinyl estradiol และ Lithium; ลดฤทธิ์ยาลดความดัน</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLASS 3 -->
+    <div class="class-heading">
+      <span>Class 3: Topical Analgesics</span>
+      <span class="class-sub">ความปลอดภัยสูงสำหรับข้อเข่าและข้อมือเสื่อม</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:19%">ขนาดยา / วิธีใช้</th>
+            <th style="width:22%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">ข้อควรระวัง / DDI</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Diclofenac gel/patch</span></span><span class="drug-brand">Voltaren Emulgel</span>Knee &amp; hand OA</td>
+            <td class="dose-cell">Gel 1%: ทา <span class="hl-key">4 g QID</span> (≤ 16 g/ข้อ/วัน; รวม ≤ 32 g/วัน)<br>Patch: แปะ BID</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ลดปวดเข่าใกล้เคียงยากิน GI/ไตปลอดภัยมาก</span>; ผื่นแพ้สัมผัสเฉพาะที่</span></td>
+            <td>แพ้ NSAIDs, ห้ามทาบนแผลเปิด ติดเชื้อ หรือผื่นอักเสบ</td>
+            <td>สูตร gel/patch/spray ทดแทนกันโดยตรงไม่ได้; เลี่ยงใช้ซ้อน oral NSAID ขนาดเต็ม</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Piroxicam gel</span></span><span class="drug-brand">Feldene gel</span>Knee &amp; localized OA</td>
+            <td class="dose-cell">Gel 0.5%: ทา TID–QID นวดเบา ๆ จนซึม</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">ผื่นคัน แสบผิว photosensitivity เฉพาะที่</span></td>
+            <td>แพ้ Piroxicam/NSAIDs, แผลเปิด</td>
+            <td>ล้างมือหลังทา เลี่ยงแดดจัดบริเวณทายา ห้ามปิดทับด้วยผ้าอับ</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Capsaicin cream</span></span><span class="drug-brand">Capsika, Zostrix</span>Knee OA (เลี่ยงใน hand OA)</td>
+            <td class="dose-cell">0.025–0.075%: ทา TID–QID (<span class="hl-key">เห็นผลชัด 2–4 สัปดาห์</span>)</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">แสบร้อนเฉพาะที่ช่วงสัปดาห์แรกแล้วค่อยลดลง</span></td>
+            <td>แผลเปิด, ผิวหนังอักเสบ, เลี่ยงใช้ใน hand OA เพราะเสี่ยงเข้าตา</td>
+            <td>ล้างมือทันทีหลังทา ห้ามโดนตา/เยื่อบุ และห้ามประคบร้อนทับ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLASS 4 -->
+    <div class="class-heading">
+      <span>Class 4: Paracetamol, Weak Opioids &amp; Adjuvants</span>
+      <span class="class-sub">ทางเลือกหลักเมื่อมีข้อห้ามต่อ NSAIDs หรือปวดเรื้อรัง</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:19%">ขนาดยา / ปรับไต-ตับ</th>
+            <th style="width:22%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">DDI สำคัญ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Paracetamol</span></span><span class="drug-brand">Tylenol, Sara</span>Mild–moderate OA pain</td>
+            <td class="dose-cell">500–1,000 mg q6h (ผู้ใหญ่ ≤ 4 g/day; ผู้สูงอายุ/ตับ/สุรา <span class="hl-key">≤ 3 g/day</span>)</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ปลอดภัยต่อ GI, CV และไต</span>; เกินขนาดเกิด <span class="hl-adr">Hepatotoxicity จาก NAPQI</span></span></td>
+            <td>แพ้ยา, severe hepatic failure / active liver disease</td>
+            <td>Warfarin (&gt; 2 g/day หลายวันเพิ่ม INR); Alcohol/CYP2E1 inducers; ระวังยาสูตรผสมซ้ำซ้อน</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Tramadol</span></span><span class="drug-brand">Tramal, Tramoda</span>ปวดปานกลาง–รุนแรงระยะสั้น</td>
+            <td class="dose-cell">50–100 mg q6h (max 400 mg/day; ≥ 75 ปี max <span class="hl-key">300 mg/day</span>; CrCl &lt; 30 q12h)</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">คลื่นไส้ ง่วง หกล้มในผู้สูงอายุ, <span class="hl-adr">ลด seizure threshold</span></span></td>
+            <td>ประวัติชักที่คุมไม่ได้, severe respiratory depression, MAOi ใน 14 วัน</td>
+            <td><span class="hl-adr">Serotonin syndrome</span> กับ SSRI/SNRI; CYP2D6 inhibitor ลดการสร้าง active M1</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Duloxetine</span></span><span class="drug-brand">Cymbalta</span>Chronic OA / central pain</td>
+            <td class="dose-cell">เริ่ม 30 mg OD × 1 wk แล้วเพิ่ม <span class="hl-key">60 mg OD</span><br>CrCl &lt; 30 / โรคตับ: เลี่ยง</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">คลื่นไส้ ปากแห้ง ความดันขึ้น, <span class="hl-adr">hyponatremia (SIADH)</span></span></td>
+            <td>MAOi ใน 14 วัน, narrow-angle glaucoma, severe hepatic/renal disease</td>
+            <td>Serotonin syndrome กับ Tramadol/SSRI; เพิ่ม GI bleed เมื่อใช้ร่วมกับ NSAIDs</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CLASS 5 -->
+    <div class="class-heading">
+      <span>Class 5: SYSADOA &amp; Intra-articular Agents</span>
+      <span class="class-sub">ยาออกฤทธิ์ช้าและยาฉีดเข้าข้อเข่าตามแนวทางไทย 2553/2562</span>
+    </div>
+    <div class="table-wrap">
+      <table class="med-table">
+        <thead>
+          <tr>
+            <th style="width:17%">ยาและข้อบ่งใช้</th>
+            <th style="width:19%">ขนาดยา / ระยะเวลา</th>
+            <th style="width:22%">ADR เด่น</th>
+            <th style="width:19%">ข้อห้ามใช้</th>
+            <th style="width:23%">DDI / ข้อควรระวัง</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Glucosamine sulphate</span></span><span class="drug-brand">Viartril-S</span>SYSADOA สำหรับ knee OA</td>
+            <td class="dose-cell"><span class="hl-key">1,500 mg OD ต่อเนื่อง</span><br>ประเมินหยุดยาที่ <span class="hl-key">3 เดือน</span></td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">คลื่นไส้ แสบร้อนท้อง ท้องเสียเล็กน้อย</span></td>
+            <td>แพ้อาหารทะเลรุนแรง, ระวังในโรคหอบหืดและเบาหวานที่คุมยาก</td>
+            <td><span class="hl-adr">เพิ่ม INR กับ Warfarin</span> ต้องติดตามใกล้ชิด; หยุดหากไม่ดีขึ้นใน 3 เดือน</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">Diacerein</span></span><span class="drug-brand">Artrodar</span>SYSADOA ยับยั้ง IL-1β</td>
+            <td class="dose-cell">เริ่ม 50 mg OD พร้อมอาหาร 2–4 wk แล้ว 50 mg BID</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">ท้องเสียช่วงแรก, ปัสสาวะสีเหลืองเข้ม, <span class="hl-adr">ตับอักเสบ</span></span></td>
+            <td><span class="hl-adr">อายุ ≥ 65 ปี</span>, ประวัติโรคตับ, inflammatory bowel disease</td>
+            <td>Antacid ลดการดูดซึม; ระวัง hypokalemia ร่วมกับ diuretic; หยุดหากท้องเสียรุนแรง</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">IA Corticosteroid</span></span><span class="drug-brand">Triamcinolone acetonide</span>Acute flare + effusion</td>
+            <td class="dose-cell">20–40 mg ฉีดเข้าข้อ (<span class="hl-key">≤ 3–4 ครั้ง/ข้อ/ปี</span>; ห่าง ≥ 3 เดือน)</td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-benefit">ลดปวดบวมเร็วที่สุด</span>; <span class="hl-adr">น้ำตาลสูงชั่วคราวใน DM</span>, post-injection flare</span></td>
+            <td><span class="hl-adr">Septic arthritis / ผิวหนังติดเชื้อเหนือข้อ</span>, prosthetic joint</td>
+            <td>ติดตาม BG ในผู้ป่วยเบาหวานนาน 3–7 วันหลังฉีด; เด่นระยะสั้น 4–12 สัปดาห์</td>
+          </tr>
+          <tr>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')"><span class="hl-drug">IA Hyaluronic Acid</span></span><span class="drug-brand">Synvisc, Hyalgan, Go-On</span>เมื่อยากินไม่ได้ผลหรือมีข้อห้าม</td>
+            <td class="dose-cell">1–5 เข็ม/คอร์ส<br>เว้นฉีดซ้ำ <span class="hl-key">≥ 6 เดือน</span></td>
+            <td><span class="rx-recall-toggle" onclick="this.classList.toggle('revealed')">ปวดบวมข้อเฉพาะที่ 24–72 ชม.</span></td>
+            <td><span class="hl-adr">สงสัย septic arthritis</span> หรือผิวหนังติดเชื้อบริเวณที่ฉีด</td>
+            <td>ออกฤทธิ์ช้ากว่า steroid (ชัด 4–8 สัปดาห์ แต่อยู่ได้นาน ~6 เดือน)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc-footer">
+      <span>กดปุ่ม "ฝึกจำ Active Recall" เพื่อปิดแถบชื่อยาและ ADR สำหรับทบทวนก่อนสอบ</span>
+      <span class="badge-chip mono">Chapter 03 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 04: PHARMACOTHERAPY ==================== -->
+  <article id="chapter-04" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">04</div>
+      <div>
+        <div class="chapter-kicker">Thai Guideline First &amp; Risk Scores</div>
+        <h2 class="chapter-title">Pharmacotherapy อ้างอิง Thai Guideline 2553 &amp; 2562</h2>
+        <p class="chapter-subtitle">เกณฑ์ประเมิน GI Risk Score และ Thai CV Risk Score เพื่อเลือกสูตรยาที่ปลอดภัยที่สุด</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>4a หลักการรักษาและจุดต่าง Thai กับ ACR 2019</span>
+      <span class="section-tag">Guideline</span>
+    </h3>
+
+    <div class="callout teal">
+      <span class="callout-title">หลักการตาม Thai Knee OA Consensus 2562 และ Thai OA Guideline 2553</span>
+      ผสมผสานวิธีไม่ใช้ยากับวิธีใช้ยาตามความรุนแรงและโรคร่วม ยาเริ่มต้นในไทย ได้แก่ <span class="hl-drug">Paracetamol</span>, <span class="hl-drug">Topical NSAIDs/Capsaicin</span>, <span class="hl-drug">Oral NSAIDs</span>, <span class="hl-drug">Weak opioids</span> และ <span class="hl-drug">SYSADOA</span> ส่วน <span class="hl-drug">IA Corticosteroid</span> เป็นตัวเลือกแรกใน acute flare ที่มี effusion (<span class="hl-key">เห็นพ้อง 91.3%</span>)
+    </div>
+
+    <div class="callout warn">
+      <span class="callout-title">เปรียบเทียบ Thai Guideline 2553/2562 กับ ACR 2019</span>
+      <div class="table-wrap" style="margin:6px 0 0">
+        <table class="med-table compact" style="background:var(--paper)">
+          <thead>
+            <tr>
+              <th style="width:24%">ประเด็น</th>
+              <th style="width:38%">Thai Guideline 2553 / 2562</th>
+              <th style="width:38%">ACR 2019</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Glucosamine / SYSADOA</strong></td>
+              <td>แนะนำเป็นทางเลือก symptom-modifying ทานต่อเนื่อง (<span class="hl-key">หยุดถ้าไม่ดีขึ้นใน 3 เดือน</span>)</td>
+              <td><span class="hl-adr">Strongly recommended AGAINST</span></td>
+            </tr>
+            <tr>
+              <td><strong>Paracetamol</strong></td>
+              <td>ยารับประทานเริ่มต้นที่ปลอดภัย (ผู้สูงอายุ <span class="hl-key">≤ 3 g/day</span>)</td>
+              <td>Conditionally recommended (effect size ต่ำเมื่อใช้เดี่ยว)</td>
+            </tr>
+            <tr>
+              <td><strong>Topical / Oral NSAIDs</strong></td>
+              <td>Topical ปลอดภัยสูง; Oral เลือกตามความเสี่ยง GI/CV/Renal</td>
+              <td><span class="hl-benefit">Strongly recommended First-line</span></td>
+            </tr>
+            <tr>
+              <td><strong>IA Hyaluronic Acid</strong></td>
+              <td>แนะนำเมื่อยากินไม่ได้ผลหรือมีข้อห้าม (<span class="hl-key">เว้น ≥ 6 เดือน</span>)</td>
+              <td>Conditionally recommended AGAINST</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h3 class="section-heading">
+      <span>4b เกณฑ์คะแนน GI Risk Score และ Thai CV Risk Score</span>
+      <span class="section-tag">Risk Scores</span>
+    </h3>
+
+    <div class="grid-2">
+      <div class="info-card" style="background:var(--paper);border-color:var(--border-strong)">
+        <h4 style="color:var(--accent)">GI Risk Score (ACG 2009 / Thai OA 2553 / RDU ไทย)</h4>
+        <div class="risk-tier">
+          <span class="badge-chip ok">Low (0 ข้อ)</span>
+          <div class="risk-tier-desc">ไม่มีปัจจัยเสี่ยงทางเดินอาหารเลย สามารถใช้ NSAID ขนาดต่ำระยะสั้นได้โดยไม่ต้องเพิ่ม PPI</div>
+        </div>
+        <div class="risk-tier">
+          <span class="badge-chip warn">Moderate (1–2)</span>
+          <div class="risk-tier-desc">มี 1–2 ข้อ ได้แก่ อายุ &gt; 65 ปี, NSAID ขนาดสูง, ประวัติ uncomplicated PUD, หรือใช้ร่วมกับ ASA / Steroid / Anticoagulant / SSRI</div>
+        </div>
+        <div class="risk-tier">
+          <span class="badge-chip danger">High (≥ 3 ข้อ)</span>
+          <div class="risk-tier-desc">ประวัติ <span class="hl-adr">complicated PUD เคยเลือดออกหรือทะลุ</span>, หรือมีปัจจัยเสี่ยง <span class="hl-key">≥ 3 ข้อ</span>, หรือใช้ Anticoagulant ร่วมกับ Steroid/ASA</div>
+        </div>
+      </div>
+
+      <div class="info-card" style="background:var(--paper);border-color:var(--border-strong)">
+        <h4 style="color:var(--accent)">Thai CV Risk Score (รามาธิบดี / สมาคมแพทย์โรคหัวใจฯ)</h4>
+        <div class="risk-tier">
+          <span class="badge-chip ok">Low (&lt; 10%)</span>
+          <div class="risk-tier-desc">โอกาสเกิด MI หรือ Stroke ใน 10 ปี น้อยกว่า 10% และไม่มีโรคหัวใจและหลอดเลือด</div>
+        </div>
+        <div class="risk-tier">
+          <span class="badge-chip warn">Moderate (10–20%)</span>
+          <div class="risk-tier-desc">โอกาสเกิด MI หรือ Stroke ใน 10 ปี ระหว่าง 10–20% ควรเลี่ยงขนาดสูงหรือระยะยาว</div>
+        </div>
+        <div class="risk-tier">
+          <span class="badge-chip danger">High (≥ 20%)</span>
+          <div class="risk-tier-desc">10-year risk <span class="hl-key">≥ 20%</span> หรือมี <span class="hl-adr">Established CVD (IHD, Stroke, PAD)</span>, DM with target organ damage, หรือ CKD stage 3b–5</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="section-heading">
+      <span>4c เลือกสูตรยาตามระดับความเสี่ยง GI × CV</span>
+      <span class="section-tag">Decision Tree</span>
+    </h3>
+
+    <div class="rx-widget-card" data-rx-widget="decision-tree">
+      <div class="widget-hint">
+        <span>เลือกกลุ่มผู้ป่วยตามคะแนนด้านบน เพื่อดูสูตรยาและหลักฐานงานวิจัยรองรับ</span>
+        <span class="badge-chip teal">5 สถานการณ์</span>
+      </div>
+      <div class="dt-btn-row">
+        <button type="button" class="rx-dt-btn active" data-rx-branch="low-low">Low GI + Low CV</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="high-low">High GI + Low CV</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="low-high">Low GI + High CV</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="high-high">High GI + High CV (ASA)</button>
+        <button type="button" class="rx-dt-btn" data-rx-branch="ckd-acute">CKD / Elderly / Acute Flare</button>
+      </div>
+
+      <div data-rx-panel="low-low" class="callout teal" style="margin:0">
+        <div class="panel-step-head">
+          <strong>Low GI (0 ข้อ) + Low CV (&lt; 10%)</strong>
+          <span class="badge-chip ok">Low Risk</span>
+        </div>
+        <ul>
+          <li>เริ่มต้นด้วย <span class="hl-drug">Topical NSAIDs</span> และ/หรือ <span class="hl-drug">Paracetamol</span> ร่วมกับการลดน้ำหนักและออกกำลังกาย</li>
+          <li>หากปวดมากหรือไม่ตอบสนอง ใช้ <span class="hl-drug">Ibuprofen</span> หรือ <span class="hl-drug">Naproxen</span> ในขนาดต่ำที่สุดและระยะเวลาสั้นที่สุด</li>
+        </ul>
+      </div>
+
+      <div data-rx-panel="high-low" class="callout warn" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>High GI (≥ 3 ข้อ หรือ Complicated PUD) + Low CV</strong>
+          <span class="badge-chip warn">High GI Risk</span>
+        </div>
+        <ul>
+          <li>ทางเลือกที่ 1: <span class="hl-drug">Celecoxib</span> — จาก <span class="hl-key">CONDOR Trial (Lancet 2010)</span> <span class="hl-benefit">ลดทั้ง upper และ lower GI events</span> ได้ดีกว่า Diclofenac + Omeprazole (0.9% vs 3.8%)</li>
+          <li>ทางเลือกที่ 2: <span class="hl-drug">Non-selective NSAID + PPI</span> (เช่น Omeprazole หรือ Esomeprazole 20 mg OD)</li>
+          <li>หากเคยมี GI bleed รุนแรง แนะนำ <span class="hl-drug">Celecoxib + PPI</span> หรือเปลี่ยนไปใช้ Topical/IA/Duloxetine</li>
+        </ul>
+      </div>
+
+      <div data-rx-panel="low-high" class="callout warn" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>Low GI + High CV (≥ 20% หรือ Established CVD)</strong>
+          <span class="badge-chip warn">High CV Risk</span>
+        </div>
+        <ul>
+          <li>เลี่ยง oral NSAIDs ก่อน โดยพิจารณา Topical NSAIDs, Paracetamol, IA injection หรือ <span class="hl-drug">Duloxetine</span></li>
+          <li>หากจำเป็นต้องใช้ oral NSAID เลือก <span class="hl-drug">Naproxen</span> (+ PPI ถ้ากิน ASA) หรือ <span class="hl-drug">Celecoxib 200 mg/day</span> (PRECISION 2016: non-inferior ด้าน CV)</li>
+          <li><span class="hl-adr">เลี่ยง Diclofenac และ Etoricoxib</span> เนื่องจากเพิ่ม thrombotic CV events และ HTN/บวมน้ำสูง</li>
+        </ul>
+      </div>
+
+      <div data-rx-panel="high-high" class="callout danger" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>High GI + High CV (กำลังกิน Low-dose ASA)</strong>
+          <span class="badge-chip danger">Dual High Risk</span>
+        </div>
+        <ul>
+          <li><span class="hl-benefit">ตัวเลือกแรก: เลี่ยง oral NSAIDs ทุกชนิด</span> ใช้ Topical NSAIDs, Paracetamol, IA injection หรือ Duloxetine</li>
+          <li>กรณีจำเป็นต้องใช้ oral NSAID จริง ๆ: <span class="hl-drug">Celecoxib 200 mg/day + Esomeprazole 20 mg/day</span></li>
+          <li>หลักฐาน <span class="hl-key">CONCERN Trial (Lancet 2017)</span>: ลดอัตราแผลเลือดออกซ้ำเหนือกว่า Naproxen + PPI เกือบครึ่ง (<span class="hl-key">5.6% vs 12.3%</span>, p = 0.046) และ <span class="hl-benefit">ไม่บังฤทธิ์ ASA</span></li>
+        </ul>
+      </div>
+
+      <div data-rx-panel="ckd-acute" class="callout teal" style="display:none;margin:0">
+        <div class="panel-step-head">
+          <strong>CKD (eGFR &lt; 30) / ผู้สูงอายุ / Acute Flare + Effusion</strong>
+          <span class="badge-chip teal">Special Case</span>
+        </div>
+        <ul>
+          <li><strong>CKD stage 4–5:</strong> <span class="hl-adr">ห้ามใช้ systemic NSAIDs ทุกชนิด</span> ทั้ง non-selective และ COX-2i เลือก <span class="hl-drug">Topical NSAIDs</span> และ <span class="hl-drug">Paracetamol</span> (<span class="hl-key">≤ 3 g/day</span>)</li>
+          <li><strong>Acute flare + Effusion:</strong> <span class="hl-drug">IA Corticosteroid</span> เป็นตัวเลือกแรก (<span class="hl-key">91.3% เห็นพ้อง</span>) ต้องตรวจแยก septic arthritis ก่อนฉีดเสมอ</li>
+          <li><strong>Adjuvants (Thai 2562):</strong> Muscle relaxants (92.8%), <span class="hl-drug">Pregabalin</span> (84.1%), <span class="hl-drug">Duloxetine</span> (76.8%)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="section-heading">
+      <span>4d การดูแลไม่ใช้ยา กลุ่มผู้ป่วยพิเศษ และการติดตามผลหลังเริ่มยา</span>
+      <span class="section-tag">Core &amp; Monitoring</span>
+    </h3>
+
+    <div class="grid-3">
+      <div class="info-card">
+        <h4>วิธีไม่ใช้ยาที่เป็นแกนหลัก</h4>
+        <ul>
+          <li>ลดน้ำหนักอย่างน้อย <span class="hl-key">5–10%</span> ในผู้ที่น้ำหนักเกิน</li>
+          <li>ออกกำลังกายแอโรบิก <span class="hl-key">20–40 นาที 3–5 วัน/สัปดาห์</span> เช่น ว่ายน้ำ เดินทางราบ ปั่นจักรยาน</li>
+          <li><span class="hl-adr">งดออกกำลังกายขณะข้ออักเสบเฉียบพลัน</span></li>
+          <li>ฝึกเกร็งกล้ามเนื้อ quadriceps และใช้อุปกรณ์พยุงข้อ</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>กลุ่มผู้ป่วยพิเศษ</h4>
+        <ul>
+          <li><strong>ผู้สูงอายุ:</strong> เลี่ยง <span class="hl-drug">Piroxicam</span>, <span class="hl-drug">Indomethacin</span>, <span class="hl-drug">Diacerein</span> (≥ 65 ปี); Paracetamol ≤ 3 g/day</li>
+          <li><strong>CKD/HTN/HF:</strong> ระวัง <span class="hl-adr">Triple Whammy</span> (NSAID + ACEi/ARB + Diuretic)</li>
+          <li><strong>ตั้งครรภ์:</strong> เลี่ยง NSAIDs ≥ 20 wk และ <span class="hl-adr">ห้ามใช้ไตรมาส 3</span> (<span class="hl-drug">Paracetamol</span> ปลอดภัยสุด)</li>
+          <li><strong>AERD:</strong> เลี่ยง COX-1i (พิจารณา Celecoxib ภายใต้การเฝ้าระวัง)</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>การติดตามผลหลังเริ่มยา</h4>
+        <ul>
+          <li>คะแนนความปวด VAS/WOMAC และการใช้งานข้อ</li>
+          <li>BP, SCr/eGFR และ K+ ที่ baseline และซ้ำใน <span class="hl-key">1–2 สัปดาห์</span></li>
+          <li>อาการ GI bleed เช่น ปวดท้อง ถ่ายดำ อาเจียนเป็นเลือด</li>
+          <li>AST/ALT หากใช้ <span class="hl-drug">Diclofenac</span>, <span class="hl-drug">Diacerein</span> หรือ Paracetamol ขนาดสูง</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="doc-footer">
+      <span>RDU Indicator: อัตราการจ่าย systemic NSAIDs ซ้ำซ้อน 2 ชนิดต้องเป็น 0% · เลี่ยงใช้ COX-2i ในผู้ไม่มีความเสี่ยง GI</span>
+      <span class="badge-chip mono">Chapter 04 / 05</span>
+    </div>
+  </article>
+
+  <!-- ==================== CHAPTER 05: SUMMARY ==================== -->
+  <article id="chapter-05" class="editorial-page hidden">
+    <header class="chapter-header">
+      <div class="chapter-num">05</div>
+      <div>
+        <div class="chapter-kicker">Key Takeaways</div>
+        <h2 class="chapter-title">จุดสำคัญสรุปรวม</h2>
+        <p class="chapter-subtitle">ประเด็นหลักที่ออกสอบบ่อย Red Flags สำหรับ OSPE และบัตรทบทวน Active Recall</p>
+      </div>
+    </header>
+
+    <h3 class="section-heading">
+      <span>5.1 สรุปประเด็นหลัก 8 ข้อ</span>
+      <span class="section-tag">Core Pearls</span>
+    </h3>
+    <div class="callout teal">
+      <ol style="margin:0;padding-left:20px">
+        <li><strong>OA กับ RA:</strong> OA ปวดแบบ mechanical และ morning stiffness <span class="hl-key">&lt; 30 นาที</span>; RA ปวดแบบ inflammatory และ stiffness <span class="hl-key">&gt; 60 นาที</span></li>
+        <li><span class="hl-drug">Topical NSAIDs</span> ดูดซึมเข้าระบบเพียง <span class="hl-key">1–7%</span> <span class="hl-benefit">ปลอดภัยต่อ GI และไตสูงกว่ายากินมาก</span></li>
+        <li><strong>MedChem COX-2i:</strong> <span class="hl-drug">Celecoxib</span> มีหมู่ <span class="hl-adr">-SO2NH2 ห้ามใช้ในผู้แพ้ Sulfa</span> ส่วน <span class="hl-drug">Etoricoxib</span> มีหมู่ <span class="hl-benefit">-SO2CH3 ไม่แพ้ข้ามกลุ่ม Sulfa</span></li>
+        <li><span class="hl-drug">Ibuprofen</span> + ASA: กิน ASA ก่อนอย่างน้อย <span class="hl-key">30 นาที</span> หรือเว้น Ibuprofen ห่าง ASA อย่างน้อย <span class="hl-key">8 ชั่วโมง</span></li>
+        <li><strong>CONCERN Trial 2017:</strong> High GI + High CV ที่กิน ASA → <span class="hl-drug">Celecoxib 200 mg + PPI</span> ลดเลือดออกซ้ำ (<span class="hl-key">5.6% vs 12.3%</span>)</li>
+        <li><span class="hl-drug">Paracetamol</span> แนวทางไทย 2562 จำกัดขนาด <span class="hl-key">≤ 3 g/day</span> ในผู้สูงอายุ โรคตับ หรือผู้ดื่มสุราเรื้อรัง</li>
+        <li><strong>SYSADOA แนวทางไทย 2562:</strong> <span class="hl-drug">Glucosamine sulphate</span> ใช้ต่อเนื่อง (หยุดถ้าไม่ดีขึ้นใน <span class="hl-key">3 เดือน</span>); <span class="hl-drug">Diacerein</span> <span class="hl-adr">เลี่ยงอายุ ≥ 65 ปี</span></li>
+        <li><strong>ยาฉีดเข้าข้อ:</strong> Acute flare + effusion เลือก <span class="hl-drug">IA Corticosteroid</span> เป็นอันดับแรก; <span class="hl-drug">IA HA</span> เว้นฉีดซ้ำ <span class="hl-key">≥ 6 เดือน</span></li>
+      </ol>
+    </div>
+
+    <h3 class="section-heading">
+      <span>5.2 กับดักข้อสอบ PLE-CC</span>
+      <span class="section-tag">Exam Traps</span>
+    </h3>
+    <div class="callout danger">
+      <ul style="margin:0;padding-left:20px">
+        <li><span class="hl-drug">Sulindac</span> ไม่ได้ปลอดภัยต่อไต 100% ในทางคลินิกยังลด GFR และก่อ <span class="hl-adr">AKI</span> ได้ในกลุ่มเสี่ยงสูง</li>
+        <li><span class="hl-drug">COX-2i</span> ยังเพิ่ม <span class="hl-adr">CV risk และพิษต่อไต</span> จึงห้ามใช้ใน IHD, Stroke, PAD และ eGFR &lt; 30</li>
+        <li><span class="hl-drug">Piroxicam</span> มี half-life ยาวและเสี่ยง <span class="hl-adr">GI bleed</span> สูง ไม่ควรเลือกเป็นตัวแรกในผู้สูงอายุ</li>
+        <li><span class="hl-drug">Glucosamine</span> เพิ่ม INR กับ <span class="hl-drug">Warfarin</span> จนเสี่ยงเลือดออกได้</li>
+        <li>อย่าสับสนระหว่างแนวทางไทย 2562 (ใช้ Glucosamine ได้) กับ ACR 2019 ที่ strongly recommends AGAINST</li>
+        <li><span class="hl-adr">ห้ามจ่าย oral NSAIDs 2 ชนิดพร้อมกันเด็ดขาด</span></li>
+      </ul>
+    </div>
+
+    <h3 class="section-heading">
+      <span>5.3 Red Flags สำหรับซักประวัติ OSPE</span>
+      <span class="section-tag">PLE-CC2</span>
+    </h3>
+    <div class="table-wrap">
+      <table class="med-table compact">
+        <thead>
+          <tr>
+            <th style="width:28%">อาการเตือน</th>
+            <th style="width:36%">ภาวะที่ต้องสงสัย</th>
+            <th style="width:36%">การจัดการทันที</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ข้อบวมแดงร้อนจัด ปวดมาก มีไข้หนาวสั่น</td>
+            <td><span class="hl-adr">Septic arthritis</span></td>
+            <td>ห้ามฉีดยาเข้าข้อ ส่งต่อแพทย์ฉุกเฉินเพื่อเจาะน้ำในข้อ</td>
+          </tr>
+          <tr>
+            <td>ถ่ายดำ อาเจียนเป็นเลือด ปวดท้องรุนแรง</td>
+            <td><span class="hl-adr">Upper GI bleeding</span></td>
+            <td>หยุด NSAIDs ทันที ส่งต่อโรงพยาบาลเพื่อส่องกล้อง</td>
+          </tr>
+          <tr>
+            <td>ปัสสาวะออกน้อย บวมขา/หน้า น้ำหนักขึ้นเร็ว</td>
+            <td><span class="hl-adr">AKI / HF exacerbation</span></td>
+            <td>หยุด NSAIDs ส่งตรวจ SCr/eGFR และ K+ ทบทวน Triple Whammy</td>
+          </tr>
+          <tr>
+            <td>เจ็บแน่นหน้าอก เหนื่อยหอบ ปากเบี้ยว อ่อนแรง</td>
+            <td><span class="hl-adr">Acute MI / Stroke</span></td>
+            <td>หยุด NSAIDs/COX-2i ทันที เรียก 1669</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="section-heading">
+      <span>5.4 บัตรทบทวน Active Recall</span>
+      <span class="section-tag">Click to Flip</span>
+    </h3>
+    <div class="flip-grid">
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q1: เหตุใด Celecoxib จึงห้ามใช้ในผู้แพ้ยาซัลฟา แต่ Etoricoxib ใช้ได้?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">Celecoxib มีหมู่ Benzenesulfonamide (-SO2NH2) จึงเสี่ยงแพ้ข้ามกลุ่ม Sulfa ส่วน Etoricoxib มีหมู่ Methylsulfone (-SO2CH3) ที่ไม่ใช่ sulfonamide</div>
+      </div>
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q2: ผู้ป่วย High GI + High CV ที่กิน low-dose ASA และจำเป็นต้องใช้ oral NSAID ควรเลือกสูตรใด?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">Celecoxib 200 mg/day + Esomeprazole 20 mg/day ตาม CONCERN Trial 2017 (แผลเลือดออกซ้ำ 5.6% เทียบกับ Naproxen + PPI ที่ 12.3%)</div>
+      </div>
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q3: เกณฑ์ High GI Risk และ High Thai CV Risk Score ดูจากอะไร?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">High GI: เคยเป็น complicated PUD, มีปัจจัยเสี่ยง ≥ 3 ข้อ, หรือ Anticoagulant + Steroid/ASA · High CV: Thai CV Risk ≥ 20%, Established CVD, DM + TOD, หรือ CKD 3b–5</div>
+      </div>
+      <div class="rx-flip-card" data-rx-widget="flip-card">
+        <div class="rx-flip-q">Q4: Acute OA flare + effusion ฉีดยาอะไรก่อน และ IA HA ต้องเว้นฉีดซ้ำกี่เดือน?</div>
+        <span class="rx-flip-hint">แตะเพื่อดูคำตอบ</span>
+        <div class="rx-flip-a">อันดับแรก: IA Corticosteroid (ตรวจแยก septic arthritis ก่อนเสมอ) · IA Hyaluronic Acid เว้นฉีดซ้ำอย่างน้อย 6 เดือน</div>
+      </div>
+    </div>
+
+    <div class="doc-footer">
+      <span>อ้างอิง: Thai Knee OA Consensus 2562 · Thai OA Guideline 2553 · ACR 2019 · Thai CV Risk Score · ACG 2009 · CONCERN 2017 · CONDOR 2010 · PRECISION 2016</span>
+      <span class="badge-chip mono">Chapter 05 / 05</span>
+    </div>
+  </article>
+
+  <script>
+    const CHAPTERS = ['01', '02', '03', '04', '05'];
+    let recallActive = false;
+    let currentFontSize = 14.5;
+
+    function selectChapter(target) {
+      CHAPTERS.forEach((num, idx) => {
+        const page = document.getElementById('chapter-' + num);
+        if (!page) return;
+        const show = target === 'all' || target === num;
+        page.classList.toggle('hidden', !show);
+        page.classList.toggle('print-break', target === 'all' && idx > 0);
+      });
+      [...CHAPTERS, 'all'].forEach((k) => {
+        const btn = document.getElementById('tab-' + k);
+        if (btn) btn.classList.toggle('active', k === target);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleRecallMode() {
+      recallActive = !recallActive;
+      document.body.classList.toggle('recall-mode', recallActive);
+      const btn = document.getElementById('btnRecallAll');
+      if (btn) {
+        btn.classList.toggle('active', recallActive);
+        btn.textContent = recallActive ? 'แสดงคำตอบทั้งหมด' : 'ฝึกจำ Active Recall';
+      }
+      if (!recallActive) {
+        document.querySelectorAll('.rx-recall-toggle').forEach((el) => el.classList.remove('revealed'));
+      }
+    }
+
+    function adjustFont(delta) {
+      currentFontSize = Math.min(18, Math.max(12.5, currentFontSize + delta * 0.75));
+      document.documentElement.style.fontSize = currentFontSize + 'px';
+    }
+
+    // Standalone widget binder — guarded at click time so iframe enhancer never double-toggles
+    document.addEventListener('click', function (e) {
+      if (window.__RX_RUNTIME_ENHANCED__) return;
+      const flipEl = e.target.closest && e.target.closest('[data-rx-widget="flip-card"]');
+      if (flipEl) {
+        flipEl.classList.toggle('flipped');
+        return;
+      }
+      const dtBtn = e.target.closest && e.target.closest('[data-rx-branch]');
+      if (dtBtn) {
+        const tree = dtBtn.closest('[data-rx-widget="decision-tree"]');
+        if (!tree) return;
+        const targetKey = dtBtn.getAttribute('data-rx-branch');
+        tree.querySelectorAll('[data-rx-branch]').forEach((b) => {
+          b.classList.toggle('active', b === dtBtn);
+        });
+        tree.querySelectorAll('[data-rx-panel]').forEach((p) => {
+          p.style.display = p.getAttribute('data-rx-panel') === targetKey ? 'block' : 'none';
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1229,15 +1229,15 @@
         const pills = [];
         const effLbls = window.FECombat?.EFF_LABELS || { dragon: 'มังกร', undead: 'Undead', armor: 'เกราะหนัก', cavalry: 'ม้า', flying: 'บิน' };
         if (Array.isArray(def.effective) && def.effective.length) {
-          pills.push(`<span class="fe-cond-pill eff">⚡ x2 ${esc(def.effective.map((e) => effLbls[e] || e).join('/'))}</span>`);
+          pills.push(`<span class="fe-cond-pill eff">x2 ${esc(def.effective.map((e) => effLbls[e] || e).join('/'))}</span>`);
         }
-        if (def.traits?.includes('reaver')) pills.push(`<span class="fe-cond-pill sp">🔄 กลับสามเหลี่ยม</span>`);
-        if (def.traits?.includes('magic')) pills.push(`<span class="fe-cond-pill sp">✨ ตีเวท RES</span>`);
-        if (def.traits?.includes('brave')) pills.push(`<span class="fe-cond-pill sp">⚔️ ตี 2 รอบ</span>`);
-        if (def.traits?.includes('drain')) pills.push(`<span class="fe-cond-pill sp">🩸 ดูดเลือด</span>`);
-        if (def.traits?.includes('pierceRes')) pills.push(`<span class="fe-cond-pill sp">💥 เจาะ RES</span>`);
-        if (def.traits?.includes('devil')) pills.push(`<span class="fe-cond-pill warn">☠️ เสี่ยงสะท้อน</span>`);
-        if (def.crit >= 25) pills.push(`<span class="fe-cond-pill sp">🎯 Crit +${def.crit}</span>`);
+        if (def.traits?.includes('reaver')) pills.push(`<span class="fe-cond-pill sp">กลับสามเหลี่ยม</span>`);
+        if (def.traits?.includes('magic')) pills.push(`<span class="fe-cond-pill sp">ตีเวท RES</span>`);
+        if (def.traits?.includes('brave')) pills.push(`<span class="fe-cond-pill sp">ตี 2 รอบ</span>`);
+        if (def.traits?.includes('drain')) pills.push(`<span class="fe-cond-pill sp">ดูดเลือด</span>`);
+        if (def.traits?.includes('pierceRes')) pills.push(`<span class="fe-cond-pill sp">เจาะ RES</span>`);
+        if (def.traits?.includes('devil')) pills.push(`<span class="fe-cond-pill warn">เสี่ยงสะท้อน</span>`);
+        if (def.crit >= 25) pills.push(`<span class="fe-cond-pill sp">Crit +${def.crit}</span>`);
         if (def.statBonus && Object.keys(def.statBonus).length) {
           const sbTxt = Object.entries(def.statBonus).map(([k, v]) => `${k.toUpperCase()}+${v}`).join(' ');
           pills.push(`<span class="fe-cond-pill ok">${esc(sbTxt)}</span>`);
@@ -1348,7 +1348,7 @@
         rightContent += `</div>
           <div class="fe-equip-summary">
             <div><span class="lbl">Equipment</span></div><div><span class="lbl">Rank</span> <span class="val">${fc.unitRank || 'E'}</span></div>
-            <div><span class="lbl">Atk</span> <span class="val">${fc.pDmg}${fc.effMult > 1 ? ' ⚡x2' : ''}</span></div><div><span class="lbl">Crit</span> <span class="val">${fc.pCrit}</span></div>
+            <div><span class="lbl">Atk</span> <span class="val">${fc.pDmg}${fc.effMult > 1 ? ' x2' : ''}</span></div><div><span class="lbl">Crit</span> <span class="val">${fc.pCrit}</span></div>
             <div><span class="lbl">Hit</span> <span class="val">${fc.pHit}</span></div><div><span class="lbl">Avoid</span> <span class="val">${unit.stats.spd * 2 + unit.stats.lck}</span></div>
           </div>`;
       } else {
@@ -1499,7 +1499,7 @@
         const condBadge = cond.usable
           ? `<span class="fe-cond-pill ok">✓ ${esc(resolved.hero?.name)} ใช้ได้</span>`
           : `<span class="fe-cond-pill bad">✗ ${esc(cond.reasons[0] || 'ไม่ตรงเงื่อนไข')}</span>`;
-        const effBadge = item.effectDesc ? `<span class="fe-cond-pill eff">⚡ ${esc(item.effectDesc)}</span>` : '';
+        const effBadge = item.effectDesc ? `<span class="fe-cond-pill eff">${esc(item.effectDesc)}</span>` : '';
         return `<div style="font-size:11.5px;color:#94a3b8;">${item.type.toUpperCase()} · Rank ${item.rank} · Mt ${item.mt} · Hit ${item.hit} · Crit ${item.crit} · ∞</div>
                 <div style="display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:3px;">${condBadge}${effBadge}</div>`;
       };

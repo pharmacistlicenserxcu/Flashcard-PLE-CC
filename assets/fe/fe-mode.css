@@ -15,61 +15,101 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Lobby & Topbar Toggle Buttons */
+/* Lobby & Topbar Toggle Buttons (Unslopped — matched to Flashcard chrome) */
 .fe-lobby-toggle {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 8px 16px;
-  border-radius: 10px;
-  border: 1.5px solid rgba(212, 175, 55, 0.7);
-  background: linear-gradient(180deg, #1b2845 0%, #0f172a 100%);
-  color: #fde68a;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-dark, #D0CCC2);
+  background: var(--card, #FFFFFF);
+  color: var(--ink, #1C2320);
   font-family: 'Bai Jamjuree', 'Noto Sans Thai', system-ui, sans-serif;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.22);
-  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(28, 35, 32, 0.04);
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+}
+.fe-lobby-toggle svg {
+  flex-shrink: 0;
+  color: currentColor;
 }
 .fe-lobby-toggle:hover {
-  border-color: #facc15;
-  background: linear-gradient(180deg, #233357 0%, #152038 100%);
+  border-color: var(--ink-faint, #8E948A);
+  background: var(--bg, #F6F5F1);
 }
 .fe-lobby-toggle:active {
   transform: scale(0.98);
 }
 .fe-lobby-toggle.off {
-  background: #ffffff;
-  color: #475569;
-  border-color: #cbd5e1;
+  background: var(--card, #FFFFFF);
+  color: var(--ink-soft, #555C54);
+  border-color: var(--border, #E4E2DA);
   box-shadow: none;
 }
 
 .fe-topbar-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  padding: 6px 12px;
+  gap: 6px;
+  height: 34px;
+  padding: 0 10px;
   border-radius: 8px;
-  border: 1.5px solid rgba(212, 175, 55, 0.72);
-  background: #131f38;
-  color: #fde68a;
+  border: 1px solid var(--border, #E4E2DA);
+  background: var(--bg, #F6F5F1);
+  color: var(--ink, #1C2320);
   font-family: 'IBM Plex Mono', 'Bai Jamjuree', monospace;
-  font-size: 11.5px;
-  font-weight: 700;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.fe-topbar-toggle svg {
+  flex-shrink: 0;
+  color: currentColor;
 }
 .fe-topbar-toggle:hover {
-  background: #1d2e52;
-  border-color: #facc15;
+  background: var(--card, #FFFFFF);
+  border-color: var(--border-dark, #D0CCC2);
 }
 .fe-topbar-toggle.off {
-  background: #f8fafc;
-  color: #64748b;
-  border-color: #cbd5e1;
+  background: var(--bg, #F6F5F1);
+  color: var(--ink-soft, #555C54);
+  border-color: var(--border, #E4E2DA);
+}
+
+.fe-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #16A34A;
+  flex-shrink: 0;
+}
+.fe-lobby-toggle.off .fe-status-dot,
+.fe-topbar-toggle.off .fe-status-dot {
+  background: #94A3B8;
+}
+
+body.fe-theme-active #studyView .topbar .fe-topbar-toggle {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #F8FAFC;
+}
+body.fe-theme-active #studyView .topbar .fe-topbar-toggle:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.32);
+}
+body.fe-theme-active #studyView .topbar .fe-topbar-toggle.off {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #CBD5E1;
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════════
@@ -2112,7 +2152,7 @@ body.fe-theme-active #studyView .subtopic-dropdown {
   body.fe-theme-active #studyView .topbar .topbar-right { gap: 3px; }
   body.fe-theme-active #studyView .topbar .icon-btn { width: 28px; height: 28px; }
   body.fe-theme-active #studyView .topbar .back-home-btn { padding: 5px 8px; font-size: 11.5px; }
-  .fe-topbar-toggle { padding: 4px 7px; font-size: 10.5px; }
+  .fe-topbar-toggle { height: 32px; padding: 0 8px; font-size: 11px; gap: 5px; }
   .fe-arena-bar { padding: 6px 8px; gap: 5px; }
   .fe-nav-btn.fe-game-nav { padding: 0 6px; height: 28px; }
   .fe-nav-btn.fe-game-nav .fe-btn-lbl { display: none; }

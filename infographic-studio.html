@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>จัดการคลังสรุปเนื้อหา — PLE-CC Flashcard</title>
+  <meta name="theme-color" content="#0E7490">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&family=Noto+Sans+Thai:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/infographic-studio.css">
+</head>
+<body>
+  <!-- ===================================================================== -->
+  <!-- ACCESS GUARD GATE (Inline Cloud Admin Sign-In for admin / maxnum)     -->
+  <!-- ===================================================================== -->
+  <div id="adminGateView" class="gate-backdrop hidden">
+    <div class="gate-card">
+      <div class="gate-icon-box" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      </div>
+      <h1>เข้าสู่ระบบ Admin เพื่อจัดการคลังสรุปเนื้อหา</h1>
+      <p>
+        ใช้บัญชี Cloud Admin (<code>admin</code> หรือ <code>maxnum</code>) ชุดเดียวกับระบบ
+        PLE-CC Quiz เพื่อรับสิทธิ์แก้ไขและเผยแพร่เอกสารขึ้น Supabase
+      </p>
+
+      <form id="studioAdminLoginForm" class="gate-form" autocomplete="on">
+        <div id="studioAdminError" class="gate-error hidden" role="alert"></div>
+        <label class="gate-field">
+          <span>ชื่อผู้ใช้ Admin</span>
+          <input id="studioAdminUser" type="text" placeholder="admin หรือ maxnum" autocomplete="username" required>
+        </label>
+        <label class="gate-field">
+          <span>รหัสผ่าน Cloud</span>
+          <input id="studioAdminPass" type="password" placeholder="กรอกรหัสผ่าน" autocomplete="current-password" required>
+        </label>
+        <button id="btnStudioAdminLogin" type="submit" class="btn-teal gate-submit">เข้าสู่ระบบ Studio</button>
+      </form>
+
+      <div class="gate-links">
+        <a href="infographics.html" class="btn-outline">ดูคลังสรุปเนื้อหา</a>
+        <a href="index.html" class="btn-outline">กลับหน้าหลัก Flashcard</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STUDIO WORKSPACE (Rendered ONLY for verified Cloud Admin session)     -->
+  <!-- ===================================================================== -->
+  <div id="studioWorkspace" class="studio-shell hidden">
+    <!-- 1. TOP ACTION BAR -->
+    <header class="studio-topbar">
+      <div class="topbar-group">
+        <a href="infographics.html" class="btn-bar" title="กลับไปหน้าคลังสรุปเนื้อหา">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+          <span>คลังสรุป</span>
+        </a>
+
+        <select id="docSwitcher" class="doc-switcher" aria-label="เลือกเอกสารสรุป">
+          <option value="">เอกสารใหม่ (ยังไม่บันทึก)</option>
+        </select>
+
+        <button id="btnNewDoc" type="button" class="btn-bar">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <span>สร้างเรื่องใหม่</span>
+        </button>
+
+        <label class="btn-bar file-btn-label" title="เลือกไฟล์ .html หรือลากวางลงในช่องโค้ด">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          <span>Import .html</span>
+          <input id="htmlFileInput" type="file" accept=".html,.htm,text/html" hidden>
+        </label>
+      </div>
+
+      <div class="topbar-group">
+        <div class="segmented-group" id="layoutModeGroup" aria-label="โหมดการแสดงผล">
+          <button type="button" class="seg-btn active" data-layout="split">Split</button>
+          <button type="button" class="seg-btn" data-layout="code">Code</button>
+          <button type="button" class="seg-btn" data-layout="preview">Preview</button>
+        </div>
+
+        <div class="segmented-group" id="viewportGroup" aria-label="ขนาดหน้าจอตัวอย่าง">
+          <button type="button" class="seg-btn active" data-vp="100%">Desktop</button>
+          <button type="button" class="seg-btn" data-vp="820px">iPad 820</button>
+          <button type="button" class="seg-btn" data-vp="390px">Mobile 390</button>
+        </div>
+      </div>
+
+      <div class="topbar-group">
+        <span id="docStatusBadge" class="status-pill draft">Draft</span>
+        <button id="btnSaveDraft" type="button" class="btn-bar" title="บันทึกเป็นฉบับร่าง (Ctrl+S)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+          <span>บันทึก Draft</span>
+        </button>
+        <button id="btnPublishOnline" type="button" class="btn-publish">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg>
+          <span>Publish ออนไลน์</span>
+        </button>
+        <button id="btnOpenRevisions" type="button" class="btn-bar" title="ประวัติเวอร์ชัน">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>
+          <span>ประวัติ</span>
+        </button>
+        <button id="btnExportHtml" type="button" class="btn-bar" title="Export ไฟล์ .html">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Export</span>
+        </button>
+        <button id="btnDeleteDoc" type="button" class="btn-danger-ghost" title="ลบเอกสารนี้" aria-label="ลบเอกสารนี้">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. MAIN SPLIT PANES -->
+    <div id="studioMainGrid" class="studio-main-grid" data-layout="split">
+      <!-- LEFT PANE: PASTE-FIRST HTML EDITOR + SNIPPETS + MEDIA DRAWER -->
+      <section class="pane-editor" id="editorDropZone">
+        <!-- 1-Click Interactive & Image Snippet Bar -->
+        <div class="snippet-toolbar">
+          <button type="button" class="snip-btn primary" id="btnToggleMediaDrawer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            <span>แทรกภาพ</span>
+          </button>
+          <button type="button" class="snip-btn" data-snippet="recall">Active Recall</button>
+          <button type="button" class="snip-btn" data-snippet="decision-tree">Decision Tree</button>
+          <button type="button" class="snip-btn" data-snippet="flip-card">Flip Card</button>
+          <button type="button" class="snip-btn" data-snippet="med-table">Medical Table</button>
+          <button type="button" class="snip-btn" data-snippet="callout-teal">Callout Teal</button>
+          <button type="button" class="snip-btn" data-snippet="callout-amber">Amber</button>
+          <button type="button" class="snip-btn" data-snippet="callout-crimson">Crimson</button>
+          <button type="button" class="snip-btn" data-snippet="mini-calc">Mini Calc (CrCl)</button>
+          <button type="button" class="snip-btn" data-snippet="new-chapter">New Chapter</button>
+        </div>
+
+        <!-- Collapsible Media Uploader & Manager Drawer -->
+        <div id="mediaDrawer" class="media-drawer hidden">
+          <div class="media-drawer-header">
+            <div>
+              <strong>คลังภาพ CDN ประจำเอกสาร (Auto WebP ≤ 1200px)</strong>
+              <span class="media-hint">ลากวางรูปภาพ หรือกด <code>Ctrl+V</code> เพื่ออัปโหลดขึ้น Supabase Storage</span>
+            </div>
+            <button type="button" id="btnCloseMediaDrawer" class="btn-close-sm" aria-label="ปิดคลังภาพ">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+          </div>
+
+          <div class="media-upload-controls">
+            <label class="media-drop-box" id="imageDropBox">
+              <input id="imageFileInput" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden>
+              <span id="imageUploadStatus">คลิกเลือกรูปภาพ ลากไฟล์มาวาง หรือกด Ctrl+V วางภาพจากคลิปบอร์ด</span>
+            </label>
+
+            <div class="media-insert-options">
+              <label>ความกว้าง
+                <select id="imgWidthOpt">
+                  <option value="100%">100%</option>
+                  <option value="75%">75%</option>
+                  <option value="50%">50%</option>
+                </select>
+              </label>
+              <label>จัดวาง
+                <select id="imgAlignOpt">
+                  <option value="center">กึ่งกลาง</option>
+                  <option value="left">ชิดซ้าย</option>
+                  <option value="right">ชิดขวา</option>
+                </select>
+              </label>
+              <label class="caption-field">คำอธิบายภาพ (Caption)
+                <input id="imgCaptionOpt" type="text" placeholder="เช่น รูปที่ 1 กลไกการออกฤทธิ์ของยาต้านไวรัส HIV">
+              </label>
+            </div>
+          </div>
+
+          <div id="mediaGalleryList" class="media-gallery-list"></div>
+        </div>
+
+        <!-- Monospace HTML Code Editor -->
+        <div class="editor-wrapper">
+          <textarea
+            id="htmlCodeEditor"
+            spellcheck="false"
+            placeholder="วางโค้ด HTML ทั้งไฟล์ที่นี่ (Ctrl+V) หรือลากไฟล์ .html มาวาง"
+          ></textarea>
+          <div id="htmlDropOverlay" class="drop-overlay hidden">วางไฟล์ .html หรือรูปภาพที่นี่</div>
+        </div>
+
+        <footer class="editor-statusbar">
+          <span id="editorStats">บรรทัด: 1 | ขนาด: 0 KB | ตรวจพบบทเรียน: 1 บท</span>
+          <span>คีย์ลัด: <code>Tab</code> ย่อหน้า · <code>Ctrl+S</code> บันทึก Draft · <code>Ctrl+V</code> วางภาพ</span>
+        </footer>
+      </section>
+
+      <!-- RIGHT PANE: COLLAPSIBLE METADATA/THEME DRAWER + LIVE INTERACTIVE PREVIEW -->
+      <section class="pane-preview">
+        <div class="meta-bar-toggle">
+          <button type="button" id="btnToggleMetaDrawer" class="btn-meta-toggle">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>ตั้งค่าข้อมูลเอกสาร, หมวดข้อสอบ (Topic) และธีมสี</span>
+            <span id="metaChevron" aria-hidden="true">▾</span>
+          </button>
+          <a id="btnOpenPublicReader" href="infographics.html" target="_blank" rel="noopener" class="link-open-reader hidden">
+            <span>เปิดหน้าผู้เรียนจริง</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+
+        <div id="metaDrawer" class="meta-drawer">
+          <div class="meta-grid">
+            <label class="col-span-2">ชื่อเรื่อง (Title) *
+              <input id="metaTitle" type="text" placeholder="เช่น HIV/AIDS & Opportunistic Infections (6-Chapter Clinical Reference)">
+            </label>
+            <label>Slug URL (ภาษาอังกฤษตัวพิมพ์เล็ก) *
+              <input id="metaSlug" type="text" placeholder="hiv-aids-opportunistic-infections">
+            </label>
+            <label>คำโปรยรอง (Subtitle)
+              <input id="metaSubtitle" type="text" placeholder="สรุปพยาธิสรีรวิทยา เภสัชวิทยา สูตรยา TLD, PMTCT, PrEP/PEP และ OI ครบ 6 บท">
+            </label>
+
+            <label>หมวดหลัก (Top Tag)
+              <select id="metaTopTag">
+                <option value="CC">CC (CC1)</option>
+                <option value="IP">IP (IP1)</option>
+                <option value="PC">PC (PC1)</option>
+                <option value="CLASSROOM">CLASSROOM (RxCU POI Y1–Y5)</option>
+              </select>
+            </label>
+            <label>คลังข้อสอบ (Bank)
+              <select id="metaBank">
+                <option value="CC">CC</option>
+                <option value="IP">IP</option>
+                <option value="PC">PC</option>
+                <option value="Y1">Y1</option>
+                <option value="Y2">Y2</option>
+                <option value="Y3">Y3</option>
+                <option value="Y4">Y4</option>
+                <option value="Y5">Y5</option>
+              </select>
+            </label>
+            <label>สายวิชา (Track)
+              <select id="metaTrack">
+                <option value="Clinic">Clinic</option>
+                <option value="Product">Product</option>
+                <option value="SAP">SAP</option>
+              </select>
+            </label>
+            <label>รหัสวิชา (Course Code)
+              <input id="metaCourseCode" type="text" placeholder="เช่น 5604412">
+            </label>
+
+            <label class="col-span-2">หัวข้อหลัก (Topic ตาม Blueprint เพื่อผูกข้อสอบอัตโนมัติ)
+              <input id="metaTopic" type="text" list="canonicalTopicsList" placeholder="เช่น 8. Infectious diseases">
+              <datalist id="canonicalTopicsList">
+                <option value="1. Musculoskeletal"></option>
+                <option value="2. Cardiovascular"></option>
+                <option value="3. Dermatologic"></option>
+                <option value="4. Endocrine"></option>
+                <option value="5. Gastrointestinal"></option>
+                <option value="6. Hematologic"></option>
+                <option value="7. Immunologic"></option>
+                <option value="8. Infectious diseases"></option>
+                <option value="9. Neurologic"></option>
+                <option value="10. Psychiatric"></option>
+                <option value="11. Pulmonary"></option>
+                <option value="12. Gynaecologic/GU"></option>
+                <option value="13. Eye disorder"></option>
+                <option value="14. Oncologic"></option>
+                <option value="15. Renal"></option>
+                <option value="17. Medicinal Chemistry"></option>
+                <option value="18. Clinical Nutrition"></option>
+                <option value="19. Herbal Medicine"></option>
+                <option value="20. Toxicology & Poisoning"></option>
+              </datalist>
+            </label>
+
+            <label>หัวข้อย่อย (Subtopic)
+              <input id="metaSubtopic" type="text" placeholder="เช่น 8.6 HIV/AIDS & Opportunistic Infections">
+            </label>
+            <label>ป้ายกำกับค้นหา (Tags คั่นด้วยจุลภาค)
+              <input id="metaTags" type="text" placeholder="HIV, ARV, TLD, OI, PrEP, PEP">
+            </label>
+
+            <label>โทนสีเสริม (Theme Override)
+              <select id="themePreset">
+                <option value="">ตามโค้ดต้นฉบับ</option>
+                <option value="#0E7490">Flashcard Teal (#0E7490)</option>
+                <option value="#0F766E">Clinical Teal (#0F766E)</option>
+                <option value="#3730A3">Royal Indigo (#3730A3)</option>
+                <option value="#B45309">Warm Amber (#B45309)</option>
+              </select>
+            </label>
+            <label>ฟอนต์แสดงผล (Font Override)
+              <select id="themeFont">
+                <option value="">ตามโค้ดต้นฉบับ</option>
+                <option value="Bai Jamjuree">Bai Jamjuree</option>
+                <option value="Noto Sans Thai">Noto Sans Thai</option>
+                <option value="K2D">K2D</option>
+                <option value="Sarabun">Sarabun</option>
+              </select>
+            </label>
+            <label class="col-span-2">บันทึกการแก้ไขเวอร์ชันนี้ (Change Note)
+              <input id="metaChangeNote" type="text" placeholder="เช่น เพิ่มตารางเปรียบเทียบยา NRTIs และปรับขนาดฟอนต์ A4">
+            </label>
+          </div>
+        </div>
+
+        <!-- Live Sandboxed Preview Stage -->
+        <div class="preview-stage">
+          <div id="previewViewportFrameWrap" class="preview-viewport-wrap" style="max-width: 100%;">
+            <iframe
+              id="livePreviewFrame"
+              title="Live Clinical Content Preview"
+              sandbox="allow-scripts allow-modals allow-popups allow-same-origin"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- REVISION HISTORY MODAL                                                -->
+  <!-- ===================================================================== -->
+  <div id="revisionsModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>ประวัติเวอร์ชันย้อนหลัง (15 รายการล่าสุด)</h2>
+        <button type="button" id="btnCloseRevisionsModal" class="btn-close-sm" aria-label="ปิดหน้าต่าง">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div id="revisionsList" class="revisions-list"></div>
+    </div>
+  </div>
+
+  <div id="studioToast" class="studio-toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="assets/infographic-studio.js"></script>
+</body>
+</html>

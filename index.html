@@ -15,9 +15,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <!-- KaTeX Math Equation Engine (Local Offline PWA) -->
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
-  <link rel="stylesheet" href="assets/fe/fe-mode.css?v=25">
+  <link rel="stylesheet" href="assets/fe/fe-mode.css?v=26">
   <script src="vendor/katex/katex.min.js"></script>
   <script src="vendor/katex/auto-render.min.js"></script>
+  <script src="assets/lobby-art/subjects.js"></script>
+  <script src="assets/lobby-art/subject-icon-helper.js"></script>
   <style>
     :root {
       --bg: #F6F5F1;
@@ -978,6 +980,18 @@
       color: var(--ink-soft); background: var(--card); border: 1px solid var(--border); padding: 6px 10px; border-radius: 8px;
     }
     .lobby-user-pill svg { stroke: var(--ink-soft); }
+    .lobby-summary-nav-btn {
+      display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px;
+      border-radius: 8px; border: 1px solid var(--border); background: var(--card);
+      color: var(--accent); font-family: inherit; font-size: 12px; font-weight: 600;
+      text-decoration: none; white-space: nowrap; flex-shrink: 0;
+      transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease), color 0.15s var(--ease);
+    }
+    .lobby-summary-nav-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
+    .lobby-summary-nav-btn svg { stroke: currentColor; flex-shrink: 0; }
+    @media (max-width: 520px) {
+      .lobby-summary-nav-btn { padding: 0 8px; font-size: 11.5px; }
+    }
 
     .lobby-greeting {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
@@ -1038,7 +1052,19 @@
     .deck-card.sap-card:hover { border-color: var(--sap); }
     .deck-card.cc2-card:hover { border-color: var(--cc2); }
 
-    .deck-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+    .deck-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; gap: 8px; }
+    .deck-subject-icon {
+      box-sizing: border-box; width: 36px; height: 36px; padding: 6px; border-radius: 9px;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+      background: var(--clinic-soft); color: var(--clinic-pill);
+    }
+    .deck-subject-icon svg { width: 100%; height: 100%; display: block; }
+    .deck-subject-icon.product { background: var(--product-soft); color: var(--product-pill); }
+    .deck-subject-icon.sap { background: var(--sap-soft); color: var(--sap-pill); }
+    .deck-subject-icon.cc2 { background: var(--cc2-soft); color: var(--cc2-pill); }
+    @media (max-width: 640px) {
+      .deck-subject-icon { width: 32px; height: 32px; padding: 5px; }
+    }
     .deck-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
     .deck-dot.clinic { background: var(--clinic); }
     .deck-dot.product { background: var(--product); }
@@ -1051,7 +1077,7 @@
     }
     .deck-pct-badge.zero { color: var(--ink-faint); }
     
-    .deck-name { font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.35; margin-bottom: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .deck-name { font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.35; margin-bottom: 4px; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .deck-count { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; font-size: 11.5px; color: var(--ink-faint); margin-top: auto; padding-top: 4px; font-weight: 400; }
     .deck-bar { height: 4px; background: var(--bg); border-radius: 2px; overflow: hidden; margin-top: 8px; }
     .deck-bar-fill { height: 100%; border-radius: 2px; }
@@ -1693,7 +1719,11 @@
           <p>คลังทบทวนสอบใบประกอบวิชาชีพเภสัชกรรม</p>
         </div>
       </div>
-      <div style="display:flex; align-items:center; gap:5px;">
+      <div style="display:flex; align-items:center; gap:5px; flex-wrap:wrap; justify-content:flex-end;">
+        <a href="infographics.html" class="lobby-summary-nav-btn" title="คลังสรุปเนื้อหา">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>สรุปเนื้อหา</span>
+        </a>
         <div class="lobby-user-pill" id="lobbyUserPill">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
           <span id="lobbyUserNameBadge">-</span>
@@ -1787,6 +1817,10 @@
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         ค้นหาคลังโจทย์
       </button>
+      <a href="infographics.html" class="lobby-tool-btn" style="text-decoration:none;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        คลังสรุปเนื้อหา
+      </a>
       <button class="lobby-tool-btn" onclick="openReportHistoryModal()">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         สถานะแจ้งแก้ไข
@@ -1795,8 +1829,10 @@
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
         เพิ่มการ์ดใหม่
       </button>
-      <button type="button" class="fe-lobby-toggle" id="feLobbyToggleBtn" onclick="window.FEGameMode && window.FEGameMode.toggle()">
-        ⚔️ โหมดเกม FE: เปิด
+      <button type="button" class="fe-lobby-toggle" id="feLobbyToggleBtn" onclick="window.FEGameMode && window.FEGameMode.toggle()" aria-pressed="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/></svg>
+        <span class="fe-toggle-label">โหมดเกม FE</span>
+        <span class="fe-status-dot" aria-hidden="true"></span>
       </button>
     </div>
 
@@ -1824,7 +1860,11 @@
       </div>
       
       <div class="topbar-right">
-        <button type="button" class="fe-topbar-toggle" id="feTopbarToggleBtn" onclick="window.FEGameMode && window.FEGameMode.toggle()" title="เปิด/ปิดโหมดเกม Fire Emblem">⚔️ FE ON</button>
+        <button type="button" class="fe-topbar-toggle" id="feTopbarToggleBtn" onclick="window.FEGameMode && window.FEGameMode.toggle()" title="เปิด/ปิดโหมดเกม Fire Emblem" aria-pressed="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/></svg>
+          <span class="fe-toggle-label">FE ON</span>
+          <span class="fe-status-dot" aria-hidden="true"></span>
+        </button>
         <button type="button" class="btn-flip-anim-toggle" id="btnToggleFlipAnim" onclick="toggleFlipAnimation()" aria-label="พลิกทันที" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M3 9c-6 7 24 7 18 0M3 9v4m0-4 4 1"/></svg></button>
         <button class="icon-btn" id="btnOpenCardNav" onclick="openCardNavigatorModal()" title="ค้นหาและเลือกข้อ">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -4184,8 +4224,48 @@ window.google.script.run = (function() {
       google.script.run.signOut(t);
     }
     sessionToken = null; currentUser = null;
+    try { localStorage.removeItem('fc_admin_flag_v1'); } catch (_) {}
     if (window.FEGameMode) window.FEGameMode.onUserChanged('anonymous');
     showAuth();
+  }
+
+  let _deepLinkHandled = false;
+  function tryHandleIncomingDeepLink() {
+    if (_deepLinkHandled || !Array.isArray(categories) || !categories.length) return;
+    let params;
+    try { params = new URLSearchParams(window.location.search); } catch (_) { return; }
+    const topicParam = (params.get('topic') || '').trim();
+    const trackParam = (params.get('track') || '').trim();
+    if (!topicParam && !trackParam) return;
+    _deepLinkHandled = true;
+
+    const cleanStr = (v) => String(v || '').trim().toLowerCase().replace(/^\d+\.\s*/, '').replace(/^product\s*group\s*\d+:?\s*/i, '');
+    if (topicParam) {
+      const targetLower = topicParam.toLowerCase();
+      const targetClean = cleanStr(topicParam);
+      let matched = categories.find(c => String(c.name || '').trim().toLowerCase() === targetLower);
+      if (!matched) {
+        matched = categories.find(c => cleanStr(c.name) === targetClean);
+      }
+      if (!matched) {
+        matched = categories.find(c => {
+          const cn = cleanStr(c.name);
+          return (cn && targetClean && (cn.includes(targetClean) || targetClean.includes(cn)));
+        });
+      }
+      if (matched) {
+        try { window.history.replaceState({}, '', window.location.pathname); } catch (_) {}
+        enterStudyFromDeck(matched.name, 'standard', null, matched.track || trackParam || 'clinic');
+        return;
+      }
+    }
+    if (trackParam) {
+      const normTrack = normalizeTrack(trackParam);
+      if (['clinic', 'product', 'sap', 'cc2', 'all'].includes(normTrack)) {
+        try { window.history.replaceState({}, '', window.location.pathname); } catch (_) {}
+        switchTrack(normTrack);
+      }
+    }
   }
 
   // ─── LOAD APP DATA (INSTANT CACHE + BACKGROUND SYNC) ───
@@ -4202,6 +4282,7 @@ window.google.script.run = (function() {
       categories = cachedCats;
       document.getElementById('loadingScreen').style.display = 'none';
       showLobby();
+      tryHandleIncomingDeepLink();
       // Silently revalidate in background
       google.script.run.withSuccessHandler(cats => {
         if (cats && cats.length) {
@@ -4218,6 +4299,7 @@ window.google.script.run = (function() {
         setLocalCache(CACHE_KEY_CATS, categories);
         document.getElementById('loadingScreen').style.display = 'none';
         showLobby();
+        tryHandleIncomingDeepLink();
       }).withFailureHandler(err => {
         document.getElementById('loadingScreen').innerHTML = '<div style="color:var(--unsure)">ข้อผิดพลาด: ' + err.message + '</div>';
       }).getCategories(false, 'all');
@@ -4319,6 +4401,7 @@ window.google.script.run = (function() {
 
     // Show Create Card Button in Lobby for Admins Only
     const isAdmin = (typeof isUserAllowedAdmin === 'function') && currentUser && isUserAllowedAdmin(currentUser.username);
+    try { localStorage.setItem('fc_admin_flag_v1', isAdmin ? '1' : '0'); } catch (_) {}
     const btnCreate = document.getElementById('btnLobbyCreateCard');
     if (btnCreate) btnCreate.style.display = isAdmin ? 'inline-flex' : 'none';
 
@@ -4343,14 +4426,17 @@ window.google.script.run = (function() {
       const countText = (savedPos && savedPos.index > 0 && cat.count > 0)
         ? `ถึงข้อ ${Math.min(savedPos.index + 1, cat.count)}/${cat.count}`
         : `${cat.count} ข้อ`;
+      const subjectIconSvg = typeof window.getFlashcardSubjectIconSvg === 'function'
+        ? window.getFlashcardSubjectIconSvg(cat.name, cat.track)
+        : '';
 
       html += `
         <div class="deck-card ${cardClass}" onclick="enterStudyFromDeck('${cat.name.replace(/'/g,"\\'")}', 'standard', null, '${cat.track}')">
           <div class="deck-card-top">
-            <span class="deck-dot ${norm}"></span>
+            <span class="deck-subject-icon ${norm}" aria-hidden="true">${subjectIconSvg}</span>
             <span class="deck-pct-badge ${pctBadgeClass}">${pct}%</span>
           </div>
-          <div class="deck-name">${shortName}</div>
+          <div class="deck-name">${escapeHtml(shortName).replace(/\//g, '/<wbr>')}</div>
           <div class="deck-count">${countText}</div>
           <div class="deck-bar"><div class="deck-bar-fill ${fillClass}" style="width:${pct}%"></div></div>
         </div>`;
@@ -7573,8 +7659,8 @@ window.google.script.run = (function() {
 <script defer src="assets/fe/fe-combat.js?v=24"></script>
 <script defer src="assets/fe/fe-progression.js?v=24"></script>
 <script defer src="assets/fe/fe-atlas.js?v=24"></script>
-<script defer src="assets/fe/fe-ui.js?v=24"></script>
-<script defer src="assets/fe/fe-mode.js?v=24"></script>
+<script defer src="assets/fe/fe-ui.js?v=25"></script>
+<script defer src="assets/fe/fe-mode.js?v=25"></script>
 
 <script defer src="assets/flashcard-paper-editor.js?v=1"></script>
 </body>
