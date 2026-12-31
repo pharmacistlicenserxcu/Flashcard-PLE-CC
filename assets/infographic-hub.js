@@ -33,6 +33,8 @@
     isAdmin: false,
     chapters: [],
     activeChapter: '01',
+    topicGroups: {},
+    activeTopicKey: '',
   };
 
   function escapeHtml(value) {
@@ -864,6 +866,143 @@
     });
   }
 
+  function naturalCompare(a, b) {
+    return String(a || '').localeCompare(String(b || ''), 'th', { numeric: true, sensitivity: 'base' });
+  }
+
+  function groupCatalogByTopic(items) {
+    const map = {};
+    items.forEach(function (item) {
+      const key = String(item.topic || item.track || 'ทั่วไป').trim();
+      if (!map[key]) {
+        map[key] = {
+          key: key,
+          title: key,
+          track: String(item.track || 'Clinic'),
+          items: [],
+        };
+      }
+      map[key].items.push(item);
+    });
+    const groups = Object.keys(map)
+      .sort(naturalCompare)
+      .map(function (k) {
+        map[k].items.sort(function (a, b) {
+          return naturalCompare(a.subtopic || a.title, b.subtopic || b.title);
+        });
+        return map[k];
+      });
+    return { map: map, groups: groups };
+  }
+
+  function computeItemProgress(item, progressMap) {
+    const slug = String(item.slug || '');
+    const chapters = Math.max(1, Number(item.chapter_count || 1));
+    const prog = progressMap[slug] || { completed: false, visitedChapters: [] };
+    const visitedCount = Array.isArray(prog.visitedChapters) ? prog.visitedChapters.length : 0;
+    const pct = prog.completed
+      ? 100
+      : Math.min(95, Math.round((visitedCount / chapters) * 100));
+    return { slug: slug, chapters: chapters, completed: Boolean(prog.completed), pct: pct };
+  }
+
+  const ICON_CHEVRON_RIGHT =
+    '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+  const ICON_CHECK_SM =
+    '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+  function openTopicDrawer(topicKey) {
+    const group = state.topicGroups[topicKey];
+    const drawer = document.getElementById('topicDrawer');
+    const backdrop = document.getElementById('topicDrawerBackdrop');
+    const list = document.getElementById('topicDrawerList');
+    const titleEl = document.getElementById('topicDrawerTitle');
+    const subEl = document.getElementById('topicDrawerSubtitle');
+    const iconEl = document.getElementById('topicDrawerIcon');
+    if (!group || !drawer || !backdrop || !list) return;
+
+    state.activeTopicKey = topicKey;
+    const trackName = group.track || 'Clinic';
+    const titleGroup = drawer.querySelector('.topic-drawer-title-group');
+    if (titleGroup) titleGroup.setAttribute('data-track', trackName);
+    if (titleEl) titleEl.textContent = group.title;
+    if (subEl) subEl.textContent = group.items.length + ' เรื่อง';
+    if (iconEl) {
+      iconEl.innerHTML =
+        typeof window.getFlashcardSubjectIconSvg === 'function'
+          ? window.getFlashcardSubjectIconSvg(group.title, trackName)
+          : '';
+    }
+
+    const progressMap = loadProgressMap();
+    list.innerHTML = group.items
+      .map(function (item) {
+        const p = computeItemProgress(item, progressMap);
+        const itemTrack = String(item.track || 'Clinic');
+        const subtopic = String(item.subtopic || '').trim();
+        const statusCls = p.completed ? ' is-completed' : p.pct > 0 ? ' is-reading' : '';
+        const statusTxt = p.completed ? 'อ่านจบแล้ว' : p.pct > 0 ? 'กำลังอ่าน' : 'ยังไม่ได้อ่าน';
+        const iconSvg =
+          typeof window.getFlashcardSubjectIconSvg === 'function'
+            ? window.getFlashcardSubjectIconSvg(item.topic || item.title, itemTrack)
+            : '';
+
+        return (
+          '<a class="topic-sheet-item' +
+          statusCls +
+          '" data-track="' +
+          escapeHtml(itemTrack) +
+          '" href="infographics.html?slug=' +
+          encodeURIComponent(p.slug) +
+          '">' +
+          (iconSvg ? '<span class="topic-item-icon" aria-hidden="true">' + iconSvg + '</span>' : '') +
+          '<div class="topic-item-body">' +
+          (subtopic ? '<span class="topic-item-subtopic">' + escapeHtml(subtopic) + '</span>' : '') +
+          '<span class="topic-item-title">' +
+          escapeHtml(item.title) +
+          '</span>' +
+          '<span class="topic-item-meta">' +
+          p.chapters +
+          ' บท · ' +
+          statusTxt +
+          '</span>' +
+          '</div>' +
+          '<span class="topic-item-status">' +
+          (!p.completed && p.pct > 0 ? '<span class="topic-item-pct">' + p.pct + '%</span>' : '') +
+          '<span class="topic-item-radio" aria-hidden="true">' +
+          (p.completed ? ICON_CHECK_SM : '') +
+          '</span>' +
+          '</span>' +
+          '</a>'
+        );
+      })
+      .join('');
+
+    drawer.classList.remove('hidden');
+    backdrop.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+    requestAnimationFrame(function () {
+      drawer.classList.add('open');
+      backdrop.classList.add('open');
+    });
+  }
+
+  function closeTopicDrawer() {
+    const drawer = document.getElementById('topicDrawer');
+    const backdrop = document.getElementById('topicDrawerBackdrop');
+    if (!drawer || !backdrop || drawer.classList.contains('hidden')) return;
+    drawer.classList.remove('open');
+    backdrop.classList.remove('open');
+    document.body.style.overflow = '';
+    state.activeTopicKey = '';
+    setTimeout(function () {
+      if (!state.activeTopicKey) {
+        drawer.classList.add('hidden');
+        backdrop.classList.add('hidden');
+      }
+    }, 240);
+  }
+
   function renderLibraryCards() {
     const grid = document.getElementById('cardsGrid');
     const empty = document.getElementById('emptyState');
@@ -872,74 +1011,77 @@
 
     const filtered = filterCatalogItems();
     const progressMap = loadProgressMap();
+    const grouped = groupCatalogByTopic(filtered);
+    state.topicGroups = grouped.map;
 
     summary.textContent =
-      'แสดง ' + filtered.length + ' จาก ' + state.items.length + ' เรื่อง';
+      'แสดง ' + grouped.groups.length + ' หมวด (' + filtered.length + ' เรื่อง)';
 
-    if (filtered.length === 0) {
+    if (grouped.groups.length === 0) {
       grid.innerHTML = '';
       empty.classList.remove('hidden');
       return;
     }
 
     empty.classList.add('hidden');
-    grid.innerHTML = filtered
-      .map(function (item) {
-        const slug = String(item.slug || '');
-        const chapters = Math.max(1, Number(item.chapter_count || 1));
-        const prog = progressMap[slug] || { completed: false, visitedChapters: [] };
-        const visitedCount = Array.isArray(prog.visitedChapters) ? prog.visitedChapters.length : 0;
-        const pct = prog.completed
-          ? 100
-          : Math.min(95, Math.round((visitedCount / chapters) * 100));
-
-        const trackName = String(item.track || 'Clinic');
+    grid.innerHTML = grouped.groups
+      .map(function (group) {
+        const trackName = group.track || 'Clinic';
         const trackKey = trackName.toLowerCase() === 'product'
           ? 'product'
           : trackName.toLowerCase() === 'sap'
           ? 'sap'
           : 'clinic';
+
+        let sumPct = 0;
+        let doneCount = 0;
+        group.items.forEach(function (item) {
+          const p = computeItemProgress(item, progressMap);
+          sumPct += p.pct;
+          if (p.completed) doneCount++;
+        });
+        const avgPct = Math.round(sumPct / Math.max(1, group.items.length));
+        const allDone = doneCount === group.items.length && group.items.length > 0;
         const iconSvg =
           typeof window.getFlashcardSubjectIconSvg === 'function'
-            ? window.getFlashcardSubjectIconSvg(item.topic || item.title, trackName)
+            ? window.getFlashcardSubjectIconSvg(group.title, trackName)
             : '';
-        const statusText = prog.completed ? 'อ่านจบแล้ว' : pct > 0 ? 'กำลังอ่าน' : '';
 
         return (
-          '<a class="infographic-card ' +
+          '<button type="button" class="infographic-card topic-group-card ' +
           trackKey +
-          '-card" href="infographics.html?slug=' +
-          encodeURIComponent(slug) +
+          '-card" data-topic-group="' +
+          escapeHtml(group.key) +
           '">' +
           '<div class="deck-card-top">' +
           (iconSvg
             ? '<span class="deck-subject-icon" aria-hidden="true">' + iconSvg + '</span>'
             : '<span></span>') +
           '<span class="deck-pct-badge ' +
-          (pct === 0 ? 'zero' : '') +
+          (avgPct === 0 ? 'zero' : '') +
           '">' +
-          pct +
+          avgPct +
           '%</span>' +
           '</div>' +
           '<h2 class="deck-name">' +
-          escapeHtml(item.title) +
+          escapeHtml(group.title) +
           '</h2>' +
           '<div class="deck-footer">' +
           '<div class="deck-meta">' +
           '<span>' +
-          chapters +
-          ' บท</span>' +
-          (statusText
-            ? '<span class="' + (prog.completed ? 'done' : '') + '">' + statusText + '</span>'
-            : '') +
+          group.items.length +
+          ' เรื่อง</span>' +
+          (allDone
+            ? '<span class="done">อ่านครบแล้ว</span>'
+            : '<span class="topic-open-hint">เลือกเรื่อง ' + ICON_CHEVRON_RIGHT + '</span>') +
           '</div>' +
           '<div class="deck-bar"><div class="deck-bar-fill ' +
           trackKey +
           '-fill" style="transform:scaleX(' +
-          (pct / 100).toFixed(3) +
+          (avgPct / 100).toFixed(3) +
           ')"></div></div>' +
           '</div>' +
-          '</a>'
+          '</button>'
         );
       })
       .join('');
@@ -1140,6 +1282,24 @@
         el.classList.toggle('active', i === 0);
       });
       renderLibraryCards();
+    });
+
+    // Topic group card click -> open slide-out selector drawer
+    const cardsGrid = document.getElementById('cardsGrid');
+    if (cardsGrid) {
+      cardsGrid.addEventListener('click', function (e) {
+        const card = e.target.closest('[data-topic-group]');
+        if (!card) return;
+        const key = card.getAttribute('data-topic-group');
+        if (key) openTopicDrawer(key);
+      });
+    }
+    const closeDrawerBtn = document.getElementById('btnCloseTopicDrawer');
+    if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeTopicDrawer);
+    const drawerBackdrop = document.getElementById('topicDrawerBackdrop');
+    if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeTopicDrawer);
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && state.activeTopicKey) closeTopicDrawer();
     });
 
     // Reader controls

@@ -82,6 +82,25 @@
         <button id="btnResetFilters" type="button" class="btn-primary-teal">แสดงทั้งหมด</button>
       </div>
     </main>
+
+    <!-- Slide-out Topic Selector Drawer / Mobile Bottom Sheet -->
+    <div id="topicDrawerBackdrop" class="topic-drawer-backdrop hidden" aria-hidden="true"></div>
+    <aside id="topicDrawer" class="topic-drawer hidden" role="dialog" aria-modal="true" aria-labelledby="topicDrawerTitle">
+      <div class="topic-drawer-handle" aria-hidden="true"></div>
+      <header class="topic-drawer-head">
+        <div class="topic-drawer-title-group">
+          <span id="topicDrawerIcon" class="deck-subject-icon" aria-hidden="true"></span>
+          <div class="topic-drawer-title-text">
+            <h2 id="topicDrawerTitle" class="topic-drawer-title">หมวดโรค</h2>
+            <span id="topicDrawerSubtitle" class="topic-drawer-sub">0 เรื่อง</span>
+          </div>
+        </div>
+        <button id="btnCloseTopicDrawer" type="button" class="topic-drawer-close" aria-label="ปิดรายการ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </header>
+      <div id="topicDrawerList" class="topic-drawer-list"></div>
+    </aside>
   </div>
 
   <!-- ===================================================================== -->
